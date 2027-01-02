@@ -146,6 +146,15 @@
       ]
     },
     {
+      "achievement": "ACH_COLLECT_ALL_INGREDIENTS",
+      "tip": {"fr": "Le plus rare est l'origan : trouve l'ennemi qui le laisse tomber et bats-le en boucle.", "en": "The rarest is oregano: find the enemy that drops it and beat it over and over."},
+      "spoiler": {"fr": "L'origan vient des ennemis armés d'une hache et d'un bouclier, présents dès la Mer d'arbres.", "en": "Oregano comes from the enemies with an axe and a shield, found as early as the Sea of Trees."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_COLLECT_ALL_WEAPONS",
       "tip": {"fr": "Fais toutes les missions secondaires et bats au moins un ennemi de chaque type. Certaines viennent des boss.", "en": "Do every sub mission and beat at least one enemy of each type. Some come from bosses."},
       "sources": [
@@ -154,8 +163,33 @@
       ]
     },
     {
+      "achievement": "ACH_COLLECT_EVERYTHING",
+      "tip": {"fr": "Vient avec les autres succès de collection : recettes, documents et fragments d'histoire.", "en": "Comes with the other collection achievements: recipes, lore and story bits."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEFEAT_TUTORIAL_VARG",
+      "missable": true,
+      "tip": {"fr": "Copie ta sauvegarde juste avant ce combat : une défaite oblige sinon à refaire tout le tutoriel.", "en": "Back up your save right before this fight: otherwise a loss means doing the whole tutorial again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_MISC_BREAK_1000_BARRELS",
       "tip": {"fr": "Casse-les tous en chemin. Pour finir, trouve un point de repos près de tonneaux : casse, repose-toi, recommence.", "en": "Break them all along the way. To finish, find a resting point near barrels: break, rest, repeat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MISC_MAX_LEVEL",
+      "tip": {"fr": "Refais en boucle un combat de boss que tu maîtrises.", "en": "Repeat a boss fight you know well."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}

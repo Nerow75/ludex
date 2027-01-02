@@ -5,6 +5,34 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_07",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un seul choix dans l'histoire.", "en": "It all comes down to a single choice in the story."},
+      "spoiler": {"fr": "Après le combat contre Jack transformé, donne le sérum à Mia.", "en": "After the fight against the mutated Jack, give the serum to Mia."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_08",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un seul choix dans l'histoire.", "en": "It all comes down to a single choice in the story."},
+      "spoiler": {"fr": "Après le combat contre Jack transformé, donne le sérum à Zoe.", "en": "After the fight against the mutated Jack, give the serum to Zoe."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_09",
+      "tip": {"fr": "Finir le jeu en Normal le donne aussi : inutile de faire une partie exprès en Facile.", "en": "Finishing the game on Normal grants it too: no need for a separate run on Easy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_11",
       "tip": {"fr": "Finis d'abord le jeu en Normal : tu gagnes un pistolet très puissant et un manuel qui renforce ta garde, rangés dans le coffre de la partie suivante.", "en": "Finish the game on Normal first: you earn a very powerful handgun and a manual that improves your guard, kept in the item box of your next run."},
       "sources": [
@@ -204,6 +232,14 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/89872/article/resident-evil-7-biohazard-all-32-files-the-devil-is-in-the-details-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_33",
+      "tip": {"fr": "Il y en a vingt dans le jeu : la première que tu détruis suffit.", "en": "There are twenty in the game: the first one you destroy is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
       ]
     },
     {

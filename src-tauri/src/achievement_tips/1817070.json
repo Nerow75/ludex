@@ -178,8 +178,48 @@
       ]
     },
     {
+      "achievement": "demonsemerge",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "thesixassemble",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "endgame",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "scienceftw!",
       "tip": {"fr": "Ouvre le menu des gadgets et des améliorations, et dépense tes jetons au fur et à mesure.", "en": "Open the gadget and upgrade menus and spend your tokens as you go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "knockingdownkingpin",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "stayingpositive",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
@@ -347,6 +387,14 @@
     {
       "achievement": "spidermanabouttown",
       "tip": {"fr": "Marche dans la rue et salue les passants. Certains viennent vers toi, réponds-leur.", "en": "Walk in the street and greet passers-by. Some come up to you, answer them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "cat_soutofthebag",
+      "tip": {"fr": "Un seul suffit, sur les onze de la ville : regarde dans l'appareil photo jusqu'à trouver un petit chat.", "en": "One is enough, out of eleven in the city: look through the camera until you find a small cat."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"}

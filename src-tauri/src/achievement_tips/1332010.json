@@ -106,6 +106,54 @@
       ]
     },
     {
+      "achievement": "ACH_011",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_012",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_013",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_014",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_015",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_016",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_017",
       "tip": {"fr": "Il y en a huit, cachées dans les Taudis. Cherche-les dès ta première visite.", "en": "There are eight, hidden in the Slums. Look for them on your first visit."},
       "sources": [

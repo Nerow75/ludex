@@ -44,12 +44,46 @@
       ]
     },
     {
+      "achievement": "urbanexplorers",
+      "tip": {"fr": "Il y en a seize, tous marqués sur la carte.", "en": "There are sixteen, all marked on the map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-miles-morales/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"}
+      ]
+    },
+    {
       "achievement": "memorylane",
       "tip": {"fr": "Une collection de huit objets, disponible seulement après l'histoire.", "en": "A set of eight items, only available after the story."},
       "spoiler": {"fr": "Rentre chez toi après la fin : une chasse au trésor commence, d'un quartier à l'autre. La première carte est au musée d'histoire naturelle, dans l'Upper West Side.", "en": "Go back home after the ending: a treasure hunt starts, from one district to the next. The first postcard is at the Natural History Museum, in the Upper West Side."},
       "sources": [
         {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "salvager",
+      "tip": {"fr": "Il y en a trente-cinq, toutes marquées sur la carte.", "en": "There are thirty-five, all marked on the map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-miles-morales/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "undertheirnoses",
+      "tip": {"fr": "Il n'y en a que trois dans toute la ville.", "en": "There are only three in the whole city."},
+      "spoiler": {"fr": "Termine les trois laboratoires Roxxon.", "en": "Clear the three Roxxon labs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-miles-morales/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "undergroundundone",
+      "tip": {"fr": "Il n'y en a que trois dans toute la ville.", "en": "There are only three in the whole city."},
+      "spoiler": {"fr": "Termine les trois repaires de l'Underground : ils s'ouvrent au fil de l'histoire.", "en": "Clear the three Underground hideouts: they open up as the story goes on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-miles-morales/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     },
     {

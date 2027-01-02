@@ -18,6 +18,48 @@
   },
   "tips": [
     {
+      "achievement": "FOUND_SUPERNATURAL_SECRETS",
+      "tip": {"fr": "Il y a 50 secrets, partagés entre les deux familles. Retourne chaque objet et tourne toutes ses pages, sinon il ne compte pas.", "en": "There are 50 secrets, split between the two kinds. Turn every item over and flip all its pages, or it will not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8821-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "PLAYED_MODE_PROLOGUE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "PLAYED_MODE_MOVIENIGHT",
+      "tip": {"fr": "Dans le menu, choisis de jouer à plusieurs, puis « Soirée télé ». Une seule manette passe de main en main : tu peux donc le faire sans personne.", "en": "Choose \"Don't Play Alone\", then \"Movie Night\". A single controller is passed around, so you can do it on your own."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/little-hope-multiplayer/"}
+      ]
+    },
+    {
+      "achievement": "TAYLOR_DEMONS",
+      "tip": {"fr": "Cela se joue pendant une attaque. Ne demande pas d'aide.", "en": "It happens during an attack. Do not ask for help."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "COMBAT_FIVE_IN_A_ROW",
+      "tip": {"fr": "Ce sont les actions rapides des combats. Réussis-en cinq de suite, sans en rater une seule.", "en": "These are the quick time events in fights. Pass five in a row, without missing a single one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
       "achievement": "SAVE_MARY",
       "missable": true,
       "tip": {"fr": "Il se joue dans les dernières scènes : réfléchis bien à qui mérite ta confiance.", "en": "It happens in the last scenes: think carefully about who deserves your trust."},
@@ -25,6 +67,57 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dream-is-your-enemy-get-everyone-killed-the-dark-pictures-anthology-little-hope"}
+      ]
+    },
+    {
+      "achievement": "UNLOCKED_AMIABLE",
+      "tip": {"fr": "Avec Daniel, choisis les réponses gentilles, surtout envers Taylor.", "en": "As Daniel, pick the kind answers, above all towards Taylor."},
+      "spoiler": {"fr": "Au musée, excuse-toi de ne pas être resté avec elle.", "en": "At the museum, apologise for not having stayed with her."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "UNLOCKED_COMPASSION",
+      "tip": {"fr": "Avec Andrew, soutiens toujours la personne à qui tu parles.", "en": "As Andrew, always support the person you are talking to."},
+      "spoiler": {"fr": "Il se débloque en général au pont, quand tu choisis de sauver Angela.", "en": "It usually unlocks at the bridge, when you choose to save Angela."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "UNLOCKED_HEADSTRONG",
+      "tip": {"fr": "Avec Taylor, tiens toujours à ton avis. Une partie « tout cœur » s'y prête bien.", "en": "As Taylor, always stick to your own opinion. An all heart run suits it well."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "UNLOCKED_MATURE",
+      "tip": {"fr": "Angela doit rester en vie jusqu'à la fin, et choisir des réponses compréhensives.", "en": "Angela must stay alive until late in the game, and pick understanding answers."},
+      "spoiler": {"fr": "Il se débloque en général devant la maison en ruines, quand elle presse John de sortir.", "en": "It usually unlocks outside the ruined house, when she urges John to hurry."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "CHOOSE_HEART",
+      "tip": {"fr": "Ne prends que les choix marqués d'un cœur. S'il n'y en a pas, laisse filer le temps. Le menu pause montre si tu es toujours sur la bonne voie.", "en": "Only take choices marked with a heart. If there are none, let the timer run out. The pause menu shows whether you are still on track."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "CHOOSE_HEAD",
+      "tip": {"fr": "Ne prends que les choix marqués d'un cerveau. S'il n'y en a pas, laisse filer le temps. Le menu pause montre si tu es toujours sur la bonne voie.", "en": "Only take choices marked with a brain. If there are none, let the timer run out. The pause menu shows whether you are still on track."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
       ]
     },
     {
@@ -58,6 +151,14 @@
       ]
     },
     {
+      "achievement": "ANDREW_REDEEMED",
+      "tip": {"fr": "Ce personnage doit seulement survivre jusqu'à la bonne fin du jeu.", "en": "This character only has to survive until the good ending of the game."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
       "achievement": "JOHN_REDEEMED",
       "missable": true,
       "tip": {"fr": "Tout dépend d'un choix de caractère à un moment précis : reste solide, même quand tout pousse à flancher.", "en": "It all depends on a personality choice at a precise moment: stay strong, even when everything pushes you to give in."},
@@ -65,6 +166,40 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "FOUND_PICTURES_BLACK",
+      "tip": {"fr": "Il y en a six. Ce sont des cartes postales posées face contre table. Le choix de chapitre permet de reprendre celles qui manquent.", "en": "There are six. They are postcards lying face down. Chapter select lets you go back for the ones you missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "FOUND_PICTURES_WHITE",
+      "tip": {"fr": "Il y en a six. Ce sont des cartes postales posées face contre table. Le choix de chapitre permet de reprendre celles qui manquent.", "en": "There are six. They are postcards lying face down. Chapter select lets you go back for the ones you missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "COMPLETED_SOLO",
+      "tip": {"fr": "Lance la partie depuis l'option pour jouer seul, puis va jusqu'au générique. Tu peux y joindre une partie « tout raison » ou « tout cœur ».", "en": "Start from the option to play alone, then reach the credits. You can combine it with an all head or all heart run."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "DOOMED_ALL",
+      "tip": {"fr": "Tout le monde doit arriver en vie au dernier lieu, mais avoir refusé d'affronter sa peur en chemin.", "en": "Everyone must reach the last place alive, but have refused to face their fear on the way."},
+      "spoiler": {"fr": "Taylor supplie qu'on la sauve, Daniel panique quand on le remonte, Angela pense à elle devant la maison, John demande de l'aide à la porte. Ménage aussi Vince, puis fais condamner Mary.", "en": "Taylor begs to be saved, Daniel panics while being pulled up, Angela thinks of herself outside the house, John asks for help at the door. Also stay on good terms with Vince, then have Mary condemned."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-no-escaping-fate-achievement-guide"}
       ]
     },
     {
@@ -78,6 +213,40 @@
       ]
     },
     {
+      "achievement": "RELATIONSHIP_DANIEL_TAYLOR",
+      "tip": {"fr": "Choisis des réponses positives chaque fois que ces deux personnages se parlent, dès le début du jeu.", "en": "Pick positive answers every time these two characters talk, from the very start of the game."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "RELATIONSHIP_ANDREW_ALL",
+      "tip": {"fr": "Inutile de remplir les jauges : quelques échanges aimables avec chaque personnage suffisent, s'ils restent tous en vie.", "en": "No need to fill the gauges: a few friendly exchanges with each character are enough, as long as they all stay alive."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "FOUND_FAMILY_SECRETS",
+      "tip": {"fr": "Il y a 50 secrets, partagés entre les deux familles. Retourne chaque objet et tourne toutes ses pages, sinon il ne compte pas.", "en": "There are 50 secrets, split between the two kinds. Turn every item over and flip all its pages, or it will not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8821-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
+      "achievement": "FOUND_PICTURES_ALL",
+      "tip": {"fr": "Il y en a 13 : six blanches, six noires et une dernière, à part. Le choix de chapitre permet de reprendre celles qui manquent.", "en": "There are 13: six white, six black and a last one, set apart. Chapter select lets you go back for the ones you missed."},
+      "spoiler": {"fr": "La dernière est une corde, sur une table de la maison en ruines.", "en": "The last one is a rope, on a table in the ruined house."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
+      ]
+    },
+    {
       "achievement": "KILLED_ALL",
       "missable": true,
       "tip": {"fr": "Un seul choix, tout à la fin, peut suffire. Mais un objet trouvé plus tôt dans l'histoire compte aussi.", "en": "A single choice at the very end can be enough. But an object found earlier in the story matters too."},
@@ -85,6 +254,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dream-is-your-enemy-get-everyone-killed-the-dark-pictures-anthology-little-hope"}
+      ]
+    },
+    {
+      "achievement": "SOLE_SURVIVOR",
+      "tip": {"fr": "Une partie « tout cœur » est la plus simple pour ce succès.", "en": "An all heart run is the easiest way to get this one."},
+      "spoiler": {"fr": "Ramasse l'arme, mais reste en bons termes avec Vince. À la fin, n'accuse pas Mary.", "en": "Pick up the gun, but stay on good terms with Vince. At the end, do not blame Mary."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-little-hope/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/8817-the-dark-pictures-anthology-little-hope.html"}
       ]
     }
   ]

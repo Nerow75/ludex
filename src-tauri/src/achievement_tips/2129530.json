@@ -37,6 +37,30 @@
   },
   "tips": [
     {
+      "achievement": "CompletePelicanQuest",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "ReachSandCity",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "CompleteOrphanage",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
       "achievement": "CrumbleSpiderKids",
       "tip": {"fr": "Il y en a treize, tous dans la première salle. Écoute le bruit quand tu en casses un, certains sont dans l'ombre.", "en": "There are thirteen, all in the first room. Listen for the sound when you break one, some are in the shadows."},
       "sources": [
@@ -73,6 +97,39 @@
       "achievement": "ComfortPig",
       "tip": {"fr": "Suis ce qui s'enfuit devant toi.", "en": "Follow what runs away in front of you."},
       "spoiler": {"fr": "Au début du chapitre 5, un petit cochon passe en courant. Suis-le et interagis avec lui.", "en": "At the start of chapter 5, a small pig runs by. Follow it and interact with it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "ReachVillage",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "CompleteForest",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "ReachWar",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "CompleteWar",
+      "tip": {"fr": "Automatique en finissant l'histoire, impossible à rater.", "en": "Automatic when you finish the story, cannot be missed."},
+      "spoiler": {"fr": "La fin secrète le donne aussi.", "en": "The secret ending grants it too."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}

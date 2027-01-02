@@ -23,6 +23,46 @@
   },
   "tips": [
     {
+      "achievement": "CompleteWilderness",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteSchool",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteHospital",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompletePaleCity",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteTransmission",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
       "achievement": "FindAllPhantomKids",
       "tip": {"fr": "Il y en a 18 : 4 dans le premier chapitre, 6 dans le deuxième, 4 dans le troisième et 4 dans le quatrième, aucun dans le dernier. Rien n'est perdu : les chapitres se rejouent une fois l'histoire finie.", "en": "There are 18: 4 in the first chapter, 6 in the second, 4 in the third and 4 in the fourth, none in the last. Nothing is lost: chapters can be replayed once the story is over."},
       "sources": [
@@ -41,12 +81,99 @@
       ]
     },
     {
+      "achievement": "TrapAvoid",
+      "tip": {"fr": "Atteins la première maison sans mourir une seule fois, pièges compris. Après une mort, recommence simplement le chapitre.", "en": "Reach the first house without dying once, traps included. After a death, simply start the chapter again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
       "achievement": "HalfHatsCollected",
       "tip": {"fr": "Trois chapeaux se cachent au premier chapitre, puis deux dans chacun des trois suivants. Le dernier s'obtient en finissant le jeu.", "en": "Three hats are hidden in the first chapter, then two in each of the next three. The last one comes from finishing the game."},
       "spoiler": {"fr": "1 : tapis du couloir de la maison, grenier (suis le nome), cage suspendue après le chasseur. 2 : benne près de la porte de l'école, haut des étagères de la bibliothèque. 3 : salle de jeux près de la radio, tiroir de la morgue. 4 : conduit de la salle du courrier, étagère du magasin au chariot.", "en": "1: rug in the house hallway, attic (follow the nome), hanging cage after the hunter. 2: dumpster by the school door, top of the library shelves. 3: playroom by the X-ray, drawer in the morgue. 4: passage in the mail room, shelf of the shop with the cart."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/217049/article/little-nightmares-2-all-12-hats-locations-collectibles-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/little-nightmares-2-hat-locations/"}
+      ]
+    },
+    {
+      "achievement": "ThinmanHat",
+      "tip": {"fr": "Finir le jeu donne un chapeau. Reviens dans un chapitre et mets-le.", "en": "Finishing the game gives you a hat. Go back into a chapter and put it on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "BFF",
+      "tip": {"fr": "Tiens la main de l'autre personnage pendant six minutes en tout. Pas besoin de le faire d'une traite.", "en": "Hold the other character's hand for six minutes in all. It does not have to be in one go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "BurnBears",
+      "tip": {"fr": "Il faut brûler une peluche en portant le bon chapeau.", "en": "You must burn a soft toy while wearing the right hat."},
+      "spoiler": {"fr": "À l'hôpital, le chapeau d'ours est en haut des étagères de la salle aux peluches. Mets-le, puis jette les peluches dans l'incinérateur.", "en": "In the hospital, the teddy bear hat is on top of the shelves in the room with the soft toys. Put it on, then throw the toys into the incinerator."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Popcorn",
+      "tip": {"fr": "Un objet posé par terre peut passer au feu.", "en": "An item lying on the floor can go into the fire."},
+      "spoiler": {"fr": "À l'hôpital, ouvre la porte avec le fusible. Ramasse l'épi de maïs juste derrière et brûle-le dans l'incinérateur.", "en": "In the hospital, open the door with the fuse. Pick up the corn cob just behind it and burn it in the incinerator."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "EmptyVendingMachine",
+      "tip": {"fr": "Une machine du jeu distribue à manger. Actionne-la jusqu'à ce qu'elle soit vide.", "en": "A machine in the game hands out food. Use it until it is empty."},
+      "spoiler": {"fr": "C'est le distributeur de l'hôpital.", "en": "It is the vending machine in the hospital."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Xray",
+      "tip": {"fr": "Trouve la grande machine à rayons X, puis allume-la.", "en": "Find the large X-ray machine, then turn it on."},
+      "spoiler": {"fr": "Passe derrière l'écran avec Six et tiens-lui la main.", "en": "Go behind the screen with Six and hold her hand."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "HandOverkill",
+      "tip": {"fr": "Une fois cet ennemi à terre, ne t'arrête pas : frappe encore.", "en": "Once this enemy is down, do not stop: hit it again."},
+      "spoiler": {"fr": "C'est la main qui te poursuit à l'hôpital. Continue de la frapper après sa mort.", "en": "It is the hand that chases you in the hospital. Keep hitting it after it dies."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "HoleCatch",
+      "tip": {"fr": "Un objet doit finir dans un trou bien caché.", "en": "An item has to end up in a well hidden hole."},
+      "spoiler": {"fr": "À l'hôpital, prends le morceau de fromage. Au bout du couloir fermé, passe entre les barreaux cassés jusqu'à une pièce cachée, puis jette-le dans le trou.", "en": "In the hospital, take the piece of cheese. At the end of the locked corridor, go through the broken bars to a hidden room, then throw it into the hole."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "SpareDoc",
+      "tip": {"fr": "Tu vas pouvoir achever un ennemi pris au piège. Ne le fais pas.", "en": "You will get to finish off a trapped enemy. Do not do it."},
+      "spoiler": {"fr": "Le docteur est enfermé dans l'incinérateur : ne touche pas à l'interrupteur et prends l'ascenseur.", "en": "The doctor is locked in the incinerator: leave the switch alone and take the elevator."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
       ]
     },
     {
@@ -59,12 +186,74 @@
       ]
     },
     {
+      "achievement": "MailMan",
+      "tip": {"fr": "Il faut livrer un colis, dans la bonne tenue.", "en": "You must deliver a parcel, in the right outfit."},
+      "spoiler": {"fr": "Dans la ville, trouve le chapeau de facteur et mets-le. Descends par le conduit du courrier, prends le colis et dépose-le dans la boîte aux lettres.", "en": "In the city, find the postman hat and put it on. Go down the mail chute, take the parcel and drop it in the letter box."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Governess",
+      "tip": {"fr": "Une statue rappelle le premier jeu. Casse-la.", "en": "A statue recalls the first game. Break it."},
+      "spoiler": {"fr": "Elle est dans la ville, dans une pièce à l'écart du chemin.", "en": "It is in the city, in a room off the path."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
       "achievement": "KidsPaleCity",
       "tip": {"fr": "Il y en a quatre à trouver, tous à l'écart du chemin : regarde en bas, derrière et sur les côtés.", "en": "There are four to find, all off the main path: look down, behind and to the sides."},
       "spoiler": {"fr": "La bouche d'égout de la ruelle. Le conduit caché par une caisse, au-dessus de l'ascenseur. La fenêtre derrière les caisses, sur les toits, avant de grimper. La deuxième fenêtre de la façade, dos au chemin.", "en": "The manhole in the alley. The vent hidden by a crate, above the elevator. The window behind the crates on the rooftops, before climbing. The second window of the façade, away from the path."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "FootballGoal",
+      "tip": {"fr": "Il faut marquer un but, mais pas avec un vrai ballon.", "en": "You must score a goal, but not with a real ball."},
+      "spoiler": {"fr": "Dans la cour de l'école, prends le chapeau en forme de ballon près de la benne. Mets-le et cours à travers le but.", "en": "In the school yard, take the ball-shaped hat by the dumpster. Put it on and run through the goal."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Piano",
+      "tip": {"fr": "Un piano géant attend dans l'un des chapitres. Cours sur ses touches pendant quelques secondes.", "en": "A big piano awaits in one of the chapters. Run over its keys for a few seconds."},
+      "spoiler": {"fr": "Il est à l'école, vers la fin du chapitre.", "en": "It is in the school, near the end of the chapter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "BugSmash",
+      "tip": {"fr": "Un meuble peut régler leur compte à plusieurs ennemis d'un coup.", "en": "A piece of furniture can deal with several enemies at once."},
+      "spoiler": {"fr": "Dans la salle de classe, fais-toi repérer. Grimpe ensuite à la bibliothèque de la pièce voisine : elle tombe et écrase les élèves.", "en": "In the classroom, let them spot you. Then climb the bookcase in the next room: it falls and crushes the pupils."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "PaperPlaneWindow",
+      "tip": {"fr": "Un objet léger doit sortir par une fenêtre.", "en": "A light object must go out through a window."},
+      "spoiler": {"fr": "À l'entrée de l'école, prends l'avion en papier dans une pièce du premier couloir. Reviens à la fenêtre par laquelle tu es entré et lance-le dehors.", "en": "At the start of the school, take the paper plane in a room off the first corridor. Go back to the window you came in through and throw it outside."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "SixRaincoat",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
       ]
     },
     {
@@ -77,12 +266,56 @@
       ]
     },
     {
+      "achievement": "HunterHunted",
+      "tip": {"fr": "Il faut finir le premier chapitre avec un certain chapeau.", "en": "You must finish the first chapter wearing a certain hat."},
+      "spoiler": {"fr": "C'est la toque de raton laveur. Dans la première maison, sors de la cuisine par le couloir : elle est dans une pièce sur le côté. Garde-la jusqu'à la fin du chasseur.", "en": "It is the raccoon hat. In the first house, leave the kitchen by the corridor: it is in a room to the side. Keep it on until the hunter meets his end."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
       "achievement": "KidsWilderness",
       "tip": {"fr": "Il y en a quatre à trouver, dont un tout à la fin du chapitre.", "en": "There are four to find, one of them at the very end of the chapter."},
       "spoiler": {"fr": "Un tunnel au fond du ravin, à droite du pont cassé. Un trou caché juste après le tronc creux. Les toilettes dehors, en sortant de la maison. Le coin gauche de la plage, à l'arrivée.", "en": "A tunnel at the bottom of the ravine, right of the broken bridge. A hidden hole just after the hollow log. The outhouse, when leaving the house. The left corner of the beach, on arrival."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/217048/article/little-nightmares-2-how-to-unlock-the-secret-ending-all-18-glitched-remains-locations/"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/little-nightmares-2-all-glitching-remains-locations"}
+      ]
+    },
+    {
+      "achievement": "CallSix",
+      "tip": {"fr": "Appelle l'autre personnage 26 fois en tout. Cela vient souvent tout seul.", "en": "Call the other character 26 times in all. It often comes on its own."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "PatientBall",
+      "tip": {"fr": "Un objet du décor se lance vers ceux qui essaient de t'attraper.", "en": "An object in the room can be thrown at those trying to grab you."},
+      "spoiler": {"fr": "À l'hôpital, après la fuite devant les mannequins, ramasse le ballon de la salle et lance-le à leurs mains tendues.", "en": "In the hospital, after running from the mannequins, pick up the ball in the room and throw it to their outstretched hands."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Fridge",
+      "tip": {"fr": "Il y a une porte à ouvrir, juste par curiosité.", "en": "There is a door to open, just out of curiosity."},
+      "spoiler": {"fr": "C'est le réfrigérateur de la cuisine, dans la première maison. Saute pour attraper la poignée.", "en": "It is the refrigerator in the kitchen, in the first house. Jump to grab the handle."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "Detention",
+      "tip": {"fr": "Tu auras une arme et une cible facile. Laisse la cible tranquille.", "en": "You will have a weapon and an easy target. Leave the target alone."},
+      "spoiler": {"fr": "À l'école, prends le tuyau à côté de l'enfant au bonnet d'âne, puis sors sans le frapper.", "en": "In the school, take the pipe next to the child in the dunce cap, then leave without hitting him."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/little-nightmares-ii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217047/article/little-nightmares-2-how-to-get-every-achievement-trophy-100-completion-guide/"}
       ]
     }
   ]

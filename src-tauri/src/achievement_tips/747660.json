@@ -43,6 +43,41 @@
       ]
     },
     {
+      "achievement": "ACH_PAR",
+      "tip": {"fr": "Ça se joue sur une borne d'arcade.", "en": "This one is played on an arcade machine."},
+      "spoiler": {"fr": "La borne de mini-golf est dans la zone de golf de Monty.", "en": "The mini golf machine is in Monty's golf area."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_VIP",
+      "tip": {"fr": "Ouvre tous les paquets cadeaux que tu croises.", "en": "Open every gift box you come across."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SURPRISE",
+      "tip": {"fr": "Presque impossible à rater : il arrive tout seul en jouant.", "en": "Almost impossible to miss: it comes by itself as you play."},
+      "spoiler": {"fr": "Laisse un animatronique t'attraper.", "en": "Let an animatronic catch you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_SUPERSTAR",
+      "tip": {"fr": "Lié à l'histoire : il tombe tout à la fin.", "en": "Tied to the story: it comes at the very end."},
+      "spoiler": {"fr": "Atteins les portes de sortie à la fin de la nuit.", "en": "Reach the exit doors at the end of the night."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_SECURITY",
       "tip": {"fr": "Fouille chaque zone avant de la quitter.", "en": "Search each area before leaving it."},
       "spoiler": {"fr": "Il faut tous les badges de sécurité. L'histoire en donne une partie, le reste se ramasse en explorant.", "en": "You need every security badge. The story gives some, the rest are found by exploring."},
@@ -114,6 +149,15 @@
       ]
     },
     {
+      "achievement": "ACH_HECKLER",
+      "tip": {"fr": "Il te faut d'abord le Fazerblaster.", "en": "You need the Fazerblaster first."},
+      "spoiler": {"fr": "Au théâtre de la garderie, tire sur le robot qui fait son numéro sur scène.", "en": "In the daycare theater, shoot the robot performing on stage."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_FUN",
       "tip": {"fr": "Trois bornes d'arcade du même jeu, à finir dans l'ordre. La troisième n'existe que dans une autre fin.", "en": "Three arcade cabinets of the same game, to be beaten in order. The third only exists in another ending."},
       "spoiler": {"fr": "Princess Quest : au salon de beauté près du Roxy Raceway, puis dans l'arcade de DJ Music Man, puis pendant la fin avec Vanny.", "en": "Princess Quest: in the beauty salon near Roxy Raceway, then in DJ Music Man's arcade, then during the Vanny ending."},
@@ -130,6 +174,24 @@
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/282899/article/five-nights-at-freddys-security-breach-how-to-find-the-original-freddy-fazbears-pizza-place-true-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEAK",
+      "tip": {"fr": "Dépend d'un choix de l'histoire, mais se rattrape à la fin de la nuit.", "en": "Depends on a story choice, but can be caught up at the end of the night."},
+      "spoiler": {"fr": "Si tu as choisi Monty, tu pourras t'occuper de Chica après 6 h du matin.", "en": "If you chose Monty, you can take care of Chica after 6 am."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLAW",
+      "tip": {"fr": "Dépend d'un choix de l'histoire, mais se rattrape à la fin de la nuit.", "en": "Depends on a story choice, but can be caught up at the end of the night."},
+      "spoiler": {"fr": "Si tu as choisi Chica, tu pourras t'occuper de Monty après 6 h du matin.", "en": "If you chose Chica, you can take care of Monty after 6 am."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
       ]
     },
     {
@@ -160,6 +222,15 @@
       ]
     },
     {
+      "achievement": "ACH_SLEEPOVER",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il tombe quand tu sors de la garderie, une fois les générateurs allumés.", "en": "It comes when you leave the daycare, once the generators are on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_PIZZA",
       "tip": {"fr": "Le jeu te fait choisir entre deux chemins. Un seul mène à la pizza, mais tu pourras revenir faire l'autre plus tard.", "en": "The game makes you pick between two paths. Only one leads to the pizza, but you can come back for the other later."},
       "spoiler": {"fr": "Choisis le quai de chargement (Loading Dock).", "en": "Choose the Loading Dock."},
@@ -181,6 +252,15 @@
       "missable": true,
       "tip": {"fr": "Fouille chaque zone avant de la quitter.", "en": "Search each area before leaving it."},
       "spoiler": {"fr": "Les messages sont dans les sacs posés un peu partout : ouvre-les tous.", "en": "Messages are in the bags lying around: open them all."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_HIDE",
+      "missable": true,
+      "tip": {"fr": "À tenir sur toute une partie : n'entre dans aucune cachette du décor.", "en": "To keep up for a whole run: never enter any hiding spot."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/five-nights-at-freddys-security-breach/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/five-nights-at-freddys-security-breach-100-full-achievement-guide.html"}
