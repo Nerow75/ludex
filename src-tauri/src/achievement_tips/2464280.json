@@ -1,0 +1,106 @@
+{
+  "appid": 2464280,
+  "game": "Tormented Souls 2",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Soldier": {"fr": "Militaire", "en": "Soldier"},
+    "Mother": {"fr": "Mère", "en": "Mother"},
+    "Fanatic": {"fr": "Fanatique", "en": "Fanatic"},
+    "Warlock": {"fr": "Sorcier", "en": "Warlock"},
+    "Scientist": {"fr": "Scientifique", "en": "Scientist"},
+    "Journey": {"fr": "Périple", "en": "Journey"},
+    "Escape": {"fr": "Évasion", "en": "Escape"},
+    "Reflection": {"fr": "Reflet", "en": "Reflection"},
+    "Blasphemous": {"fr": "Blasphème", "en": "Blasphemous"},
+    "Avenger": {"fr": "Vengeance", "en": "Avenger"},
+    "Butcher": {"fr": "Boucherie", "en": "Butcher"},
+    "Undertaker": {"fr": "Croquemort", "en": "Undertaker"}
+  },
+  "tips": [
+    {
+      "achievement": "Vindication",
+      "tip": {"fr": "Tout se joue avant le dernier boss : il faut faire un détour pour sauver quelqu'un.", "en": "It is decided before the last boss: you need a detour to save someone."},
+      "spoiler": {"fr": "Avec la masse, casse le mur abîmé près du réfectoire du couvent et prends le ruban adhésif dans les dortoirs. De l'Autre Côté de l'école, dans le bureau du directeur, utilise-le sur le cou du robot pour sauver Miguel.", "en": "With the sledgehammer, break the damaged wall near the convent's refectory and take the duct tape in the sleeping quarters. On the school's Other Side, in the director's office, use it on the robot's neck to save Miguel."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-good-ending-unlocking-the-redemption-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-puzzle-solutions-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Soldier",
+      "tip": {"fr": "Ses journaux sont répartis entre la ville, l'usine et l'école. Fouille à chaque nouveau passage en ville.", "en": "His entries are spread between the town, the plant and the school. Search again every time you come back to town."},
+      "spoiler": {"fr": "En ville : centre d'appels, boucherie, baril des ruelles derrière le centre commercial, banc de la gare, maison délabrée près de l'école. Un autre est à l'usine, aile basse, et un dernier près de la balançoire de l'école.", "en": "In town: call center, butcher shop, a barrel in the backstreets behind the mall, a bench in the train station, the run-down house near the school. Another is in the plant's lower wing, and one by the school swing."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Mother",
+      "tip": {"fr": "Ses six pages sont toutes au même endroit : fouille-le en entier avant de repartir.", "en": "Her six entries are all in the same place: search it fully before moving on."},
+      "spoiler": {"fr": "Tout est à l'école : salle de pause, maternelle, rebord de fenêtre de la classe 103, salle informatique, bureau de la classe 102 et banc devant les toilettes des filles, à l'étage.", "en": "They are all in the school: break room, kindergarten room, window of classroom 103, computer lab, desk in classroom 102, and the bench outside the girls' restroom upstairs."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Fanatic",
+      "tip": {"fr": "Ses journaux vont du couvent jusqu'à la fin du jeu. Regarde sur les tables de chaque nouvelle zone.", "en": "Her entries run from the convent to the end of the game. Check the tables in every new area."},
+      "spoiler": {"fr": "Au couvent : salle du chapitre et cryptes de la prison. Ensuite : bureaux de l'usine, entretien des égouts, salle administrative de l'église, puis laboratoire du bunker, sur la machine.", "en": "In the convent: chapter house and prison crypts. Then: the plant's offices, the sewer maintenance, the church's administrative room, and the bunker laboratory, on the machine."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Warlock",
+      "tip": {"fr": "Quatre pages, et certaines n'apparaissent qu'après un boss.", "en": "Four entries, and some only show up after a boss."},
+      "spoiler": {"fr": "Crématorium après l'Iron Maiden, banc de l'Arcade du couvent, toilettes de l'usine après le Harvester, puis à côté du cercle d'invocation de la gare.", "en": "Crematorium after the Iron Maiden, bench in the convent's Arcade, the plant's bathroom after the Harvester, then next to the summoning circle in the train station."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Scientist",
+      "missable": true,
+      "tip": {"fr": "Une des pages peut être ratée vers la fin. Fouille bien la dernière grande zone avant d'avancer.", "en": "One of the entries can be missed near the end. Search the last big area well before moving on."},
+      "spoiler": {"fr": "La page à ne pas rater est dans le laboratoire du passé, au bunker. Les autres : escabeau de la salle du geôlier, chambre mortuaire de l'église, banc de la crypte, bureau, couloir et salle du générateur du bunker.", "en": "The missable one is in the laboratory of the past, in the bunker. The others: stepladder in the jailor's room, the church's wake room, bench in the undercroft, then the bunker's office, generator corridor and generator room."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Journalist",
+      "missable": true,
+      "tip": {"fr": "Prends chaque page dès que tu la vois : au moins une ne se récupère plus après la fin de la dernière zone.", "en": "Grab every entry as soon as you see it: at least one can no longer be picked up late in the last area."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-journalist-all-diary-locations/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-diary-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "FemmeFatale",
+      "tip": {"fr": "C'est une des toutes premières armes. Elle se fabrique avec deux pièces trouvées au même endroit.", "en": "This is one of the very first weapons. It is built from two parts found in the same place."},
+      "spoiler": {"fr": "Remets le courant de l'ascenseur du couvent, descends au sous-sol et file à l'atelier. Le corps de la cloueuse et la bonbonne sont là : combine-les dans l'inventaire.", "en": "Restore power to the convent's elevator, go down to the basement and run to the workshop. The nailer frame and the canister are there: combine them in the inventory."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/how-to-get-the-nailer-in-tormented-souls-2/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-upgrade-locations-tormented-souls-2/"}
+      ]
+    },
+    {
+      "achievement": "Hoplophile",
+      "tip": {"fr": "Deux armes se cachent derrière des énigmes, dont une facultative. Ne passe pas à côté.", "en": "Two weapons are hidden behind puzzles, one of them optional. Do not walk past them."},
+      "spoiler": {"fr": "Fusil : en haut du clocher, frappe la 2e plus petite cloche, la plus grande, la plus petite, puis la dernière. Hand Cannon : réunis les quatre cadrans du cimetière, puis appuie 1 fois pour l'oiseau, 4 pour la tortue, 4 pour la chauve-souris, 7 pour le chien.", "en": "Shotgun: at the top of the bell tower, hit the 2nd smallest bell, the largest, the smallest, then the last one. Hand Cannon: gather the four dials in the cemetery, then press 1 time for the bird, 4 for the turtle, 4 for the bat, 7 for the dog."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-bell-tower-puzzle-how-to-obtain-the-shotgun/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/tormented-souls-2/tormented-souls-2-four-animals-puzzle-how-to-obtain-the-hand-cannon/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-upgrade-locations-tormented-souls-2/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tormented-souls-2-all-cemetery-puzzles"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tormented-souls-2-convent-puzzles"}
+      ]
+    }
+  ]
+}

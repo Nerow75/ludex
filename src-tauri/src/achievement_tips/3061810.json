@@ -1,0 +1,38 @@
+{
+  "appid": 3061810,
+  "game": "Like a Dragon: Pirate Yakuza in Hawaii",
+  "checked": "2027-01-02",
+  "hidden": {
+    "MAIN_STORY_1": {"fr": "Naufragé", "en": "Shipwrecked"},
+    "MAIN_STORY_2": {"fr": "Cœur ténébreux", "en": "Heart of Darkness"},
+    "MAIN_STORY_3": {"fr": "Le vieil homme et la mer", "en": "The Old Man and the Sea"},
+    "MAIN_STORY_4": {"fr": "Île au trésor", "en": "Treasure Island"},
+    "MAIN_STORY_CLEAR": {"fr": "Tant qu'on respire encore", "en": "Ya Gotta Keep Livin'"},
+    "AMON": {"fr": "Légende du Coliseum", "en": "Legend of the Coliseum"},
+    "DEVIL_A": {"fr": "Affrontement sur Rokka Island", "en": "Showdown on Rokka Island"},
+    "DEVIL_B": {"fr": "Affrontement sur Atali Island", "en": "Showdown on Atali Island"},
+    "DEVIL_C": {"fr": "Affrontement à Flame Heaven", "en": "Showdown in Flame Heaven"},
+    "DEVIL_D": {"fr": "Affrontement à Frost Heaven", "en": "Showdown in Frost Heaven"},
+    "DEVIL_E": {"fr": "Vous vous souviendrez des Pirates de Goro !", "en": "Remember the Goro Pirates!"}
+  },
+  "tips": [
+    {
+      "achievement": "COORDINATE_A",
+      "tip": {"fr": "Ouvre les coffres en ville : plusieurs tenues y sont gratuites. D'autres s'achètent en magasin.", "en": "Open the chests around town: several outfits are free there. Others are sold in shops."},
+      "spoiler": {"fr": "Quelques coffres : près de Mama Masala, à l'herboristerie Wan Shang Tong de Chinatown, près du Diamond Head dans District Five, et au bar Revolve.", "en": "A few chests: near Mama Masala, at the Wan Shang Tong herbal shop in Chinatown, near the Diamond Head bar in District Five, and at the Revolve bar."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-pirate-yakuza-in-hawaii/like-a-dragon-pirate-yakuza-in-hawaii-outfit-sets-how-to-get-all-the-costumes/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/like-a-dragon-pirate-yakuza-in-hawaii-guide-top-10-outfits-locations"}
+      ]
+    },
+    {
+      "achievement": "QUALIFICATION",
+      "tip": {"fr": "Une vingtaine d'examens au choix : commence par les sujets que tu connais.", "en": "About twenty exams to choose from: start with the topics you know."},
+      "spoiler": {"fr": "L'école est en bas de la carte de Honolulu.", "en": "The school is at the bottom of the Honolulu map."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-pirate-yakuza-in-hawaii/like-a-dragon-pirate-yakuza-in-hawaii-the-smartest-pirate-crew/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16886-like-a-dragon-pirate-yakuza-in-hawaii-vocational-school-answers-all-ounabara-test-solutions-listed"}
+      ]
+    }
+  ]
+}
