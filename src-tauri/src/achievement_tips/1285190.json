@@ -47,11 +47,47 @@
   },
   "tips": [
     {
+      "achievement": "Achievement_00",
+      "tip": {"fr": "Rien à forcer : les missions secondaires donnent beaucoup d'expérience. Fais-en au fil de l'histoire.", "en": "No need to grind: side missions give a lot of experience. Do some as you go through the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/borderlands-4/borderlands-4-side-missions-unlocking-the-grassroots-campaigner-trophy/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-max-level/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_01",
+      "tip": {"fr": "Rien à forcer : les missions secondaires donnent beaucoup d'expérience. Fais-en au fil de l'histoire.", "en": "No need to grind: side missions give a lot of experience. Do some as you go through the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/borderlands-4/borderlands-4-side-missions-unlocking-the-grassroots-campaigner-trophy/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-max-level/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_02",
+      "tip": {"fr": "Rien à forcer : les missions secondaires donnent beaucoup d'expérience. Fais-en au fil de l'histoire.", "en": "No need to grind: side missions give a lot of experience. Do some as you go through the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/borderlands-4/borderlands-4-side-missions-unlocking-the-grassroots-campaigner-trophy/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-max-level/"}
+      ]
+    },
+    {
       "achievement": "Achievement_03",
       "tip": {"fr": "À garder pour après l'histoire : ces rangs ne s'ouvrent qu'une fois la campagne finie. Chaque rang demande de battre un boss, puis de faire une mission spéciale.", "en": "Keep it for after the story: these ranks only open once the campaign is done. Each rank asks you to beat a boss, then do a special mission."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_04",
+      "tip": {"fr": "Ramasse tout ce que tu trouves et fais des missions secondaires. Les Vault Cards (nom anglais) des extensions en donnent aussi beaucoup.", "en": "Pick up everything you find and do side missions. The Vault Cards that come with add-ons give plenty too."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-all-bounty-pack-5-weapons-and-gear-drop-locations/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-max-level/"}
       ]
     },
     {
@@ -144,11 +180,60 @@
       ]
     },
     {
+      "achievement": "Achievement_20",
+      "tip": {"fr": "Trois missions secondaires qui s'enchaînent, dans la première région.", "en": "Three side missions in a row, in the first region."},
+      "spoiler": {"fr": "Dans l'ordre : « Null and Void », « All Charged Up » et « Bound for Launch » (noms anglais). Commence à la base de lancement des Marginaux.", "en": "In order: \"Null and Void\", \"All Charged Up\" and \"Bound for Launch\". Start at the Launchpad of the Outbounders."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/borderlands-4/borderlands-4-side-missions-unlocking-the-grassroots-campaigner-trophy/"}
+      ]
+    },
+    {
       "achievement": "Achievement_24",
       "tip": {"fr": "Il y en a 98 dans le jeu de base. Fais-les en montant de niveau : elles aident à atteindre le niveau 50.", "en": "There are 98 in the base game. Do them while leveling up: they help you reach level 50."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/borderlands-4-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_26",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_27",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_28",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_29",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
       ]
     },
     {
@@ -195,6 +280,89 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-dave-the-burrito-how-to-unlock-guac-is-extra/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37",
+      "tip": {"fr": "Vient avec l'extension « Legend of the Stone Demon » (nom anglais), en suivant sa mission principale.", "en": "Comes with the \"Legend of the Stone Demon\" add-on, by following its main mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_41",
+      "tip": {"fr": "Vient avec l'extension « Mad Ellie and the Vault of the Damned » (nom anglais), en suivant ses missions principales.", "en": "Comes with the \"Mad Ellie and the Vault of the Damned\" add-on, by following its main missions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_42",
+      "tip": {"fr": "Vient avec l'extension « Mad Ellie and the Vault of the Damned » (nom anglais), en suivant ses missions principales.", "en": "Comes with the \"Mad Ellie and the Vault of the Damned\" add-on, by following its main missions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_43",
+      "tip": {"fr": "Vient avec l'extension « Mad Ellie and the Vault of the Damned » (nom anglais), en suivant ses missions principales.", "en": "Comes with the \"Mad Ellie and the Vault of the Damned\" add-on, by following its main missions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44",
+      "tip": {"fr": "Vient avec l'extension « Mad Ellie and the Vault of the Damned » (nom anglais), en suivant ses missions principales.", "en": "Comes with the \"Mad Ellie and the Vault of the Damned\" add-on, by following its main missions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_45",
+      "tip": {"fr": "Vient avec l'extension « Mad Ellie and the Vault of the Damned » (nom anglais), en suivant ses missions principales.", "en": "Comes with the \"Mad Ellie and the Vault of the Damned\" add-on, by following its main missions."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_48",
+      "tip": {"fr": "Vient avec l'extension « A Zane to Kill For » (nom anglais), en suivant sa mission principale.", "en": "Comes with the \"A Zane to Kill For\" add-on, by following its main mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_51",
+      "tip": {"fr": "Vient avec l'extension « Murders and Acquisitions » (nom anglais), en suivant sa mission principale.", "en": "Comes with the \"Murders and Acquisitions\" add-on, by following its main mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-achievements-trophies-list/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_58",
+      "tip": {"fr": "Il y a cinq interrupteurs cachés à activer sur l'île de l'extension, chacun dans un petit bunker.", "en": "There are five hidden switches to flip on the island of the add-on, each in a small bunker."},
+      "spoiler": {"fr": "Deux sont dans Pyroclast Field et deux dans Bagheera Range (noms anglais). Le cinquième est dans Vinechoked Canopy.", "en": "Two are in Pyroclast Field and two in Bagheera Range. The fifth is in Vinechoked Canopy."},
+      "sources": [
+        {"name": "MentalMars", "url": "https://mentalmars.com/guides/borderlands-4-all-substation-switch-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-all-bagheera-range-collectibles-on-providence-island/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-all-pyroclast-field-collectibles-on-providence-island/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_59",
+      "tip": {"fr": "C'est le début de l'extension « FL4K and the Last Resort » (nom anglais). Il faut avoir fini une des premières missions de l'histoire pour la lancer.", "en": "It is the start of the \"FL4K and the Last Resort\" add-on. You need to finish one of the early story missions to launch it."},
+      "spoiler": {"fr": "Après la mission « A Lot to Process » (nom anglais), va à Bones of Sanctuary, dans les monts Terminus.", "en": "After the mission \"A Lot to Process\", go to the Bones of Sanctuary, in Terminus Range."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/borderlands-4-complete-trophy-achievement-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/borderlands-4-all-the-upper-crust-collectibles-in-fl4k-and-the-last-resort/"}
       ]
     }
   ]

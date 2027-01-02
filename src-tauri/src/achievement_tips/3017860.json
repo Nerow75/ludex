@@ -20,11 +20,83 @@
   },
   "tips": [
     {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Automatique à la fin du chapitre 1, impossible à rater.", "en": "Automatic at the end of chapter 1, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Automatique à la fin du chapitre 3, impossible à rater.", "en": "Automatic at the end of chapter 3, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Automatique à la fin du chapitre 5, impossible à rater.", "en": "Automatic at the end of chapter 5, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Automatique à la fin du chapitre 14, impossible à rater.", "en": "Automatic at the end of chapter 14, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Automatique à la fin du chapitre 19, impossible à rater.", "en": "Automatic at the end of chapter 19, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Automatique à la fin du chapitre 20, impossible à rater.", "en": "Automatic at the end of chapter 20, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Automatique à la fin du chapitre 21, impossible à rater.", "en": "Automatic at the end of chapter 21, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_7",
       "tip": {"fr": "Prends la difficulté qui t'amuse : aucun trophée ne demande un niveau précis.", "en": "Pick the difficulty you enjoy: no trophy asks for a specific one."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/complete-doom-the-dark-ages-trophy-list-how-to-get-all-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Un combat obligatoire du chapitre 4, impossible à rater.", "en": "A required fight in chapter 4, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Un combat obligatoire du chapitre 8, impossible à rater.", "en": "A required fight in chapter 8, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"}
       ]
     },
     {
@@ -70,6 +142,14 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Ramasse l'or et les rubis au fil des niveaux et achète ces améliorations dans les sanctuaires. Les runes n'en font pas partie.", "en": "Pick up gold and rubies as you go and buy these upgrades at the shrines. Runes are not part of it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/doom-the-dark-ages-how-to-upgrade-equipment/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_16",
       "tip": {"fr": "Rien à chercher : elle arrive avec l'histoire.", "en": "Nothing to look for: it comes with the story."},
       "spoiler": {"fr": "Tu la reçois au début du chapitre 9, la Forge ancestrale.", "en": "You get it at the start of chapter 9, Ancestral Forge."},
@@ -95,6 +175,14 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/539139/article/doom-the-dark-ages-when-youll-get-every-gun/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-areas-toys-in-chapter-15-city-of-ryuul-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Il faut de l'or, des rubis et des Wraithstones (nom anglais). Fouille bien chaque chapitre : il te faudra presque tout ramasser.", "en": "You need gold, rubies and Wraithstones. Search every chapter well: you will need almost everything there is."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/doom-the-dark-ages-how-to-upgrade-equipment/"}
       ]
     },
     {
@@ -135,6 +223,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-demonic-essence-locations"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/538203/article/doom-the-dark-ages-how-to-100-chapter-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "tip": {"fr": "Il y a 48 défis. Regarde la liste du chapitre avant de commencer : beaucoup demandent une arme ou un geste précis.", "en": "There are 48 challenges. Check the chapter list before you start: many ask for one weapon or one move."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-trophies-how-to-unlock-all-achievements/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-mission-challenges"}
       ]
     },
     {

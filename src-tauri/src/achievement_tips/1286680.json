@@ -1,7 +1,7 @@
 {
   "appid": 1286680,
   "game": "Tiny Tina's Wonderlands",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement_5": {"fr": "Chopez la quête !", "en": "Quest Get!"},
     "Achievement_6": {"fr": "Sabot-Ardent appelle à l'aide", "en": "Brighthoof Calls for Aid"},
@@ -281,6 +281,14 @@
       ]
     },
     {
+      "achievement": "Achievement_35",
+      "tip": {"fr": "Les camps sont sur la carte du monde, pleins d'ennemis. Explore-la entre deux missions, tu en croiseras beaucoup.", "en": "Camps are on the overworld map, full of enemies. Explore it between missions and you will meet many."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/tiny-tinas-wonderlands-guide-how-to-quickly-farm-xp-and-gold"}
+      ]
+    },
+    {
       "achievement": "Achievement_36",
       "tip": {"fr": "Ce mode s'ouvre après la fin de l'histoire, dans le château de Sabot-Ardent. Un parcours enchaîne quelques combats dans des salles au hasard.", "en": "This mode opens after the end of the story, in the castle of Brighthoof. A run chains a few fights in random rooms."},
       "sources": [
@@ -302,6 +310,38 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tiny-tinas-wonderlands-trophy-guide/"},
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tiny-tinas-wonderlands/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_40",
+      "tip": {"fr": "Passe par le miroir de Dreamveil Overlook (nom anglais) : c'est là que commencent les extensions.", "en": "Go through the mirror in Dreamveil Overlook: that is where the add-ons start."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-dreamveil-overlook-coiled-captors-dlc/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-coiled-captors-review/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_44",
+      "tip": {"fr": "Passe par le miroir de Dreamveil Overlook (nom anglais) : c'est là que commencent les extensions.", "en": "Go through the mirror in Dreamveil Overlook: that is where the add-ons start."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-dreamveil-overlook-coiled-captors-dlc/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-molten-mirrors-review/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_46",
+      "tip": {"fr": "Passe par le miroir de Dreamveil Overlook (nom anglais) : c'est là que commencent les extensions.", "en": "Go through the mirror in Dreamveil Overlook: that is where the add-ons start."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/tiny-tinas-wonderlands-dreamveil-overlook-coiled-captors-dlc/"},
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shattering-spectreglass/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_47",
+      "tip": {"fr": "Ce boss a quatre formes, de plus en plus fortes. Bats-le, puis reviens l'affronter jusqu'à la dernière.", "en": "This boss has four forms, each one stronger. Beat it, then come back to fight it until the last one."},
+      "sources": [
+        {"name": "MentalMars", "url": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shattering-spectreglass/"},
+        {"name": "TheXboxHub", "url": "https://www.thexboxhub.com/expand-tiny-tinas-wonderlands-with-all-new-shattering-spectreglass-dlc/"}
       ]
     }
   ]
