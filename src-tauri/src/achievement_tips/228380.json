@@ -1,0 +1,175 @@
+{
+  "appid": 228380,
+  "game": "Wreckfest",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GetWreckedA": {"fr": "Un penchant masochiste", "en": "Glutton For Punishment"},
+    "AirborneTime": {"fr": "L'ivresse des sommets", "en": "Look Mom, I Can Fly"},
+    "LawnMowerTime": {"fr": "Côté jardin", "en": "Garden Variety"}
+  },
+  "tips": [
+    {
+      "achievement": "PlayerRankA",
+      "tip": {"fr": "Il vient tout seul pendant la carrière.", "en": "It comes on its own during the career."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PlayerRankB",
+      "tip": {"fr": "Il vient tout seul pendant la carrière.", "en": "It comes on its own during the career."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PlayerRankC",
+      "tip": {"fr": "La carrière ne suffit pas. Organise une épreuve avec dégâts réalistes, prends le bus scolaire et détruis tout le monde : c'est ce qui rapporte le plus vite.", "en": "The career isn't enough. Set up an event with realistic damage, take the school bus and wreck everyone: that is the fastest way to earn experience."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CollectVehiclesA",
+      "tip": {"fr": "Certaines épreuves offrent une voiture. Achète les autres au marché avec tes crédits.", "en": "Some events reward you with a car. Buy the rest at the market with your credits."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CollectVehiclesB",
+      "tip": {"fr": "Certaines épreuves offrent une voiture. Achète les autres au marché avec tes crédits.", "en": "Some events reward you with a car. Buy the rest at the market with your credits."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerChamp1",
+      "tip": {"fr": "Inutile de gagner partout : il faut seulement assez de points, et le total est affiché en haut du championnat. Fais quand même les défis, ils ont leur propre succès.", "en": "No need to win everything: you only need enough points, and the target is shown at the top of the championship. Still do the challenges, they have their own achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerChamp2",
+      "tip": {"fr": "Inutile de gagner partout : il faut seulement assez de points, et le total est affiché en haut du championnat. Fais quand même les défis, ils ont leur propre succès.", "en": "No need to win everything: you only need enough points, and the target is shown at the top of the championship. Still do the challenges, they have their own achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerChamp3",
+      "tip": {"fr": "Inutile de gagner partout : il faut seulement assez de points, et le total est affiché en haut du championnat. Fais quand même les défis, ils ont leur propre succès.", "en": "No need to win everything: you only need enough points, and the target is shown at the top of the championship. Still do the challenges, they have their own achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerChamp4",
+      "tip": {"fr": "Inutile de gagner partout : il faut seulement assez de points, et le total est affiché en haut du championnat. Fais quand même les défis, ils ont leur propre succès.", "en": "No need to win everything: you only need enough points, and the target is shown at the top of the championship. Still do the challenges, they have their own achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerComplete",
+      "tip": {"fr": "Inutile de gagner partout : il faut seulement assez de points, et le total est affiché en haut du championnat. Fais quand même les défis, ils ont leur propre succès.", "en": "No need to win everything: you only need enough points, and the target is shown at the top of the championship. Still do the challenges, they have their own achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerAllChallenges",
+      "tip": {"fr": "Les défis sont signalés par leur nom dans chaque championnat : quatre dans le premier, puis cinq dans chacun des suivants.", "en": "Challenges are labelled as such in each championship: four in the first, then five in each of the others."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CareerFirstWin",
+      "tip": {"fr": "Il tombe dès ta première victoire, en général à la première épreuve.", "en": "It comes with your first win, usually in the very first event."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MultiplayerEventsWonA",
+      "tip": {"fr": "Les robots ne comptent pas. À deux dans une partie privée, c'est vite réglé : laissez-vous gagner à tour de rôle.", "en": "Bots don't count. With a friend in a private match it is quickly done: take turns letting each other win."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WreckOpponentsA",
+      "tip": {"fr": "Seul le coup final compte : vise les voitures déjà bien abîmées. Il viendra de lui-même.", "en": "Only the final blow counts: go for cars that are already badly damaged. It will come on its own."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GetWreckedA",
+      "tip": {"fr": "Il finit par tomber à force de jouer, mais tu peux l'accélérer.", "en": "It ends up unlocking as you play, but you can speed it up."},
+      "spoiler": {"fr": "Prends la tondeuse dans une épreuve personnalisée et fonce dans les autres.", "en": "Take the lawn mower in a custom event and drive into the others."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AirborneTime",
+      "tip": {"fr": "Il finit par tomber à force de jouer, mais tu peux l'accélérer.", "en": "It ends up unlocking as you play, but you can speed it up."},
+      "spoiler": {"fr": "Lance une longue course sur un circuit plein de bosses, comme Hellride ou le Trophy Circuit de Motorcity, et enchaîne les sauts.", "en": "Start a long race on a track full of ramps, like Hellride or Motorcity's Trophy Circuit, and keep jumping."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LawnMowerTime",
+      "tip": {"fr": "Il ne viendra pas tout seul : prévois une partie juste pour lui.", "en": "It won't come on its own: set up a game just for it."},
+      "spoiler": {"fr": "Crée une course avec beaucoup de tours et roule avec la tondeuse. Un des guides dit qu'il faut vraiment rouler, pas rester à l'arrêt.", "en": "Create a race with plenty of laps and drive the lawn mower. One guide says you must really drive, not stay parked."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WreckOpponentsBus",
+      "tip": {"fr": "Un défi de la carrière te met au volant du bus. Pour le reste, prends-le dans une épreuve contre des robots.", "en": "One career challenge puts you behind the wheel of the bus. For the rest, use it in an event against bots."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RocketSpeedReached",
+      "tip": {"fr": "C'est ta toute première voiture. Achète-lui toutes les améliorations de course, retire tout le blindage pour l'alléger, puis trouve une longue ligne droite.", "en": "It is your very first car. Buy every racing upgrade for it, strip all the armour to make it lighter, then find a long straight."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CreditsEarnedA",
+      "tip": {"fr": "Il vient tout seul pendant la carrière.", "en": "It comes on its own during the career."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/wreckfest-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/wreckfest-trophy-guide/"}
+      ]
+    }
+  ]
+}

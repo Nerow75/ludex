@@ -7,6 +7,86 @@
   },
   "tips": [
     {
+      "achievement": "ACH_JELLYFISH_JAM",
+      "tip": {"fr": "Saute par-dessus son onde de choc, puis frappe. Trois coups suffisent.", "en": "Jump over the shockwave, then strike. Three hits are enough."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TIME_FOR_TUTORIAL",
+      "tip": {"fr": "Fouille chaque pièce de la maison, y compris en hauteur : rien ne doit rester.", "en": "Search every room in the house, including up high: nothing should be left."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_SPATULA_SEEKER",
+      "tip": {"fr": "Il y en a 100 en tout. Finis les missions de chaque zone et tu y arrives sans chercher loin.", "en": "There are 100 in all. Finish each area's missions and you will get there without looking too hard."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_SQUIRREL_SMASHER",
+      "tip": {"fr": "Il vient tout seul en jouant. Change de personnage de temps en temps pour avancer les trois compteurs.", "en": "It comes on its own as you play. Switch characters now and then so all three counters move."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_STAR_SMASHER",
+      "tip": {"fr": "Il vient tout seul en jouant. Change de personnage de temps en temps pour avancer les trois compteurs.", "en": "It comes on its own as you play. Switch characters now and then so all three counters move."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_SPONGE_SMASHER",
+      "tip": {"fr": "Il vient tout seul en jouant. Change de personnage de temps en temps pour avancer les trois compteurs.", "en": "It comes on its own as you play. Switch characters now and then so all three counters move."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DONT_EAT_THE_SAND",
+      "tip": {"fr": "Il y a trois pistes à descendre jusqu'en bas. Le temps ne compte pas pour ce succès.", "en": "There are three slopes to ride to the bottom. The time doesn't matter for this achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIND_BB_SPATULAS",
+      "tip": {"fr": "Il y en a huit, toutes dans la zone centrale du jeu. Cherche-les entre deux niveaux.", "en": "There are eight, all in the hub area. Look for them between levels."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_COLLECT_SOCKS",
+      "tip": {"fr": "Il y en a 80 dans tout le jeu. Ramasse-les au passage dans chaque zone, sans chercher à tout avoir.", "en": "There are 80 in the whole game. Grab them along the way in every area, without trying to get them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SURFS_UP",
+      "tip": {"fr": "Fais ce que les habitants de la zone te demandent, jusqu'à la dernière spatule de l'histoire.", "en": "Do what the locals ask, up to the last story spatula."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_JELLYFISHING",
       "tip": {"fr": "Battre le boss du niveau ne suffit pas : ramasse la gelée qu'il laisse, puis retourne voir Carlo pour recevoir la spatule.", "en": "Beating the level's boss is not enough: pick up the jelly it leaves behind, then go back to Squidward for the spatula."},
       "sources": [
@@ -21,6 +101,22 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROCK_BOTTOM",
+      "tip": {"fr": "Fais ce que les habitants de la zone te demandent, jusqu'à la dernière spatule de l'histoire.", "en": "Do what the locals ask, up to the last story spatula."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MERMALAIR",
+      "tip": {"fr": "Il faut agir au bon moment à chaque étape. Regarde d'abord le chemin de la boule, puis recommence en lançant ta bulle juste avant elle.", "en": "You have to act at the right moment at each step. First watch the ball's path, then try again, rolling your bubble just ahead of it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
       ]
     },
     {
@@ -40,6 +136,47 @@
       ]
     },
     {
+      "achievement": "ACH_SLEEPY_TIME",
+      "tip": {"fr": "Il y en a huit. Le niveau demande surtout de la patience : regarde tourner les plateformes avant de sauter.", "en": "There are eight. The level mostly takes patience: watch how the platforms turn before you jump."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRAWN_BOSS",
+      "tip": {"fr": "Saute par-dessus son jet, et attends qu'il s'arrête. Lance alors une boule de bulles sur la voie éclairée.", "en": "Jump over the stream and wait for it to stop. Then roll a bubble ball down the lit lane."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLYING_DUTCHMAN_BOSS",
+      "tip": {"fr": "Évite les lasers de ses yeux, puis attrape sa queue au lasso avec Sandy. Il faut le faire trois fois.", "en": "Avoid the lasers from his eyes, then lasso his tail with Sandy. You have to do it three times."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ARE_YOU_READY_NOW",
+      "tip": {"fr": "Insiste auprès d'un voisin dès le début du jeu.", "en": "Keep bothering a neighbour from the very start."},
+      "spoiler": {"fr": "Entre chez Carlo, à Bikini Bottom, et parle-lui dix fois de suite avec Bob.", "en": "Go into Squidward's house in Bikini Bottom and talk to him ten times in a row as SpongeBob."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOCK_CONCERT",
+      "tip": {"fr": "Il y en a 80 dans tout le jeu. Ramasse-les au passage dans chaque zone, sans chercher à tout avoir.", "en": "There are 80 in the whole game. Grab them along the way in every area, without trying to get them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_SOCK_OPERA",
       "tip": {"fr": "Il y en a 80, réparties dans presque tous les niveaux. Rapporte-les à Patrick au passage : il échange 10 chaussettes contre une spatule dorée.", "en": "There are 80, spread over almost every level. Bring them to Patrick along the way: he trades 10 socks for a golden spatula."},
       "sources": [
@@ -56,6 +193,22 @@
       ]
     },
     {
+      "achievement": "ACH_ROBO_SANDY_BOSS",
+      "tip": {"fr": "C'est un boss de l'histoire : impossible à rater. Garde tes distances et attaque seulement après son grand saut.", "en": "This is a story boss: you can't miss it. Keep your distance and only attack after the big slam."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROBO_PATRICK_BOSS",
+      "tip": {"fr": "Évite ses attaques jusqu'à ce qu'il s'arrête pour souffler, puis passe derrière et frappe-le dans le dos.", "en": "Avoid his attacks until he stops to catch his breath, then get behind him and hit his back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_ROBO_SB_BOSS",
       "tip": {"fr": "Vise les points verts du robot avec la bulle guidée, quand il s'arrête entre deux attaques.", "en": "Aim at the robot's green spots with the Cruise Bubble, when it pauses between two attacks."},
       "sources": [
@@ -64,11 +217,35 @@
       ]
     },
     {
+      "achievement": "ACH_ALL_ROBOTS",
+      "tip": {"fr": "Il y a une quinzaine de modèles, et l'histoire les montre tous. Détruis chaque robot nouveau dès que tu le vois.", "en": "There are around fifteen models, and the story shows them all. Destroy each new robot as soon as you see it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_COMPLETION",
       "tip": {"fr": "Rien n'est ratable : tu peux revenir dans chaque niveau. Finis l'histoire d'abord, puis nettoie les 100 spatules et les 80 chaussettes.", "en": "Nothing is missable: you can go back to every level. Finish the story first, then clean up the 100 spatulas and the 80 socks."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_25_SPATULA_SEEKER",
+      "tip": {"fr": "Il y en a 100 en tout. Finis les missions de chaque zone et tu y arrives sans chercher loin.", "en": "There are 100 in all. Finish each area's missions and you will get there without looking too hard."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STAT_50_SPATULA_SEEKER",
+      "tip": {"fr": "Il y en a 100 en tout. Finis les missions de chaque zone et tu y arrives sans chercher loin.", "en": "There are 100 in all. Finish each area's missions and you will get there without looking too hard."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-trophy-guide/"}
       ]
     },
     {

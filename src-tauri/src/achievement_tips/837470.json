@@ -1,0 +1,200 @@
+{
+  "appid": 837470,
+  "game": "Untitled Goose Game",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_NASTY": {"fr": "Vilain", "en": "Nasty"},
+    "ACH_YUMMY": {"fr": "Délicieux", "en": "Yummy"},
+    "ACH_GHASTLY": {"fr": "Horrible", "en": "Ghastly"},
+    "ACH_NOISY": {"fr": "Bruyant", "en": "Noisy"},
+    "ACH_UNLUCKY": {"fr": "Malchanceux", "en": "Unlucky"},
+    "ACH_DEVIOUS": {"fr": "Perfide", "en": "Devious"},
+    "ACH_BEAUTIFUL": {"fr": "Magnifique", "en": "Beautiful"},
+    "ACH_DREADFUL": {"fr": "Affreux", "en": "Dreadful"},
+    "ACH_CAREFUL": {"fr": "Adroit", "en": "Careful"},
+    "ACH_INTREPID": {"fr": "Intrépide", "en": "Intrepid"},
+    "ACH_PRETTY": {"fr": "Chic", "en": "Pretty"},
+    "ACH_NIMBLE": {"fr": "Agile", "en": "Nimble"},
+    "ACH_LOVELY": {"fr": "Adorable", "en": "Lovely"},
+    "ACH_ELEGANT": {"fr": "Élégant", "en": "Elegant"},
+    "ACH_CHEEKY": {"fr": "Espiègle", "en": "Cheeky"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_THANK_YOU",
+      "tip": {"fr": "Impossible à rater : après les quatre grandes zones, il en reste une petite, puis le retour chez toi.", "en": "You can't miss it: after the four main areas there is one small one left, then the way home."},
+      "spoiler": {"fr": "La dernière zone est une maquette du village. Prends la cloche dans la tour du château et rapporte-la dans la fosse du début du jeu, avec les autres.", "en": "The last area is a model of the village. Take the bell from the castle tower and bring it back to the pit from the start of the game, with the others."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NASTY",
+      "tip": {"fr": "Une farce de la première zone. Rien ne se rate : tu peux y revenir quand tu veux.", "en": "A prank from the first area. Nothing is missable: you can come back whenever you like."},
+      "spoiler": {"fr": "Au jardin, fais sortir le jardinier avec l'arroseur ou la radio, vole ses clés, puis referme la grille en restant à l'intérieur.", "en": "In the garden, lure the groundskeeper out with the sprinkler or the radio, steal his keys, then close the gate with you inside."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_YUMMY",
+      "tip": {"fr": "À faire dans la première zone, plus simple une fois qu'elle est terminée : un raccourci s'ouvre.", "en": "Do it in the first area, and after clearing it: a shortcut opens up."},
+      "spoiler": {"fr": "Fais rouler un chou du potager par le trou dans la haie, juste à côté, jusqu'à la nappe de pique-nique au bord du lac.", "en": "Roll a cabbage from the vegetable patch through the gap in the hedge right next to it, all the way to the picnic blanket by the lake."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GHASTLY",
+      "tip": {"fr": "Une farce de la deuxième zone. Cacarder au bon endroit suffit presque.", "en": "A prank from the second area. Honking in the right place almost does the job."},
+      "spoiler": {"fr": "Dans la rue principale, attire le garçon jusqu'à la flaque en cacardant ou en lui prenant son avion. Il finit par y trébucher.", "en": "On the high street, get the boy to the puddle by honking or by taking his toy plane. He ends up tripping in it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NOISY",
+      "tip": {"fr": "Deuxième zone, une fois que tu l'as terminée : tu as alors de quoi occuper la personne qui surveille.", "en": "Second area, once you have cleared it: you then have a way to keep the person watching busy."},
+      "spoiler": {"fr": "Dans la rue principale, enferme la marchande dans le garage, puis pose des fruits et des légumes sur sa balance, jusqu'au rouge.", "en": "On the high street, shut the shopkeeper in the garage, then drop fruit and vegetables on her scales, until they reach the red."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLUCKY",
+      "tip": {"fr": "Deuxième zone. Prépare l'objet près de la porte avant d'occuper les gens.", "en": "Second area. Get the item ready near the door before you distract anyone."},
+      "spoiler": {"fr": "Traîne un parapluie de l'étal jusque devant le magasin de télés. Poursuis le garçon jusqu'à la cabine téléphonique : la vendeuse sort, et tu peux entrer et ouvrir le parapluie.", "en": "Drag an umbrella from the stall to the TV shop's door. Chase the boy into the phone booth: the shop's owner comes out, and you can go in and open the umbrella."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEVIOUS",
+      "tip": {"fr": "Il faut amener quelqu'un d'une zone dans une autre. Ne le sème pas en route.", "en": "You have to bring someone from one area into another. Don't lose them on the way."},
+      "spoiler": {"fr": "Prends la petite pelle du jardinier, près de la sortie du jardin, et laisse-le te suivre jusqu'à l'étal de la rue principale. Pose-la parmi les objets à vendre.", "en": "Take the groundskeeper's trowel, near the garden's exit, and let him follow you to the stall on the high street. Put it down among the goods for sale."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BEAUTIFUL",
+      "tip": {"fr": "Garde-le pour la fin : avec tous les raccourcis ouverts, le trajet est bien plus court.", "en": "Keep it for last: with all the shortcuts open, the trip is much shorter."},
+      "spoiler": {"fr": "Une fleur par zone, village miniature compris, à déposer dans le panier près du puits. Jardin : dans le parterre. Rue principale : sur l'étal. Jardins arrière : la rose que la voisine coupe. Pub : en récompense d'un spectacle.", "en": "One flower per area, the model village included, to drop in the basket by the well. Garden: in the flower bed. High street: at the stall. Back gardens: the rose the neighbour cuts. Pub: as a reward for a performance."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DREADFUL",
+      "tip": {"fr": "Deuxième zone, une fois que tu l'as terminée.", "en": "Second area, once you have cleared it."},
+      "spoiler": {"fr": "Dans la rue principale, mène le garçon dans le garage en cacardant ou en lui prenant son avion, puis sors et tire le cordon de la porte.", "en": "On the high street, lead the boy into the garage by honking or by taking his toy plane, then get out and pull the door cord."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CAREFUL",
+      "tip": {"fr": "L'endroit où il retombe dépend de l'objet choisi. Quelques essais sont normaux.", "en": "Where it lands depends on the item you pick. A few tries are normal."},
+      "spoiler": {"fr": "Aux jardins arrière, pose chez l'homme au journal une chaussette ou un vêtement de la voisine, puis cours de l'autre côté de la clôture : il le lance, attrape-le au vol.", "en": "In the back gardens, leave a sock or a piece of the neighbour's laundry near the man with the newspaper, then run to the other side of the fence: he throws it, catch it in the air."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_INTREPID",
+      "tip": {"fr": "Il te faut une cachette venue d'une autre zone. Plus simple une fois le jeu terminé, avec les raccourcis ouverts.", "en": "You need a hiding place from another area. Easier once you have finished the game, with the shortcuts open."},
+      "spoiler": {"fr": "Traîne la boîte en carton du pub jusque chez l'homme au journal, aux jardins arrière. Glisse-toi dedans sans être vu : il jette la boîte par-dessus la clôture, et toi avec.", "en": "Drag the cardboard box from the pub to the man with the newspaper, in the back gardens. Get inside unseen: he throws the box over the fence, with you in it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRETTY",
+      "tip": {"fr": "Trois objets à rapporter d'autres zones. Attends d'avoir tous les raccourcis.", "en": "Three items to bring from other areas. Wait until you have all the shortcuts."},
+      "spoiler": {"fr": "Il faut un chapeau, des lunettes et quelque chose pour la bouche. Par exemple : le bonnet du vieil homme du pub, les lunettes de l'étal et la brosse à dents de la rue principale. Dépose-les dans le plat devant le buste.", "en": "You need a hat, glasses and something for the mouth. For example: the old man's hat from the pub, the glasses from the stall and the toothbrush from the high street. Drop them in the dish in front of the bust."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NIMBLE",
+      "tip": {"fr": "Un objet à pousser d'une zone à l'autre. Éloigne d'abord la personne à qui il appartient.", "en": "An item to push from one area to another. Scare its owner away first."},
+      "spoiler": {"fr": "Pousse le ballon du garçon depuis la rue principale à travers les jardins arrière, jusqu'au but sur l'herbe juste avant le passage vers le pub.", "en": "Push the boy's football from the high street through the back gardens, to the goal on the grass just before the way to the pub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOVELY",
+      "tip": {"fr": "Quatrième zone. Prends l'objet, puis sors avec, sans te faire rattraper.", "en": "Fourth area. Grab the item, then get out with it without being caught."},
+      "spoiler": {"fr": "Au pub, ouvre le robinet de l'évier, attends que le bateau flotte et prends-le. Pose-le dans l'eau en amont du pont de l'entrée : le courant fait le reste.", "en": "At the pub, turn on the sink's tap, wait for the boat to float and take it. Put it in the water upstream of the bridge by the entrance: the current does the rest."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ELEGANT",
+      "tip": {"fr": "Un succès à cheval sur deux zones : fais-le après avoir fini le jeu, quand les raccourcis sont ouverts.", "en": "This one spans two areas: do it after finishing the game, when the shortcuts are open."},
+      "spoiler": {"fr": "Aux jardins arrière, prends la place de l'oie en pierre pour que la voisine te noue le ruban. Passe par les raccourcis jusqu'au pub et fais ton numéro sur l'estrade, devant les deux femmes.", "en": "In the back gardens, take the stone goose's place so the neighbour ties the ribbon on you. Use the shortcuts to reach the pub and perform on the raised platform, in front of the two women."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHEEKY",
+      "tip": {"fr": "Quatrième zone. Attends le bon moment : quelqu'un va s'asseoir.", "en": "Fourth area. Wait for the right moment: someone is about to sit down."},
+      "spoiler": {"fr": "Au pub, tire le tabouret juste quand le vieil homme s'assoit : il tombe. Prends-lui son bonnet et file.", "en": "At the pub, pull the stool away just as the old man sits down: he falls. Take his hat and run."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEEDY_GARDEN",
+      "tip": {"fr": "Finis d'abord la zone une fois sans te presser, puis réinitialise-la depuis le menu pause et recommence dans la foulée, tant que tu as le chemin en tête.", "en": "Clear the area once at your own pace, then reset it from the pause menu and go again right away, while the route is fresh in your mind."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEEDY_SHOPS",
+      "tip": {"fr": "Finis d'abord la zone une fois sans te presser, puis réinitialise-la depuis le menu pause et recommence dans la foulée, tant que tu as le chemin en tête.", "en": "Clear the area once at your own pace, then reset it from the pause menu and go again right away, while the route is fresh in your mind."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEEDY_BACKYARDS",
+      "tip": {"fr": "Finis d'abord la zone une fois sans te presser, puis réinitialise-la depuis le menu pause et recommence dans la foulée, tant que tu as le chemin en tête.", "en": "Clear the area once at your own pace, then reset it from the pause menu and go again right away, while the route is fresh in your mind."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEEDY_PUB",
+      "tip": {"fr": "Finis d'abord la zone une fois sans te presser, puis réinitialise-la depuis le menu pause et recommence dans la foulée, tant que tu as le chemin en tête.", "en": "Clear the area once at your own pace, then reset it from the pause menu and go again right away, while the route is fresh in your mind."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/untitled-goose-game-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/untitled-goose-game-trophy-guide/"}
+      ]
+    }
+  ]
+}

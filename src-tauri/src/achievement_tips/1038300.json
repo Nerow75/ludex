@@ -1,0 +1,439 @@
+{
+  "appid": 1038300,
+  "game": "New Super Lucky's Tale",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_MITTENS": {"fr": "Ceinture noire", "en": "Black Belt"},
+    "ACH_BURROWDISTANCE": {"fr": "10 000 lieues sous les terres", "en": "10,000 Leagues Under The Ground"},
+    "ACH_TESS": {"fr": "Les jambes avant la tête", "en": "Brawn Over Brains"},
+    "ACH_BUTTONS": {"fr": "Chair à canon", "en": "Cannon Fodder"},
+    "ACH_JINX": {"fr": "Et ils vécurent heureux...", "en": "The End Of A Tale"},
+    "ACH_CHICKENS": {"fr": "Par ici les poupoules", "en": "Gather 'Round, Chicken"},
+    "ACH_MUSHROOM": {"fr": "Tu es un champi(gn)on !", "en": "You're A Fungi!"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_BURROWRUN",
+      "tip": {"fr": "Il vient tout seul en avançant : ce passage se croise dès les premiers mondes.", "en": "It comes on its own as you progress: you run into it within the first worlds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE",
+      "tip": {"fr": "Il vient tout seul en avançant : ce passage se croise dès les premiers mondes.", "en": "It comes on its own as you progress: you run into it within the first worlds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROLOGUE",
+      "tip": {"fr": "Il tombe tout seul au lancement d'une partie, après l'introduction.", "en": "It unlocks on its own when you start a game, after the introduction."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SLIDING",
+      "tip": {"fr": "Il vient tout seul en avançant : ce passage se croise dès les premiers mondes.", "en": "It comes on its own as you progress: you run into it within the first worlds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MARBLE",
+      "tip": {"fr": "Il vient tout seul en avançant : ce passage se croise dès les premiers mondes.", "en": "It comes on its own as you progress: you run into it within the first worlds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MITTENS",
+      "tip": {"fr": "Celui-ci tombe pendant l'aventure.", "en": "This one comes during the adventure."},
+      "spoiler": {"fr": "Le premier boss : bats les ennemis qu'il appelle, creuse pour éviter les boules de feu, puis renvoie les ennemis suivants sur lui. Trois fois de suite.", "en": "The first boss: beat the enemies he summons, burrow to dodge the fireballs, then knock the next enemies into him. Three times in a row."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FOXHOLE",
+      "tip": {"fr": "Il vient tout seul en avançant : ce passage se croise dès les premiers mondes.", "en": "It comes on its own as you progress: you run into it within the first worlds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TARFALL",
+      "tip": {"fr": "Le boss de Wrestful Retreat se bat au-dessus du goudron : saute dedans exprès.", "en": "The Wrestful Retreat boss fight takes place above tar: jump in on purpose."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CRUSHED",
+      "tip": {"fr": "Pendant le boss de Wrestful Retreat, reste sous le gros ennemi quand il saute.", "en": "During the Wrestful Retreat boss fight, stay under the big enemy when he jumps."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LETTERS",
+      "tip": {"fr": "Un seul niveau suffit, et chaque niveau de l'histoire cache les cinq lettres. Fouille bien les coins d'un des premiers.", "en": "A single level is enough, and every story level hides all five letters. Search the corners of one of the first ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BURROWDISTANCE",
+      "tip": {"fr": "Il vient en jouant, à force d'utiliser l'un des mouvements de base.", "en": "It comes as you play, just by using one of the basic moves."},
+      "spoiler": {"fr": "Passe sous terre dès que le sol le permet. S'il te manque encore de la distance à la fin, tourne en rond sous terre.", "en": "Go underground whenever the floor allows it. If you are still short at the end, just burrow in circles."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TESS",
+      "tip": {"fr": "Celui-ci tombe pendant l'aventure.", "en": "This one comes during the adventure."},
+      "spoiler": {"fr": "Reste sur le côté quand elle fonce au milieu, puis actionne tous les interrupteurs en évitant les lasers. Il faut recommencer trois fois.", "en": "Stay to the side when she charges down the middle, then hit all the switches while avoiding the lasers. You have to do it three times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BUTTONS",
+      "tip": {"fr": "Celui-ci tombe pendant l'aventure.", "en": "This one comes during the adventure."},
+      "spoiler": {"fr": "Ne reste jamais sous le gros chat quand il saute, puis esquive les boulets des canons. Ils n'attaquent pas en même temps.", "en": "Never stay under the big cat when he jumps, then dodge the cannon fire. They don't attack at the same time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_JINX",
+      "tip": {"fr": "Celui-ci tombe pendant l'aventure.", "en": "This one comes during the adventure."},
+      "spoiler": {"fr": "Saute par-dessus les ondes de choc et les lasers. Les mêmes attaques reviennent à chaque phase, plus vite et plus nombreuses.", "en": "Jump over the shockwaves and the lasers. The same attacks come back in every phase, faster and in greater numbers."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHICKENS",
+      "tip": {"fr": "Une petite demande d'aide dans le deuxième monde.", "en": "A small request for help in the second world."},
+      "spoiler": {"fr": "Dans Egg Roll, à Veggie Village, le fermier est sur une île à gauche. Ses huit poules sont toutes autour de lui : pousse-les dans l'enclos en les frappant.", "en": "In Egg Roll, in Veggie Village, the farmer is on an island to the left. All eight of his chickens are right around him: knock them into the pen."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MUSHROOM",
+      "tip": {"fr": "Obligatoire pour finir un niveau : impossible à rater.", "en": "Required to finish a level: you can't miss it."},
+      "spoiler": {"fr": "Frappe chaque champignon de la zone pour l'allumer.", "en": "Hit every mushroom in the area to light it up."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOVERS_SKYWORLD",
+      "tip": {"fr": "Chaque niveau donne quatre pages : le finir, prendre 300 pièces, trouver les lettres LUCKY et la page cachée. Les autres viennent des terriers de la zone centrale.", "en": "Each level gives four pages: finish it, get 300 coins, find the LUCKY letters and the hidden page. The rest come from the foxholes in the hub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOVERS_VEGGIE",
+      "tip": {"fr": "Chaque niveau donne quatre pages : le finir, prendre 300 pièces, trouver les lettres LUCKY et la page cachée. Les autres viennent des terriers de la zone centrale.", "en": "Each level gives four pages: finish it, get 300 coins, find the LUCKY letters and the hidden page. The rest come from the foxholes in the hub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOVERS_HOLIDAY",
+      "tip": {"fr": "Chaque niveau donne quatre pages : le finir, prendre 300 pièces, trouver les lettres LUCKY et la page cachée. Les autres viennent des terriers de la zone centrale.", "en": "Each level gives four pages: finish it, get 300 coins, find the LUCKY letters and the hidden page. The rest come from the foxholes in the hub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOVERS_SPOOKY",
+      "tip": {"fr": "Chaque niveau donne quatre pages : le finir, prendre 300 pièces, trouver les lettres LUCKY et la page cachée. Les autres viennent des terriers de la zone centrale.", "en": "Each level gives four pages: finish it, get 300 coins, find the LUCKY letters and the hidden page. The rest come from the foxholes in the hub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SANDCASTLE",
+      "tip": {"fr": "En arrivant à Gilly Island, regarde à droite sur la plage : il y a un château de sable à casser.", "en": "When you reach Gilly Island, look to the right on the beach: there is a sandcastle to smash."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PIRATES_ABOUND",
+      "tip": {"fr": "Il suffit de finir le niveau de Gilly Island concerné : impossible à rater.", "en": "Just finish the matching level on Gilly Island: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PARADISE",
+      "tip": {"fr": "Il suffit de finir le niveau de Gilly Island concerné : impossible à rater.", "en": "Just finish the matching level on Gilly Island: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SOGGY_BOTTOM_BOYS",
+      "tip": {"fr": "Il suffit de finir le niveau de Gilly Island concerné : impossible à rater.", "en": "Just finish the matching level on Gilly Island: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MEOWMALADE",
+      "tip": {"fr": "C'est le boss de Gilly Island. Regarde le sol : rejoins les dalles bleues avant que les rouges ne s'activent.", "en": "This is the boss of Gilly Island. Watch the floor: get to the blue tiles before the red ones go off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SECURE_TALENT_DIAMONDS",
+      "tip": {"fr": "Il y en a cinq. La plupart se voient en allant d'un haut-parleur à l'autre, mais l'un d'eux est bien caché : regarde autour de toi avant d'avancer.", "en": "There are five. Most are in plain sight between the speakers, but one is well hidden: look around before moving on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SUNBURN_MAPS",
+      "tip": {"fr": "Il y en a cinq, une à côté de chaque parasol à ouvrir. Regarde-la avant de passer au suivant.", "en": "There are five, one next to each umbrella you have to open. Look at it before moving on to the next."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NO_SWITCH_MAZE",
+      "tip": {"fr": "Ouvre les cinq parasols en passant par-dessus les murs : double saut, puis coup de queue pour aller plus loin. Un interrupteur touché, et c'est à refaire.", "en": "Open the five umbrellas by going over the walls: double jump, then tail spin for extra reach. Touch a switch and you have to start over."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MEOW_NO_HURT",
+      "tip": {"fr": "Un des plus durs du jeu. Apprends d'abord le combat, puis recommence-le dès que tu prends un coup. Rejoins les dalles bleues en sautant et en tournant.", "en": "One of the hardest in the game. Learn the fight first, then restart as soon as you get hit. Jump and spin to reach the blue tiles in time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOVERS_DLC1",
+      "tip": {"fr": "Chaque niveau donne quatre pages : le finir, prendre 300 pièces, trouver les lettres LUCKY et la page cachée. Les autres viennent des terriers de la zone centrale.", "en": "Each level gives four pages: finish it, get 300 coins, find the LUCKY letters and the hidden page. The rest come from the foxholes in the hub."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SECURE_TALENT_YETI",
+      "tip": {"fr": "Un terrier du niveau cache un clin d'œil à un vieux jeu d'arcade : évite les tonneaux et monte tout en haut.", "en": "One of the level's foxholes hides a nod to an old arcade game: dodge the barrels and climb to the top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_CASH_REGISTERS",
+      "tip": {"fr": "Il suffit d'en frapper deux dans la zone centrale de Gilly Island : celle de l'arrivée, et celle près de l'entrée du niveau Piège paradisiaque.", "en": "You only need to hit two in the Gilly Island hub: the one where you arrive, and the one near the entrance to Trapped in Paradise."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_1_500_COINS",
+      "tip": {"fr": "Le total compte tout ce que tu as gagné : tu peux dépenser sans crainte. S'il en manque à la fin, rejoue des niveaux.", "en": "The total counts everything you have earned, so spend freely. If you are short at the end, replay some levels."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_5_000_COINS",
+      "tip": {"fr": "Le total compte tout ce que tu as gagné : tu peux dépenser sans crainte. S'il en manque à la fin, rejoue des niveaux.", "en": "The total counts everything you have earned, so spend freely. If you are short at the end, replay some levels."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_12_000_COINS",
+      "tip": {"fr": "Le total compte tout ce que tu as gagné : tu peux dépenser sans crainte. S'il en manque à la fin, rejoue des niveaux.", "en": "The total counts everything you have earned, so spend freely. If you are short at the end, replay some levels."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CREDITS",
+      "tip": {"fr": "Après le dernier boss, ne touche à rien et laisse le générique aller jusqu'au bout.", "en": "After the final boss, don't press anything and let the credits run to the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REFLEX",
+      "tip": {"fr": "Il y en a sept à Foxington, la zone qui s'ouvre après la fin. Ce sont des niveaux de plateforme, et quatre autres succès s'y cachent.", "en": "There are seven in Foxington, the area that opens after the ending. They are platforming levels, and four other achievements are hidden there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WHACKSON",
+      "tip": {"fr": "Il y en a trois à Foxington : une série de combats, et deux boss déjà vus, avec des pièges placés autrement.", "en": "There are three in Foxington: a series of fights, and two familiar bosses with different obstacle patterns."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LABYRINTH",
+      "tip": {"fr": "Il y en a six, à Foxington. Ce sont tous des parcours de bille, comme dans les terriers.", "en": "There are six, in Foxington. They are all marble mazes, like in the foxholes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GUARDIAN",
+      "tip": {"fr": "Seize niveaux répartis entre trois personnages de Foxington. Finis les trois séries et il tombe avec la dernière.", "en": "Sixteen levels shared between three characters in Foxington. Finish all three sets and it comes with the last one."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RADIOSTAR",
+      "tip": {"fr": "Foxington s'ouvre après le générique. Fais le tour complet de la zone et donne un coup de queue à chaque radio.", "en": "Foxington opens after the credits. Go all around the area and tail-spin into every radio."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PIXELRIDER",
+      "tip": {"fr": "Reste sous terre du début à la fin et passe les obstacles au bon moment. Touché ? Recommence le niveau depuis le début.", "en": "Stay underground from start to finish and time your moves past the obstacles. Got hit? Restart the level from the beginning."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SUNKEN",
+      "tip": {"fr": "Tous les ennemis sont sur ton chemin. Un ennemi tué le reste même si tu perds une vie, alors prends des risques.", "en": "Every enemy is on your path. A defeated enemy stays dead even if you lose a life, so take risks."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ZESTFUL",
+      "tip": {"fr": "Le coin sport, en haut à gauche de Foxington, a une douche en plein air. Frappe les tuyaux, puis va sous l'eau.", "en": "The workout corner, in the top left of Foxington, has an outdoor shower. Hit the pipes, then stand in the water."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PITYBEE",
+      "tip": {"fr": "Quand plusieurs abeilles sont proches, place-toi pour que l'une d'elles se trouve entre toi et celle qui tire.", "en": "When several bees are close together, stand so that one of them is between you and the one shooting."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FOXAMANIA",
+      "tip": {"fr": "Quatre manches de plus en plus dures. Apprends l'ordre des ennemis, et recommence tout de suite si tu prends un coup : le niveau est court.", "en": "Four rounds, each harder than the last. Learn the enemy order, and restart right away if you get hit: the level is short."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHARPFOX",
+      "tip": {"fr": "Achète un costume dans la boutique d'une zone centrale et mets-le. Chaque pièce coûte 700 pièces.", "en": "Buy a costume from a hub's shop and wear it. Each part costs 700 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DRESSEDMYSELF",
+      "tip": {"fr": "Il te faut un haut et un bas de deux costumes différents, soit 1 400 pièces au moins.", "en": "You need the head and body parts of two different costumes, so at least 1,400 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DIAMONDDOG",
+      "tip": {"fr": "Ils sont tous au début du niveau. Le premier est en haut d'une échelle, sur le deuxième pilier ; le suivant, au-dessus de la première plante ennemie.", "en": "They are all early in the level. The first is up a ladder, on the second pillar; the next is above the first plant enemy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_URKEL",
+      "tip": {"fr": "Saute dans l'eau autour de Foxington, la zone qui s'ouvre après la fin.", "en": "Jump into the water around Foxington, the area that opens after the ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLOSECOMFORT",
+      "tip": {"fr": "Le niveau avance de côté, sans vrai détour. Ramasse absolument tout, pièces et diamants compris, avant de monter plus loin.", "en": "The level moves sideways with no real detour. Pick up absolutely everything, coins and diamonds included, before climbing on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROADHOUSE",
+      "tip": {"fr": "Avance dans les niveaux de Foxington pour voir la perruque arriver en boutique, achète-la 700 pièces, puis refais Montée sur le ring avec.", "en": "Progress through Foxington's levels until the wig shows up in the shop, buy it for 700 coins, then replay WriggleMania while wearing it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/new-super-luckys-tale-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-super-luckys-tale-trophy-guide/"}
+      ]
+    }
+  ]
+}

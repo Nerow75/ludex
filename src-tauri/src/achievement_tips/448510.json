@@ -1,0 +1,102 @@
+{
+  "appid": 448510,
+  "game": "Overcooked",
+  "checked": "2027-01-01",
+  "hidden": {
+    "STEAM_ACHIEVEMENT_0": {"fr": "Entrée", "en": "Lettuce Begin"},
+    "STEAM_ACHIEVEMENT_2": {"fr": "Cauchemar en cuisine", "en": "Kitchen Nightmares"},
+    "STEAM_ACHIEVEMENT_6": {"fr": "Chef flambé", "en": "Chef Flambe"},
+    "STEAM_ACHIEVEMENT_8": {"fr": "Rafraîchissant", "en": "Best Served Cold"},
+    "STEAM_ACHIEVEMENT_9": {"fr": "À emporter", "en": "Meals on Wheels"}
+  },
+  "tips": [
+    {
+      "achievement": "STEAM_ACHIEVEMENT_0",
+      "tip": {"fr": "Il tombe dès le premier niveau, qui sert d'apprentissage.", "en": "It comes in the very first level, which serves as a tutorial."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_1",
+      "tip": {"fr": "Il faut passer le niveau final. Il n'y a pas de score à atteindre : envoie simplement toutes les commandes, sans t'affoler.", "en": "You have to beat the final level. There is no score to reach: just send out every order, without panicking."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_2",
+      "tip": {"fr": "Il tombe pendant la campagne : impossible à rater.", "en": "It comes during the campaign: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_3",
+      "tip": {"fr": "C'est le niveau 1-3 : impossible à rater pendant la campagne.", "en": "That is level 1-3: you can't miss it during the campaign."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_4",
+      "tip": {"fr": "Le score demandé monte avec le nombre de joueurs. Joue toujours sur la même sauvegarde et refais les niveaux un par un, en soignant l'ordre des commandes.", "en": "The required score rises with the number of players. Always use the same save and replay the levels one by one, minding the order of the orders."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_5",
+      "tip": {"fr": "C'est le niveau 5-1 : impossible à rater pendant la campagne.", "en": "That is level 5-1: you can't miss it during the campaign."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_6",
+      "tip": {"fr": "Il tombe pendant la campagne : impossible à rater.", "en": "It comes during the campaign: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_8",
+      "tip": {"fr": "Il tombe pendant la campagne : impossible à rater.", "en": "It comes during the campaign: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_9",
+      "tip": {"fr": "Il tombe pendant la campagne : impossible à rater.", "en": "It comes during the campaign: you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_10",
+      "tip": {"fr": "Il faut être au moins deux sur le même écran. Gagner ne compte pas : il suffit d'aller au bout de la partie.", "en": "You need at least two people on the same screen. Winning doesn't matter: just play the match to the end."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEAM_ACHIEVEMENT_11",
+      "tip": {"fr": "Laisse un plat trop longtemps sur le feu, sans y toucher, puis prends l'extincteur. Il viendra sans doute sans le chercher.", "en": "Leave a dish on the heat for too long without touching it, then grab the fire extinguisher. It will probably come without trying."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/overcooked-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/overcooked-trophy-guide/"}
+      ]
+    }
+  ]
+}

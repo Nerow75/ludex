@@ -1,0 +1,234 @@
+{
+  "appid": 1186640,
+  "game": "Pumpkin Jack",
+  "checked": "2027-01-01",
+  "hidden": {
+    "killWorldBoss": {"fr": "Super antihéros", "en": "The Baddest Bad Guy"}
+  },
+  "tips": [
+    {
+      "achievement": "finishTutorial",
+      "tip": {"fr": "Il tombe au premier niveau : impossible à rater.", "en": "It comes in the first level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "killFirstMonster",
+      "tip": {"fr": "Il tombe au premier niveau : impossible à rater.", "en": "It comes in the first level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "unlockShovel",
+      "tip": {"fr": "Il tombe au premier niveau : impossible à rater.", "en": "It comes in the first level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "firstSkull",
+      "tip": {"fr": "Il y en a vingt par niveau. Regarde derrière les rochers et les constructions dès les premiers pas.", "en": "There are twenty per level. Look behind rocks and structures right from the start."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "allSkullsLvl1",
+      "tip": {"fr": "Vingt crânes à trouver dans le niveau. Fouille derrière chaque décor avant d'avancer, et repère le gramophone au passage.", "en": "Twenty skulls to find in the level. Search behind everything before moving on, and watch for the gramophone on the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bossLvl1",
+      "tip": {"fr": "C'est le boss du niveau : impossible à rater en avançant dans l'histoire.", "en": "This is the level's boss: you can't miss it as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "actionSequenceLvl2",
+      "tip": {"fr": "Un passage obligé de l'histoire : impossible à rater.", "en": "A required part of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "findFirstGramophone",
+      "tip": {"fr": "Il y en a un par niveau, six en tout. Cherche-le en même temps que les crânes de corbeau.", "en": "There is one per level, six in total. Look for it while you hunt the crow skulls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "minigameLvl2",
+      "tip": {"fr": "Un mini-jeu obligatoire du niveau : impossible à rater.", "en": "A required mini-game in the level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "allSkullsLvl2",
+      "tip": {"fr": "Vingt crânes à trouver dans le niveau. Fouille derrière chaque décor avant d'avancer, et repère le gramophone au passage.", "en": "Twenty skulls to find in the level. Search behind everything before moving on, and watch for the gramophone on the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "actionSequenceLvl3",
+      "tip": {"fr": "Un passage obligé de l'histoire : impossible à rater.", "en": "A required part of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "minigameLvl3",
+      "tip": {"fr": "Un mini-jeu obligatoire du niveau : impossible à rater.", "en": "A required mini-game in the level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bossLvl3",
+      "tip": {"fr": "C'est le boss du niveau : impossible à rater en avançant dans l'histoire.", "en": "This is the level's boss: you can't miss it as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "allSkullsLvl3",
+      "tip": {"fr": "Vingt crânes à trouver dans le niveau. Fouille derrière chaque décor avant d'avancer, et repère le gramophone au passage.", "en": "Twenty skulls to find in the level. Search behind everything before moving on, and watch for the gramophone on the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "actionSequenceLvl4",
+      "tip": {"fr": "Un passage obligé de l'histoire : impossible à rater.", "en": "A required part of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "minigameLvl4",
+      "tip": {"fr": "Un mini-jeu obligatoire du niveau : impossible à rater.", "en": "A required mini-game in the level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bossLvl4",
+      "tip": {"fr": "C'est le boss du niveau : impossible à rater en avançant dans l'histoire.", "en": "This is the level's boss: you can't miss it as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "allSkullsLvl4",
+      "tip": {"fr": "Vingt crânes à trouver dans le niveau. Fouille derrière chaque décor avant d'avancer, et repère le gramophone au passage.", "en": "Twenty skulls to find in the level. Search behind everything before moving on, and watch for the gramophone on the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "actionSequenceLvl5",
+      "tip": {"fr": "Un passage obligé de l'histoire : impossible à rater.", "en": "A required part of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "minigameLvl5",
+      "tip": {"fr": "Un mini-jeu obligatoire du niveau : impossible à rater.", "en": "A required mini-game in the level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bossLvl5",
+      "tip": {"fr": "C'est le boss du niveau : impossible à rater en avançant dans l'histoire.", "en": "This is the level's boss: you can't miss it as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "allSkullsLvl5",
+      "tip": {"fr": "Vingt crânes à trouver dans le niveau. Fouille derrière chaque décor avant d'avancer, et repère le gramophone au passage.", "en": "Twenty skulls to find in the level. Search behind everything before moving on, and watch for the gramophone on the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "actionSequenceLvl6",
+      "tip": {"fr": "Un passage obligé de l'histoire : impossible à rater.", "en": "A required part of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "minigameLvl6",
+      "tip": {"fr": "Un mini-jeu obligatoire du niveau : impossible à rater.", "en": "A required mini-game in the level: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "killWorldBoss",
+      "tip": {"fr": "Il tombe à la fin de l'aventure : impossible à rater.", "en": "It comes at the end of the adventure: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "unlockAllSkins",
+      "tip": {"fr": "Les tenues se paient en crânes de corbeau : il les faut tous, dans les six niveaux. Achète-les chez un marchand ou depuis le menu principal.", "en": "Outfits are paid for with crow skulls: you need every one, across all six levels. Buy them from a merchant or from the main menu."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "unlockAllGramophones",
+      "tip": {"fr": "Il y en a un par niveau, six en tout. Cherche-le en même temps que les crânes de corbeau.", "en": "There is one per level, six in total. Look for it while you hunt the crow skulls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bossLvl2",
+      "tip": {"fr": "C'est le boss du niveau : impossible à rater en avançant dans l'histoire.", "en": "This is the level's boss: you can't miss it as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/pumpkin-jack-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/pumpkin-jack-trophy-guide/"}
+      ]
+    }
+  ]
+}

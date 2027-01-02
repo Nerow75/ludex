@@ -1,0 +1,157 @@
+{
+  "appid": 735500,
+  "game": "Creepy Road",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FindSecret": {"fr": "Plumber's heaven", "en": "Plumber's heaven"},
+    "FindTurtles": {"fr": "COWABUNGA!", "en": "COWABUNGA!"}
+  },
+  "tips": [
+    {
+      "achievement": "AllCompleted",
+      "tip": {"fr": "Il tombe avec le dernier des autres succès.", "en": "It comes with the last of the other achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill500",
+      "tip": {"fr": "Le total s'additionne d'une partie à l'autre, même si tu meurs avant un point de contrôle. S'il en manque, rejoue un chapitre.", "en": "The total adds up across playthroughs, even if you die before a checkpoint. If you are short, replay a chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill1500",
+      "tip": {"fr": "Le total s'additionne d'une partie à l'autre, même si tu meurs avant un point de contrôle. S'il en manque, rejoue un chapitre.", "en": "The total adds up across playthroughs, even if you die before a checkpoint. If you are short, replay a chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill5000",
+      "tip": {"fr": "Le total s'additionne d'une partie à l'autre, même si tu meurs avant un point de contrôle. S'il en manque, rejoue un chapitre.", "en": "The total adds up across playthroughs, even if you die before a checkpoint. If you are short, replay a chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BurgerCount",
+      "tip": {"fr": "Il vient tout seul : passe sur chaque hamburger que tu vois.", "en": "It comes on its own: walk over every hamburger you see."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BlowUp10Cars",
+      "tip": {"fr": "Tire sur chaque véhicule que tu croises jusqu'à l'explosion. Rien ne presse : les chapitres se rejouent.", "en": "Shoot every vehicle you come across until it explodes. No rush: chapters can be replayed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FlyWithoutDead",
+      "tip": {"fr": "C'est le chapitre 8, le plus dur à faire d'une traite. Perdre de la vie est permis ; si tu meurs, relance le chapitre.", "en": "That is chapter 8, the hardest to do in one go. Losing health is fine; if you die, restart the chapter."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DeathPuddle",
+      "tip": {"fr": "Au début du chapitre 5, avance dans le liquide vert et laisse-toi faire, cinq fois de suite.", "en": "At the start of chapter 5, walk into the green goo and let it happen, five times in a row."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DeathMine",
+      "tip": {"fr": "Quand tu vois une mine près d'un point de contrôle, marche dessus exprès, meurs et recommence.", "en": "When you see a mine near a checkpoint, step on it on purpose, die and repeat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Death50",
+      "tip": {"fr": "Tes morts s'additionnent. S'il en manque à la fin, rejoue un chapitre avec un danger juste au départ.", "en": "Your deaths add up. If you are short at the end, replay a chapter with a hazard right at the start."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Death150",
+      "tip": {"fr": "Tes morts s'additionnent. S'il en manque à la fin, rejoue un chapitre avec un danger juste au départ.", "en": "Your deaths add up. If you are short at the end, replay a chapter with a hazard right at the start."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Death300",
+      "tip": {"fr": "Tes morts s'additionnent. S'il en manque à la fin, rejoue un chapitre avec un danger juste au départ.", "en": "Your deaths add up. If you are short at the end, replay a chapter with a hazard right at the start."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindSecret",
+      "tip": {"fr": "Tire sur le décor, même quand il a l'air sans intérêt.", "en": "Shoot the scenery, even when it looks unimportant."},
+      "spoiler": {"fr": "Au chapitre 2, la ferme, détruis les petites toilettes en bois, puis descends dans le tuyau vert qui apparaît.", "en": "In chapter 2, the farm, destroy the small wooden outhouse, then go down the green pipe that appears."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindTurtles",
+      "tip": {"fr": "Ne va pas toujours vers la droite : certains chemins reviennent en arrière.", "en": "Don't always head right: some paths lead back."},
+      "spoiler": {"fr": "Au chapitre 5, les égouts, descends d'un étage puis reviens tout à gauche. Fais sauter le mur de briques.", "en": "In chapter 5, the sewers, drop down one level then go all the way back left. Blow up the brick wall."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KillGuerulla",
+      "tip": {"fr": "C'est un boss de l'histoire : impossible à rater. Observe ses attaques, elles reviennent toujours dans le même ordre.", "en": "This is a story boss: you can't miss it. Watch the attacks, they always come in the same order."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KillFatboy",
+      "tip": {"fr": "C'est un boss de l'histoire : impossible à rater. Observe ses attaques, elles reviennent toujours dans le même ordre.", "en": "This is a story boss: you can't miss it. Watch the attacks, they always come in the same order."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KillPanda",
+      "tip": {"fr": "C'est un boss de l'histoire : impossible à rater. Observe ses attaques, elles reviennent toujours dans le même ordre.", "en": "This is a story boss: you can't miss it. Watch the attacks, they always come in the same order."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KillSatan",
+      "tip": {"fr": "C'est un boss de l'histoire : impossible à rater. Observe ses attaques, elles reviennent toujours dans le même ordre.", "en": "This is a story boss: you can't miss it. Watch the attacks, they always come in the same order."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/creepy-road-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creepy-road-trophy-guide/"}
+      ]
+    }
+  ]
+}

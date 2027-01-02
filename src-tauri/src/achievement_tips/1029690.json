@@ -9,6 +9,16 @@
   },
   "tips": [
     {
+      "achievement": "REWARD_9_NO_LOOSE_ENDS",
+      "missable": true,
+      "tip": {"fr": "Mission 9, en difficulté Civil : les balles ne tombent pas avec la distance. Prends une lunette à fort zoom et marque ta cible pour lire la distance.", "en": "Mission 9, on Civilian difficulty: bullets don't drop over distance. Use a high-zoom scope and mark your target to read the distance."},
+      "spoiler": {"fr": "Ne tire pas tout de suite : laisse Möller monter en voiture et s'éloigner, puis tire une fois les 600 mètres passés.", "en": "Don't shoot right away: let Möller get in the car and drive off, then fire once he is past 600 metres."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-cant-outrun-a-bullet-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "REWARD_42_FROM_PARIS_WITH_LOVE",
       "tip": {"fr": "Les 41 lettres sont dans les missions 1 à 8, aucune dans la 9. Rien ne se rate : tu peux rejouer une mission. Beaucoup sont sur des soldats : regarde-les aux jumelles, elles montrent ceux qui portent quelque chose.", "en": "All 41 letters are in missions 1 to 8, none in mission 9. Nothing can be missed: you can replay a mission. Many are carried by soldiers: look at them through the binoculars, which show who is carrying something."},
       "sources": [

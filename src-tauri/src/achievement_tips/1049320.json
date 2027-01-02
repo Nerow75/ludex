@@ -1,0 +1,158 @@
+{
+  "appid": 1049320,
+  "game": "River City Girls",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Yourlessonsareboring": {"fr": "Tes cours sont ennuyeux !", "en": "Your lessons are boring!"},
+    "KilledbyMath": {"fr": "Tué par les maths", "en": "Killed by Math"},
+    "Carpediem": {"fr": "Carpe diem", "en": "Carpe diem"},
+    "Youreout": {"fr": "Dehors !", "en": "You're out!"},
+    "HelpanOldPal": {"fr": "Aide un vieil ami ?", "en": "Help an Old Pal?"},
+    "SmashedStatues": {"fr": "Statues détruites", "en": "Smashed Statues"},
+    "ARealWorkout": {"fr": "Un vrai entraînement", "en": "A Real Workout"},
+    "DefeatingtheDarkArts": {"fr": "Victoire sur les arts occultes", "en": "Defeating the Dark Arts"},
+    "FashionableBeatdown": {"fr": "Tabassage stylé", "en": "Fashionable Beatdown"},
+    "AByeBye": {"fr": "Un au revoir", "en": "A Bye Bye"},
+    "SoMetal": {"fr": "Trop métal", "en": "So Metal"},
+    "LikeFatherLikeDaughter": {"fr": "Tel père, telle fille", "en": "Like Father Like Daughter"},
+    "OMGSeriously": {"fr": "Oh purée Sérieusement ?", "en": "O.M.G. Seriously?"},
+    "ANewChallenger": {"fr": "Un nouveau challenger", "en": "A New Challenger"}
+  },
+  "tips": [
+    {
+      "achievement": "KilledbyMath",
+      "missable": true,
+      "tip": {"fr": "À faire dès le lancement d'une nouvelle partie, dans la toute première salle.", "en": "Do it as soon as you start a new game, in the very first room."},
+      "spoiler": {"fr": "Laisse les élèves de la salle de retenue te mettre K.O. sans te défendre, puis choisis de continuer.", "en": "Let the students in the detention room knock you out without fighting back, then choose to continue."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Shopuntiltheydrop",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MasterofUnlocking",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FullService",
+      "tip": {"fr": "Frappe un distributeur jusqu'à ce qu'il casse. Il viendra sans doute tout seul, mais le premier se trouve déjà au lycée.", "en": "Hit a vending machine until it breaks. It will probably come on its own, but the first one is already in the high school."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Carpediem",
+      "tip": {"fr": "Certaines armes ramassées par terre sont plus drôles que d'autres : essaie-les toutes.", "en": "Some of the weapons lying around are sillier than others: try them all."},
+      "spoiler": {"fr": "Sur la plage d'Ocean Heights, ramasse le gros poisson près de l'eau et achève un ennemi avec, avant qu'il ne casse.", "en": "On the beach in Ocean Heights, pick up the big fish near the water and finish off an enemy with it before it breaks."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Youreout",
+      "tip": {"fr": "Il faut jouer à deux. Une seconde manette suffit, même si tu joues sans personne.", "en": "This one needs two players. A second controller is enough, even if you are on your own."},
+      "spoiler": {"fr": "À gauche de l'entrée du lycée, il y a un ballon. L'autre joueur te le lance, et tu pares juste avant qu'il te touche pour l'attraper.", "en": "There is a ball to the left of the school entrance. Have the other player throw it at you, and parry right before it hits to catch it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Backatme",
+      "tip": {"fr": "Lance un boomerang, puis pare juste avant qu'il revienne sur toi. Le premier se ramasse dans le quartier des jouets, à Uptown.", "en": "Throw a boomerang, then parry right before it comes back to you. The first one can be picked up in the Toy District, in Uptown."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FriendlyBeatdown",
+      "tip": {"fr": "Au niveau 6, tu apprends à ramasser un ennemi à terre pour t'en servir d'arme. Achève un autre ennemi avec lui.", "en": "At level 6 you learn to pick up a downed enemy and use them as a weapon. Finish off another enemy with them."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PerfectParry",
+      "tip": {"fr": "Bloque juste au moment où le coup arrive. Tu peux faire les dix parades sur le même ennemi : gardes-en un seul debout et laisse-le attaquer.", "en": "Block right as the hit lands. All ten parries can be done on the same enemy: leave a single one standing and let them attack."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Stylish",
+      "tip": {"fr": "Les tenues sont les accessoires : ouvre ton téléphone, va à l'onglet des accessoires et mets celui que tu veux.", "en": "Outfits are the accessories: open your phone, go to the accessories tab and equip any of them."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PowerUp",
+      "tip": {"fr": "Le niveau maximum est 30, et un seul personnage suffit. Garde le même pour ta deuxième partie : tu y seras presque à la fin.", "en": "The maximum level is 30, and one character is enough. Keep the same one for your second run: you will be nearly there by the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HelpanOldPal",
+      "tip": {"fr": "Des quêtes secondaires t'attendent dans chaque quartier : regarde bien autour de toi, et va toujours les rendre.", "en": "Side quests are waiting in every district: look around carefully, and always report back."},
+      "spoiler": {"fr": "Godai apparaît près des bennes à ordures. Il donne une mission par quartier après le lycée : termine-la, retourne le voir, puis cherche-le dans le quartier suivant.", "en": "Godai pops up near dumpsters. He gives one mission per district after the school: finish it, go back to him, then look for him in the next district."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "OMGSeriously",
+      "tip": {"fr": "Il reste quelque chose à faire une fois l'histoire terminée. Fouille bien chaque quartier avant.", "en": "There is something left to do once the story is over. Search every district thoroughly first."},
+      "spoiler": {"fr": "Finir le jeu donne une moitié de cœur, et détruire les 25 statues de Sabu donne l'autre. Équipe les deux, puis retourne dans la salle du dernier boss.", "en": "Finishing the game gives you one heart half, and destroying the 25 Sabu statues gives you the other. Equip both, then go back to the final boss's room."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Renegade",
+      "tip": {"fr": "Il faut jouer à deux, avec les dégâts entre alliés activés : mets ton partenaire K.O. Une seconde manette suffit.", "en": "This one needs two players, with friendly fire turned on: knock out your partner. A second controller is enough."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TAKETHEWORLDON",
+      "tip": {"fr": "Pas besoin de tout refaire : mets la difficulté sur difficile juste avant le dernier boss et bats-le.", "en": "No need to replay everything: switch the difficulty to Hard right before the final boss and beat them."},
+      "spoiler": {"fr": "Si tu as trouvé les deux accessoires du boss secret, retire-les avant d'entrer : le boss normal est plus facile.", "en": "If you have found the two accessories for the secret boss, take them off before going in: the regular boss is easier."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Completionist",
+      "tip": {"fr": "Tout se fait sur une seule sauvegarde : termine les quêtes, et achète tout dans chaque boutique du jeu, nourriture et accessoires compris.", "en": "It is all done on one save file: finish the quests, and buy everything from every shop in the game, food and accessories included."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5242-river-city-girls.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/river-city-girls-trophy-guide/"}
+      ]
+    }
+  ]
+}

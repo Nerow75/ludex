@@ -9,12 +9,76 @@
   },
   "tips": [
     {
+      "achievement": "FINISH_EPISODE_1",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISH_EPISODE_2",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISH_EPISODE_3",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISH_EPISODE_4",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISH_EPISODE_5",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINISH_GAME_W_GOOD_SKATE_RAT",
+      "tip": {"fr": "Réussis toutes les actions rapides et choisis les réponses gentilles avec l'équipe. Vise 80 pour être tranquille.", "en": "Succeed at every quick-time event and choose kind replies with the team. Aim for 80 to be safe."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "COL_EVR_VAULTLANDER_FIG",
       "tip": {"fr": "Fouille les lieux avant d'avancer, et soigne les relations entre les trois héros : quatre figurines n'arrivent qu'à la fin du jeu.", "en": "Search each place before moving on, and look after the bonds between the three heroes: four figures only come at the end of the game."},
       "spoiler": {"fr": "Deux à l'épisode 1 se cherchent : Claptrap près de la poubelle, avant de toucher à la radio, et Amara sous les gravats du restaurant de Fran. À la fin, vise plus de 50 % pour chaque relation et plus de 75 % pour la note de skateboards.", "en": "Two in Episode 1 must be looked for: Claptrap by the trash, before you touch the radio, and Amara under the rubble in Fran's shop. At the end, aim for over 50% in each bond and over 75% in the skateboard rating."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-all-vaultlander-locations"}
+      ]
+    },
+    {
+      "achievement": "BUY_EVERY_COSMETIC_ITEM",
+      "tip": {"fr": "Une seule partie ne rapporte pas assez. Ramasse l'argent dans chaque scène libre, et garde le reste des achats pour les parties suivantes, à faire de toute façon pour les fins.", "en": "One playthrough doesn't pay enough. Pick up money in every free-roam scene, and leave the rest of the shopping for the next runs, which the endings require anyway."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BUY_COSMETIC_ITEM",
+      "tip": {"fr": "Ramasse l'argent qui traîne, puis achète la tenue la moins chère dans une cabine ou depuis le menu principal.", "en": "Pick up the money lying around, then buy the cheapest outfit from a booth or from the main menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"}
       ]
     },
     {
@@ -44,12 +108,69 @@
       ]
     },
     {
+      "achievement": "HACK_YOUR_FIRST_OBJECT",
+      "tip": {"fr": "Il vient tôt dans l'épisode 1, si tu ne passes pas le mini-jeu.", "en": "It comes early in episode 1, as long as you don't skip the mini-game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HOTWIRE_FIRST_OBJECT",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FAIL_QTE_FIRST_TIME",
+      "tip": {"fr": "Laisse passer une action rapide sans appuyer. Il viendra sans doute sans le vouloir.", "en": "Let a quick-time event go by without pressing anything. It will probably come by accident."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GET_MONEY_SINK_OR_SWIM",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOOSE_MONEY_FROM_SINK_OR_SWIM",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "WIN_VAULTLANDER_BATTLE_CLAPTRAP",
       "tip": {"fr": "Ramasse sa figurine à l'épisode 1, puis joue-la dès le premier duel, à l'épisode 2.", "en": "Pick up the figure in Episode 1, then play it in the very first battle, in Episode 2."},
       "spoiler": {"fr": "Elle est près de la poubelle, à côté du stand de Paco, une fois Juniper sauvée. Prends-la avant de toucher à la radio.", "en": "It is by the trash, near Paco's stand, once Juniper is saved. Take it before you touch the radio."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-murderous-mascot-mayhem-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "CPLT_WITHOUT_REACHING_GAMEOVER",
+      "tip": {"fr": "Il y a cinq fins. Elles dépendent de la note en skateboards et de tes relations avec l'équipe : toutes tes réponses comptent.", "en": "There are five endings. They depend on the skateboard rating and your relationships with the team: every reply counts."},
+      "spoiler": {"fr": "Avec de bonnes relations, une note au-dessus de 75 et une note en dessous donnent deux fins. Les trois autres viennent d'une relation ratée avec chacun des trois héros.", "en": "With good relationships, a rating above 75 and one below give two endings. The other three come from a poor relationship with each of the three heroes."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WATCH_CREDITS_TO_THE_END",
+      "tip": {"fr": "Laisse défiler le générique jusqu'au bout après la fin. Il est long.", "en": "Let the credits roll to the very end after finishing. They are long."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
       ]
     },
     {
@@ -62,12 +183,44 @@
       ]
     },
     {
+      "achievement": "GAMEOVER_FIRST_TIME",
+      "tip": {"fr": "Rate exprès les actions rapides pendant un grand combat, jusqu'à l'écran de fin.", "en": "Fail the quick-time events on purpose during a big fight, until the game over screen."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PERF_EVRY_BCKGRD_CHECK",
+      "tip": {"fr": "Il y en a sept, dans deux chapitres seulement : épisode 1, chapitre 3, et épisode 5, chapitre 4. Raté ? Le choix des chapitres permet d'y revenir.", "en": "There are seven, in only two chapters: episode 1, chapter 3, and episode 5, chapter 4. Missed one? Chapter select lets you go back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WIN_BATTLE_OLD_SCHOOL",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "SUMMON_SEXY_INTERNS",
       "tip": {"fr": "C'est un choix de menu pendant un combat de l'épisode 5, avec Fran.", "en": "It is a menu choice during a fight in Episode 5, with Fran."},
       "spoiler": {"fr": "Dans le combat au tour par tour contre le robot, choisis l'option d'aide (Assist).", "en": "In the turn-based fight against the robot, pick the Assist option."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/new-tales-from-the-borderlands-bring-back-the-butt-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NAILED_PERFECT_SEXY_DANCE",
+      "tip": {"fr": "Épisode 4 : appuie à gauche et à droite en rythme, sans une seule erreur. Si tu rates, quitte vite vers le menu et continue pour réessayer.", "en": "Episode 4: press left and right on the beat, without a single mistake. If you miss, quickly quit to the menu and continue to try again."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/new-tales-from-the-borderlands-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/new-tales-from-the-borderlands-trophy-guide/"}
       ]
     }
   ]
