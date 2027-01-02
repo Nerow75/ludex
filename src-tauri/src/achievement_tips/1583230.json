@@ -1,7 +1,7 @@
 {
   "appid": 1583230,
   "game": "High on Life",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_NOT_KENNY": {"fr": "Traitement de valeur", "en": "Playing Favorites"},
     "ACH_HUMAN_HAVEN": {"fr": "Appât de suite", "en": "Sequel-Bait"},
@@ -57,6 +57,23 @@
       ]
     },
     {
+      "achievement": "ACH_KILL_DOUGLAS",
+      "tip": {"fr": "Sa prime est l'une des deux qui suivent celle de 9-Torg, et l'histoire demande de finir les deux. Commence par lui : l'arme qu'il te laisse sert pendant l'autre prime.", "en": "His bounty is one of the two that follow 9-Torg's, and the story needs both done. Start with him: the gun he leaves you is useful during the other bounty."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stop-fans-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-lezduit-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_SWEEZY",
+      "tip": {"fr": "Elle s'obtient en battant Douglas, impossible à rater. Son tir spécial ralentit le temps : il sert à passer les grands ventilateurs.", "en": "You get her by beating Douglas, you can't miss her. Her special shot slows time: use it to get through the big fans."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-beat-douglas-boss-guide-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/stop-fans-high-on-life/"}
+      ]
+    },
+    {
       "achievement": "ACH_MOPLET_BOSS",
       "missable": true,
       "tip": {"fr": "Finis la prime de Douglas avant celle de Krubis : il te faut Sweezy en main en arrivant aux bureaux.", "en": "Finish Douglas's bounty before Krubis's: you need Sweezy in hand when you reach the offices."},
@@ -64,6 +81,55 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/missable-achievements-high-on-life-how-to-get-all/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-gunning-for-your-jobs-achievement"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_KRUBIS",
+      "tip": {"fr": "Boss de l'histoire, impossible à éviter. Fais plutôt la prime de Douglas avant la sienne : un autre succès demande d'avoir Sweezy en arrivant aux bureaux.", "en": "Story boss, you can't avoid him. Do Douglas's bounty before his: another achievement needs you to have Sweezy when you reach the offices."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-lezduit-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_GUS",
+      "tip": {"fr": "Il s'obtient en battant Krubis. Ses disques se plantent dans certains murs et te servent de marches : c'est ce qu'il faut pour sortir de la fosse juste après.", "en": "You get him by beating Krubis. His discs stick in some walls and give you steps: that is how you climb out of the pit right after."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/all-high-on-life-guns-and-how-to-get-them/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/escape-the-pit-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_JETPACK",
+      "tip": {"fr": "Impossible à rater : il arrive avec l'histoire, après une nuit de sommeil, une fois les primes de Douglas et de Krubis rendues.", "en": "You can't miss it: it comes with the story, after a night's sleep, once the Douglas and Krubis bounties are turned in."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-get-the-jetpack-in-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_SKRENDELS",
+      "tip": {"fr": "Boss de l'histoire : leur prime s'ouvre en même temps que celle du Dr Giblets, et il faut finir les deux pour que la suivante apparaisse.", "en": "Story boss: their bounty opens at the same time as Dr. Giblets', and you must finish both for the next one to show up."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/a-starfish-is-born-achievement-guide-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-nipulon-high-on-life/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_MAGBOOTS",
+      "tip": {"fr": "Impossible à rater : elles arrivent pendant la prime du Dr Giblets, quand tu enquêtes sur le magasin High on Life des bas-fonds.", "en": "You can't miss them: they come during Dr. Giblets' bounty, when you investigate the High on Life store in the Slums."},
+      "spoiler": {"fr": "En sortant du magasin, fouille le corps écrasé devant la porte.", "en": "As you leave the store, search the crushed body out front."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-mag-boots-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_GIBLETS",
+      "tip": {"fr": "Il faut surtout le trouver. Dans sa base, analyse tous les indices de chaque salle : c'est ce qui ouvre les portes jusqu'à lui.", "en": "The hard part is finding him. In his base, scan every clue in each room: that is what opens the doors on the way to him."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dr-giblets-location-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-dr-giblets-high-on-life/"}
       ]
     },
     {
@@ -104,6 +170,26 @@
       ]
     },
     {
+      "achievement": "ACH_KILL_GARM",
+      "tip": {"fr": "C'est le dernier boss : il apparaît une fois Nipulon battu. Avant d'y aller, finis ce que tu as commencé en ville.", "en": "He is the last boss: he comes up once Nipulon is beaten. Before you go, finish whatever you started in town."},
+      "spoiler": {"fr": "Ta meilleure arme est Lezduit, que Gene te rend réparé juste avant.", "en": "Your best gun is Lezduit, which Gene gives back to you repaired just before."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/how-to-beat-garmantuous-boss-guide-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-lezduit-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACH_GLOBO_STAR",
+      "missable": true,
+      "tip": {"fr": "Une petite histoire en plusieurs étapes à suivre pendant tout le jeu. Entre deux primes, repasse toujours voir l'ami de Globo avant de repartir, et finis-la avant le dernier boss.", "en": "A small story in several steps that runs through the whole game. Between two bounties, always go back to see Globo's friend before you leave, and finish it before the last boss."},
+      "spoiler": {"fr": "Globo est assis à gauche de ta maison. Achète-lui le tambour chez Mr. Keep après les premières primes. Une fois Nipulon battu, demande un peu de temps avant Garmantuous et regarde les écrans près du stand de Blorto, à Blim City.", "en": "Globo sits to the left of your house. Buy him the drum at Mr. Keep's after the first bounties. Once Nipulon is beaten, ask for some time before Garmantuous and watch the screens near Blorto's stand in Blim City."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/a-starfish-is-born-achievement-guide-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"}
+      ]
+    },
+    {
       "achievement": "ACH_MOVIE_THEATER",
       "tip": {"fr": "Achète le disque du cinéma au stand de cuisine de Blim City, pour 3 cristaux de téléportation, puis pose-le sur un cercle bleu. Approche-toi du bâtiment qui apparaît : pas besoin de regarder le film.", "en": "Buy the Movie Theater disc at the food stand in Blim City, for 3 Warp Crystals, then use it on a blue circle. Walk up to the building that appears: no need to watch the film."},
       "spoiler": {"fr": "Un cercle bleu est en haut de la colline d'Upper Valley, près de l'ancien manoir.", "en": "One blue circle is at the top of the hill in Upper Valley, near the old mansion."},
@@ -131,12 +217,30 @@
       ]
     },
     {
+      "achievement": "ACH_NARR_WARPBASES",
+      "tip": {"fr": "Ces zones s'ouvrent avec des disques vendus par Blorto, à Blim City, contre des cristaux de téléportation. Le disque de Cutie Town est gratuit : commence par lui.", "en": "These areas open with discs sold by Blorto in Blim City for Warp Crystals. The Cutie Town disc is free: start with that one."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/where-to-buy-warp-discs-in-high-on-life/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/warp-crystals-high-on-life/"}
+      ]
+    },
+    {
       "achievement": "ACH_ALL_LUGLOXES",
       "tip": {"fr": "Attends d'avoir le jetpack et les bottes aimantées avant de ratisser chaque zone. Le couteau ouvre les coffres, et ils apparaissent en bleu quand tu scannes. Compte aussi ceux cachés dans les lieux invoqués par les disques de téléportation.", "en": "Wait until you have the jetpack and the Mag-Boots before combing each area. The knife opens the chests, and they show in blue when you scan. Count the ones hidden in the places summoned by Warp Discs too."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-slums-all-luglox-locations"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/417712/article/high-on-life-how-to-find-all-ludlox-loot-boxes-the-slums-locations-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-achievements-guide-how-to-100/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_HUNTCHALS",
+      "tip": {"fr": "Lis la liste du forum dès le début : presque tout vient en jouant. Ramasse les indices sur le Dr Gurgula au passage, certains sont pénibles à retrouver plus tard.", "en": "Read the forum list from the start: almost everything comes as you play. Pick up the hints about Dr. Gurgula on your way, some are a pain to go back for."},
+      "spoiler": {"fr": "Deux indices sont dans la base du Dr Giblets.", "en": "Two hints are in Dr. Giblets' base."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/high-on-life-mods-please-ban-achievement-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dr-giblets-location-high-on-life/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-guide-all-missable-achievements"}
       ]
     },
     {

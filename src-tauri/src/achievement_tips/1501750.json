@@ -1,7 +1,7 @@
 {
   "appid": 1501750,
   "game": "Lords of the Fallen",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "TLOTF_ACHIEVEMENT_028": {"fr": "Grandeur et décadence", "en": "Rise and Fall"},
     "TLOTF_ACHIEVEMENT_029": {"fr": "Ensemble dans la mort", "en": "Together in Death"},
@@ -104,6 +104,15 @@
       ]
     },
     {
+      "achievement": "TLOTF_ACHIEVEMENT_015",
+      "tip": {"fr": "Tu ne peux rien améliorer avant d'avoir libéré la forgeronne : passe la chercher dès que tu peux.", "en": "You can't upgrade anything until you free the blacksmith: go and get her as soon as you can."},
+      "spoiler": {"fr": "À Pilgrim's Perch, débloque le vestige de Bellroom, prends l'ascenseur vers le bas et bats le chevalier aux chiens : il a la clé de la cellule de Gerlinde. Elle t'attend ensuite au Pont du Repos astral.", "en": "In Pilgrim's Perch, unlock the Bellroom Vestige, take the lift down and beat the knight with the dogs: he holds the key to Gerlinde's cell. She then waits for you at Skyrest Bridge."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-upgrade-weapons-blacksmith-location"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478387/article/lords-of-the-fallen-how-to-unlock-the-blacksmith/"}
+      ]
+    },
+    {
       "achievement": "TLOTF_ACHIEVEMENT_016",
       "tip": {"fr": "Les runes se débloquent chez le forgeron, une fois que tu lui as apporté une tablette. Il faut aussi une arme améliorée.", "en": "Runes unlock at the blacksmith, once you bring over a tablet. You also need an upgraded weapon."},
       "spoiler": {"fr": "La première tablette est dans la grotte de Drustan, juste après un pont de l'Umbral, sur le chemin de Fitzroy's Gorge.", "en": "The first tablet is in Drustan's cave, right after an Umbral bridge, on the way through Fitzroy's Gorge."},
@@ -148,6 +157,32 @@
       ]
     },
     {
+      "achievement": "TLOTF_ACHIEVEMENT_028",
+      "tip": {"fr": "Ce boss barre la route du refuge, tôt dans l'histoire : impossible à rater.", "en": "This boss blocks the way to the hub early in the story: you can't miss it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478274/article/lords-of-the-fallen-how-to-beat-pieta-she-of-blessed-renewal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-radiance-spell-locations-radiant-adept-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_030",
+      "tip": {"fr": "Ce boss de l'histoire garde la première des cinq balises.", "en": "This story boss guards the first of the five beacons."},
+      "spoiler": {"fr": "Il t'attend au bout de la Forsaken Fen.", "en": "He waits at the end of the Forsaken Fen."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/479485/article/lords-of-the-fallen-how-to-beat-the-hushed-saint/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_031",
+      "tip": {"fr": "Boss obligatoire de l'histoire. Plante une graine de vestige dans le parterre de l'Umbral, juste avant son arène, pour repartir de tout près.", "en": "A mandatory story boss. Plant a Vestige Seed in the Umbral flowerbed right before the arena so you restart close by."},
+      "spoiler": {"fr": "Il crache du feu dans la deuxième partie : mets un équipement qui résiste au feu et file en hauteur. Tant qu'il est debout sur la place, vise ses jambes.", "en": "It spews fire in the second part: wear gear that resists fire and get to higher ground. While it walks the plaza, go for its legs."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/479588/article/lords-of-the-fallen-how-to-beat-spurned-progeny/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-beat-the-spurned-progeny-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
       "achievement": "TLOTF_ACHIEVEMENT_032",
       "tip": {"fr": "Ce boss est dans une zone facultative : l'histoire ne t'y mène pas.", "en": "This boss is in an optional area: the story does not take you there."},
       "spoiler": {"fr": "Bats le Skinstealer dans la Cistern, sers-toi de sa clé pour vider l'eau, puis descends par les cages jusqu'à Revelation Depths.", "en": "Beat the Skinstealer in the Cistern, use the key it drops to drain the water, then go down the cages to Revelation Depths."},
@@ -155,6 +190,43 @@
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-to-revelation-depths"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/483554/article/lords-of-the-fallen-10-weapons-that-are-perfect-for-ng/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_034",
+      "tip": {"fr": "Ce combat fait partie de l'histoire : il arrive avec celui d'un autre boss.", "en": "This fight is part of the story: it comes together with another boss."},
+      "spoiler": {"fr": "Il suit Tancred, tout en bas de la Tower of Penance.", "en": "He follows Tancred, at the very bottom of the Tower of Penance."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-radiant-armor-location"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-bosses-order-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_035",
+      "tip": {"fr": "Ce boss garde la dernière balise de l'histoire.", "en": "This boss guards the last beacon of the story."},
+      "spoiler": {"fr": "Elle t'attend au bout de l'Empyrée.", "en": "She waits at the end of the Empyrean."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/481021/article/lords-of-the-fallen-10-best-weapons-where-to-find-them/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-umbral-stigma-locations-lingering-moments-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_036",
+      "tip": {"fr": "Tu croises ce boss plusieurs fois avant le vrai duel. Fuir ou perdre les premières fois n'empêche rien : le dernier combat fait partie de l'histoire.", "en": "You meet this boss several times before the real duel. Running or losing early on costs you nothing: the last fight is part of the story."},
+      "spoiler": {"fr": "Le dernier combat est à Upper Calrath, sur la route de la fin.", "en": "The last fight is in Upper Calrath, on the way to the end."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480427/article/lords-of-the-fallen-how-to-unlock-the-umbral-ending-secret-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-umbral-stigma-locations-lingering-moments-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_037",
+      "tip": {"fr": "Boss obligatoire, quelle que soit la fin que tu vises. Finis tes quêtes annexes avant d'entrer dans son arène.", "en": "A mandatory boss, whichever ending you go for. Finish your side quests before you enter the arena."},
+      "spoiler": {"fr": "Il t'attend au bout du château de Bramis.", "en": "He waits at the end of Bramis Castle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-drustan-side-quest-guide-hero-worship"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-tortured-prisoner-side-quest-guide-a-queens-rest"}
       ]
     },
     {
@@ -177,6 +249,15 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-endings-lords-of-the-fallen/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-all-endings"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_040",
+      "tip": {"fr": "Une seule partie ne suffit pas : deux boss n'existent chacun que dans une fin différente. Prévois au moins deux parties.", "en": "One playthrough is not enough: two bosses each exist in a different ending only. Plan at least two runs."},
+      "spoiler": {"fr": "Adyr se combat dans la fin de Radiance, Elianne dans la fin de l'Umbral.", "en": "You fight Adyr in the Radiance ending, Elianne in the Umbral ending."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-umbral-stigma-locations-lingering-moments-trophy-guide"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480741/article/lords-of-the-fallen-how-to-unlock-all-endings/"}
       ]
     },
     {
@@ -205,6 +286,17 @@
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-andreas-of-ebb-side-quest-guide-antanas-legacy"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-andreas-of-ebbs-book-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_049",
+      "missable": true,
+      "tip": {"fr": "C'est la quête d'une prisonnière du refuge. Elle se ferme quand tu affrontes le boss du dernier château : finis-la avant.", "en": "This is the quest of a prisoner in the hub. It closes when you face the boss of the last castle: finish it first."},
+      "spoiler": {"fr": "Donne-lui la Searing Accusation, puis le Giant Eyeball de la Progéniture répudiée. Retrouve-la ensuite à Upper Calrath, et fais ce qu'elle demande avant d'affronter le Monarque morcelé.", "en": "Give her the Searing Accusation, then the Giant Eyeball from the Spurned Progeny. Find her again in Upper Calrath, and do what she asks before you face the Sundered Monarch."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-tortured-prisoner-side-quest-guide-a-queens-rest"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478492/article/lords-of-the-fallen-how-to-unlock-the-inferno-magic-vendor/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-manastone-ring-lords-of-the-fallen/"}
       ]
     },
     {
@@ -266,12 +358,29 @@
       ]
     },
     {
+      "achievement": "TLOTF_ACHIEVEMENT_058",
+      "tip": {"fr": "Il viendra avec plusieurs parties. Pour aller plus vite, bats les ennemis autour d'un vestige, repose-toi pour les faire revenir, et recommence.", "en": "It will come with several playthroughs. To speed it up, kill the enemies around a Vestige, rest to bring them back, and repeat."},
+      "spoiler": {"fr": "Un bon endroit : le vestige de Bellroom (Blind Agatha), à Pilgrim's Perch.", "en": "A good spot: the Bellroom Vestige (Blind Agatha) in Pilgrim's Perch."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/best-vigor-farm-lords-of-the-fallen/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480742/article/lords-of-the-fallen-how-to-farm-vigor-best-items-locations/"}
+      ]
+    },
+    {
       "achievement": "TLOTF_ACHIEVEMENT_060",
       "tip": {"fr": "Le bol se récupère tôt, dans un grand ventre suspendu de l'Umbral. Molhu n'est visible que dans l'Umbral, lui aussi.", "en": "The bowl can be found early, in an Umbral pod. Molhu is only visible in Umbral too."},
       "spoiler": {"fr": "Pars du vestige de Blind Agatha, à Pilgrim's Perch, suis le chemin jusqu'à l'échelle en cul-de-sac, et passe dans l'Umbral.", "en": "Start at the Vestige of Blind Agatha, in Pilgrim's Perch, follow the path to the dead-end ladder, and switch to Umbral."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/bowl-of-revelations-lords-of-the-fallen/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-how-to-get-boss-weapons"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_062",
+      "tip": {"fr": "C'est le refuge du jeu et ton premier grand objectif, juste après le premier vrai boss : impossible à rater.", "en": "This is the game's hub and your first big objective, right after the first real boss: you can't miss it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/478276/article/lords-of-the-fallen-how-to-reach-skyrest-bridge-first-objective-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-radiance-spell-locations-radiant-adept-trophy-guide"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 2054970,
   "game": "Dragon's Dogma 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "5": {"fr": "Dragon's Dogma 2", "en": "Dragon's Dogma 2"},
     "7": {"fr": "Moi, Talos", "en": "I, Talos"},
@@ -13,6 +13,15 @@
   },
   "tips": [
     {
+      "achievement": "4",
+      "tip": {"fr": "L'histoire finit par te donner un laissez-passer : continue les missions du capitaine Brant, à Vernworth.", "en": "The story ends up giving you a permit: keep doing Captain Brant's quests in Vernworth."},
+      "spoiler": {"fr": "Il arrive à la fin de la mission « Feast of Deception » (nom anglais).", "en": "It comes at the end of the quest \"Feast of Deception\"."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/enter-battahl-in-dragons-dogma-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-a-veil-of-gossamer-clouds/"}
+      ]
+    },
+    {
       "achievement": "5",
       "tip": {"fr": "L'histoire ne s'arrête pas forcément là où tu crois : garde l'œil ouvert pendant la dernière quête.", "en": "The story does not have to stop where you think it does: keep your eyes open during the last quest."},
       "spoiler": {"fr": "Au couronnement, ne t'assieds pas : parle à la silhouette pâle à gauche du trône. De retour sur le dos du dragon, va jusqu'à son cœur et utilise le Fléau Divin sur toi-même.", "en": "At the coronation, do not sit down: talk to the pale figure on the left of the throne. Back on the dragon, climb to its heart and use the Godsbane Blade on yourself."},
@@ -22,12 +31,38 @@
       ]
     },
     {
+      "achievement": "6",
+      "tip": {"fr": "Tu l'obtiens avec la fin normale de l'histoire, au couronnement, pas avec la vraie fin.", "en": "You get it with the normal ending of the story, at the coronation, not with the true ending."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-endings-explained-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Il se joue dans le chapitre qui suit la fin normale, pas avant. Vise d'abord la vraie fin.", "en": "It happens in the chapter after the normal ending, not before. Aim for the true ending first."},
+      "spoiler": {"fr": "Dans le monde laissé pour compte, retourne avec ton pion principal auprès de Talos, tombé devant le camp de l'île volcanique.", "en": "In the unmoored world, go back with your main pawn to Talos, fallen in front of the Volcanic Island Camp."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/494575/article/dragons-dogma-2-how-to-unlock-the-true-ending/"}
+      ]
+    },
+    {
       "achievement": "8",
       "tip": {"fr": "C'est la vraie fin, au-delà de la fin normale. Reste sur la même partie au lieu d'en commencer une nouvelle.", "en": "This is the true ending, past the normal one. Stay on the same save instead of starting a new run."},
       "spoiler": {"fr": "Au couronnement, parle à la silhouette pâle à gauche du trône au lieu de t'asseoir, puis va au bout du chapitre qui s'ouvre.", "en": "At the coronation, talk to the pale figure on the left of the throne instead of sitting down, then play the chapter that opens to its end."},
       "sources": [
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/dragon-s-dogma-2-all-endings-explained-how-to-get-them-good-bad-true"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/412392.html"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Parle à l'employé d'une guilde des classes : il y en a une dans la première grande ville. Le changement se paie en points gagnés au combat, et il n'est jamais définitif.", "en": "Talk to the clerk of a Vocation Guild: there is one in the first big city. The change costs points earned in combat, and it is never permanent."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-vocations-in-dragons-dogma-2/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-tips-things-you-need-to-know-before-starting/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"}
       ]
     },
     {
@@ -63,6 +98,14 @@
       ]
     },
     {
+      "achievement": "14",
+      "tip": {"fr": "Il te faut un kit de camping dans ton sac, puis un emplacement prévu pour le feu de camp, à l'écart des villes.", "en": "You need a camping kit in your bag, then a spot made for a campfire, away from towns."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-get-dragons-dogma-2-camping-kits/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-lagerfeuer-errichten-und-ausdauer-erhoehen/"}
+      ]
+    },
+    {
       "achievement": "15",
       "tip": {"fr": "À Vernworth, une femme te prête sa maison pendant une semaine, puis te propose de l'acheter pour 20 000 pièces d'or.", "en": "In Vernworth, a woman lends you her house for a week, then offers to sell it to you for 20,000 gold."},
       "sources": [
@@ -76,6 +119,38 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-oxcarts-work-in-dragon-s-dogma-2-fares-and-stopover-points/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/493078/article/dragons-dogma-2-how-to-fast-travel-oxcarts-portcrystals-ferrystones/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Une Pierre de Réveil se fabrique avec des éclats, cachés dans des coffres. Utilise-la sur un habitant mort, pas seulement sur toi.", "en": "A Wakestone is made from shards, hidden in chests. Use it on a dead townsperson, not only on yourself."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493095/article/dragons-dogma-2-21-tips-we-wish-we-knew-earlier-beginners-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-and-use-wakestone-shards-in-dragons-dogma-2/"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "tip": {"fr": "Cet objet te téléporte vers un grand cristal de voyage. Les marchands le vendent autour de 10 000 pièces d'or, mais tu en trouveras aussi en récompense de quêtes.", "en": "This item teleports you to a Portcrystal. Merchants sell it for about 10,000 gold, but you will also get some as quest rewards."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493078/article/dragons-dogma-2-how-to-fast-travel-oxcarts-portcrystals-ferrystones/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-schnellreise-reisesteine-zielkristalle/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "C'est ton pion principal qui les gagne, par exemple en tuant plusieurs fois le même type de monstre.", "en": "Your main pawn earns them, for example by killing the same kind of monster several times."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/494386/article/dragons-dogma-2-pawn-system-explained/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Ce combat arrive vers la fin de l'histoire, en route pour l'île volcanique. Prépare-toi avant : le succès demande d'en finir vite.", "en": "This fight comes near the end of the story, on the way to the Volcanic Island. Get ready first: the achievement wants it over quickly."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/494575/article/dragons-dogma-2-how-to-unlock-the-true-ending/"}
       ]
     },
     {
@@ -112,6 +187,49 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-pawn-specialization-dragons-dogma-2/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-woodland-wordsmith-specialization/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Tu peux y entrer pendant une mission de l'histoire à Vernworth, celle du bal masqué.", "en": "You can get in during a story quest in Vernworth, the one with the masquerade."},
+      "spoiler": {"fr": "Au palais, suis le couloir du fond jusqu'à une porte secrète : le passage mène droit dedans.", "en": "At the palace, follow the back corridor to a secret door: the passage leads straight inside."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-the-stolen-throne-quest/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493776/article/dragons-dogma-2-how-to-find-allards-evidence-every-rose-has-its-thorns-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "La carte en compte 240 : un tiers suffit. Fouille partout en chemin, et échange-les à la guilde des classes contre des récompenses.", "en": "The map has 240 of them: a third is enough. Search everywhere on your way, and trade them at the Vocation Guild for rewards."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dragons-dogma-2/map/seekers-tokens/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493078/article/dragons-dogma-2-how-to-fast-travel-oxcarts-portcrystals-ferrystones/"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "tip": {"fr": "Fais les petites quêtes des habitants et offre des cadeaux à tous ceux que tu croises : les deux font monter leur affection.", "en": "Do the townspeople's small quests and give gifts to everyone you meet: both raise their affection."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/500204/article/10-things-we-had-no-idea-you-could-do-in-dragons-dogma-2/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-pawn-specialization-dragons-dogma-2/"}
+      ]
+    },
+    {
+      "achievement": "30",
+      "tip": {"fr": "Choisis une personne et offre-lui un cadeau par jour. Un bouquet de fleurs se fabrique facilement et plaît beaucoup.", "en": "Pick one person and give them one gift a day. A bunch of flowers is easy to craft and very welcome."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/change-pawn-specialization-dragons-dogma-2/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-woodland-wordsmith-specialization/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/500204/article/10-things-we-had-no-idea-you-could-do-in-dragons-dogma-2/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "C'est la toute dernière amélioration d'un équipement : pousse-le d'abord au maximum chez un forgeron. Elle se paie en cristaux laissés par les dragons.", "en": "This is the very last upgrade for a piece of gear: take it to the maximum at a smith first. It is paid in crystals dropped by dragons."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-get-and-upgrade-the-evil-eye-weapon-in-dragon-s-dogma-2-dark-arisen/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15664-dragons-dogma-2-equipment-enhancement-smithing-styles-and-you"}
       ]
     },
     {
@@ -164,12 +282,97 @@
       ]
     },
     {
+      "achievement": "42",
+      "tip": {"fr": "Il te faut une tenue de noble, haut et bas. Inutile de l'acheter : fouille les maisons du quartier noble de Vernworth, puis porte-la au bal masqué du palais.", "en": "You need noble clothes, top and bottom. No need to buy them: search the houses of the Noble Quarter in Vernworth, then wear them to the palace masquerade."},
+      "spoiler": {"fr": "La tenue s'appelle « Courtly Tunic » et « Courtly Breeches » en anglais.", "en": "The clothes are the Courtly Tunic and the Courtly Breeches."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-the-stolen-throne-quest/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15658-dragons-dogma-2-the-sorcerors-appraisal-and-spellbound-where-to-find-the-grimoires"}
+      ]
+    },
+    {
+      "achievement": "43",
+      "tip": {"fr": "Un habitant mort est gardé un temps à la morgue de sa ville. Va l'y retrouver avec une Pierre de Réveil avant qu'il ne soit enterré.", "en": "A dead townsperson is kept for a while in their town's morgue. Find them there with a Wakestone before they are buried."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493095/article/dragons-dogma-2-21-tips-we-wish-we-knew-earlier-beginners-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragons-dogma-2-dragonsplague-symptoms-how-to-cure/"}
+      ]
+    },
+    {
       "achievement": "44",
       "tip": {"fr": "Il te faut un objet unique, la récompense d'une longue quête.", "en": "You need a unique item, the reward for a long quest."},
       "spoiler": {"fr": "C'est la Pierre de Réveil éternelle, donnée pour les dix énigmes du sphinx. Utilise-la là où plusieurs habitants sont morts.", "en": "It is the Eternal Wakestone, given for the Sphinx's ten riddles. Use it where several townspeople lie dead."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
         {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-complete-sphinx-guide/"}
+      ]
+    },
+    {
+      "achievement": "45",
+      "tip": {"fr": "Ce chevalier est rare et ne sort que la nuit. Il est bien plus coriace que les ennemis habituels : attends d'avoir un bon niveau pour l'affronter.", "en": "This knight is rare and only comes out at night. He is far tougher than the usual enemies: wait until you have a good level to face him."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/500204/article/10-things-we-had-no-idea-you-could-do-in-dragons-dogma-2/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "49",
+      "tip": {"fr": "Deux chemins : suivre l'histoire presque jusqu'au bout, ou traverser la grotte de Drabnir, au sud de Bakbattahl. Le second est long et dangereux.", "en": "Two ways: follow the story almost to the end, or go through Drabnir's Grotto, south of Bakbattahl. The second is long and dangerous."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-magick-archer-in-dragons-dogma-2/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15634-dragons-dogma-2-vocations-where-to-find-and-how-to-unlock-all-vocations"}
+      ]
+    },
+    {
+      "achievement": "51",
+      "tip": {"fr": "Elle est tout au sud-ouest de Bakbattahl. Sauvegarde avant de monter : un dragon t'attend au sommet.", "en": "It is far to the southwest of Bakbattahl. Save before you climb: a dragon waits at the top."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/494487/article/dragons-dogma-2-how-to-unlock-all-maister-skills-maister-of-maisters-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/best-mystic-spearhand-build-in-dragon-s-dogma-2-dark-arisen-skills-and-gear/"}
+      ]
+    },
+    {
+      "achievement": "52",
+      "tip": {"fr": "Elle est au sud de Bakbattahl : suis la route qui quitte la ville par là. Ta lanterne doit être pleine, le donjon est long et dangereux.", "en": "It is south of Bakbattahl: follow the road that leaves the city that way. Fill your lantern, the dungeon is long and dangerous."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/493689/article/dragons-dogma-2-how-to-unlock-the-magick-archer-advanced-vocation-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/dragons-dogma-2-how-to-unlock-all-advanced-vocations/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15634-dragons-dogma-2-vocations-where-to-find-and-how-to-unlock-all-vocations"}
+      ]
+    },
+    {
+      "achievement": "54",
+      "tip": {"fr": "À tenter tant que tu n'as aucun laissez-passer sur toi : il faut passer sans montrer de papiers.", "en": "Try it while you carry no permit: you have to get through without showing papers."},
+      "spoiler": {"fr": "Au village étape, monte dans un char à bœufs qui traverse la frontière et laisse-toi conduire de l'autre côté.", "en": "At Checkpoint Rest Town, get on an oxcart that crosses the border and let it take you to the other side."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dragons-dogma-2-trophaeen-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15634-dragons-dogma-2-vocations-where-to-find-and-how-to-unlock-all-vocations"}
+      ]
+    },
+    {
+      "achievement": "55",
+      "tip": {"fr": "Norgan vient avec l'extension Dark Arisen. Attends d'être autour du niveau 40 avec un bon équipement : même ses premiers ennemis font très mal.", "en": "Norgan comes with the Dark Arisen expansion. Wait until you are around level 40 with good gear: even its first enemies hit very hard."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/chilling-tidings-walkthrough-in-dragon-s-dogma-2-dark-arisen-fallen-monster-location/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragons-dogma-2-dark-arisen-15-tips-and-tricks-to-know-before-you-dive-in"}
+      ]
+    },
+    {
+      "achievement": "59",
+      "tip": {"fr": "L'histoire de Norgan te pose un choix important : prends le parti d'Eir.", "en": "The Norgan story gives you one important choice: take Eir's side."},
+      "spoiler": {"fr": "Dans le château de Lorade, ne touche pas au corps de Ser Rovall, son maître. Le frapper mène à une mauvaise fin.", "en": "In Lorade Castle, leave the body of Ser Rovall, her master, alone. Striking it leads to a bad ending."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-castle-in-the-ice-in-dragon-s-dogma-2-dark-arisen-corpse-choice-explained/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-and-how-to-get-them-dragons-dogma-2-dark-arisen/"}
+      ]
+    },
+    {
+      "achievement": "60",
+      "tip": {"fr": "C'est la mission « The Snatching-Beast » (nom anglais) : bats la créature dans son antre et ramasse au moins un des sacs volés.", "en": "This is the quest \"The Snatching-Beast\": beat the creature in its den and pick up at least one of the stolen packs."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/dragon-s-dogma-2-dark-arisen-the-snatching-beast-full-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-snatching-beast-quest-guide-in-dragons-dogma-2-dark-arisen/"}
       ]
     }
   ]
