@@ -89,6 +89,7 @@ export interface CategoryCount {
   key: string;
   name: string;
   goal?: string | null;
+  byHand?: boolean;
   found: number;
   total: number;
 }
@@ -146,6 +147,21 @@ export const keptSlot = (save: MapSave, slot: string) => (slot === save.slots.fi
 
 /** Lecture identique à la précédente : on garde l'ancienne, pour ne rien redessiner. */
 export const freshSave = (before: MapSave | null, now: MapSave | null) => (JSON.stringify(before) === JSON.stringify(now) ? before : now);
+
+export type SaveSupport = "hand" | "looking" | "missing" | "found";
+
+/** Ce que la carte peut attendre de la sauvegarde ; `undefined` tant que Ludex cherche. */
+export function saveSupport(map: GameMap, save: MapSave | null | undefined): SaveSupport {
+  if (!map.readsSave) return "hand";
+  if (save === undefined) return "looking";
+  return save ? "found" : "missing";
+}
+
+/** Nom d'une sorte au milieu d'une phrase : « Croix de Miquella » devient « croix de Miquella », un sigle reste. */
+export const midSentence = (name: string) => (/^\p{Lu}\p{Lu}/u.test(name) ? name : name.charAt(0).toLowerCase() + name.slice(1));
+
+/** Les jeux du joueur d'un côté, les autres de l'autre, dans l'ordre reçu. */
+export const splitOwned = <T extends { owned: boolean }>(games: readonly T[]) => ({ mine: games.filter((g) => g.owned), others: games.filter((g) => !g.owned) });
 
 export interface PlanCount {
   key: string;

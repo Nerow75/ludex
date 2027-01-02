@@ -27,7 +27,7 @@ use crate::saves::Env;
 use crate::{blocking, AppState};
 use serde::Serialize;
 use std::cmp::Reverse;
-use std::collections::{BTreeMap, HashMap};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::{Arc, Mutex};
@@ -607,6 +607,56 @@ fn slot_of(c: &Candidate, reading: Option<&Reading>) -> SlotView {
     }
 }
 
+/// Les points que la sauvegarde peut cocher ; `None` : Ludex ne lit pas celle de ce jeu.
+pub fn linked(map: u32) -> Option<HashSet<String>> {
+    SOURCES.iter().find(|s| s.map == map).map(|s| s.links().into_keys().collect())
+}
+
+/// Ce que le joueur doit savoir avant de compter sur sa sauvegarde.
+pub fn limit(map: u32) -> Option<String> {
+    Some(match map {
+        1_546_970 | 1_546_990 | 1_547_000 => tr!("Definitive Edition seulement", "Definitive Edition only"),
+        814_380 | 1_245_620 => tr!("En New Game +, seule la partie en cours compte", "In New Game+, only the current run counts"),
+        1_623_730 => tr!("Mondes créés sur ce PC, pas ceux d'un serveur", "Worlds created on this PC, not those on a server"),
+        1_211_020 => tr!("Premier joueur seulement", "First player only"),
+        1_284_190 => tr!("Une caisse se coche une fois vidée", "A crate is ticked once emptied"),
+        312_520 => tr!("Une perle se coche une fois lue par un itérateur", "A pearl is ticked once an iterator has read it"),
+        _ => return None,
+    })
+}
+
+/// Un jeu dont la carte se coche avec la sauvegarde. `by_hand` : les sortes qui restent à cocher.
+#[derive(Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct SaveGame {
+    map: u32,
+    title: String,
+    owned: bool,
+    by_hand: Vec<String>,
+    limit: Option<String>,
+}
+
+fn save_games(owned: &HashSet<u32>) -> Vec<SaveGame> {
+    let mut games: Vec<SaveGame> = SOURCES
+        .iter()
+        .filter_map(|s| {
+            let (title, by_hand) = crate::game_maps::read_from_save(s.map, &linked(s.map)?)?;
+            Some(SaveGame { map: s.map, title, owned: owned.contains(&s.map), by_hand, limit: limit(s.map) })
+        })
+        .collect();
+    games.sort_by_cached_key(|g| g.title.to_lowercase());
+    games
+}
+
+#[tauri::command]
+pub async fn map_save_games(app: AppHandle) -> Result<Vec<SaveGame>, String> {
+    blocking(move || {
+        let owned = crate::lock(&app.state::<AppState>().games)?.iter().filter_map(crate::achievement_lists::source_of).map(crate::game_maps::map_of).collect();
+        Ok(save_games(&owned))
+    })
+    .await
+}
+
 /// `None` : Ludex ne sait pas lire les sauvegardes de ce jeu, ou il n'y en a pas sur ce PC.
 #[tauri::command]
 pub async fn map_save(app: AppHandle, id: String, slot: Option<String>) -> Result<Option<SaveView>, String> {
@@ -685,6 +735,19 @@ mod tests {
                 assert!(!any.is_empty() && any.iter().all(|k| !k.trim().is_empty()), "{} {point}", s.map);
             }
         }
+    }
+
+    #[test]
+    fn la_liste_des_jeux_lus_dit_ce_qui_reste_a_cocher() {
+        let games = save_games(&HashSet::from([1_030_300, 2_050_650]));
+        assert_eq!(games.len(), SOURCES.len());
+        assert!(games.iter().all(|g| !g.title.is_empty() && !g.title.contains('©')));
+        assert!(games.is_sorted_by_key(|g| g.title.to_lowercase()));
+        assert_eq!(games.iter().filter(|g| g.owned).map(|g| g.title.as_str()).collect::<Vec<_>>(), ["Hollow Knight: Silksong"]);
+        let of = |map| games.iter().find(|g| g.map == map).unwrap();
+        assert_eq!((of(1_030_300).by_hand.len(), of(692_850).by_hand.len(), of(1_211_020).by_hand.len()), (0, 5, 2));
+        assert!(of(1_546_970).limit.is_some() && of(1_030_300).limit.is_none());
+        assert!(linked(crate::achievement_lists::GTA_VI).is_none());
     }
 
     #[test]

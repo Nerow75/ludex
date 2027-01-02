@@ -1,6 +1,6 @@
 // English texts for the « settings » namespace: same keys as `../fr/settings.ts` (checked by TypeScript).
 import type fr from "../fr/settings";
-import { enNum } from "../fmt";
+import { enList, enNum } from "../fmt";
 
 /** "1 game", "1,240 games". */
 const count = (n: number, one: string, many: string) => `${enNum(n)} ${n === 1 ? one : many}`;
@@ -347,6 +347,15 @@ export default {
     removed: "Game folder removed",
     removedDetail: "The files haven't moved",
   },
+  maps: {
+    title: "Maps ticked from your save",
+    note: "Ludex reads your save, without changing it, and ticks what you have already found on the game's map. Steam, GOG and Epic versions, not Game Pass ones. Other maps are ticked by hand.",
+    none: "No supported game in your library.",
+    others: (n: number) => `${count(n, "other supported game", "other supported games")}, not in your library`,
+    all: "Every kind of item gets ticked",
+    byHand: (kinds: string[]) => `Tick by hand: ${enList(kinds)}`,
+  },
+
   emulation: {
     title: "Emulation",
     note: "Ludex launches games from your installed emulators. It never downloads ROMs, BIOS, firmware or keys, and changes nothing in the emulators.",
