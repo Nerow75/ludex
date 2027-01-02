@@ -70,6 +70,14 @@
       ]
     },
     {
+      "achievement": "Trophy003",
+      "tip": {"fr": "Les quêtes donnent bien plus d'expérience que les combats. Fais les quêtes annexes en chemin.", "en": "Quests give far more experience than fights. Do the side quests along the way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
       "achievement": "Trophy004",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
@@ -203,11 +211,47 @@
       ]
     },
     {
+      "achievement": "Trophy020",
+      "tip": {"fr": "Il vient tôt dans le jeu, en explorant la carte.", "en": "It comes early in the game, as you explore the map."},
+      "spoiler": {"fr": "Les Grands-cous sont marqués sur la carte. Grimpe jusqu'à la tête et pirate-la.", "en": "Tallnecks are marked on the map. Climb up to the head and override it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
       "achievement": "Trophy021",
       "tip": {"fr": "Il y en a six. Chacun a sa petite énigme pour monter dessus, alors ne tire pas au hasard : observe d'abord les environs.", "en": "There are six. Some take a small puzzle to climb, so look around before you try anything."},
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy022",
+      "tip": {"fr": "Il vient en explorant la carte après les premières heures.", "en": "It comes as you explore the map after the first few hours."},
+      "spoiler": {"fr": "Le premier camp est marqué dès que tu entres dans l'Ouest. Remplis tous ses objectifs.", "en": "The first camp is marked as soon as you enter the West. Complete all its objectives."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
+      "achievement": "Trophy023",
+      "tip": {"fr": "Rien n'est perdu après l'histoire : tu peux le finir à ton rythme.", "en": "Nothing is lost after the story: you can finish it at your own pace."},
+      "spoiler": {"fr": "Il y a six camps de rebelles. Termine les cinq premiers pour ouvrir le dernier.", "en": "There are six rebel camps. Finish the first five to open the last one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy024",
+      "tip": {"fr": "Il vient en avançant dans l'histoire et en explorant.", "en": "It comes as you follow the story and explore."},
+      "spoiler": {"fr": "Entre dans un creuset marqué sur la carte et pirate son noyau.", "en": "Enter a Cauldron marked on the map and override its core."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
       ]
     },
     {
@@ -235,6 +279,38 @@
       ]
     },
     {
+      "achievement": "Trophy028",
+      "tip": {"fr": "Une seule variante de chaque machine suffit. Le carnet, page des statistiques, montre celles qui te manquent.", "en": "One variant of each machine is enough. The notebook's statistics page shows which ones are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy029",
+      "tip": {"fr": "Une seule variante de chaque machine suffit. Le carnet, page des statistiques, montre celles qui te manquent.", "en": "One variant of each machine is enough. The notebook's statistics page shows which ones are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy030",
+      "tip": {"fr": "Une seule variante de chaque machine suffit. Le carnet, page des statistiques, montre celles qui te manquent.", "en": "One variant of each machine is enough. The notebook's statistics page shows which ones are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy031",
+      "tip": {"fr": "Une seule variante de chaque machine suffit. Le carnet, page des statistiques, montre celles qui te manquent.", "en": "One variant of each machine is enough. The notebook's statistics page shows which ones are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Trophy032",
       "tip": {"fr": "La Coureuse se pirate dès le début. Les deux autres s'apprennent plus tard, reviens-y en avançant.", "en": "You can override a Charger from the start. The other two are learned later, so come back to this as you progress."},
       "spoiler": {"fr": "Le piratage du Galop-griffe se gagne dans un creuset.", "en": "The Clawstrider override is earned in a Cauldron."},
@@ -254,6 +330,15 @@
       ]
     },
     {
+      "achievement": "Trophy034",
+      "tip": {"fr": "Il faut partir de très haut.", "en": "You need to start from very high up."},
+      "spoiler": {"fr": "Grimpe sur une grande falaise ou prends ta monture volante, monte au maximum, puis plane sans te poser.", "en": "Climb a tall cliff or take your flying mount, go as high as you can, then glide without landing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
       "achievement": "Trophy035",
       "tip": {"fr": "Il faut d'abord la monture volante, qui vient avec l'histoire. Les quêtes à faire apparaissent ensuite sur la carte.", "en": "You need the flying mount first, which comes with the story. The quests show up on the map after that."},
       "spoiler": {"fr": "« Premier vol » et « Le chemin du retour » comptent.", "en": "First to Fly and The Way Home both count."},
@@ -263,11 +348,38 @@
       ]
     },
     {
+      "achievement": "Trophy036",
+      "tip": {"fr": "Il vient d'une activité annexe qui apparaît en cours de jeu.", "en": "It comes from a side activity that shows up during the game."},
+      "spoiler": {"fr": "Il y a quatre courses sur la carte. Deux premières places suffisent.", "en": "There are four races on the map. Two first places are enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Trophy037",
       "tip": {"fr": "Le premier ferrailleur se trouve très tôt, juste après ton entrée dans l'Ouest prohibé. Fais tous ses contrats, un seul ferrailleur suffit.", "en": "The first Salvage Contractor shows up very early, right after you enter the Forbidden West. Do all of their contracts: one contractor is enough."},
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy038",
+      "tip": {"fr": "Il vient d'une activité annexe, à faire en chemin.", "en": "It comes from a side activity, to do along the way."},
+      "spoiler": {"fr": "Trouve le chef de chaque avant-poste, tue-le et fouille son corps pour prendre les plaques.", "en": "Find the leader of each outpost, kill them and search the body to take the tags."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
+      "achievement": "Trophy039",
+      "tip": {"fr": "Il vient d'une activité annexe, à faire en chemin.", "en": "It comes from a side activity, to do along the way."},
+      "spoiler": {"fr": "Ce sont des énigmes dans de vieux bâtiments. Trois suffisent sur les neuf de la carte.", "en": "They are puzzles inside old buildings. Three are enough out of the nine on the map."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
       ]
     },
     {
@@ -296,6 +408,14 @@
       ]
     },
     {
+      "achievement": "Trophy043",
+      "tip": {"fr": "Il y en a six. Le carnet, page des statistiques, montre ceux que tu as déjà infligés.", "en": "There are six. The notebook's statistics page shows the ones you have already inflicted."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
       "achievement": "Trophy044",
       "tip": {"fr": "Ces enchaînements se débloquent dans l'arbre de compétences Guerrier. Prends-en trois, puis place chacun une fois.", "en": "These combos are unlocked in the Warrior skill tree. Take three of them, then land each one once."},
       "sources": [
@@ -309,6 +429,14 @@
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy046",
+      "tip": {"fr": "Le total se cumule. Vise les morceaux qui dépassent, de préférence avec des flèches faites pour arracher.", "en": "The total adds up. Aim at the parts that stick out, ideally with arrows made to tear them off."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
       ]
     },
     {
@@ -336,11 +464,78 @@
       ]
     },
     {
+      "achievement": "Trophy050",
+      "tip": {"fr": "Il vient en concentrant tes points de compétence au même endroit.", "en": "It comes from focusing your skill points in one place."},
+      "spoiler": {"fr": "Chaque sursaut a trois niveaux. Apprends les compétences qui l'entourent pour le faire monter.", "en": "Each surge has three levels. Learn the skills around it to raise it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy051",
+      "tip": {"fr": "Améliore à l'établi des armes peu communes, les vertes : elles demandent moins de niveaux.", "en": "At a workbench, upgrade uncommon weapons, the green ones: they need fewer levels."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy052",
+      "tip": {"fr": "Améliore à l'établi des tenues peu communes, les vertes : elles demandent moins de niveaux.", "en": "At a workbench, upgrade uncommon outfits, the green ones: they need fewer levels."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy053",
+      "tip": {"fr": "Une seule amélioration par sac suffit, à l'établi.", "en": "One upgrade per pouch is enough, at a workbench."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
+      "achievement": "Trophy054",
+      "tip": {"fr": "Il faut une arme avec deux emplacements. Les bobines viennent des quêtes, des coffres et des ennemis.", "en": "You need a weapon with two slots. Coils come from quests, chests and enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
       "achievement": "Trophy055",
       "tip": {"fr": "Les techniques s'apprennent dans les arbres de compétences. Il en faut pour trois types d'armes, donc répartis tes points sur plusieurs arbres.", "en": "Techniques are learned in the skill trees. You need them for three kinds of weapons, so spread your points over several trees."},
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy056",
+      "tip": {"fr": "Mets tous tes points dans un seul arbre dès le début, au lieu de les répartir.", "en": "Put all your points into a single tree from the start, instead of spreading them out."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
+      "achievement": "Trophy057",
+      "tip": {"fr": "Il vient d'activités annexes, à faire en chemin.", "en": "It comes from side activities, to do along the way."},
+      "spoiler": {"fr": "Un seul objet de chaque sorte suffit.", "en": "A single item of each kind is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
+      ]
+    },
+    {
+      "achievement": "Trophy058",
+      "tip": {"fr": "Il vient en visitant les marchands des villages.", "en": "It comes from visiting the merchants in settlements."},
+      "spoiler": {"fr": "Cueille des fleurs de teinture sur les rochers, puis va voir un marchand de teintures.", "en": "Pick dye flowers on the rocks, then visit a dyer."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-forbidden-west/"}
       ]
     },
     {

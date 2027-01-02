@@ -1,0 +1,75 @@
+{
+  "appid": 476600,
+  "game": "Call of Duty: WWII",
+  "checked": "2027-01-01",
+  "hidden": {
+    "LEVEL_1": {"fr": "Loin du Texas", "en": "Long Way from Texas"},
+    "LEVEL_2": {"fr": "La pagaie", "en": "The Paddle"},
+    "LEVEL_3": {"fr": "Pas de sanctuaire", "en": "No Sanctuary"},
+    "LEVEL_4": {"fr": "Dernier arrêt", "en": "Last Stop"},
+    "LEVEL_5": {"fr": "Champagne et caviar", "en": "Champagne and Caviar"},
+    "LEVEL_6": {"fr": "Coût humain", "en": "Human Cost"},
+    "LEVEL_7": {"fr": "L'usine de la mort", "en": "Death Factory"},
+    "LEVEL_8": {"fr": "Nos hommes", "en": "Our Men"},
+    "LEVEL_9": {"fr": "Le pire des Noëls.", "en": "Worst Christmas Ever"},
+    "LEVEL_10": {"fr": "Pas de sacrifice trop grand.", "en": "No Sacrifice Too Great"}
+  },
+  "tips": [
+    {
+      "achievement": "LEVEL_1A",
+      "tip": {"fr": "Au début de la première mission, colle Pierson : cours quand il court, baisse-toi quand il s'arrête. Un tir reçu, et tu recharges le point de contrôle.", "en": "At the start of the first mission, stick to Pierson: run when he runs, get down when he stops. If you take a hit, reload the checkpoint."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126347/article/call-of-duty-ww2-how-to-unlock-one-of-the-lucky-few-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_2A",
+      "tip": {"fr": "Les vagues d'avions arrivent toujours aux mêmes endroits. Apprends leur ordre, et recharge le point de contrôle dès qu'un avion t'échappe.", "en": "The waves of planes always come from the same spots. Learn their order, and reload the checkpoint as soon as a plane gets away."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126366/article/call-of-duty-ww2-how-to-unlock-ack-ack-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_3A",
+      "tip": {"fr": "Pendant la troisième mission, prends ton temps pour chaque tir. Tu n'as pas à tuer tout le monde, seulement à ne jamais tirer à côté.", "en": "In the third mission, take your time with every shot. You do not have to kill everyone, only to never miss."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126374/article/call-of-duty-ww2-how-to-unlock-marksman-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_4A",
+      "tip": {"fr": "C'est à la fin de la quatrième mission, pendant la poursuite du train. Reste sur la route, et recharge le point de contrôle au premier choc.", "en": "It is at the end of the fourth mission, during the train chase. Stay on the road, and reload the checkpoint at the first bump."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126382/article/call-of-duty-ww2-how-to-unlock-sunday-driver-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_5A",
+      "tip": {"fr": "Ton pistolet a un silencieux : sers-t'en seulement sur un garde isolé. Si tu es repéré, recharge le point de contrôle.", "en": "Your pistol has a silencer: only use it on a lone guard. If you are spotted, reload the checkpoint."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126389/article/call-of-duty-ww2-how-to-unlock-silent-night-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_7A",
+      "tip": {"fr": "Reste accroupi et élimine en silence les ennemis sur ton chemin, au corps à corps. Attention aux chiens.", "en": "Stay low and take out the enemies in your way silently, up close. Watch out for dogs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126707/article/call-of-duty-ww2-how-to-unlock-fog-of-war-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_8A",
+      "tip": {"fr": "Au début de la huitième mission, tire sur le mitrailleur et les ennemis en hauteur pour couvrir l'ingénieur, puis avance avec lui par étapes.", "en": "Early in the eighth mission, shoot the gunner and the enemies above to cover the engineer, then move up with him step by step."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/call-of-duty-wwii/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/126713/article/call-of-duty-ww2-how-to-unlock-suppressive-fire-trophy-guide/"}
+      ]
+    }
+  ]
+}

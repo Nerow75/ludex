@@ -1,9 +1,42 @@
 {
   "appid": 1145360,
   "game": "Hades",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "AchClearElysiumEM",
+      "tip": {"fr": "Réussis d'abord une évasion pour débloquer le Pacte des Châtiments. Active ensuite les Mesures d'Urgence, au niveau qui change le boss de cette région.", "en": "First complete an escape to unlock the Pact of Punishment. Then turn on Extreme Measures, at the level that changes this region's boss."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchClearHeatGate",
+      "tip": {"fr": "Réussis une évasion, puis fais construire ces portails par le Contremaître. Ils n'apparaissent que si ta Chaleur est assez haute.", "en": "Complete an escape, then have the House Contractor build these gates. They only appear if your Heat is high enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchClearAnyRun",
+      "tip": {"fr": "Il suffit d'une seule évasion complète, boss final compris.", "en": "A single full escape is enough, final boss included."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchClearRun4thAspect",
+      "tip": {"fr": "Chaque arme a un Aspect caché en plus des autres. Quelqu'un que tu croises souvent te met sur la piste.", "en": "Each weapon has a hidden Aspect on top of the others. Someone you meet often puts you on the trail."},
+      "spoiler": {"fr": "Le premier est celui de la lance. Mets du Sang de Titan dans d'autres Aspects, puis parle souvent à Achille : il finit par te donner la phrase qui le débloque.", "en": "The first one is the spear's. Put Titan Blood into other Aspects, then talk to Achilles often: he ends up giving you the phrase that unlocks it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-how-to-unlock-guan-yu-aspect/"}
+      ]
+    },
     {
       "achievement": "AchBeatCharon",
       "tip": {"fr": "Regarde bien derrière Charon quand tu entres dans sa boutique. De temps en temps, un détail change.", "en": "Look closely behind Charon when you enter his shop. Now and then, one detail changes."},
@@ -14,11 +47,19 @@
       ]
     },
     {
-      "achievement": "AchFishFromEachBiome",
-      "tip": {"fr": "Achète d'abord la canne à pêche au Contremaître. Ensuite, quand une salle est vidée, tends l'oreille et cherche un point qui brille dans l'eau.", "en": "Buy the fishing rod from the House Contractor first. Then, once a room is cleared, listen and look for a glowing spot in the water."},
+      "achievement": "AchBronzeSkellyTrophy",
+      "tip": {"fr": "Termine une évasion avec 8 points de Chaleur au Pacte des Châtiments. Commence par les conditions qui te gênent le moins.", "en": "Complete an escape at Heat level 8 in the Pact of Punishment. Start with the conditions that bother you least."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
-        {"name": "Player Assist", "url": "https://playerassist.com/hades-fishing-guide/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchSilverSkellyTrophy",
+      "tip": {"fr": "Même principe que pour le premier prix, avec 16 points de Chaleur.", "en": "Same idea as for the first prize, at Heat level 16."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
       ]
     },
     {
@@ -55,12 +96,11 @@
       ]
     },
     {
-      "achievement": "AchClearRun4thAspect",
-      "tip": {"fr": "Chaque arme a un Aspect caché en plus des autres. Quelqu'un que tu croises souvent te met sur la piste.", "en": "Each weapon has a hidden Aspect on top of the others. Someone you meet often puts you on the trail."},
-      "spoiler": {"fr": "Le premier est celui de la lance. Mets du Sang de Titan dans d'autres Aspects, puis parle souvent à Achille : il finit par te donner la phrase qui le débloque.", "en": "The first one is the spear's. Put Titan Blood into other Aspects, then talk to Achilles often: he ends up giving you the phrase that unlocks it."},
+      "achievement": "AchMaxedAnyAspect",
+      "tip": {"fr": "Mets tout ton Sang de Titan dans un seul Aspect au lieu de le partager. N'importe lequel convient.", "en": "Put all your Titan Blood into a single Aspect instead of spreading it. Any of them will do."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
-        {"name": "Player Assist", "url": "https://playerassist.com/hades-how-to-unlock-guan-yu-aspect/"}
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-upgrading-weapon-how-to-upgrade-weapon/"}
       ]
     },
     {
@@ -73,11 +113,83 @@
       ]
     },
     {
-      "achievement": "AchMaxedAnyAspect",
-      "tip": {"fr": "Mets tout ton Sang de Titan dans un seul Aspect au lieu de le partager. N'importe lequel convient.", "en": "Put all your Titan Blood into a single Aspect instead of spreading it. Any of them will do."},
+      "achievement": "AchPickedManyBoons",
+      "tip": {"fr": "Ils se cumulent sur toutes tes tentatives. Pour avancer plus vite, prends les Bienfaits que tu n'as encore jamais choisis.", "en": "They add up over all your attempts. To go faster, pick Boons you have never chosen before."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
-        {"name": "Player Assist", "url": "https://playerassist.com/hades-upgrading-weapon-how-to-upgrade-weapon/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchPurgedLegendBoon",
+      "tip": {"fr": "Obtiens un Bienfait légendaire, reconnaissable à sa couleur orange, puis vends-le dans le bassin rouge entouré de crânes qui apparaît parfois entre les salles.", "en": "Get a Legendary Boon, easy to spot by its orange color, then sell it at the red pool decorated with skulls that sometimes shows up during a run."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchPickedManyHammers",
+      "tip": {"fr": "Le Marteau de Dédale apparaît comme récompense de salle ou dans la boutique de Charon. Change d'arme souvent, car les effets dépendent de l'arme.", "en": "The Daedalus Hammer shows up as a room reward or in Charon's shop. Switch weapons often, because its effects depend on the weapon."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchUnlockedAllWeapons",
+      "tip": {"fr": "Il y a cinq armes à acheter avec des clés chthoniennes, en plus de l'épée de départ.", "en": "There are five weapons to buy with Chthonic Keys, on top of the starting sword."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchForgedBond",
+      "tip": {"fr": "Offre tes cadeaux toujours au même personnage jusqu'à ce que sa jauge de cœurs soit pleine.", "en": "Keep giving your gifts to the same character until their hearts are full."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchOlympiansCodex",
+      "tip": {"fr": "Prends des Bienfaits variés de chaque dieu : leurs pages se complètent à mesure que tu en découvres de nouveaux.", "en": "Pick varied Boons from every god: their pages fill up as you discover new ones."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchManyBrokerTrades",
+      "tip": {"fr": "Il se tient dans le salon de la Maison d'Hadès. Passe le voir quand tu as des ressources en trop : tous les échanges comptent.", "en": "He stands in the lounge of the House of Hades. Visit him when you have spare resources: every trade counts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchManyCosmetics",
+      "tip": {"fr": "Le Contremaître est près du bureau d'Hadès. Améliorations et décorations comptent de la même façon.", "en": "The House Contractor stands near Hades' desk. Upgrades and decorations count the same way."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchManyQuests",
+      "tip": {"fr": "Achète la liste des prophéties auprès du Contremaître, puis consulte-la dans la chambre de Zagreus. N'importe lesquelles conviennent.", "en": "Buy the list of prophecies from the House Contractor, then read it in Zagreus' room. Any of them will do."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchFishFromEachBiome",
+      "tip": {"fr": "Achète d'abord la canne à pêche au Contremaître. Ensuite, quand une salle est vidée, tends l'oreille et cherche un point qui brille dans l'eau.", "en": "Buy the fishing rod from the House Contractor first. Then, once a room is cleared, listen and look for a glowing spot in the water."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/hades-fishing-guide/"}
       ]
     },
     {
@@ -87,6 +199,131 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Player Assist", "url": "https://playerassist.com/hades-play-lyre/"}
+      ]
+    },
+    {
+      "achievement": "AchMirrorAllUnlocked",
+      "tip": {"fr": "Garde des clés chthoniennes pour ouvrir les derniers talents, puis mets un peu de Ténèbres dans chacun.", "en": "Keep some Chthonic Keys to open the last talents, then put a little Darkness into each one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchNyxChaosReunion",
+      "tip": {"fr": "Il faut une grande affinité avec deux personnages et l'accès à la Chambre Administrative.", "en": "You need high affinity with two characters and access to the Administrative Chamber."},
+      "spoiler": {"fr": "Offre du Nectar à Nyx et à Chaos jusqu'à débloquer leur faveur, puis suis leurs conversations.", "en": "Give Nectar to Nyx and Chaos until their favor unlocks, then follow their conversations."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchMeetChthonicGods",
+      "tip": {"fr": "Il suffit de parler une fois à chacun. Le Codex ou la prophétie elle-même montre ceux qui te manquent.", "en": "You only need to speak to each of them once. The Codex or the prophecy itself shows who is missing."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchAresKills",
+      "tip": {"fr": "Offre du Nectar à Arès et tue 2 000 ennemis pour faire apparaître la prophétie. Il en faut ensuite 10 000 au total, puis reparle à Arès.", "en": "Give Nectar to Ares and kill 2,000 enemies to make the prophecy appear. You then need 10,000 in total, and a talk with Ares."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchSisyphusLiberation",
+      "tip": {"fr": "Gagne l'amitié du personnage concerné, puis achète son contrat.", "en": "Earn the friendship of the character involved, then buy out their contract."},
+      "spoiler": {"fr": "Offre six Nectars à Sisyphe et parle-lui à chaque rencontre. Sa peine s'achète ensuite avec l'accès à la Chambre Administrative.", "en": "Give Sisyphus six Nectars and talk to him at every meeting. His sentence can then be bought out once you have access to the Administrative Chamber."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchSingersReunion",
+      "tip": {"fr": "Gagne l'amitié des deux personnages, puis achète le contrat qui les sépare.", "en": "Earn the friendship of both characters, then buy out the contract that keeps them apart."},
+      "spoiler": {"fr": "Fais d'abord chanter Orphée à la Maison d'Hadès, puis parle à Eurydice. Offre ensuite cinq Nectars à chacun.", "en": "First get Orpheus to sing at the House of Hades, then talk to Eurydice. After that, give each of them five Nectars."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchMyrmidonReunion",
+      "tip": {"fr": "Une autre prophétie de retrouvailles doit être terminée avant. Gagne ensuite l'amitié des deux personnages.", "en": "Another reunion prophecy must be done first. Then earn the friendship of both characters."},
+      "spoiler": {"fr": "Offre six Nectars à Achille et à Patrocle, puis achète le contrat d'Achille.", "en": "Give six Nectars to both Achilles and Patroclus, then buy out Achilles' contract."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchMirrorUpgradeClears",
+      "tip": {"fr": "Utilise chaque talent du Miroir de la Nuit pendant une évasion réussie, côté rouge comme côté vert. Change de côté d'une tentative à l'autre.", "en": "Use every Mirror of Night talent during a successful escape, red side and green side alike. Switch sides from one run to the next."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchPactUpgradesClears",
+      "tip": {"fr": "Chaque condition du Pacte doit servir dans au moins une évasion réussie. Tu peux les répartir sur plusieurs tentatives.", "en": "Each Pact condition must be active in at least one successful escape. You can spread them over several runs."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchWeaponClears",
+      "tip": {"fr": "Une évasion réussie avec chacune des six armes suffit, quel que soit leur aspect.", "en": "One successful escape with each of the six weapons is enough, whatever their aspect."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchEliteAttributeKills",
+      "tip": {"fr": "Termine une évasion avec au moins un point de Chaleur, puis active au Pacte la condition qui donne des avantages aux ennemis d'élite. Il faut en battre avec chaque avantage.", "en": "Complete an escape with at least one Heat, then turn on the Pact's Benefits Package. You need to beat enemies with each of its perks."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchAccessAdminChamber",
+      "tip": {"fr": "L'histoire doit d'abord avancer. Le Contremaître vend ensuite le droit d'entrer.", "en": "The story has to move forward first. The House Contractor then sells the right to enter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchReachedEnding",
+      "tip": {"fr": "Il faut dix évasions réussies pour voir la vraie fin.", "en": "It takes ten successful escapes to see the true ending."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209933/article/hades-how-to-reach-the-epilogue-one-for-the-ages-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchReachedEpilogue",
+      "tip": {"fr": "Après la vraie fin, continue de réussir des évasions et parle à tout le monde à chaque retour. Les dialogues n'avancent pas à chaque fois.", "en": "After the true ending, keep completing escapes and talk to everyone each time you return. The dialogue does not move forward every time."},
+      "spoiler": {"fr": "Parle surtout à Perséphone et à Hadès : Perséphone finit par te confier une nouvelle prophétie.", "en": "Talk to Persephone and Hades above all: Persephone ends up giving you a new prophecy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/209933/article/hades-how-to-reach-the-epilogue-one-for-the-ages-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchWellShopItems",
+      "tip": {"fr": "Garde ton or pour ces puits violets et n'achète presque rien ailleurs pendant la tentative.", "en": "Save your gold for these purple wells and buy almost nothing else during the run."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
       ]
     },
     {
@@ -105,6 +342,46 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Player Assist", "url": "https://playerassist.com/hades-keepsakes-guide/"}
+      ]
+    },
+    {
+      "achievement": "AchCrushedThanatos",
+      "tip": {"fr": "Il te défie au hasard pendant certaines tentatives. Garde tes attaques de zone pour ces salles et vise les groupes.", "en": "He challenges you at random during some runs. Save your area attacks for these rooms and aim for groups."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchGreaterCall",
+      "tip": {"fr": "Prends un Bienfait qui donne un Appel, remplis la jauge jusqu'au bout sans t'en servir, puis déclenche-le.", "en": "Take a Boon that grants a Call, fill the gauge all the way without using it, then trigger it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchGreaterCallSpurned",
+      "tip": {"fr": "Équipe l'Appel d'un dieu et garde la jauge pleine. Dans une salle où deux dieux s'affrontent, choisis l'autre, puis utilise l'Appel.", "en": "Equip a god's Call and keep the gauge full. In a room where two gods compete, pick the other one, then use the Call."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchSkellyKills",
+      "tip": {"fr": "Il t'attend dans la cour, près de tes armes, avant chaque départ. Il revient aussitôt : tu peux tout faire d'un coup.", "en": "He waits in the courtyard by your weapons before each run. He comes right back, so you can do it all at once."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
+      ]
+    },
+    {
+      "achievement": "AchCerberusPets",
+      "tip": {"fr": "Il est d'habitude à côté du bureau d'Hadès. Tu peux enchaîner les caresses.", "en": "He is usually next to Hades' desk. You can pet him several times in a row."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/hades-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/hades/"}
       ]
     }
   ]

@@ -31,61 +31,430 @@
   },
   "tips": [
     {
+      "achievement": "FinishPrologue",
+      "tip": {"fr": "Il vient en terminant la première ville du jeu. Fais ses quêtes avant de partir : elles donnent de quoi préparer le premier gros combat.", "en": "It comes when you finish the first town of the game. Do its quests before leaving: they help you prepare for the first big fight."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ05",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il vient en terminant la quête sur le secret des princes, après en avoir parlé à Constantin.", "en": "It comes at the end of the quest about the princes' secret, once you have told Constantin about it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
       "achievement": "FinishMQ11A",
       "missable": true,
-      "tip": {"fr": "Ne fonce pas dans l'histoire principale : occupe-toi d'abord des quêtes de tes compagnons, surtout du premier que tu as rencontré.", "en": "Do not rush the main story: take care of your companions' quests first, especially those of the first one you met."},
-      "spoiler": {"fr": "Termine les deux premières quêtes de Kurt avant de faire ton rapport à l'amirale des Nautes, à la fin de « Les secrets du prince ». Il se bat alors à tes côtés.", "en": "Finish Kurt's first two quests before reporting to the Naut Admiral, at the end of \"The Prince's Secret\". He then fights on your side."},
+      "tip": {"fr": "Il dépend de ce que tu as fait pour un compagnon plus tôt dans l'histoire. Garde une sauvegarde à part avant de finir chaque grande quête.", "en": "It depends on what you did for a companion earlier in the story. Keep a separate save before finishing each main quest."},
+      "spoiler": {"fr": "Fais les deux premières quêtes de Kurt avant de conclure celle du secret des princes auprès de Constantin : Kurt reste alors de ton côté.", "en": "Do Kurt's first two quests before closing the princes' secret quest with Constantin: Kurt then stays on your side."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"},
-        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"}
       ]
     },
     {
       "achievement": "FinishMQ11B",
       "missable": true,
-      "tip": {"fr": "Ce succès et « avoir tout fait à temps » s'excluent : il faut deux parties, ou une sauvegarde à part au bon moment de l'histoire.", "en": "This achievement and \"having done everything in time\" exclude each other: you need two runs, or a separate save at the right point of the story."},
-      "spoiler": {"fr": "Garde une sauvegarde avant de parler à l'amirale des Nautes, sans avoir fini les deux premières quêtes de Kurt. Il mène alors le coup d'État, et tu peux l'exécuter après le combat.", "en": "Keep a save before talking to the Naut Admiral, without having finished Kurt's first two quests. He then leads the coup, and you can execute him after the fight."},
+      "tip": {"fr": "Il s'obtient en faisant l'inverse d'un autre succès caché. Garde une sauvegarde à part avant de finir chaque grande quête.", "en": "You get it by doing the opposite of another hidden achievement. Keep a separate save before finishing each main quest."},
+      "spoiler": {"fr": "Ne fais pas les quêtes de Kurt avant le coup d'État. Une fois le succès obtenu, recharge pour sauver Kurt.", "en": "Skip Kurt's quests before the coup. Once you have the achievement, reload to save Kurt."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"},
-        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ12A",
+      "missable": true,
+      "tip": {"fr": "Il vient d'un choix pendant l'histoire. Sauvegarde avant, pour faire aussi l'autre branche.", "en": "It comes from a choice during the story. Save before it, to play the other branch too."},
+      "spoiler": {"fr": "Il faut que Kurt ait trahi. Va ensuite à San Matheus et sauve le palais, plutôt que d'aller à Hikmet.", "en": "Kurt must have betrayed you. Then go to San Matheus and save the palace, rather than going to Hikmet."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ12B",
+      "missable": true,
+      "tip": {"fr": "Il vient d'un choix pendant l'histoire. Sauvegarde avant, pour faire aussi l'autre branche.", "en": "It comes from a choice during the story. Save before it, to play the other branch too."},
+      "spoiler": {"fr": "Il faut que Kurt ait trahi. Va ensuite à Hikmet et sauve le palais, plutôt que d'aller à San Matheus.", "en": "Kurt must have betrayed you. Then go to Hikmet and save the palace, rather than going to San Matheus."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ19",
+      "tip": {"fr": "Il vient en avançant dans la quête principale.", "en": "It comes as you move through the main quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ21",
+      "missable": true,
+      "tip": {"fr": "Il vient avec l'histoire, mais crée une sauvegarde à part avant de faire ton choix : plusieurs fins en dépendent.", "en": "It comes with the story, but make a separate save before you choose: several endings depend on it."},
+      "spoiler": {"fr": "Trois candidats sont possibles : Derdre, Dunncas et Ullan. Chacun ouvre une fin différente.", "en": "There are three candidates: Derdre, Dunncas and Ullan. Each of them opens a different ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ22",
+      "tip": {"fr": "Il vient en avançant dans la quête principale.", "en": "It comes as you move through the main quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishMQ25",
+      "tip": {"fr": "Il vient en avançant dans la quête principale.", "en": "It comes as you move through the main quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FullAllianceMQ27",
+      "missable": true,
+      "tip": {"fr": "Fais les quêtes secondaires de chaque faction bien avant la fin, pour que toutes aient une opinion amicale de toi.", "en": "Do the side quests of every faction well before the end, so that all of them see you as friendly."},
+      "spoiler": {"fr": "Parle ensuite à chaque chef de faction quand la quête principale te demande de réunir des alliés.", "en": "Then talk to every faction leader when the main quest asks you to gather allies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "EndingPositive",
+      "missable": true,
+      "tip": {"fr": "C'est l'une des cinq fins. Garde une sauvegarde avant les derniers grands choix pour les voir toutes.", "en": "This is one of the five endings. Keep a save before the last big choices to see them all."},
+      "spoiler": {"fr": "Couronne Dunncas, rallie toutes les factions, puis tue Constantin.", "en": "Crown Dunncas, rally every faction, then kill Constantin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "EndingNegativeOldLand",
+      "missable": true,
+      "tip": {"fr": "C'est l'une des cinq fins. Garde une sauvegarde avant les derniers grands choix pour les voir toutes.", "en": "This is one of the five endings. Keep a save before the last big choices to see them all."},
+      "spoiler": {"fr": "Couronne Derdre, puis refuse de suivre Constantin.", "en": "Crown Derdre, then refuse to side with Constantin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "EndingNeutral",
+      "missable": true,
+      "tip": {"fr": "C'est l'une des cinq fins. Garde une sauvegarde avant les derniers grands choix pour les voir toutes.", "en": "This is one of the five endings. Keep a save before the last big choices to see them all."},
+      "spoiler": {"fr": "Couronne Dunncas, mais laisse au moins une faction hors de l'alliance, puis tue Constantin.", "en": "Crown Dunncas, but leave at least one faction out of the alliance, then kill Constantin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "EndingNegative",
+      "missable": true,
+      "tip": {"fr": "C'est l'une des cinq fins. Garde une sauvegarde avant les derniers grands choix pour les voir toutes.", "en": "This is one of the five endings. Keep a save before the last big choices to see them all."},
+      "spoiler": {"fr": "Couronne Ullan, puis tue Constantin.", "en": "Crown Ullan, then kill Constantin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "EndingChaos",
+      "missable": true,
+      "tip": {"fr": "C'est l'une des cinq fins. Garde une sauvegarde avant les derniers grands choix pour les voir toutes.", "en": "This is one of the five endings. Keep a save before the last big choices to see them all."},
+      "spoiler": {"fr": "Après le dernier combat, accepte l'offre de Constantin au lieu de le tuer.", "en": "After the last fight, accept Constantin's offer instead of killing him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishExtreme",
+      "tip": {"fr": "Choisis ce mode dès le début et n'y touche plus jusqu'au générique.", "en": "Pick this mode from the start and leave it alone until the credits."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishSideQuests",
+      "missable": true,
+      "tip": {"fr": "Accepte les quêtes de chaque ville dès qu'elles apparaissent : certaines disparaissent quand l'histoire avance.", "en": "Take the quests of each town as soon as they show up: some go away as the story moves on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FinishCompQuests",
+      "missable": true,
+      "tip": {"fr": "Cinq compagnons, trois quêtes chacun. Fais-les dès qu'elles apparaissent, sans attendre la suite de l'histoire.", "en": "Five companions, three quests each. Do them as soon as they show up, without waiting for the story."},
+      "spoiler": {"fr": "Commence par Kurt : s'il trahit pendant le coup d'État, ses quêtes sont perdues.", "en": "Start with Kurt: if he betrays you during the coup, his quests are lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
       ]
     },
     {
       "achievement": "RomanceKurt",
       "missable": true,
-      "tip": {"fr": "Seule une héroïne peut vivre cette histoire : choisis-la dès la création du personnage. Fais les trois quêtes de Kurt dès qu'elles sont disponibles, et parle-lui après chacune.", "en": "Only a female hero can live this story: choose her at character creation. Do Kurt's three quests as soon as they are available, and talk to him after each one."},
-      "spoiler": {"fr": "Ses deux premières quêtes doivent être finies avant de faire ton rapport à l'amirale des Nautes, sinon tu le perds. Après la première, dis-lui que c'était pour mieux le comprendre ; après la troisième, que tu espères en faire partie.", "en": "His first two quests must be done before you report to the Naut Admiral, or you lose him. After the first one, tell him it was so you could understand him better; after the third, that you hope you will be a part of it."},
+      "tip": {"fr": "Possible seulement avec une héroïne. Termine ses trois quêtes et soutiens-le dans les discussions qui suivent. Une seule relation par partie.", "en": "Only possible with a female character. Finish his three quests and support him in the talks that follow. One relationship per playthrough."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9000-greedfall-how-to-get-the-best-result-in-treason-and-survive-the-coup"}
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"}
       ]
     },
     {
       "achievement": "RomanceSiora",
-      "tip": {"fr": "Ouvert à un héros comme à une héroïne. Fais les trois quêtes de Siora, et parle-lui après chacune : ta réponse compte à chaque fois.", "en": "Open to a male or a female hero. Do Siora's three quests, and talk to her after each one: your answer counts every time."},
-      "spoiler": {"fr": "Après la deuxième quête, dis-lui que cela te semble logique, vu leur culture.", "en": "After the second quest, tell her it seems logical, given their culture."},
+      "missable": true,
+      "tip": {"fr": "Possible avec un héros ou une héroïne. Termine ses trois quêtes et soutiens-la dans les discussions qui suivent. Une seule relation par partie.", "en": "Possible with a male or female character. Finish her three quests and support her in the talks that follow. One relationship per playthrough."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
-        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"}
       ]
     },
     {
       "achievement": "RomanceAphra",
-      "tip": {"fr": "Seul un héros masculin peut vivre cette histoire : choisis-le dès la création du personnage. Fais les trois quêtes d'Aphra, et parle-lui après chacune.", "en": "Only a male hero can live this story: choose him at character creation. Do Aphra's three quests, and talk to her after each one."},
-      "spoiler": {"fr": "Dis-lui que tu as l'impression d'avoir beaucoup appris, puis, après la dernière quête, que tu espères en faire partie.", "en": "Tell her you feel as if you have learned a lot, then, after the last quest, that you hope you will be a part of it."},
+      "missable": true,
+      "tip": {"fr": "Possible seulement avec un héros. Termine ses trois quêtes et soutiens-la dans les discussions qui suivent. Une seule relation par partie.", "en": "Only possible with a male character. Finish her three quests and support her in the talks that follow. One relationship per playthrough."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
-        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"}
       ]
     },
     {
       "achievement": "RomanceVasco",
-      "tip": {"fr": "Ouvert à un héros comme à une héroïne. Fais les trois quêtes de Vasco, et parle-lui après chacune : ta réponse compte à chaque fois.", "en": "Open to a male or a female hero. Do Vasco's three quests, and talk to him after each one: your answer counts every time."},
-      "spoiler": {"fr": "Après la deuxième quête, dis-lui que cette rencontre lui a permis de s'affirmer. Après la troisième, que tu aimerais naviguer avec lui.", "en": "After the second quest, tell him that this encounter allowed him to assert himself. After the third, that you wish you could sail with him again."},
+      "missable": true,
+      "tip": {"fr": "Possible avec un héros ou une héroïne. Termine ses trois quêtes et soutiens-le dans les discussions qui suivent. Une seule relation par partie.", "en": "Possible with a male or female character. Finish his three quests and support him in the talks that follow. One relationship per playthrough."},
       "sources": [
-        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"},
-        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"}
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8981-greedfall-romance-guide-every-romanceable-companion-including-aphra"}
+      ]
+    },
+    {
+      "achievement": "FinishArena",
+      "tip": {"fr": "Cinq défis de trois vagues, de plus en plus durs. Arrive avec des potions, des pièges et du bon équipement.", "en": "Five challenges of three waves, harder and harder. Come with potions, traps and good gear."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "NativeReputationFull",
+      "missable": true,
+      "tip": {"fr": "Les quêtes de Síora et les choix en faveur des natifs suffisent à rendre leur opinion amicale.", "en": "Síora's quests and choices in favour of the natives are enough to make them friendly."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "ThelemeReputationFull",
+      "missable": true,
+      "tip": {"fr": "Fais leurs quêtes secondaires tôt et réponds en leur faveur, jusqu'à une opinion amicale.", "en": "Do their side quests early and answer in their favour, until they are friendly."},
+      "spoiler": {"fr": "Si Kurt trahit et que tu sauves Hikmet, les quêtes de San Matheus sont perdues.", "en": "If Kurt betrays you and you save Hikmet, the San Matheus quests are lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "BridgeReputationFull",
+      "missable": true,
+      "tip": {"fr": "Fais leurs quêtes secondaires tôt et réponds en leur faveur, jusqu'à une opinion amicale.", "en": "Do their side quests early and answer in their favour, until they are friendly."},
+      "spoiler": {"fr": "Si Kurt trahit et que tu sauves San Matheus, les quêtes de Hikmet sont perdues.", "en": "If Kurt betrays you and you save San Matheus, the Hikmet quests are lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "UnlockAllCamps",
+      "tip": {"fr": "Fouille chaque région, et reviens plus tard pour les dernières : certaines ne s'ouvrent qu'en avançant dans l'histoire.", "en": "Search every region, and come back later for the last ones: some only open as the story moves on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "HitMelee",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Ce n'est pas le nombre d'ennemis tués qui compte, mais chaque coup qui blesse.", "en": "The total adds up over the whole game. What counts is every hit that hurts, not the number of enemies killed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "HitMagicOffensive",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Ce n'est pas le nombre d'ennemis tués qui compte, mais chaque coup qui blesse.", "en": "The total adds up over the whole game. What counts is every hit that hurts, not the number of enemies killed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "HitShoot",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Ce n'est pas le nombre d'ennemis tués qui compte, mais chaque coup qui blesse.", "en": "The total adds up over the whole game. What counts is every hit that hurts, not the number of enemies killed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "HitTraps",
+      "tip": {"fr": "Le total se cumule sur toute la partie. Ce n'est pas le nombre d'ennemis tués qui compte, mais chaque coup qui blesse.", "en": "The total adds up over the whole game. What counts is every hit that hurts, not the number of enemies killed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "PotionUse",
+      "tip": {"fr": "Le total se cumule. Un point dans le talent Science permet d'en fabriquer à l'établi plutôt que de les acheter.", "en": "The total adds up. One point in the Science talent lets you craft them at a workbench instead of buying them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "KillGuardian1",
+      "tip": {"fr": "C'est un combat de boss contre une grande créature de l'île. Esquive ses charges au lieu de les encaisser.", "en": "This is a boss fight against one of the island's large creatures. Dodge its charges instead of taking them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "KillGuardian2",
+      "tip": {"fr": "C'est un combat de boss contre une grande créature de l'île. Esquive ses charges au lieu de les encaisser.", "en": "This is a boss fight against one of the island's large creatures. Dodge its charges instead of taking them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "KillGuardian3",
+      "tip": {"fr": "C'est un combat de boss contre une grande créature de l'île. Esquive ses charges au lieu de les encaisser.", "en": "This is a boss fight against one of the island's large creatures. Dodge its charges instead of taking them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "KillGuardian4",
+      "tip": {"fr": "C'est un combat de boss contre une grande créature de l'île. Esquive ses charges au lieu de les encaisser.", "en": "This is a boss fight against one of the island's large creatures. Dodge its charges instead of taking them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "KillGuardian5",
+      "tip": {"fr": "C'est un combat de boss contre une grande créature de l'île. Esquive ses charges au lieu de les encaisser.", "en": "This is a boss fight against one of the island's large creatures. Dodge its charges instead of taking them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FirstSkill",
+      "tip": {"fr": "Il suffit de dépenser ton premier point de compétence, dans n'importe quelle branche.", "en": "Just spend your first skill point, in any branch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "WarriorSkillFull",
+      "tip": {"fr": "Un cristal de mémoire rend tous tes points. Vers la fin, sauvegarde, utilise-le, mets tout dans cette branche, puis recharge.", "en": "A memory crystal gives all your points back. Late in the game, save, use it, put everything into this branch, then reload."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/greedfall-guide-all-skills-how-to-quickly-level-up-and-memory-crystal-locations"}
+      ]
+    },
+    {
+      "achievement": "TechniqueSkillFull",
+      "tip": {"fr": "Un cristal de mémoire rend tous tes points. Vers la fin, sauvegarde, utilise-le, mets tout dans cette branche, puis recharge.", "en": "A memory crystal gives all your points back. Late in the game, save, use it, put everything into this branch, then reload."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/greedfall-guide-all-skills-how-to-quickly-level-up-and-memory-crystal-locations"}
+      ]
+    },
+    {
+      "achievement": "MagicSkillFull",
+      "tip": {"fr": "Un cristal de mémoire rend tous tes points. Vers la fin, sauvegarde, utilise-le, mets tout dans cette branche, puis recharge.", "en": "A memory crystal gives all your points back. Late in the game, save, use it, put everything into this branch, then reload."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/greedfall-guide-all-skills-how-to-quickly-level-up-and-memory-crystal-locations"}
+      ]
+    },
+    {
+      "achievement": "FirstTalent",
+      "tip": {"fr": "Les points de talent sont rares : un seul tous les quelques niveaux. Le premier suffit.", "en": "Talent points are rare, one every few levels. The first one is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FullTalentUnlocked",
+      "tip": {"fr": "Mets tes trois premiers points de talent dans la même branche.", "en": "Put your first three talent points into the same branch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "UnlockThings",
+      "tip": {"fr": "Monte le talent Crochetage, car les meilleures serrures demandent un niveau plus élevé. Les portes et les coffres comptent.", "en": "Raise the Lockpicking talent, as the best locks need a higher level. Doors and chests both count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "CraftEquipements",
+      "tip": {"fr": "Le talent Artisanat permet de le faire toi-même à un établi. Dix petites améliorations bon marché suffisent.", "en": "The Craftsmanship talent lets you do it yourself at a workbench. Ten small, cheap upgrades are enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "CraftAlchemy",
+      "tip": {"fr": "Un point dans le talent Science suffit. Fabrique dix potions simples à un établi.", "en": "One point in the Science talent is enough. Craft ten simple potions at a workbench."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FirstAttribute",
+      "tip": {"fr": "Il suffit de dépenser ton premier point d'attribut.", "en": "Just spend your first attribute point."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FullAttributeUnlocked",
+      "tip": {"fr": "Mets tous tes points d'attribut dans la même ligne au lieu de les répartir.", "en": "Put all your attribute points into one line instead of spreading them out."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
       ]
     }
   ]

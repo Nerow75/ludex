@@ -1,0 +1,359 @@
+{
+  "appid": 1293160,
+  "game": "The Medium",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TheLastGoodbye": {"fr": "Dernier Adieu", "en": "The Last Goodbye"},
+    "WelcometoNiwa": {"fr": "Bienvenue à Niwa", "en": "Welcome to Niwa"},
+    "TheCheerfulKind": {"fr": "Bonjour Tristesse", "en": "The Cheerful Kind"},
+    "YouSawYouRanYouLived": {"fr": "J'ai vu, j'ai couru, j'ai survécu", "en": "You Saw, You Ran, You Lived"},
+    "TheChildeater": {"fr": "Le Dévoreur d'enfants", "en": "The Childeater"},
+    "Unforgiven": {"fr": "Pas de pardon", "en": "Unforgiven"},
+    "AmongtheAshes": {"fr": "Parmi les cendres", "en": "Among the Ashes"},
+    "TheHound": {"fr": "Le Cerbère", "en": "The Hound"},
+    "Unrepentant": {"fr": "Impénitent", "en": "Unrepentant"},
+    "ThePact": {"fr": "Le pacte", "en": "The Pact"},
+    "DarkWater": {"fr": "Et ils pompaient, pompaient...", "en": "Dark Water"},
+    "MirrorMirrorontheWall": {"fr": "Miroir, mon beau miroir", "en": "Mirror, Mirror on the Wall"},
+    "CantAlwaysSaveEveryone": {"fr": "Sauver tout le monde ?", "en": "Can't Always Save Everyone"},
+    "DevouringDarkness": {"fr": "Ténèbres dévorantes", "en": "Devouring Darkness"},
+    "AnUnknownOutcome": {"fr": "Dénouement inconnu", "en": "An Unknown Outcome"},
+    "AllThatsLeftUnsaid": {"fr": "Ce qu'ils n'ont pas pu dire", "en": "All That's Left Unsaid"},
+    "FollowedtheTrail": {"fr": "Sur la route", "en": "Followed the Trail"},
+    "FamishedFeline": {"fr": "Félin affamé", "en": "Famished Feline"},
+    "EdgeofSanity": {"fr": "Sur le fil", "en": "Edge of Sanity"},
+    "CuttheCrap": {"fr": "Coupes sombres", "en": "Cut the Crap"},
+    "ThroughtheLookingGlass": {"fr": "De l'autre côté du miroir", "en": "Through the Looking Glass"},
+    "Thunderstruck": {"fr": "Victoire foudroyante", "en": "Thunderstruck"},
+    "MediumRare": {"fr": "À point", "en": "Medium Rare"},
+    "Conduit": {"fr": "Électrolucide", "en": "Conduit"},
+    "RunningSim": {"fr": "Simulateur de course", "en": "Running Sim"}
+  },
+  "tips": [
+    {
+      "achievement": "TheLastGoodbye",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "WelcometoNiwa",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "TheCheerfulKind",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "YouSawYouRanYouLived",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "TheChildeater",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Unforgiven",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "AmongtheAshes",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "TheHound",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Unrepentant",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "ThePact",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à manquer.", "en": "Automatic during the story, impossible to miss."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "DarkWater",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "MirrorMirrorontheWall",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à manquer.", "en": "Automatic during the story, impossible to miss."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "CantAlwaysSaveEveryone",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à manquer.", "en": "Automatic during the story, impossible to miss."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Insightful",
+      "missable": true,
+      "tip": {"fr": "Les minutes se cumulent sur toute la partie. Garde la Vision active dès que tu explores, et vérifie le compte avant la fin.", "en": "The minutes add up over the whole playthrough. Keep Insight on whenever you explore, and check the count before the end."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "LeftBehind",
+      "tip": {"fr": "Le premier vient vite en examinant les objets qui murmurent.", "en": "The first one comes quickly when you examine objects that whisper."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "CallingOuttoMe",
+      "missable": true,
+      "tip": {"fr": "Il y en a 32. Des murmures trahissent l'objet : prends-le et utilise la Vision dessus. Tout doit être trouvé dans la même partie.", "en": "There are 32. Whispers give the object away: pick it up and use Insight on it. They must all be found in the same playthrough."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/the-medium-guide-how-to-find-all-echoes-and-solve-the-dayroom-puzzle"}
+      ]
+    },
+    {
+      "achievement": "IKnowthePiecesFit",
+      "tip": {"fr": "Le premier est sur ton chemin. Maintiens bien la position une fois les morceaux alignés.", "en": "The first one is on your way. Hold the position once the pieces line up."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "PuzzlingOutthePast",
+      "missable": true,
+      "tip": {"fr": "Il y en a dix, à trouver dans une seule partie. Cherche les formes qui flottent dans l'air.", "en": "There are ten, to find in a single playthrough. Look for shapes floating in the air."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "GuidingLight",
+      "tip": {"fr": "Le premier est difficile à rater. Ensuite, vise toute la série dans la même partie : un autre succès la demande.", "en": "The first one is hard to miss. After that, aim for the whole set in the same playthrough: another achievement asks for it."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "DevouringDarkness",
+      "missable": true,
+      "tip": {"fr": "Il y a sept pages à trouver dans une seule partie. Suis une liste d'objets dès le premier chapitre.", "en": "There are seven pages to find in a single playthrough. Follow a collectible list from the first chapter."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "ADangerousMethod",
+      "tip": {"fr": "Le premier est difficile à rater. Ensuite, vise toute la série dans la même partie : un autre succès la demande.", "en": "The first one is hard to miss. After that, aim for the whole set in the same playthrough: another achievement asks for it."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "AnUnknownOutcome",
+      "missable": true,
+      "tip": {"fr": "Il y a vingt notes à trouver dans une seule partie. Suis une liste d'objets dès le premier chapitre.", "en": "There are twenty notes to find in a single playthrough. Follow a collectible list from the first chapter."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "FromNiwawithLove",
+      "tip": {"fr": "Le premier est difficile à rater. Ensuite, vise toute la série dans la même partie : un autre succès la demande.", "en": "The first one is hard to miss. After that, aim for the whole set in the same playthrough: another achievement asks for it."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "AllThatsLeftUnsaid",
+      "missable": true,
+      "tip": {"fr": "Il y a onze cartes à trouver dans une seule partie. Suis une liste d'objets dès le premier chapitre.", "en": "There are eleven cards to find in a single playthrough. Follow a collectible list from the first chapter."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "CaughttheScent",
+      "tip": {"fr": "Le premier est difficile à rater. Ensuite, vise toute la série dans la même partie : un autre succès la demande.", "en": "The first one is hard to miss. After that, aim for the whole set in the same playthrough: another achievement asks for it."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "FollowedtheTrail",
+      "missable": true,
+      "tip": {"fr": "Ils font partie des 32 échos à trouver dans une seule partie : suis la même liste.", "en": "They are among the 32 echoes to find in a single playthrough: follow the same list."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"}
+      ]
+    },
+    {
+      "achievement": "SpiritWalking",
+      "missable": true,
+      "tip": {"fr": "Dès que tu as ce pouvoir, sors de ton corps, attends de commencer à disparaître, puis reviens. Recommence au même endroit jusqu'au succès.", "en": "As soon as you have this power, leave your body, wait until you start to fade, then return. Repeat on the spot until it unlocks."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Phantom",
+      "missable": true,
+      "tip": {"fr": "Il faut passer plusieurs rencontres sans jamais être vu. Reste accroupi, retiens ton souffle, et recharge tout de suite si l'on te repère.", "en": "You must get through several encounters without ever being seen. Stay crouched, hold your breath, and reload at once if you are spotted."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "FamishedFeline",
+      "missable": true,
+      "tip": {"fr": "C'est dans le tout premier lieu du jeu : fouille-le bien avant de partir.", "en": "It is in the very first place of the game: search it well before you leave."},
+      "spoiler": {"fr": "Prends la boîte de pâtée sur le plan de travail de la cuisine, puis remplis la gamelle au sol.", "en": "Take the can of cat food from the kitchen counter, then fill the bowl on the floor."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "EdgeofSanity",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "CuttheCrap",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "ThroughtheLookingGlass",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "InnerInvestigator",
+      "tip": {"fr": "Il compte en même temps que celui des 100 objets. Examine tout ce qui s'affiche, même ce qui ne semble pas utile.", "en": "It counts together with the one for 100 objects. Examine everything that shows up, even what seems useless."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "DualDetective",
+      "tip": {"fr": "Il compte en même temps que celui des 100 objets. Examine tout ce qui s'affiche, même ce qui ne semble pas utile.", "en": "It counts together with the one for 100 objects. Examine everything that shows up, even what seems useless."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "PsychicSleuth",
+      "missable": true,
+      "tip": {"fr": "Les objets des séries à collectionner en donnent déjà la plus grande partie. Examine aussi le reste du décor dans la même partie.", "en": "The items of the collectible sets already give you most of them. Examine the rest of the scenery in the same playthrough too."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Thunderstruck",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "MediumRare",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "Conduit",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à manquer.", "en": "Automatic during the story, impossible to miss."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    },
+    {
+      "achievement": "RunningSim",
+      "tip": {"fr": "Il vient sans y penser : cours dès que le jeu le permet.", "en": "It comes without thinking about it: run whenever the game lets you."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/the-medium-all-achievements-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-medium/"}
+      ]
+    }
+  ]
+}
