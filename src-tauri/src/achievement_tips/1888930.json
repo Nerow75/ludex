@@ -1,7 +1,7 @@
 {
   "appid": 1888930,
   "game": "The Last of Us Part I",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {},
   "tips": [
     {
@@ -56,6 +56,14 @@
       ]
     },
     {
+      "achievement": "2c22acdebba9a201",
+      "tip": {"fr": "Il te faut des pièces, mais aussi les outils d'établi : sans eux, les dernières améliorations restent bloquées.", "en": "You need parts, but also the workbench tools: without them, the last upgrades stay locked."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/355034/article/the-last-of-us-part-1-how-to-find-all-upgrade-tools-locations-guide/"}
+      ]
+    },
+    {
       "achievement": "50acf882e84c2895",
       "tip": {"fr": "Il y a 13 portes, et chacune use un surin. Gardes-en toujours un d'avance.", "en": "There are 13 doors, and each one uses up a shiv. Always keep a spare."},
       "sources": [
@@ -64,11 +72,70 @@
       ]
     },
     {
+      "achievement": "5843b084be7082dc",
+      "tip": {"fr": "Il y en a onze, répartis dans toute l'histoire. Entre dans chaque pièce à l'écart.", "en": "There are eleven, spread across the whole story. Go into every side room."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/355028/article/the-last-of-us-part-1-how-to-find-all-workbenches-locations-guide/"}
+      ]
+    },
+    {
       "achievement": "60dbb44ccacb0121",
       "tip": {"fr": "Il y en a quatre, chacun avec son code. Un oubli se rattrape en rejouant le chapitre.", "en": "There are four, each with its own code. Replay the chapter if you missed one."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-last-of-us-part-1-pc-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "33d7ce435071bec5",
+      "tip": {"fr": "Il y en a cinq, souvent tout près d'un établi. Chacun débloque de nouvelles améliorations pour tes armes.", "en": "There are five, often right next to a workbench. Each one unlocks new upgrades for your weapons."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/355034/article/the-last-of-us-part-1-how-to-find-all-upgrade-tools-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "981b469d0676aa7b",
+      "tip": {"fr": "L'amélioration se fabrique dans le menu d'artisanat. Frappe ensuite jusqu'à ce que l'arme casse.", "en": "You make the upgrade in the crafting menu. Then keep hitting until the weapon breaks."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "71d5d57326f5b8f1",
+      "tip": {"fr": "Tu en trouves dès le premier grand chapitre, dans la zone de quarantaine.", "en": "You can find some in the first big chapter, in the Quarantine Zone."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/354496/article/the-last-of-us-part-1-the-quarantine-zone-firefly-pendants/"}
+      ]
+    },
+    {
+      "achievement": "2143304396bed9b2",
+      "tip": {"fr": "Le premier t'attend dans la ville de Bill.", "en": "The first one is waiting in Bill's Town."},
+      "spoiler": {"fr": "Il est dans le repaire de Bill, tout au début du passage.", "en": "It is in Bill's safehouse, right at the start of that section."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/355032/article/the-last-of-us-part-1-how-to-find-all-training-manuals-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "d6637d641c0a684f",
+      "tip": {"fr": "Les premières se trouvent à Pittsburgh, dès le début du chapitre.", "en": "The first ones are in Pittsburgh, right from the start of the chapter."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/355290/article/the-last-of-us-part-1-all-comic-book-locations/"}
+      ]
+    },
+    {
+      "achievement": "5d6eea83aff89166",
+      "tip": {"fr": "Il y a six objets à fabriquer en tout. Fais chaque recette au moins une fois dès que tu l'as.", "en": "There are six items to craft in total. Make each recipe at least once as soon as you have it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"}
       ]
     },
     {
@@ -86,6 +153,24 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-last-of-us-part-1-pc-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "628588a6ffd82ada",
+      "tip": {"fr": "Quand elle te propose de taper dans sa main, n'appuie sur rien.", "en": "When she offers you a high five, don't press anything."},
+      "spoiler": {"fr": "C'est au barrage hydroélectrique, avant de retrouver Tommy.", "en": "It happens at the hydroelectric dam, before you meet Tommy."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "f6bbd883545b7634",
+      "tip": {"fr": "Un bouton apparaît quand tu le croises, pendant une visite guidée.", "en": "A prompt appears when you come across him, during a guided tour."},
+      "spoiler": {"fr": "C'est au barrage, quand Tommy te fait visiter les lieux.", "en": "It happens at the dam, when Tommy shows you around."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/the-last-of-us-part-1-trophaeen-guide/"}
       ]
     },
     {

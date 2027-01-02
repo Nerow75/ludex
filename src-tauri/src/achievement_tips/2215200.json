@@ -31,6 +31,54 @@
       ]
     },
     {
+      "achievement": "Achievement_10_Id",
+      "tip": {"fr": "Automatique au début du chapitre 1 : il suffit de suivre l'histoire.", "en": "Automatic at the start of Chapter 1: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-jim-gordon"}
+      ]
+    },
+    {
+      "achievement": "Achievement_11_Id",
+      "tip": {"fr": "Automatique au début du chapitre 2 : il suffit de suivre l'histoire.", "en": "Automatic early in Chapter 2: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-catwoman"}
+      ]
+    },
+    {
+      "achievement": "Achievement_12_Id",
+      "tip": {"fr": "Automatique pendant le chapitre 3 : il suffit de suivre l'histoire.", "en": "Automatic during Chapter 3: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-robin"}
+      ]
+    },
+    {
+      "achievement": "Achievement_13_Id",
+      "tip": {"fr": "Automatique pendant le chapitre 4 : il suffit de suivre l'histoire.", "en": "Automatic during Chapter 4: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-batgirl"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14_Id",
+      "tip": {"fr": "Automatique pendant le chapitre 4 : il suffit de suivre l'histoire.", "en": "Automatic during Chapter 4: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-nightwing"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15_Id",
+      "tip": {"fr": "Automatique pendant le chapitre 5 : il suffit de suivre l'histoire.", "en": "Automatic during Chapter 5: just follow the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/lego-batman-legacy-of-the-dark-knight-all-playable-characters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/lego-batman-legacy-of-the-dark-knight-unlock-talia"}
+      ]
+    },
+    {
       "achievement": "Achievement_17_Id",
       "tip": {"fr": "Choisis un seul personnage et mets-lui toutes tes puces WayneTech à l'établi. Elles se trouvent dans les caches WayneTech, en mission et dans toute la ville.", "en": "Pick a single character and spend all your WayneTech Chips on them at the workbench. The chips come from WayneTech Caches, in missions and all over the city."},
       "sources": [

@@ -1,7 +1,7 @@
 {
   "appid": 1448440,
   "game": "Wo Long: Fallen Dynasty",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "TROPHY_003": {"fr": "Le début du voyage", "en": "Journey's Beginning"},
     "TROPHY_004": {"fr": "Serment fidèle", "en": "Vow of the Stalwart"},
@@ -63,11 +63,147 @@
   },
   "tips": [
     {
+      "achievement": "TROPHY_003",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_004",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_005",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_006",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_007",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_008",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_009",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_010",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_011",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_012",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_013",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_014",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_015",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_016",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_017",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_019",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "TROPHY_021",
       "tip": {"fr": "Il y a 46 champs de bataille : 16 principaux et 30 secondaires. Vérifie chaque région de la carte après l'histoire.", "en": "There are 46 battlefields: 16 main ones and 30 sub ones. Check every region of the map after the story."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
         {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_022",
+      "tip": {"fr": "Parle à la forgeronne : tu la croises dès la deuxième mission, puis elle s'installe au village caché.", "en": "Talk to the blacksmith: you meet her as early as the second mission, then she settles in the hidden village."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/upgrade-weapons-wo-long/"}
       ]
     },
     {
@@ -87,6 +223,14 @@
       ]
     },
     {
+      "achievement": "TROPHY_025",
+      "tip": {"fr": "Il faut des matériaux : démonte à la forge l'équipement dont tu ne te sers plus.", "en": "You need materials: break down the gear you no longer use at the forge."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-tipps-guide/"}
+      ]
+    },
+    {
       "achievement": "TROPHY_027",
       "tip": {"fr": "Tu gagnes des points de sortilège en montant de niveau. Il faut aussi assez de points dans l'élément du sort choisi.", "en": "You earn spell points by leveling up. You also need enough points in the element of the spell you pick."},
       "sources": [
@@ -95,11 +239,37 @@
       ]
     },
     {
+      "achievement": "TROPHY_028",
+      "tip": {"fr": "Gagne des niveaux pour avoir des points, et monte les cinq éléments : chaque sortilège demande un niveau dans le sien.", "en": "Level up to earn points, and raise all five elements: each spell needs a level in its own."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/wizardry-spell-points-wo-long/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/wo-long-fallen-dynasty-tipps-guide/"}
+      ]
+    },
+    {
       "achievement": "TROPHY_030",
       "tip": {"fr": "Refais une mission facile et enchaîne les ennemis sans te faire toucher par leurs coups critiques : le moral monte à chaque victoire et baisse sur ces coups.", "en": "Replay an easy mission and beat enemies in a row without being hit by their critical blows: morale rises with each win and drops on those hits."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/what-morale-fortitude-rank-wo-long/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_031",
+      "tip": {"fr": "Monte un allié au niveau d'entente maximum, le 10, puis réclame ta récompense dans le menu d'un drapeau.", "en": "Bring an ally to the highest bond level, 10, then claim your reward in the menu of a flag."},
+      "spoiler": {"fr": "Pour aller plus vite, offre-lui des coupes depuis le menu des renforts au lieu de seulement combattre avec lui.", "en": "To go faster, give them cups from the reinforcements menu instead of only fighting together."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-merit-beyond-measure-trophy-/-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_034",
+      "tip": {"fr": "Deux objets sont cachés dans les missions : l'un ajoute une dose, l'autre soigne davantage. Il les faut tous.", "en": "Two items are hidden in the missions: one adds a dose, the other heals more. You need them all."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/446771/article/wo-long-fallen-dynasty-how-to-fully-upgrade-your-healing-dragon-vein-essence-crystal-locations-guide/"}
       ]
     },
     {
@@ -137,6 +307,14 @@
       ]
     },
     {
+      "achievement": "TROPHY_041",
+      "tip": {"fr": "Vide la jauge d'esprit d'un ennemi, puis porte le coup quand il est sonné. Parer ses attaques la vide vite.", "en": "Empty an enemy's spirit gauge, then strike when they are stunned. Deflecting their attacks drains it fast."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/445965/article/wo-long-fallen-dynasty-how-to-make-every-boss-fight-easier-critical-parry-reinforcement-morale-guide/"}
+      ]
+    },
+    {
       "achievement": "TROPHY_044",
       "tip": {"fr": "Cherche les drapeaux violets laissés par d'autres joueurs, ou bats l'ennemi qui vient de te tuer : les deux comptent.", "en": "Look for the purple flags left by other players, or beat the enemy that just killed you: both count."},
       "sources": [
@@ -150,6 +328,24 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-tiger-seals-wo-long/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_046",
+      "tip": {"fr": "Fais le plein de flèches avant la mission : pas besoin de vider toute sa barre de vie.", "en": "Stock up on arrows before the mission: you don't need to empty the whole health bar."},
+      "spoiler": {"fr": "C'est un dragon perché en hauteur. Tire jusqu'à ce qu'il s'envole.", "en": "It is a dragon perched high up. Keep shooting until it flies away."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-heroes-will-rise-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_048",
+      "tip": {"fr": "Il faut d'abord trouver la clé des cellules, puis revenir ouvrir.", "en": "First find the key to the cells, then come back to open up."},
+      "spoiler": {"fr": "La clé est tout en bas, dans la zone d'eau violette, sur la gauche. Remonte ensuite vers la première grande salle de cellules.", "en": "The key is at the very bottom, in the purple water area, on the left. Then climb back up to the first large cell block."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/wo-long-fallen-dynasty-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wo-long-dogged-justice-trophy-/-achievement-guide"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 1392860,
   "game": "Little Nightmares III",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "0001": {"fr": "Un jeu d'enfant", "en": "Child's Play"},
     "0002": {"fr": "Sans surveillance", "en": "Unsupervised"},
@@ -13,6 +13,69 @@
   },
   "tips": [
     {
+      "achievement": "0001",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du premier chapitre.", "en": "It unlocks at the end of the first chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0002",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du deuxième chapitre.", "en": "It unlocks at the end of the second chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0003",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du troisième chapitre.", "en": "It unlocks at the end of the third chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0004",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "spoiler": {"fr": "Il tombe à la fin du quatrième chapitre.", "en": "It unlocks at the end of the fourth chapter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0005",
+      "tip": {"fr": "Joue les quatre chapitres avec le même personnage. Il faudra donc deux parties pour tout débloquer.", "en": "Play all four chapters as the same character. You'll need two runs to unlock everything."},
+      "spoiler": {"fr": "Celui-ci se gagne avec Low, qui porte l'arc.", "en": "This one is earned with Low, who carries the bow."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0006",
+      "tip": {"fr": "Joue les quatre chapitres avec le même personnage. Il faudra donc deux parties pour tout débloquer.", "en": "Play all four chapters as the same character. You'll need two runs to unlock everything."},
+      "spoiler": {"fr": "Celui-ci se gagne avec Alone, qui porte la clé.", "en": "This one is earned with Alone, who carries the wrench."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0007",
+      "tip": {"fr": "Il faut jouer à deux en ligne : le jeu n'a pas de coopération sur le même écran.", "en": "You have to play with someone online: the game has no co-op on a single screen."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-play-little-nightmares-3-with-friends-coop-guide/"}
+      ]
+    },
+    {
       "achievement": "0008",
       "tip": {"fr": "Trouve les cinq poupées du premier chapitre.", "en": "Find the five dolls in the first chapter."},
       "sources": [
@@ -21,11 +84,57 @@
       ]
     },
     {
+      "achievement": "0009",
+      "tip": {"fr": "Trouve les cinq poupées du deuxième chapitre.", "en": "Find the five dolls in the second chapter."},
+      "spoiler": {"fr": "La première est au bout d'une poutre, à gauche, en haut de la grande salle. Pour la troisième, après l'ascenseur, recule le long du tuyau extérieur au lieu d'avancer.", "en": "The first is at the end of a beam, to the left, high up in the large room. For the third, after the elevator, go back along the outside pipe instead of moving on."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/all-candy-factory-chapter-2-dolls-little-nightmares-3-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-all-chapter-2-dolls"}
+      ]
+    },
+    {
+      "achievement": "0010",
+      "tip": {"fr": "Trouve les dix poupées du troisième chapitre.", "en": "Find the ten dolls in the third chapter."},
+      "spoiler": {"fr": "La première est tout au début, derrière une vitre à casser. La cinquième est dans une pièce qui s'ouvre en jouant du piano.", "en": "The first is right at the start, behind a pane of glass you break. The fifth is in a room that opens when you play the piano."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-carnevale-dolls-nomes-statues/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-all-chapter-3-dolls"}
+      ]
+    },
+    {
+      "achievement": "0011",
+      "tip": {"fr": "Trouve les cinq poupées du quatrième chapitre.", "en": "Find the five dolls in the fourth chapter."},
+      "spoiler": {"fr": "La deuxième n'apparaît que si tu portes la poupée spéciale, celle qui change le décor.", "en": "The second only appears while you carry the special doll, the one that changes the scenery."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-the-institute-dolls-ghosts/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-all-chapter-4-dolls"}
+      ]
+    },
+    {
       "achievement": "0012",
       "tip": {"fr": "Trouve toutes les poupées du jeu, chapitre par chapitre.", "en": "Find every doll in the game, chapter by chapter."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-the-institute-dolls-ghosts/"}
+      ]
+    },
+    {
+      "achievement": "0015",
+      "tip": {"fr": "Sers-toi 50 fois de la clé d'Alone. Casse des vases dès le début.", "en": "Use Alone's wrench 50 times. Smash vases from the very start."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0016",
+      "tip": {"fr": "Tire 50 fois avec l'arc de Low. Vise des vases dès le début.", "en": "Fire Low's bow 50 times. Aim at vases from the very start."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
       ]
     },
     {
@@ -67,6 +176,85 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-carnevale-dolls-nomes-statues/"}
+      ]
+    },
+    {
+      "achievement": "0026",
+      "tip": {"fr": "Trouve et détruis les dix statuettes cachées dans le troisième chapitre.", "en": "Find and destroy the ten statuettes hidden in the third chapter."},
+      "spoiler": {"fr": "Ce sont des statuettes de la Dame du premier jeu.", "en": "They are statuettes of the Lady from the first game."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/little-nightmares-3-all-collectibles-locations-in-carnevale-dolls-nomes-statues/"}
+      ]
+    },
+    {
+      "achievement": "0028",
+      "tip": {"fr": "Au stand de tir du troisième chapitre, touche seulement les cibles avec un Nome, jusqu'à ce que toutes les lumières s'allument.", "en": "At the shooting gallery in the third chapter, only hit the targets showing a Nome, until every light is on."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-complete-carnival-game-chapter-3"}
+      ]
+    },
+    {
+      "achievement": "0033",
+      "tip": {"fr": "Dans l'extension The Backstage, révèle dix images cachées en éclairant les murs et les caisses avec ta lampe.", "en": "In The Backstage expansion, reveal ten hidden pictures by shining your flashlight on walls and boxes."},
+      "spoiler": {"fr": "La première est tout au début, dans la pièce derrière la porte à la vitre cassée. La dernière est sur une caisse, à la sortie du dernier ascenseur.", "en": "The first is right at the start, in the room behind the door with the broken window. The last is on a box, as you leave the final elevator."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-trophies-in-little-nightmares-3-backstage-dlc/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-backstage-dlc-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "0034",
+      "tip": {"fr": "Dans l'extension The Backstage, accroche-toi au levier d'un distributeur de tickets jusqu'à ce que le succès tombe.", "en": "In The Backstage expansion, hang on the lever of a ticket machine until the achievement unlocks."},
+      "spoiler": {"fr": "Il est juste après la neuvième image cachée, en continuant vers la gauche.", "en": "It is right after the ninth hidden picture, if you keep going left."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-trophies-in-little-nightmares-3-backstage-dlc/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-backstage-dlc-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "0035",
+      "tip": {"fr": "Dans l'extension The Backstage, passe tout le chapitre sans mourir face au grand ennemi. Si tu vas te faire prendre, recharge vite le point de sauvegarde.", "en": "In The Backstage expansion, get through the whole chapter without dying to the main enemy. If you are about to be caught, quickly reload the checkpoint."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-trophies-in-little-nightmares-3-backstage-dlc/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-backstage-dlc-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "0036",
+      "tip": {"fr": "Dans l'extension The Backstage, l'un se place sous la douche et l'autre tire sur le cordon.", "en": "In The Backstage expansion, one of you stands under the shower while the other pulls the cord."},
+      "spoiler": {"fr": "La salle est au début, par un trou dans le mur, en haut du grand escalier.", "en": "The room is near the start, through a hole in the wall, at the top of the large staircase."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-trophies-in-little-nightmares-3-backstage-dlc/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-backstage-dlc-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "0037",
+      "tip": {"fr": "Dans l'extension The Backstage, réunis cinq ombres et bats-les d'un seul coup de lumière.", "en": "In The Backstage expansion, gather five shadows and defeat them with a single flash."},
+      "spoiler": {"fr": "Après la clé ronde, éclaire dans le vide : ton partenaire éclaire à son tour et étourdit les premières. Cours ensuite vers la pièce suivante pour attirer les autres.", "en": "After the circular key, flash at nothing: your partner flashes in turn and stuns the first ones. Then run to the next room to draw the others."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectables-trophies-in-little-nightmares-3-backstage-dlc/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-backstage-dlc-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "0039",
+      "tip": {"fr": "Dans l'extension The Shores, trouve les onze bateaux en papier. Un oubli se rattrape avec le choix de chapitre.", "en": "In The Shores expansion, find the eleven paper boats. You can go back for a missed one with chapter select."},
+      "spoiler": {"fr": "Le dernier est au phare : en sortant de l'ascenseur, va tout de suite à gauche.", "en": "The last one is at the lighthouse: as you leave the elevator, go left straight away."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-shores-dlc-walkthrough"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-the-shore-all-paper-boat-locations"}
+      ]
+    },
+    {
+      "achievement": "0041",
+      "tip": {"fr": "Dans l'extension The Shores, cours sur les six châteaux de sable de la première plage.", "en": "In The Shores expansion, run over the six sandcastles on the first beach."},
+      "spoiler": {"fr": "Les trois derniers sont en bas de l'escalier, près d'une fosse où se trouve aussi un bateau en papier.", "en": "The last three are at the bottom of the stairs, near a pit that also holds a paper boat."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/little-nightmares-3-the-shores-dlc-walkthrough"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-the-shore-all-sandcastle-locations"}
       ]
     }
   ]

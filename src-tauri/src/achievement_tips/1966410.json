@@ -89,6 +89,14 @@
       ]
     },
     {
+      "achievement": "DA_ACH_DIEFALL",
+      "tip": {"fr": "Saute exprès dans le vide, vingt fois de suite s'il le faut.", "en": "Jump to your death on purpose, twenty times in a row if needed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
       "achievement": "DA_ACH_DECOYS",
       "tip": {"fr": "Chaque anomalie-leurre qui attire la créature compte. Reste près d'une seule et répète, ou utilise-les à chaque fuite.", "en": "Every decoy anomaly that draws the creature counts. Stay near a single one and repeat, or use them in every escape."},
       "sources": [
