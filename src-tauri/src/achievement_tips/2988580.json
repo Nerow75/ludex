@@ -1,0 +1,452 @@
+{
+  "appid": 2988580,
+  "game": "Yakuza 0 Director's Cut",
+  "checked": "2027-01-02",
+  "hidden": {
+    "33_Nostalgic_For": {"fr": "Nostalgie des années 80", "en": "Nostalgic for the 80s"},
+    "34_New_Allies": {"fr": "Nouveaux alliés, nouveaux ennemis", "en": "New Allies, New Foes"},
+    "35_Rich_Taste": {"fr": "Goûts de riche", "en": "Rich Taste"},
+    "36_A_Matter": {"fr": "Une question de vie ou de mort", "en": "A Matter of Life or Death"},
+    "37_Smooth_Criminal": {"fr": "Infiltration réussie", "en": "Smooth Criminal"},
+    "38_Time_To": {"fr": "Le temps des au revoir", "en": "Time to Say Goodbye"},
+    "39_Business_Etiquette": {"fr": "Pro jusqu'au bout des ongles", "en": "Business Etiquette 101"},
+    "40_When_It": {"fr": "Tout part à vau-l'eau", "en": "When It All Goes Wrong"},
+    "41_Best_Served": {"fr": "C'est meilleur froid ?", "en": "Best Served Cold?"},
+    "42_The_Big": {"fr": "Révélation", "en": "The Big Reveal"},
+    "43_It_Takes": {"fr": "À deux, c'est mieux", "en": "It Takes Two"},
+    "44_A_Familiar": {"fr": "Un nom familier", "en": "A Familiar Name"},
+    "45_They_Wont": {"fr": "Tant que j'y suis...", "en": "They Won't Mind"},
+    "46_Painful_Reunion": {"fr": "Retrouvailles douloureuses", "en": "Painful Reunion"},
+    "47_Big_Hair": {"fr": "Affreux jojo à l'afro", "en": "Big Hair in the Crosshairs"},
+    "48_Lion_In": {"fr": "Dans la gueule du loup", "en": "Lamb in the Lion's Den"},
+    "49_Hitting_The": {"fr": "Le culot... de la bouteille", "en": "Hitting the Bottle"},
+    "50_Awakened_And": {"fr": "Éveillé, déchaîné", "en": "Awakened and Unleashed"},
+    "51_We_Built": {"fr": "La ville à notre image", "en": "We Built This City"},
+    "52_Walking_On": {"fr": "Comme un rayon de soleil", "en": "Walking On Sunshine"},
+    "53_Generosity_Of": {"fr": "Geste de générosité", "en": "Generosity of Strangers"},
+    "54_Just_Beat": {"fr": "Au sommet du monde", "en": "Just Beat It"},
+    "55_Amon_Defeated": {"fr": "Adieu Amon", "en": "Amon Defeated"}
+  },
+  "tips": [
+    {
+      "achievement": "01_Stuff_of_Legend",
+      "tip": {"fr": "Cette difficulté s'ouvre après une première fin, et sans Nouvelle partie + : tu repars de zéro. Une défaite te renvoie à ta dernière sauvegarde, donc sauvegarde souvent et garde des soins.", "en": "This difficulty opens after a first ending, and without New Game Plus: you start from scratch. A defeat sends you back to your last save, so save often and keep healing items."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "02_President_Kiryu",
+      "tip": {"fr": "L'histoire t'y mène au chapitre 5, avec Kiryu.", "en": "The story takes you there in Chapter 5, with Kiryu."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/yakuza-0-directors-cut-money-real-estate-business"}
+      ]
+    },
+    {
+      "achievement": "03_The_Promised_Land",
+      "tip": {"fr": "Achète les propriétés de la zone, puis améliore-les : c'est leur niveau qui fait monter ta part.", "en": "Buy the properties of the area, then upgrade them: their rank is what raises your share."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "04_The_Glamorous_Life",
+      "tip": {"fr": "Elle se trouve dans la zone du dernier milliardaire et coûte environ 1,2 milliard de yens. Fais tourner ton affaire avant.", "en": "It is in the area of the last billionaire and costs about 1.2 billion yen. Get your business running first."},
+      "spoiler": {"fr": "C'est le Disco City Boy, dans la zone du Media King.", "en": "It is the Disco City Boy, in the Media King's area."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "05_A_Host_of_Hostesses",
+      "tip": {"fr": "L'histoire t'y mène au chapitre 7, avec Majima.", "en": "The story takes you there in Chapter 7, with Majima."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "06_Talk_of_the_Town",
+      "tip": {"fr": "Fais tourner le club le plus souvent possible, et noue des partenariats avec les commerces de Sotenbori : les deux amènent des fans.", "en": "Run the club as often as you can, and partner with the shops of Sotenbori: both bring in fans."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "07_You're_Still_Number_One",
+      "tip": {"fr": "Le niveau maximum est 40. Fais travailler la même hôtesse au club et termine ses leçons particulières.", "en": "The maximum level is 40. Keep the same hostess working at the club and finish her private lessons."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "09_Perfectionist",
+      "tip": {"fr": "C'est le succès le plus long du jeu. Ouvre la liste dès le début : presque tout y compte, mini-jeux compris.", "en": "This is the longest achievement in the game. Open the list from the start: almost everything counts, minigames included."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "12_Story_of_My_Life",
+      "tip": {"fr": "Il y en a 100 en tout, réparties entre Kiryu et Majima.", "en": "There are 100 in all, split between Kiryu and Majima."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "13_High_Roller",
+      "tip": {"fr": "Il vient tout seul en développant les affaires des deux héros.", "en": "It comes by itself as you grow the businesses of both heroes."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "14_Make_It_Rain",
+      "tip": {"fr": "L'histoire t'apprend à le faire au chapitre 6.", "en": "The story teaches you how in Chapter 6."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "15_Worked_Hard",
+      "tip": {"fr": "La technique s'apprend au chapitre 6. Recommence ensuite dans la rue : les lancers s'additionnent.", "en": "You learn the technique in Chapter 6. Then repeat it in the street: the throws add up."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "16_Who_Ya",
+      "tip": {"fr": "Il y en a partout à Kamurocho et à Sotenbori : tu en croiseras une sans chercher.", "en": "They are all over Kamurocho and Sotenbori: you will come across one without searching."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "17_I_Did_it",
+      "tip": {"fr": "Ça se passe au Gandhara. Les cartes téléphoniques et certaines intrigues secondaires débloquent de quoi choisir.", "en": "It happens at Gandhara. Telephone cards and some substories unlock the choices."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "19_Lucky_Star",
+      "tip": {"fr": "Seules les machines à un million de yens peuvent donner un objet dix étoiles. Joue à chacune de celles que tu croises : le reste est de la chance.", "en": "Only the machines that cost one million yen can give a ten-star item. Play each one you come across: the rest is luck."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "20_Training_in",
+      "tip": {"fr": "Chaque style principal a son maître. Ses missions ne s'ouvrent qu'après avoir acheté assez d'aptitudes dans ce style.", "en": "Each main style has its master. Their missions only open once you have bought enough abilities in that style."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "21_A_Wise",
+      "tip": {"fr": "Il vient tout seul en jouant normalement.", "en": "It comes by itself as you play normally."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "22_Master_Of",
+      "tip": {"fr": "Compte les trois styles de chaque héros. Il faut des sommes énormes : lance Immobilier Royal et le Tsar des bars à hôtesses au plus tôt.", "en": "Count the three styles of each hero. It takes huge sums: start Real Estate Royale and Cabaret Club Czar as early as you can."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "24_Mr_Shakedown",
+      "tip": {"fr": "Il se promène dans les rues et change de place. Attends d'être bien équipé, et sauvegarde avant de l'aborder.", "en": "He walks the streets and changes places. Wait until you are well equipped, and save before you approach him."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "25_Welcome_To",
+      "tip": {"fr": "C'est rare. Équipe les accessoires qui améliorent les recherches, et envoie des agents à chaque occasion.", "en": "It is rare. Equip the accessories that improve searches, and send agents whenever you can."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "26_Eye_Of",
+      "tip": {"fr": "Il y en a 96. La plupart viennent des recherches d'armes : garde ce succès pour la fin.", "en": "There are 96. Most come from weapon searches: keep this achievement for the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "27_Prizefighter",
+      "tip": {"fr": "L'arène s'ouvre au chapitre 11, à Sotenbori.", "en": "The arena opens in Chapter 11, in Sotenbori."},
+      "spoiler": {"fr": "Elle s'appelle le Bed of Styx.", "en": "It is called the Bed of Styx."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "28_What_A",
+      "tip": {"fr": "Une partie de chaque suffit. Certains s'ouvrent tard : les combats de l'ADR au chapitre 6, les jeux d'argent du parc au chapitre 10.", "en": "One game of each is enough. Some open late: the JCC fights in Chapter 6, the gambling in the park in Chapter 10."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "29_Call_Me",
+      "tip": {"fr": "Neuf filles peuvent répondre, mais trois seulement acceptent un vrai rendez-vous. La couleur de fond et la voix aident à les reconnaître.", "en": "Nine girls can answer, but only three agree to a real date. The background colour and the voice help you tell them apart."},
+      "spoiler": {"fr": "Ce sont Riku, Ayaka et Haruki.", "en": "They are Riku, Ayaka and Haruki."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/yakuza-0-directors-cut-telephone-club-girls"}
+      ]
+    },
+    {
+      "achievement": "30_Say_You",
+      "tip": {"fr": "Cinq chansons, au Maharaja. Joue-les en facile, le nombre d'étoiles ne compte pas.", "en": "Five songs, at the Maharaja. Play them on easy, the number of stars does not matter."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "31_Cat_Scratch",
+      "tip": {"fr": "Accessible avec Kiryu au chapitre 6. C'est dix tournois gagnés, pas dix manches. Mise sur Jennifer et observe les attaques que l'adversaire répète.", "en": "Available with Kiryu in Chapter 6. It means ten tournaments won, not ten rounds. Bet on Jennifer and watch which attacks the opponent repeats."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "32_The_Dragon",
+      "tip": {"fr": "Sept courses à gagner avec Kiryu. Avant chacune, adapte les pièces de ta voiture au circuit.", "en": "Seven races to win with Kiryu. Before each one, adapt the parts of your car to the track."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "33_Nostalgic_For",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "34_New_Allies",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "35_Rich_Taste",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 2, et nulle part ailleurs.", "en": "It is played in Chapter 2, and nowhere else."},
+      "spoiler": {"fr": "Un des sans-abri demande du champagne. Achète la bouteille à 20 000 yens au Don Quijote et donne-la-lui.", "en": "One of the homeless men asks for champagne. Buy the 20,000 yen bottle at Don Quijote and give it to him."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-how-to-get-smooth-criminal-rich-taste-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "36_A_Matter",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "37_Smooth_Criminal",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 3. Sauvegarde avant de suivre l'objectif principal, et enquête d'abord en ville.", "en": "It is played in Chapter 3. Save before you follow the main objective, and investigate in town first."},
+      "spoiler": {"fr": "Avant d'entrer à l'Odyssey, parle aux trois personnes qui savent quelque chose sur ce club. À l'intérieur, observe tout ce qui peut l'être depuis ta table. Le succès tombe ensuite à The Grand.", "en": "Before entering Odyssey, talk to the three people who know something about the club. Inside, observe everything you can from your table. The achievement then comes at The Grand."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-how-to-get-smooth-criminal-rich-taste-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "38_Time_To",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "39_Business_Etiquette",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 5. Sauvegarde avant ton rendez-vous au café.", "en": "It is played in Chapter 5. Save before your meeting at the cafe."},
+      "spoiler": {"fr": "Au Café Alps : la table de quatre vers le fond, la chaise la plus proche, ne commande rien, puis réussis la touche demandée.", "en": "At Cafe Alps: the table for four near the back, the nearest chair, order nothing, then hit the button prompt."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-how-to-get-best-served-cold-business-etiquette-101-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "40_When_It",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "41_Best_Served",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 7. Pour une fois, ne te presse pas.", "en": "It is played in Chapter 7. For once, do not hurry."},
+      "spoiler": {"fr": "Une fois les takoyaki achetés, occupe-toi ailleurs pendant 15 minutes réelles : le succès tombe quand ils sont froids.", "en": "Once you have bought the takoyaki, keep busy elsewhere for 15 real minutes: the achievement comes when they are cold."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-how-to-get-best-served-cold-business-etiquette-101-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "42_The_Big",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "43_It_Takes",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 10, pendant le grand combat.", "en": "It is played in Chapter 10, during the big fight."},
+      "spoiler": {"fr": "Au siège du clan Tojo, attends qu'Oda ou Tachibana attrape un ennemi, puis approche pour déclencher l'attaque commune. Trois fois suffisent.", "en": "At the Tojo Clan headquarters, wait for Oda or Tachibana to grab an enemy, then come close to trigger the joint attack. Three times are enough."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "44_A_Familiar",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "45_They_Wont",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 12. Fouille bien avant de monter le dernier escalier.", "en": "It is played in Chapter 12. Search well before you climb the last stairs."},
+      "spoiler": {"fr": "Après l'homme aux deux éventails, va dans la pièce à côté de l'escalier et frappe le coffre jusqu'à ce qu'il cède.", "en": "After the man with two fans, go to the room next to the stairs and hit the safe until it breaks."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "46_Painful_Reunion",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "47_Big_Hair",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 13, pendant la poursuite en voiture.", "en": "It is played in Chapter 13, during the car chase."},
+      "spoiler": {"fr": "Vers le milieu, un homme en costume blanc à la coupe afro apparaît. Ralentis le temps et abats-le vite.", "en": "Around the middle, a man in a white suit with an afro appears. Slow down time and take him out quickly."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "48_Lion_In",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "49_Hitting_The",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 15. Ici, c'est rater qui paie.", "en": "It is played in Chapter 15. Here, failing is what pays."},
+      "spoiler": {"fr": "Pendant le combat au Serena, échoue exprès à la séquence de touches.", "en": "During the fight at Serena, fail the button sequence on purpose."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "50_Awakened_And",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "51_We_Built",
+      "tip": {"fr": "Commence au chapitre 5. Achète et améliore tout ce que tu peux : chaque part gagnée fait avancer l'intrigue.", "en": "Start in Chapter 5. Buy and upgrade everything you can: each share you win moves the storyline forward."},
+      "spoiler": {"fr": "Il faut battre les cinq milliardaires, le Media King en dernier.", "en": "You must beat the five billionaires, the Media King last."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-all-real-estate-investment-property-locations-we-built-this-city-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "52_Walking_On",
+      "tip": {"fr": "Commence au chapitre 7. Gagne des fans dans chaque zone et entraîne tes hôtesses.", "en": "Start in Chapter 7. Win fans in each area and train your hostesses."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    },
+    {
+      "achievement": "54_Just_Beat",
+      "tip": {"fr": "Ils se lancent depuis le menu principal et s'ouvrent avec l'histoire. Attends d'avoir fini le jeu : tu en maîtriseras les combats.", "en": "They start from the main menu and open with the story. Wait until you have finished the game: you will master its combat."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/y0-yakuza-zero-all-climax-battles-just-beat-it-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "55_Amon_Defeated",
+      "tip": {"fr": "Termine d'abord toutes les autres intrigues secondaires. Ce sont les combats les plus durs du jeu : viens avec ton meilleur équipement.", "en": "Finish all the other substories first. These are the hardest fights in the game: come with your best equipment."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/2784-yakuza-0.html"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-0/"}
+      ]
+    }
+  ]
+}

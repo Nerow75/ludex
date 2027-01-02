@@ -1,0 +1,34 @@
+{
+  "appid": 1133760,
+  "game": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ach_end1_good",
+      "tip": {"fr": "Ne te contente pas de battre le dernier boss : il faut l'élément Chrono Cross et un ordre de sorts précis.", "en": "Do not just beat the last boss: you need the Chrono Cross element and a precise order of spells."},
+      "spoiler": {"fr": "Pendant le combat, les éléments doivent s'enchaîner ainsi : jaune, rouge, vert, bleu, noir, blanc, puis Chrono Cross.", "en": "During the fight, the elements must follow this order: yellow, red, green, blue, black, white, then Chrono Cross."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12614-chrono-cross-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/299871/article/chrono-cross-how-to-get-the-true-ending/"}
+      ]
+    },
+    {
+      "achievement": "ach_end2_bad",
+      "tip": {"fr": "C'est la fin que tu obtiens en battant le dernier boss par la force, sans l'élément Chrono Cross.", "en": "This is the ending you get by beating the last boss by force, without the Chrono Cross element."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12614-chrono-cross-endings-guide-how-to-get-every-ending"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/299871/article/chrono-cross-how-to-get-the-true-ending/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/04/chrono-cross-walkthrough-part-twenty_39.html"}
+      ]
+    },
+    {
+      "achievement": "ach_nakama1_jinkaku",
+      "tip": {"fr": "Certains personnages s'excluent entre eux : il faut trois parties à la suite en Nouvelle partie + pour croiser tout le monde.", "en": "Some characters exclude each other: it takes three playthroughs in New Game Plus to meet everyone."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/05/chrono-cross-walkthrough-character.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12641-chrono-cross-character-recruitment-guide-how-to-get-all-party-members-missable-characters"}
+      ]
+    }
+  ]
+}

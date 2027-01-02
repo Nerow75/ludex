@@ -1,9 +1,27 @@
 {
   "appid": 2527390,
   "game": "Dead Rising Deluxe Remaster",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "2",
+      "tip": {"fr": "Le plus rapide est de les écraser en voiture dans les tunnels de maintenance, sous le centre commercial.", "en": "The fastest way is to run them over with a car in the Maintenance Tunnels, under the mall."},
+      "spoiler": {"fr": "Prends la décapotable rouge du parking public, au coin nord-ouest du parc. Deux autres voitures attendent dans les tunnels.", "en": "Take the red convertible in the Public Parking, off the north-west corner of the park. Two more cars wait in the tunnels."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509662/article/dead-rising-deluxe-remaster-how-to-level-up-fast-pp-farming/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-rising-deluxe-remaster-mega-guide-early-gun-level-up-fast-farm-prestige-points-and-more"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Le plus rapide est de les écraser en voiture dans les tunnels de maintenance, sous le centre commercial.", "en": "The fastest way is to run them over with a car in the Maintenance Tunnels, under the mall."},
+      "spoiler": {"fr": "Prends la décapotable rouge du parking public, au coin nord-ouest du parc. Deux autres voitures attendent dans les tunnels.", "en": "Take the red convertible in the Public Parking, off the north-west corner of the park. Two more cars wait in the tunnels."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/509662/article/dead-rising-deluxe-remaster-how-to-level-up-fast-pp-farming/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-rising-deluxe-remaster-mega-guide-early-gun-level-up-fast-farm-prestige-points-and-more"}
+      ]
+    },
     {
       "achievement": "4",
       "tip": {"fr": "Ne compte pas sur les armes de mêlée seules : en véhicule, tu écrases des groupes entiers. Consacre-lui une partie, sans suivre l'histoire.", "en": "Do not rely on melee weapons alone: in a vehicle you run over whole groups. Give it a run of its own, without following the story."},

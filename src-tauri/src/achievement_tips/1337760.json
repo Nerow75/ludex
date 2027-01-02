@@ -1,0 +1,241 @@
+{
+  "appid": 1337760,
+  "game": "Potion Permit",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENTS_01",
+      "tip": {"fr": "Automatique dès que tu lances une nouvelle partie.", "en": "Automatic as soon as you start a new game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_02",
+      "tip": {"fr": "Des malades arrivent régulièrement à la clinique. Soigne-les tous au fur et à mesure : rien d'autre à faire.", "en": "Patients come to the clinic regularly. Cure them all as they come: nothing else to do."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_03",
+      "tip": {"fr": "Des malades arrivent régulièrement à la clinique. Soigne-les tous au fur et à mesure : rien d'autre à faire.", "en": "Patients come to the clinic regularly. Cure them all as they come: nothing else to do."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_04",
+      "tip": {"fr": "Chaque malade a un nombre de jours avant d'abandonner. Ne le soigne pas et va dormir jusqu'à la fin du délai. Ta réputation en ville baisse un peu.", "en": "Each patient has a number of days before giving up. Do not cure them and sleep until the time runs out. Your standing in town drops a little."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_05",
+      "tip": {"fr": "Garde-le pour la fin, car chaque échec fait baisser ta réputation. Enchaîne les nuits sans soigner personne.", "en": "Save it for the end, as each failure lowers your standing. Sleep night after night without curing anyone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_06",
+      "tip": {"fr": "Roule partout où tu vas, dès le début : il vient alors tout seul.", "en": "Roll everywhere you go, from the start: it then comes by itself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_08",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_11",
+      "tip": {"fr": "Brasse aussi pour vendre : les potions en trop rapportent de l'argent et font monter le compteur.", "en": "Brew to sell as well: spare potions bring in money and raise the count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_12",
+      "tip": {"fr": "Il faut d'abord acheter la cuisine au Bulk and Build : 1 750 pièces, 275 bois et 325 pierres. Plusieurs plats faits d'un coup ne comptent que pour un : cuisine-les un par un.", "en": "First buy the kitchen at Bulk and Build: 1,750 coins, 275 wood and 325 stone. Several dishes made at once only count as one: cook them one at a time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_13",
+      "tip": {"fr": "Il faut d'abord acheter la cuisine au Bulk and Build : 1 750 pièces, 275 bois et 325 pierres. Plusieurs plats faits d'un coup ne comptent que pour un : cuisine-les un par un.", "en": "First buy the kitchen at Bulk and Build: 1,750 coins, 275 wood and 325 stone. Several dishes made at once only count as one: cook them one at a time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_14",
+      "tip": {"fr": "Il faut d'abord acheter la cuisine au Bulk and Build : 1 750 pièces, 275 bois et 325 pierres. Plusieurs plats faits d'un coup ne comptent que pour un : cuisine-les un par un.", "en": "First buy the kitchen at Bulk and Build: 1,750 coins, 275 wood and 325 stone. Several dishes made at once only count as one: cook them one at a time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_15",
+      "tip": {"fr": "Parle aux habitants et offre-leur des cadeaux pour remplir leur barre, puis fais la quête qu'ils affichent sur le tableau de la ville.", "en": "Talk to villagers and give them gifts to fill their bar, then do the quest they post on the town's bulletin board."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_16",
+      "tip": {"fr": "Remplis la deuxième barre de dix habitants et termine la deuxième quête de chacun.", "en": "Fill the second bar of ten villagers and finish the second quest of each."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_17",
+      "tip": {"fr": "Seuls les personnages que tu peux séduire ont un troisième niveau. Ton journal dit lesquels.", "en": "Only the characters you can romance have a third level. Your journal tells you which ones."},
+      "spoiler": {"fr": "Leano, Martha, Matheo, Reyner, Rue ou Xiao.", "en": "Leano, Martha, Matheo, Reyner, Rue or Xiao."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_18",
+      "tip": {"fr": "Caresse ton chien et nourris-le avec ce qu'il aime.", "en": "Pet your dog and feed it what it likes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_20",
+      "tip": {"fr": "Les meubles s'achètent au Bulk and Build.", "en": "Furniture is bought at Bulk and Build."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_21",
+      "tip": {"fr": "Il te faut la canne à pêche de niveau 2 : la première ne permet pas d'atteindre dix espèces.", "en": "You need the level 2 fishing rod: the first one cannot reach ten species."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_25",
+      "tip": {"fr": "Le tableau est à la mairie et se renouvelle chaque lundi. Prends-y des quêtes toutes les semaines dès qu'il s'ouvre.", "en": "The board is in the Town Hall and refreshes every Monday. Take quests there every week as soon as it opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_26",
+      "tip": {"fr": "Le tableau est à la mairie et se renouvelle chaque lundi. Prends-y des quêtes toutes les semaines dès qu'il s'ouvre.", "en": "The board is in the Town Hall and refreshes every Monday. Take quests there every week as soon as it opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_27",
+      "tip": {"fr": "Coupe, casse et combats tout ce que tu croises dans les zones sauvages : tes récoltes pour les potions font avancer ce compteur.", "en": "Cut, break and fight everything you meet in the wild areas: gathering for your potions moves this count forward."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_28",
+      "tip": {"fr": "Coupe, casse et combats tout ce que tu croises dans les zones sauvages : tes récoltes pour les potions font avancer ce compteur.", "en": "Cut, break and fight everything you meet in the wild areas: gathering for your potions moves this count forward."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_29",
+      "tip": {"fr": "Coupe, casse et combats tout ce que tu croises dans les zones sauvages : tes récoltes pour les potions font avancer ce compteur.", "en": "Cut, break and fight everything you meet in the wild areas: gathering for your potions moves this count forward."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_30",
+      "tip": {"fr": "Coupe, casse et combats tout ce que tu croises dans les zones sauvages : tes récoltes pour les potions font avancer ce compteur.", "en": "Cut, break and fight everything you meet in the wild areas: gathering for your potions moves this count forward."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_31",
+      "tip": {"fr": "Ouvert de 9 h à 18 h, sauf le jeudi. Un bain prend deux heures et rend toute ta vie et ton endurance.", "en": "Open from 9:00 to 18:00, except on Thursdays. A bath takes two hours and restores all your health and stamina."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_32",
+      "tip": {"fr": "Une seule caresse compte par jour. Fais-le chaque matin pour ne pas avoir à attendre à la fin.", "en": "Only one pet counts per day. Do it every morning so you do not have to wait at the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_34",
+      "tip": {"fr": "Il vient tout seul en te servant des points de voyage rapide.", "en": "It comes by itself as you use the fast travel points."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_35",
+      "tip": {"fr": "Le poste est ouvert tous les jours, de 8 h à 22 h.", "en": "The department is open every day, from 8:00 to 22:00."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_36",
+      "tip": {"fr": "L'église est ouverte de 8 h à 17 h, sauf le mercredi.", "en": "The church is open from 8:00 to 17:00, except on Wednesdays."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENTS_37",
+      "tip": {"fr": "Le travail se fait à la mairie, ouverte de 8 h à 15 h, sauf le dimanche.", "en": "The job is in the Town Hall, open from 8:00 to 15:00, except on Sundays."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/potion-permit-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/potion-permit-walkthrough-achievements.html"}
+      ]
+    }
+  ]
+}

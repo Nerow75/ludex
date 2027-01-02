@@ -1,7 +1,7 @@
 {
   "appid": 1971650,
-  "game": "Octopath Traveler II",
-  "checked": "2027-01-01",
+  "game": "OCTOPATH TRAVELER II",
+  "checked": "2027-01-02",
   "hidden": {
     "CLEAR_ODO_KEN_COUPLE_STORY": {"fr": "La lueur du cœur", "en": "By the Light of the Heart"},
     "CLEAR_SIN_TOU_COUPLE_STORY": {"fr": "Le détective et son assistante", "en": "The Detective and His Assistant"},
@@ -15,12 +15,56 @@
   },
   "tips": [
     {
+      "achievement": "CLEAR_ODO_KEN_COUPLE_STORY",
+      "tip": {"fr": "Une histoire facultative, en deux parties.", "en": "An optional story, in two parts."},
+      "spoiler": {"fr": "La première s'ouvre quand Agnéa et Hikari ont tous deux fini leur chapitre 2. La seconde demande d'avoir terminé leurs deux histoires.", "en": "The first opens once Agnea and Hikari have both finished their Chapter 2. The second requires both of their stories to be complete."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13837-octopath-traveler-ii-crossed-paths-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough_72.html"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_SIN_TOU_COUPLE_STORY",
+      "tip": {"fr": "Une histoire facultative, en deux parties.", "en": "An optional story, in two parts."},
+      "spoiler": {"fr": "La première s'ouvre quand Temenos et Throné ont tous deux fini leur chapitre 2. La seconde demande d'avoir terminé leurs deux histoires.", "en": "The first opens once Temenos and Throné have both finished their Chapter 2. The second requires both of their stories to be complete."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13837-octopath-traveler-ii-crossed-paths-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough-cleric.html"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_KUS_KAR_COUPLE_STORY",
+      "tip": {"fr": "Une histoire facultative, en deux parties.", "en": "An optional story, in two parts."},
+      "spoiler": {"fr": "La première s'ouvre quand Castti et Ochette ont toutes deux fini leur chapitre 2. La seconde demande d'avoir terminé leurs deux histoires.", "en": "The first opens once Castti and Ochette have both finished their Chapter 2. The second requires both of their stories to be complete."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13837-octopath-traveler-ii-crossed-paths-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough_26.html"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_GAK_SHO_COUPLE_STORY",
+      "tip": {"fr": "Une histoire facultative, en deux parties.", "en": "An optional story, in two parts."},
+      "spoiler": {"fr": "La première s'ouvre quand Osvald et Partitio ont tous deux fini leur chapitre 2. La seconde demande d'avoir terminé leurs deux histoires.", "en": "The first opens once Osvald and Partitio have both finished their Chapter 2. The second requires both of their stories to be complete."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13837-octopath-traveler-ii-crossed-paths-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough_19.html"}
+      ]
+    },
+    {
       "achievement": "CLEAR_LAST_CHAPTER",
       "tip": {"fr": "Il faut avoir fini les huit histoires principales et les quatre histoires croisées. Un repère apparaît alors sur la carte. Sauvegarde à part avant d'y aller, et équipe les huit personnages.", "en": "You need to have finished the eight main stories and the four crossed stories. A marker then appears on the map. Make a separate save before going there, and equip all eight characters."},
       "spoiler": {"fr": "Le repère est au sud de Cropdale (nom anglais). Allume les quatre flammes bleues avec le miroir, avec les deux bons personnages à chaque fois. Le combat final utilise les huit, vers le niveau 60 ou plus.", "en": "The marker is on the Southern Cropdale Trail. Light the four blue flames with the mirror, with the right two characters each time. The final fight uses all eight, around level 60 or more."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/octopath-traveler-ii-true-ending-extra-stories-guide.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/452065/article/octopath-traveler-2-how-to-fight-the-true-final-boss-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_EPILOGUE",
+      "tip": {"fr": "Après le dernier chapitre, retourne au feu de camp du sentier au sud de Cropdale. Garde-le pour la toute fin : il conclut le jeu.", "en": "After the final chapter, go back to the campfire on the Southern Cropdale Trail. Keep it for the very end: it closes the game."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/octopath-traveler-ii-true-ending-extra-stories-guide.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough-extra.html"}
       ]
     },
     {
@@ -42,11 +86,29 @@
       ]
     },
     {
+      "achievement": "CLEAR_EX_BOSS",
+      "tip": {"fr": "Le combat le plus dur du jeu, au bout d'une suite de quêtes secondaires qui commence très tôt.", "en": "The hardest fight in the game, at the end of a chain of side stories that starts very early."},
+      "spoiler": {"fr": "Rends son sac à Al, puis rapporte trois livres à la bibliothèque de Montwise et aide Al à en traduire un. L'île ??? s'ouvre alors au sud-est de la mer.", "en": "Give Al his bag back, then bring three books to the Montwise library and help Al translate one. The ??? island then opens in the southeast of the sea."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/451649/article/octopath-traveller-2-how-to-fight-the-secret-super-boss-unlocking-island-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough_83.html"}
+      ]
+    },
+    {
       "achievement": "CLEAR_ALL_SUB_STORY",
       "tip": {"fr": "Finis les récits annexes avant de lancer le tout dernier chapitre : il te bloque l'accès aux récits tant qu'il n'est pas terminé. Garde aussi une sauvegarde d'avant.", "en": "Finish the side stories before starting the very last chapter: it locks you out of them until it is done. Keep a save from before it too."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/octopath-traveler-ii-true-ending-extra-stories-guide.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/452065/article/octopath-traveler-2-how-to-fight-the-true-final-boss-secret-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "GET_BATTLE_TASTED_WEAPON",
+      "tip": {"fr": "Tôt dans le jeu, c'est 2 % de chance par duel. Plus tard, des personnages des histoires terminées en portent aussi : tu peux les acheter ou les voler.", "en": "Early on, it is a 2% chance per duel. Later, characters from finished stories carry them too: you can buy or steal them."},
+      "spoiler": {"fr": "Par exemple, Benkei porte la lance au château de Ku.", "en": "For example, Benkei carries the spear at Ku castle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/450449/article/octopath-traveler-2-how-to-get-all-battle-tested-gear-ultimate-weapons-shield-locations-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/03/octopath-traveler-ii-walkthrough-area_22.html"}
       ]
     }
   ]

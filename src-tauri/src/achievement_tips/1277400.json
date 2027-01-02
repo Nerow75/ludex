@@ -1,7 +1,7 @@
 {
   "appid": 1277400,
   "game": "Monster Hunter Stories 2: Wings of Ruin",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "MEDAL_ID_STORY_000": {"fr": "Ami de Kayna", "en": "Friend of Kayna"},
     "MEDAL_ID_STORY_001": {"fr": "Ami d'Alwin", "en": "Friend of Alwin"},
@@ -20,11 +20,52 @@
   },
   "tips": [
     {
+      "achievement": "MEDAL_ID_BATTLE_006",
+      "tip": {"fr": "Ces monstres n'apparaissent qu'une fois l'histoire terminée.", "en": "These monsters only appear once the story is finished."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/monster-hunter-stories-2-how-to-unlock-deviant-monster-hunts/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/elder-lair-monster-hunter-stories-2/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_ID_BATTLE_007",
+      "tip": {"fr": "Les monstres de rang élevé, et donc leurs matériaux, n'arrivent qu'après la fin de l'histoire. Inutile d'y penser avant.", "en": "High rank monsters, and so their materials, only come after the end of the story. No need to think about it before."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11475-monster-hunter-stories-2-post-game-unlocks-high-rank-monsters-8-star-quests-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/monster-hunter-stories-2-rare-eggs-dens/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_ID_BATTLE_008",
+      "tip": {"fr": "Les monstres de rang élevé, et donc leurs matériaux, n'arrivent qu'après la fin de l'histoire. Inutile d'y penser avant.", "en": "High rank monsters, and so their materials, only come after the end of the story. No need to think about it before."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11475-monster-hunter-stories-2-post-game-unlocks-high-rank-monsters-8-star-quests-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/monster-hunter-stories-2-rare-eggs-dens/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_ID_BUDDY_002",
       "tip": {"fr": "Achète un billet d'expédition chez Melynx Inc., contre des capsules. Tu en trouves surtout en fouillant les tanières.", "en": "Buy an expedition ticket from Melynx Inc. with bottle caps. You mostly find those by exploring dens."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/242260/article/monster-hunter-stories-2-how-to-unlock-more-expedition-slots-earn-easy-items/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-stories-2-wings-of-ruin-guide-how-to-get-vital-essence-and-ancient-potions-and-unlock-expeditions"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_ID_COLLECTION_001",
+      "tip": {"fr": "Le plus simple : forge d'abord une armure normale, puis va voir le vendeur d'armures superposées, qui en fait une version à porter pour l'apparence.", "en": "The simplest way: forge a normal armor first, then see the layered armor vendor, who makes a version of it to wear for looks."},
+      "spoiler": {"fr": "Il est à Lulucion, au sud, loin des grands étals.", "en": "He is in Lulucion, in the south, away from the big stalls."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/layered-armor-monster-hunter-stories-2/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/241820/article/monster-hunter-stories-2-6-useful-early-game-tips-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_ID_OTHER_004",
+      "tip": {"fr": "Il s'ouvre après la fin de l'histoire. Chaque zone a sa propre règle : lis-la avant d'entrer, puis adapte ton équipe.", "en": "It opens after the end of the story. Each zone has its own rule: read it before you enter, then adapt your team."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11475-monster-hunter-stories-2-post-game-unlocks-high-rank-monsters-8-star-quests-and-more"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/elder-lair-monster-hunter-stories-2/"}
       ]
     }
   ]
