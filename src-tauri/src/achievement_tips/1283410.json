@@ -1,0 +1,185 @@
+{
+  "appid": 1283410,
+  "game": "Tails of Iron",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "BecomeKing",
+      "tip": {"fr": "Automatique au début de l'histoire.", "en": "Automatic at the start of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "RescueBrothers",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GetTHWeapon",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GetRangedWeapon",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill25Frogs",
+      "tip": {"fr": "C'est l'ennemi le plus courant : il vient tout seul.", "en": "This is the most common enemy: it comes by itself."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteGuardFaction",
+      "tip": {"fr": "C'est la mission d'entraînement du tout début : elle t'apprend à parer et à esquiver.", "en": "This is the training quest at the very start: it teaches you to parry and dodge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "CompleteHunterFaction",
+      "tip": {"fr": "Il y a neuf quêtes, qui s'ouvrent au fil de l'histoire. Repasse voir le panneau de temps en temps.", "en": "There are nine quests, which open as the story goes on. Check the board from time to time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteArenaFaction",
+      "tip": {"fr": "Il y a sept combats, dans la ville des taupes. Le dernier ne s'ouvre qu'après l'histoire.", "en": "There are seven fights, in the mole town. The last one only opens after the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "CollectAllWeaponsAndGear",
+      "tip": {"fr": "L'essentiel se trouve en faisant l'histoire. Pour le reste, entre dans toutes les salles et bats les boss facultatifs.", "en": "Most of it is found by playing the story. For the rest, enter every room and beat the optional bosses."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "CompleteChefsBook",
+      "tip": {"fr": "Il y a quatre repas de trois ingrédients. Deux viennent avec l'histoire, les deux autres avec des quêtes secondaires et les marchands.", "en": "There are four meals of three ingredients. Two come with the story, the other two with side quests and merchants."},
+      "spoiler": {"fr": "Cherche le fromage dans la salle aux statues, la laitue au fond des mines et la viande en boîte chez le marchand de la ville des taupes.", "en": "Look for the cheese in the statue room, the lettuce deep in the mines and the canned meat at the merchant of the mole town."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CollectAllStatues",
+      "tip": {"fr": "Il y en a quatre. Fouille bien le village, et passe voir le marchand des taupes.", "en": "There are four. Search the village well, and visit the mole merchant."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DefeatRatnorRodentson",
+      "tip": {"fr": "C'est un boss facultatif : pense à fouiller les cryptes. Il donne une des meilleures armes du jeu.", "en": "This is an optional boss: remember to search the crypts. It gives one of the best weapons in the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "DefeatRattusAugustus",
+      "tip": {"fr": "Rends d'abord les quatre statues : elles ouvrent sa salle.", "en": "First return the four statues: they open its room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "Collect50MonsterParts",
+      "tip": {"fr": "Les ennemis en laissent tomber : cela vient en jouant.", "en": "Enemies drop them: it comes as you play."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Collect20Iron",
+      "tip": {"fr": "Les ennemis en laissent tomber : cela vient en jouant.", "en": "Enemies drop them: it comes as you play."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Collect20Gold",
+      "tip": {"fr": "L'or vient des quêtes des panneaux : fais les premières et c'est réglé.", "en": "Gold comes from the board quests: do the first ones and it is done."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    },
+    {
+      "achievement": "RepairChef",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RepairSmith",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RepairThroneRoom",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ReturnPowerInMines",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DefeatMoziQueen",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FixTheTravellersWagon",
+      "tip": {"fr": "Trouve le chariot en panne, puis échange 20 morceaux de monstre contre une roue et rapporte-la.", "en": "Find the broken wagon, then trade 20 monster parts for a wheel and bring it back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"}
+      ]
+    }
+  ]
+}

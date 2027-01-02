@@ -1,7 +1,7 @@
 {
   "appid": 2651280,
   "game": "Marvel's Spider-Man 2",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "DefeatSandman": {"fr": "Vous allez avoir besoin d'aide", "en": "You're Gonna Need Help"},
     "CompleteAllMysterioChallenges": {"fr": "Derrière les masques", "en": "Behind the Masks"},
@@ -22,10 +22,36 @@
   },
   "tips": [
     {
+      "achievement": "VisitMayGrave",
+      "tip": {"fr": "Il faut être dans la peau de Peter. Cherche le cimetière, en haut de la carte.", "en": "You must be playing as Peter. Look for the graveyard, at the top of the map."},
+      "spoiler": {"fr": "Le cimetière est tout au nord de Harlem. La tombe est à côté de celle de Ben Parker.", "en": "The graveyard is at the very north of Harlem. The grave is next to Ben Parker's."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ProwlerTechStashes",
+      "tip": {"fr": "Elles s'ouvrent pendant l'histoire et se voient sur la carte. C'est une activité de Miles.", "en": "They open during the story and show on the map. This is an activity for Miles."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "DefeatSandman",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "CompleteAllDistricts",
+      "tip": {"fr": "Fais toutes les activités et trouve tous les objets de chaque quartier, un quartier après l'autre.", "en": "Do every activity and find every collectible in each district, one district at a time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     },
@@ -35,6 +61,22 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "UpgradeAllGadgets",
+      "tip": {"fr": "Ne te force pas : les pièces et jetons gagnés en faisant les activités de la ville suffisent largement.", "en": "No need to grind: the parts and tokens from city activities are more than enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "AllSuits",
+      "tip": {"fr": "Chaque tenue se paie en pièces et en jetons. Fais les activités de la ville : tu en gagnes à chaque fois.", "en": "Each suit costs parts and tokens. Do the city activities: you earn some every time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
       ]
     },
     {
@@ -74,6 +116,16 @@
       "tip": {"fr": "Ces nids n'apparaissent qu'à la fin de l'histoire. Ne les cherche pas avant.", "en": "These nests only show up near the end of the story. Do not look for them before."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "SandmanCollectibles",
+      "tip": {"fr": "Une activité du monde ouvert, disponible très tôt. Elle se voit sur la carte.", "en": "An open-world activity, available very early. It shows on the map."},
+      "spoiler": {"fr": "Ce sont les souvenirs de Marko : bats les ennemis de sable, puis touche le cristal pour voir le souvenir.", "en": "These are Marko's memories: beat the sand enemies, then touch the crystal to see the memory."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
       ]
     },
@@ -123,6 +175,14 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "EmilyMayFoundationQuests",
+      "tip": {"fr": "Il y en a neuf. Elles apparaissent après une mission du début de l'histoire.", "en": "There are nine. They appear after an early story mission."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
       ]
     },
     {
@@ -182,6 +242,14 @@
       ]
     },
     {
+      "achievement": "CompleteAllSpiderBots",
+      "tip": {"fr": "Ils ne sont pas sur la carte : analyse souvent les environs et cherche leur lueur.", "en": "They are not on the map: scan your surroundings often and look for their glow."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "EquipSuitVariant",
       "tip": {"fr": "Vient avec l'histoire : rien à préparer.", "en": "Comes with the story: nothing to prepare."},
       "sources": [
@@ -214,6 +282,15 @@
       ]
     },
     {
+      "achievement": "ConeyIslandHomeRun",
+      "tip": {"fr": "Pars du marbre, touche toutes les bases en courant et reviens au départ.", "en": "Start from home plate, run past every base and come back to the start."},
+      "spoiler": {"fr": "Le stade est au sud de Brooklyn, dans le coin sud-est de la carte.", "en": "The stadium is in south Brooklyn, in the south-east corner of the map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "FindMilesAndPhinTrophy",
       "tip": {"fr": "Il est tout en haut d'un bâtiment du quartier financier. Joue Miles, sinon rien ne se passe.", "en": "It sits at the top of a building in the Financial District. Play as Miles, or nothing happens."},
       "spoiler": {"fr": "Monte au clocher de l'église et fais le tour du petit balcon.", "en": "Climb the church spire and walk around the small balcony."},
@@ -221,6 +298,14 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-how-to-find-the-science-trophy-miles-and-phin-won-together"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/marvels-spider-man-2-phin-and-miles-science-trophy/"},
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "WingsuitConeyIslandToQueens",
+      "tip": {"fr": "Enchaîne les tunnels de vent d'un quartier à l'autre : ils te redonnent de la vitesse sans toucher le sol.", "en": "Chain the wind tunnels from one district to the other: they give you speed back without touching the ground."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
       ]
     },
     {
@@ -232,11 +317,28 @@
       ]
     },
     {
+      "achievement": "FNSM_Howard",
+      "tip": {"fr": "C'est une demande de quartier, sans difficulté. Fais les demandes au fur et à mesure et elle finira par arriver.", "en": "It is a neighborhood request, with nothing hard in it. Do requests as they come and it will show up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
       "achievement": "CollectTechParts",
       "tip": {"fr": "C'est un total gagné sur toute la partie : tu peux dépenser tes pièces sans crainte.", "en": "It counts everything you earn over the game: you can spend your parts freely."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/spider-man-2-ps5-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "AllPhotoLocations",
+      "tip": {"fr": "Disponible presque dès le début. Les lieux s'affichent sur la carte quand tu passes à côté : fais-les en chemin.", "en": "Available almost from the start. Spots show on the map as you pass by: do them along the way."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-spider-man-2/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-2-trophy-guide/"}
       ]
     },
     {

@@ -5,6 +5,54 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "WARMINGUP",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEBUT",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "QUARTERS",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SEMIS",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FINAL",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAMPION",
+      "tip": {"fr": "Automatique en avançant dans la campagne principale.", "en": "Automatic as you move through the main campaign."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "UNTOUCHABLE",
       "tip": {"fr": "Rejoue la première arène : c'est la plus simple. Si tu bloques, l'invincibilité du menu d'assistance n'empêche pas le succès.", "en": "Replay the first arena: it is the easiest. If you are stuck, the invincibility in the assist menu does not block the achievement."},
       "sources": [
@@ -13,11 +61,27 @@
       ]
     },
     {
+      "achievement": "HALFWAY",
+      "tip": {"fr": "Il en faut 55 sur 110. Ils restent acquis, donc vise-en quelques-uns à chaque passage.", "en": "You need 55 out of 110. They stay done, so aim for a few on each run."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "COMPLETIONIST",
       "tip": {"fr": "Chaque défi validé reste acquis, même si tu meurs ensuite. Les aides du menu d'assistance sont permises : elles te coupent seulement des classements en ligne.", "en": "Every completed challenge stays yours, even if you die afterwards. The options of the assist menu are allowed: they only remove you from the online leaderboards."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/347624/article/rollerdrome-how-to-bypass-challenge-requirements/"}
+      ]
+    },
+    {
+      "achievement": "KILLSTREAK",
+      "tip": {"fr": "Prends un des premiers niveaux. Éliminations et jetons ramassés prolongent le combo : garde-en pour les moments creux.", "en": "Pick one of the first levels. Kills and collected tokens extend the combo: save some for quiet moments."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
       ]
     },
     {
@@ -45,11 +109,43 @@
       ]
     },
     {
+      "achievement": "GLUTTONFORPUNISHMENT",
+      "tip": {"fr": "Cette campagne s'ouvre après la principale. Il y a 33 défis, trois par niveau : un combo unique, un temps et un score.", "en": "This campaign opens after the main one. There are 33 challenges, three per level: a single combo, a time and a score."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "NEVEROUTGUNNED",
       "tip": {"fr": "C'est le boss de la fin des quarts de finale. Seul le combat compte, pas l'arène d'avant, et tu peux le reprendre à mi-parcours. L'invincibilité du menu d'assistance marche aussi.", "en": "This is the boss at the end of the quarter finals. Only the fight counts, not the arena before it, and you can restart from halfway. The invincibility in the assist menu works too."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/348142/article/rollerdrome-how-to-beat-the-spider-tank-mk-1-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "THREESACROWD",
+      "tip": {"fr": "Va au premier niveau et attends que les ennemis à batte se regroupent près de toi avant de tirer.", "en": "Go to the first level and wait for the bat enemies to gather near you before firing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SLUGGER",
+      "tip": {"fr": "Choisis un niveau avec peu d'ennemis, et n'utilise que le tir spécial du fusil à pompe, celui au bon moment.", "en": "Pick a level with few enemies, and only use the shotgun's special, well-timed shot."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "READYFORANYTHING",
+      "tip": {"fr": "Le dernier exercice du didacticiel s'ouvre un peu plus tard, dans les premières étapes de la campagne : reviens le faire.", "en": "The last tutorial exercise opens a bit later, in the first stages of the campaign: come back for it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/rollerdrome/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/rollerdrome-trophy-guide/"}
       ]
     },
     {

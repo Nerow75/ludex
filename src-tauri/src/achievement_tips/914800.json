@@ -1,0 +1,195 @@
+{
+  "appid": 914800,
+  "game": "Coffee Talk",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_NEIL_BARISTA": {"fr": "Interstellar support", "en": "Interstellar support"},
+    "ACH_FINISH_GALA_HYDE_ARC": {"fr": "There's a spark", "en": "There's a spark"},
+    "ACH_FINISH_LUA_BAILEYS_ARC": {"fr": "Love of my life", "en": "Love of my life"},
+    "ACH_FINISH_RACHEL_HENRY_ARC": {"fr": "Father and Daughter", "en": "Father and Daughter"},
+    "ACH_SERVE_GALAHAD_WEREWOLF": {"fr": "Gala had a fit!", "en": "Gala had a fit!"},
+    "ACH_SECRET_STORY": {"fr": "God of Caffeine", "en": "God of Caffeine"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_NEW_GAME_FIRST_TIME",
+      "tip": {"fr": "Automatique dès le début du jeu.", "en": "Automatic right from the start of the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRASH_FIRST_TIME",
+      "tip": {"fr": "Prépare une boisson et jette-la au lieu de la servir. Cela n'a aucune conséquence, et le total se garde d'un jour à l'autre.", "en": "Brew a drink and trash it instead of serving it. This has no consequence, and the total carries over from day to day."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BREW_FIRST_TIME",
+      "tip": {"fr": "Automatique dès le début du jeu.", "en": "Automatic right from the start of the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RACHEL_UNLOCKED",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il vient le troisième jour, avec Rachel.", "en": "It comes on the third day, with Rachel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WRONG_BREW_FIRST_TIME",
+      "tip": {"fr": "Sers exprès n'importe quoi d'autre que la boisson demandée.", "en": "Serve anything other than the requested drink on purpose."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_ALL_CHARACTER",
+      "tip": {"fr": "Automatique pendant l'histoire, vers le milieu.", "en": "Automatic during the story, around the middle."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRASH_25_DRINKS",
+      "tip": {"fr": "Prépare une boisson et jette-la au lieu de la servir. Cela n'a aucune conséquence, et le total se garde d'un jour à l'autre.", "en": "Brew a drink and trash it instead of serving it. This has no consequence, and the total carries over from day to day."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LISTEN_ALL_SONG",
+      "tip": {"fr": "Ouvre l'application de musique sur ton téléphone et lance chaque morceau une seconde : pas besoin d'écouter jusqu'au bout.", "en": "Open the music app on your phone and play each song for one second: no need to listen to the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_ONCE",
+      "tip": {"fr": "Impossible à rater : va au bout des 14 jours, puis regarde le générique jusqu'à la fin.", "en": "Cannot be missed: reach the end of the 14 days, then watch the credits to the end."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TIME_SPENT_LATTEART",
+      "tip": {"fr": "Lance un café au lait en mode libre et laisse l'écran de dessin ouvert pendant une heure. Sers ensuite la boisson pour valider.", "en": "Make a latte in free mode and leave the drawing screen open for an hour. Then serve the drink to validate it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_10_DRINK_CHALLENGEMODE",
+      "tip": {"fr": "Chaque bonne boisson ajoute du temps. Va vite sur les commandes simples du début pour garder de l'avance, avec une liste des recettes sous les yeux.", "en": "Each correct drink adds time. Be quick on the easy early orders to build a lead, with a recipe list in front of you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NEIL_BARISTA",
+      "tip": {"fr": "Sers toujours ce que l'on te demande, et regarde la scène après le générique.", "en": "Always serve what you are asked for, and watch the scene after the credits."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_25_DRINK_CHALLENGEMODE",
+      "tip": {"fr": "Chaque bonne boisson ajoute du temps. Va vite sur les commandes simples du début pour garder de l'avance, avec une liste des recettes sous les yeux.", "en": "Each correct drink adds time. Be quick on the easy early orders to build a lead, with a recipe list in front of you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_GALA_HYDE_ARC",
+      "tip": {"fr": "Sers toujours la bonne boisson à ces clients, du début à la fin de l'histoire.", "en": "Always serve these customers the right drink, from the start to the end of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_LUA_BAILEYS_ARC",
+      "tip": {"fr": "Sers toujours la bonne boisson à ces clients, du début à la fin de l'histoire.", "en": "Always serve these customers the right drink, from the start to the end of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FINISH_RACHEL_HENRY_ARC",
+      "tip": {"fr": "Sers toujours la bonne boisson à ces clients, du début à la fin de l'histoire.", "en": "Always serve these customers the right drink, from the start to the end of the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SERVE_GALAHAD_WEREWOLF",
+      "tip": {"fr": "Apprends la recette par cœur avant la fin de l'histoire : ce jour-là, tu ne peux pas consulter ta liste.", "en": "Learn the recipe by heart before the end of the story: on that day, you cannot open your list."},
+      "spoiler": {"fr": "C'est le onzième jour. La recette, dans l'ordre : thé, lait, gingembre.", "en": "This is on day eleven. The recipe, in order: tea, milk, ginger."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "VGKami", "url": "https://vgkami.com/coffee-talk-complete-drink-recipe-list/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SECRET_STORY",
+      "tip": {"fr": "Il se gagne dans une seconde partie. Fais passer les dialogues déjà lus : le jeu s'arrête sur les nouveaux.", "en": "You earn it in a second playthrough. Skip the dialogue you already read: the game stops on the new lines."},
+      "spoiler": {"fr": "Les scènes nouvelles arrivent les jours 1, 3 et 8. Refais ensuite la fin.", "en": "The new scenes come on days 1, 3 and 8. Then replay the ending."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_ALL_DRINK",
+      "tip": {"fr": "L'ordre des ingrédients compte. Termine en mode libre les recettes que l'histoire ne t'a pas demandées.", "en": "The order of the ingredients matters. Finish the recipes the story did not ask for in free mode."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_ALL_CHARCTER_MAX",
+      "tip": {"fr": "Le profil se remplit quand tu sers la bonne boisson. Vise juste à chaque visite.", "en": "The profile fills up when you serve the right drink. Get it right at each visit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"}
+      ]
+    },
+    {
+      "achievement": "ACH_50_DRINK_CHALLENGEMODE",
+      "tip": {"fr": "Chaque bonne boisson ajoute du temps. Va vite sur les commandes simples du début pour garder de l'avance, avec une liste des recettes sous les yeux.", "en": "Each correct drink adds time. Be quick on the easy early orders to build a lead, with a recipe list in front of you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNLOCK_GALLERY",
+      "tip": {"fr": "Il vient avec le reste : l'histoire finie, les profils des clients remplis et chaque fin vue.", "en": "It comes with the rest: the story finished, the customers' profiles filled and every ending seen."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/coffee-talk/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/coffee-talk-trophy-guide/"}
+      ]
+    }
+  ]
+}
