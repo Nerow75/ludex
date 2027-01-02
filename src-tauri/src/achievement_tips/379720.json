@@ -1,0 +1,78 @@
+{
+  "appid": 379720,
+  "game": "DOOM",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ach_1": {"fr": "Tirez jusqu'à ce que mort s'ensuive", "en": "Shoot it Until it Dies"},
+    "ach_2": {"fr": "Ils sont en surnombre ? Aucun souci", "en": "Outnumbered? No Problem"},
+    "ach_3": {"fr": "À qui le tour ?", "en": "Who's Next?"},
+    "ach_5": {"fr": "Dans l'inconnu", "en": "Into the Unknown"},
+    "ach_30": {"fr": "Un vieil ami", "en": "An Old Friend"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_9",
+      "tip": {"fr": "Choisis un module d'arme, achète ses améliorations avec des points d'arme, puis réussis son défi : c'est lui qui débloque la dernière.", "en": "Pick a weapon mod, buy its upgrades with weapon points, then complete its challenge: that is what unlocks the last one."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52809/article/doom-2016-weapon-mods-upgrades-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_10",
+      "tip": {"fr": "Chaque module a son propre défi pour la dernière amélioration. Garde les points d'arme gagnés avec les secrets et les défis de mission, et fais les modules un par un.", "en": "Each mod has its own challenge for the last upgrade. Keep the weapon points earned from secrets and mission challenges, and work through the mods one at a time."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52809/article/doom-2016-weapon-mods-upgrades-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_11",
+      "tip": {"fr": "Les modules viennent des petits drones volants cachés dans les missions. Chacun t'en laisse choisir un : trouve-les tous.", "en": "Mods come from the small floating drones hidden in the missions. Each one lets you pick one: find them all."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52809/article/doom-2016-weapon-mods-upgrades-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_14",
+      "tip": {"fr": "Trouve la borne de carte de chaque niveau : elle marque les objets à ramasser. Améliore aussi le scanner de l'armure Praetor pour les voir de plus loin.", "en": "Find the map terminal in each level: it marks the items to collect. Also upgrade the Praetor Suit's scanner to see them from further away."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/53476/article/doom-2016-find-every-collectible-where-to-find-automaps/"}
+      ]
+    },
+    {
+      "achievement": "ach_19",
+      "tip": {"fr": "Les jetons d'armure se prennent sur les cadavres de gardes d'élite cachés dans les niveaux. Fouille chaque corps en armure que tu croises.", "en": "Suit tokens are taken from the bodies of Elite Guards hidden in the levels. Search every armored corpse you come across."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/53314/article/doom-2016-elite-guard-locations-praetor-points-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_20",
+      "tip": {"fr": "Les jetons d'armure se prennent sur les cadavres de gardes d'élite cachés dans les niveaux. Fouille chaque corps en armure que tu croises.", "en": "Suit tokens are taken from the bodies of Elite Guards hidden in the levels. Search every armored corpse you come across."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/53314/article/doom-2016-elite-guard-locations-praetor-points-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_25",
+      "tip": {"fr": "Équipe une rune et réussis son défi en jouant normalement. Le menu des runes dit quoi faire pour chacune.", "en": "Equip a rune and complete its challenge while playing normally. The rune menu tells you what each one asks for."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52808/article/doom-2016-runes-guide-upgrades-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_26",
+      "tip": {"fr": "Chaque rune a une seule amélioration, gagnée avec un défi à faire quand elle est équipée. Dès qu'un défi est fini, change de rune.", "en": "Each rune has a single upgrade, earned through a challenge done while it is equipped. As soon as one is finished, switch to another rune."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/doom-mega-guide-collectibles-level-up-faster-secrets-multiplayer-tips-tricks-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52808/article/doom-2016-runes-guide-upgrades-locations/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "appid": 235600,
+  "game": "Tom Clancy's Splinter Cell Blacklist",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "SCBL_Ach_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-1-Safehouse.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-2-Insurgent-Stronghold.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-3-American-Consumption.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-4-Private-Estate.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-5-Abandoned-Mill.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-6-Special-Missions-HQ.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-7-Transit-Yards.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-8-Detention-Facility.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-10-American-Fuel.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-11-LNG-Terminal.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Final-Mission-Bunker-F.htm"}
+      ]
+    },
+    {
+      "achievement": "SCBL_Ach_18",
+      "tip": {"fr": "Les améliorations du Paladin, comme le cockpit, s'achètent auprès de Grim entre deux missions. Garde ton argent pour elles si tu vises ce succès.", "en": "Paladin upgrades, such as the cockpit, are bought from Grim between missions. Save your money for them if you are after this achievement."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2013/08/28/tom-clancys-splinter-cell-blacklist-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Splinter-Cell-Blacklist/Mission-2-Insurgent-Stronghold.htm"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "appid": 371660,
+  "game": "Far Cry Primal",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FCPrimal_Ach_20",
+      "tip": {"fr": "Chaque hutte a 2 niveaux, et la grotte de Takkar aussi. Le second demande surtout des peaux, parfois rares : garde celles que tu trouves et chasse les animaux indiqués sur la carte.", "en": "Each hut has 2 levels, and so does Takkar's cave. The second one mostly asks for skins, sometimes rare ones: keep those you find and hunt the animals shown on the map."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_26",
+      "tip": {"fr": "La fronde n'est pas là au départ : construis la hutte de Jayma pour pouvoir la fabriquer, puis vise la tête.", "en": "The sling is not available at first: build Jayma's hut to be able to craft it, then aim for the head."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_28",
+      "tip": {"fr": "Améliore la hutte de Wogah : elle débloque les éclats empoisonnés (« Berserk Shard »). Lance-les sur des groupes, les ennemis touchés s'attaquent entre eux.", "en": "Upgrade Wogah's hut: it unlocks the poisoned Berserk Shards. Throw them at groups and the enemies you hit will turn on each other."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_29",
+      "tip": {"fr": "Améliore une première fois la grotte de Takkar pour débloquer ces bombes. Il faut de la peau et des essaims d'abeilles pour en fabriquer, puis vise des groupes serrés.", "en": "Upgrade Takkar's cave once to unlock these bombs. You need hide and bee clusters to craft them, then aim for tight groups."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_33",
+      "tip": {"fr": "Les pièges viennent de Wogah. Fais-toi repérer, pose le piège entre toi et l'ennemi qui te fonce dessus, et laisse-le marcher dedans.", "en": "Traps come from Wogah. Let yourself be seen, set the trap between you and the charging enemy, and let them walk into it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_43",
+      "tip": {"fr": "Quatre bêtes rares comptent : le dhole, le jaguar noir, le lion noir et le loup rayé. Suis leur trace dans leur zone de chasse et attire-les avec un appât.", "en": "Four rare beasts count: the dhole, the black jaguar, the black lion and the striped wolf. Follow their trail in their hunting ground and lure them with bait."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FCPrimal_Ach_45",
+      "tip": {"fr": "Peintures, mains, bracelets et totems comptent tous ensemble. Ils s'affichent sur la carte à mesure que tu la découvres : ramasse ceux qui sont sur ton chemin.", "en": "Paintings, hands, bracelets and totems all count together. They show up on the map as you uncover it: pick up the ones on your way."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2016/03/03/far-cry-primal-trophy-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-primal-mega-guide-cheats-crafting-unlimited-resources-collectibles-and-more"}
+      ]
+    }
+  ]
+}
