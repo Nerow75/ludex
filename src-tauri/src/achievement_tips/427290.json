@@ -1,0 +1,114 @@
+{
+  "appid": 427290,
+  "game": "Vampyr",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_SHELTER": {"fr": "Pour l'éternité", "en": "From here to eternity"},
+    "ACH_BEGINNING": {"fr": "Présentez, rames !", "en": "At dawn we row"},
+    "ACH_MEAT": {"fr": "Rien qu'une petite bouchée", "en": "Just take a bite"},
+    "ACH_DONTNOD": {"fr": "Miséricorde", "en": "Merciful release"},
+    "ACH_ELEMENTARY": {"fr": "Racines sanglantes", "en": "Bloody roots"},
+    "ACH_DEAL": {"fr": "Entretien avec un vampire", "en": "Interview with the vampire"},
+    "ACH_VENGEANCE": {"fr": "Agneau sacrificiel", "en": "Sacrificial lamb"},
+    "ACH_POLITICS": {"fr": "Préparez-vous à mourir", "en": "Prepare to die"},
+    "ACH_MERCY": {"fr": "La mort de Swansea", "en": "The Dying Swansea"},
+    "ACH_EVIL": {"fr": "Le goût du sang", "en": "A taste for blood"},
+    "ACH_HUMAN": {"fr": "Pas une seule fois", "en": "Not even once"},
+    "ACH_FERGAL": {"fr": "Terrasser la bête", "en": "Defeat the beast"},
+    "ACH_MARY": {"fr": "Je vous salue Mary", "en": "Hail Mary"},
+    "ACH_DORIS": {"fr": "Mort au théâtre", "en": "Death on stage"},
+    "ACH_MACCULLUM": {"fr": "Enterrer la hache de guerre", "en": "Bury the hatchet"},
+    "ACH_DISASTER": {"fr": "Catastrophe surnaturelle", "en": "Unnatural Disaster"},
+    "ACH_LONDON": {"fr": "Londres brûle-t-il ?", "en": "London's burning"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_STRANGE",
+      "tip": {"fr": "Il te faut de l'eau pure, qu'on ne trouve qu'à partir du chapitre 4. Arrose la plante de ton bureau, puis dors trois nuits avant de la regarder à nouveau.", "en": "You need pure water, only available from chapter 4. Water the plant in your office, then sleep three nights before checking it again."},
+      "spoiler": {"fr": "L'eau pure est dans le West End, dans un bâtiment en face de la maison de Kimura Tadao.", "en": "The pure water is in the West End, in a building opposite Kimura Tadao's house."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152534/article/vampyr-how-to-find-the-life-is-strange-easter-egg-unlife-is-strange-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-how-to-save-this-poor-plant-with-water"}
+      ]
+    },
+    {
+      "achievement": "ACH_MORTAL",
+      "missable": true,
+      "tip": {"fr": "Il y en a 20, à réunir avant la fin du chapitre 6. Plusieurs ne s'obtiennent qu'en étreignant un habitant : garde-les pour une partie où tu acceptes de tuer.", "en": "There are 20, to collect before the end of chapter 6. Several only come from embracing a citizen: save them for a run where you accept killing."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152984/article/vampyr-all-weapons-locations-melee-off-hand-ranged-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-all-melee-weapons-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_HUNTER",
+      "missable": true,
+      "tip": {"fr": "Il y en a 11, à réunir avant la fin du chapitre 6. Plusieurs ne s'obtiennent qu'en étreignant leur propriétaire.", "en": "There are 11, to collect before the end of chapter 6. Several only come from embracing their owner."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-all-ranged-weapons-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152984/article/vampyr-all-weapons-locations-melee-off-hand-ranged-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EXTRA",
+      "missable": true,
+      "tip": {"fr": "Il y en a 13, à réunir avant la fin du chapitre 6. Plusieurs ne s'obtiennent qu'en étreignant un habitant.", "en": "There are 13, to collect before the end of chapter 6. Several only come from embracing a citizen."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-all-off-hand-weapons-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152984/article/vampyr-all-weapons-locations-melee-off-hand-ranged-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ELEMENTARY",
+      "missable": true,
+      "tip": {"fr": "Une énigme garde ce souvenir. La solution est la récompense d'une enquête, à condition de rester discret.", "en": "A puzzle guards this recollection. Its solution is the reward of an investigation, as long as you stay discreet."},
+      "spoiler": {"fr": "Accepte l'enquête d'Usher Talltree sous Temple Church, trouve le journal dans le coffre et rends-le sans le lire. Sa récompense donne l'ordre des dalles à fouler dans le passage souterrain.", "en": "Take Usher Talltree's investigation under Temple Church, find the journal in the safe and return it without reading it. His reward gives the order of the floor plates in the underground passage."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152788/article/vampyr-how-to-solve-the-temple-church-puzzle-bloody-roots-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-all-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_GATHERER",
+      "missable": true,
+      "tip": {"fr": "Il y a 30 documents, à réunir avant la fin du chapitre 6 : après, la carte n'est plus libre. Certains demandent de tuer un habitant.", "en": "There are 30 documents, to collect before the end of chapter 6: after that, you can no longer roam the map. Some require killing a citizen."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-all-collectibles-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANARCHY",
+      "tip": {"fr": "Laisse la maladie se répandre sans donner de remède, tue quelques habitants du quartier, puis dors pour mettre à jour son état.", "en": "Let disease spread without giving any medicine, kill a few citizens of the district, then sleep to update its status."},
+      "spoiler": {"fr": "Le sort du pilier de la communauté doit être décidé avant que le quartier puisse tomber.", "en": "The fate of the pillar of the community must be settled before the district can fall."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152726/article/vampyr-how-to-make-all-4-districts-hostile-londons-burning-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-how-to-turn-all-districts-to-hostile-status"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HUMAN",
+      "missable": true,
+      "tip": {"fr": "Du début à la fin, aucune exception. Mordre les ennemis en combat ne compte pas.", "en": "From start to finish, no exception. Biting enemies in combat does not count."},
+      "spoiler": {"fr": "N'étreins aucun habitant. Mise sur la morsure de combat, le soin et un bouclier de sang pour compenser ton niveau plus bas.", "en": "Do not embrace any citizen. Rely on combat bites, healing and a blood shield to make up for your lower level."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152565/article/vampyr-how-to-beat-the-game-without-killing-anyone-not-even-once-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LONDON",
+      "missable": true,
+      "tip": {"fr": "Possible au plus tôt au chapitre 4. Garde une sauvegarde à part, car c'est définitif.", "en": "Possible from chapter 4 at the earliest. Keep a separate save, because it is permanent."},
+      "spoiler": {"fr": "Dors jusqu'à ce que les habitants soient très malades, puis tue-en quelques-uns dans chaque quartier et dors encore. Il y a quatre quartiers, à finir avant la fin du jeu.", "en": "Sleep until the citizens are very ill, then kill a few in each district and sleep again. There are four districts, to finish before the end of the game."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/152726/article/vampyr-how-to-make-all-4-districts-hostile-londons-burning-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/vampyr-how-to-turn-all-districts-to-hostile-status"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampyr/"}
+      ]
+    }
+  ]
+}

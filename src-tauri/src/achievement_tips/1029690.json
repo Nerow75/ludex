@@ -9,57 +9,395 @@
   },
   "tips": [
     {
+      "achievement": "REWARD_1_MEETING_RESISTANCE",
+      "tip": {"fr": "Automatique à la fin de la mission 1.", "en": "Automatic at the end of mission 1."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_2_GATHERING_INTEL",
+      "tip": {"fr": "Automatique à la fin de la mission 2.", "en": "Automatic at the end of mission 2."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_3_THE_KRAKEN_AWAKES",
+      "tip": {"fr": "Automatique à la fin de la mission 3.", "en": "Automatic at the end of mission 3."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_4_INDUSTRIAL_ESPIONAGE",
+      "tip": {"fr": "Automatique à la fin de la mission 4.", "en": "Automatic at the end of mission 4."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_5_BUNKER_BUSTER",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il vient à la fin de la mission 5.", "en": "It comes at the end of mission 5."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_6_BIG_GAME_HUNTER",
+      "tip": {"fr": "Automatique à la fin de la mission 6.", "en": "Automatic at the end of mission 6."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_7_TARGET_AMERICA",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il vient à la fin de la mission 7.", "en": "It comes at the end of mission 7."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_8_THE_KRAKEN_SLEEPS",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il vient à la fin de la mission 8.", "en": "It comes at the end of mission 8."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "REWARD_9_NO_LOOSE_ENDS",
-      "missable": true,
-      "tip": {"fr": "Mission 9, en difficulté Civil : les balles ne tombent pas avec la distance. Prends une lunette à fort zoom et marque ta cible pour lire la distance.", "en": "Mission 9, on Civilian difficulty: bullets don't drop over distance. Use a high-zoom scope and mark your target to read the distance."},
-      "spoiler": {"fr": "Ne tire pas tout de suite : laisse Möller monter en voiture et s'éloigner, puis tire une fois les 600 mètres passés.", "en": "Don't shoot right away: let Möller get in the car and drive off, then fire once he is past 600 metres."},
+      "tip": {"fr": "C'est la mission 9. Joue-la en difficulté Civil, avec une lunette au plus fort zoom, et laisse Möller partir en voiture. Marque-le pour voir la distance et sauvegarde avant de tirer.", "en": "This is mission 9. Play it on Civilian with the strongest scope, and let Möller drive away. Mark him to see the distance and save before you shoot."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-cant-outrun-a-bullet-trophy-guide"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_10_CLIMBING_THE_LADDER",
+      "tip": {"fr": "L'expérience vient de tout : ennemis, objectifs facultatifs, objets à trouver. Fouille bien chaque mission et le rang 40 arrive de lui-même.", "en": "Experience comes from everything: enemies, optional objectives, collectibles. Explore each mission well and rank 40 comes by itself."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_12_BEST_OF_THE_BEST",
+      "tip": {"fr": "Les aides à l'écran disparaissent et le vent compte. Reste discret, prends ton temps et sauvegarde souvent, c'est permis.", "en": "On-screen help is gone and wind matters. Stay stealthy, take your time and save often: it is allowed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_13_OPTIONAL_TASK",
+      "tip": {"fr": "Ils sont répartis sur les huit premières missions. Certains n'apparaissent sur la carte qu'après avoir fouillé des officiers ou lu des documents.", "en": "They are spread over the first eight missions. Some only show on the map once you have searched officers or read documents."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_14_OPPOSING_FORCE",
+      "tip": {"fr": "Lance une partie d'invasion depuis le menu Jouer, puis tue le joueur dont tu envahis la mission avant qu'il ne te trouve.", "en": "Start an invasion game from the Play menu, then kill the player whose mission you invade before they find you."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_15_ENEMY_AT_THE_GATES",
+      "tip": {"fr": "Autorise les invasions de l'Axe dans les options de la campagne, lance une mission et attends. Cela peut être long : continue à jouer pendant ce temps.", "en": "Allow Axis invasions in the campaign options, start a mission and wait. It can take a while, so keep playing in the meantime."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_17_JUST_A_FLESH_WOUND",
+      "tip": {"fr": "Choisis la difficulté Civil et une mission que tu connais, comme la première. N'utilise ni trousse ni bandage.", "en": "Pick Civilian difficulty and a mission you know, such as the first one. Use no medkit and no bandage."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_18_ORGAN_GRINDER",
+      "tip": {"fr": "Il y a huit organes, et ils se cumulent d'un ennemi à l'autre et d'une mission à l'autre. Varie tes points de visée au fusil.", "en": "There are eight organs, and they add up from one enemy and one mission to the next. Vary where you aim with the rifle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/311896/article/sniper-elite-5-all-organs-that-you-can-target-organ-grinder-achievement-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_19_STRATEGIST",
+      "tip": {"fr": "La mission 7 s'y prête bien : elle a deux chars. Fais-toi repérer, puis garde un autre véhicule ennemi entre toi et le canon.", "en": "Mission 7 suits it well, as it has two tanks. Get spotted, then keep another enemy vehicle between you and the gun."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_20_MASTER_OF_PISTOLS",
+      "tip": {"fr": "Chaque arme a sa propre médaille. Ouvre les états de service dans le menu pour voir ce que chacune demande encore.", "en": "Each weapon has its own medal. Open the service record in the menu to see what each one still needs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_21_MASTER_OF_SECONDARIES",
+      "tip": {"fr": "Chaque arme a sa propre médaille. Ouvre les états de service dans le menu pour voir ce que chacune demande encore.", "en": "Each weapon has its own medal. Open the service record in the menu to see what each one still needs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_22_MASTER_OF_RIFLES",
+      "tip": {"fr": "Chaque arme a sa propre médaille. Ouvre les états de service dans le menu pour voir ce que chacune demande encore.", "en": "Each weapon has its own medal. Open the service record in the menu to see what each one still needs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_23_MASTER_AT_ARMS",
+      "tip": {"fr": "Il y a 18 armes : six pistolets, six armes secondaires et six fusils. Débloque-les toutes, puis travaille-les une par une.", "en": "There are 18 weapons: six pistols, six secondaries and six rifles. Unlock them all, then work on them one at a time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_24_GUNSLINGER",
+      "tip": {"fr": "Il se remplit en travaillant la maîtrise de chaque arme de cette catégorie. Le total se garde d'une mission à l'autre.", "en": "It fills up while you work on the mastery of each weapon of this category. The total carries over between missions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_25_SKIRMISHER",
+      "tip": {"fr": "Il se remplit en travaillant la maîtrise de chaque arme de cette catégorie. Le total se garde d'une mission à l'autre.", "en": "It fills up while you work on the mastery of each weapon of this category. The total carries over between missions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_26_SHARPSHOOTER",
+      "tip": {"fr": "Il se remplit en travaillant la maîtrise de chaque arme de cette catégorie. Le total se garde d'une mission à l'autre.", "en": "It fills up while you work on the mastery of each weapon of this category. The total carries over between missions."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_27_THE_LONG_GAME",
+      "tip": {"fr": "Chaque tir mortel ajoute sa distance au total. Prends l'habitude de tirer de loin et il se remplira tout seul.", "en": "Every killing shot adds its distance to the total. Make a habit of shooting from far away and it will fill up by itself."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_28_AMBUSH_KING",
+      "tip": {"fr": "Piège un corps, attire un garde, et sauvegarde juste avant l'explosion. Recharge ensuite cette sauvegarde pour recommencer.", "en": "Trap a body, lure a guard, and save just before the blast. Then reload that save to do it again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_29_PRECISION_IS_KEY",
+      "tip": {"fr": "À faire en même temps que le succès qui demande la même chose au fusil. Pistolets et armes secondaires comptent aussi ici.", "en": "Do it together with the achievement that asks for the same thing with a rifle. Pistols and secondaries count here too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_30_OUT_OF_SCOPE",
+      "tip": {"fr": "Retire la lunette de ton fusil avant la mission pour tirer à la mire.", "en": "Take the scope off your rifle before the mission to shoot with iron sights."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_32_RIGGED_BLOW",
+      "tip": {"fr": "Pose un explosif sur un cadavre, fais venir un garde et sauvegarde une seconde avant l'explosion. Recharge pour cumuler.", "en": "Put an explosive on a body, bring a guard over and save one second before the blast. Reload to add them up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_33_MY_LITTLE_FRIEND",
+      "tip": {"fr": "Les mitrailleuses fixes comptent. Sauvegarde avec une arme lourde en main face à un groupe, tue-le, puis recharge.", "en": "Mounted guns count. Save with a heavy weapon in hand facing a group, kill them, then reload."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_36_DIE_NUSSKNACKER_SWEET",
+      "tip": {"fr": "La mission 1 suffit : vise dès le début un ennemi immobile à plus de 100 mètres, après l'avoir marqué pour voir la distance.", "en": "Mission 1 is enough: right at the start, aim at an enemy standing still over 100 meters away, after marking them to see the distance."},
       "sources": [
         {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"},
-        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-cant-outrun-a-bullet-trophy-guide"}
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-die-nussknacker-sweet-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "REWARD_37_RESOURCEFUL",
+      "tip": {"fr": "Compte toute arme prise sur un ennemi ou ramassée dans le niveau.", "en": "Any weapon taken from an enemy or picked up in the level counts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_38_DER_GEIST",
+      "tip": {"fr": "Une élimination est fantôme tant que personne ne te cherche. Si l'alerte est donnée, attends le calme avant de reprendre.", "en": "A kill is a ghost kill as long as nobody is hunting you. If the alarm is raised, wait for things to calm down."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_39_AS_QUIET_AS_A_MOUSE",
+      "tip": {"fr": "Tire pendant un gros bruit : avions qui passent, générateur ou véhicule saboté. La fenêtre est courte, vise avant.", "en": "Shoot during a loud noise: planes overhead, a sabotaged generator or vehicle. The window is short, so aim first."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_40_CLOSE_QUARTERS",
+      "tip": {"fr": "Approche-toi par derrière et choisis l'élimination mortelle, pas l'assommement. C'est plus simple en difficulté Civil.", "en": "Sneak up from behind and choose the lethal takedown, not the knockout. It is easier on Civilian."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_41_SNAKE_IN_THE_GRASS",
+      "tip": {"fr": "Accroupis-toi dans les hautes herbes jusqu'à être caché, puis tue au corps à corps ou au fusil.", "en": "Crouch in the tall grass until you are hidden, then kill in melee or with your rifle."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     },
     {
       "achievement": "REWARD_42_FROM_PARIS_WITH_LOVE",
-      "tip": {"fr": "Les 41 lettres sont dans les missions 1 à 8, aucune dans la 9. Rien ne se rate : tu peux rejouer une mission. Beaucoup sont sur des soldats : regarde-les aux jumelles, elles montrent ceux qui portent quelque chose.", "en": "All 41 letters are in missions 1 to 8, none in mission 9. Nothing can be missed: you can replay a mission. Many are carried by soldiers: look at them through the binoculars, which show who is carrying something."},
+      "tip": {"fr": "Tout se trouve dans les missions 1 à 8. Ce qui est trouvé reste acquis : rejoue une mission seulement pour ce qui te manque.", "en": "Everything is in missions 1 to 8. What you find stays found: replay a mission only for what you are missing."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
-        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-personal-letters-locations"}
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     },
     {
       "achievement": "REWARD_43_X_FILES",
-      "tip": {"fr": "39 documents dans les missions 1 à 8. Beaucoup sont dans un coffre : prends une charge explosive, il y en a souvent une tout près, ou cherche la clé sur un officier. Le bilan de service montre ce qu'il manque dans chaque mission.", "en": "39 documents in missions 1 to 8. Many are inside a safe: take a satchel charge, there is often one close by, or look for the key on an officer. Your Service Record shows what is missing in each mission."},
+      "tip": {"fr": "Tout se trouve dans les missions 1 à 8. Ce qui est trouvé reste acquis : rejoue une mission seulement pour ce qui te manque.", "en": "Everything is in missions 1 to 8. What you find stays found: replay a mission only for what you are missing."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
-        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-classified-documents-locations"}
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     },
     {
       "achievement": "REWARD_44_FRIEND_OR_FOE",
-      "tip": {"fr": "Trois objets cachés par mission, de la 1 à la 8 : 24 en tout. La mission 9 n'en a aucun. Ils se ramassent dans les bâtiments, alors vide d'abord la zone de ses gardes pour fouiller tranquillement.", "en": "Three hidden items per mission, from 1 to 8: 24 in all. Mission 9 has none. They are picked up inside buildings, so clear the guards first and search in peace."},
+      "tip": {"fr": "Tout se trouve dans les missions 1 à 8. Ce qui est trouvé reste acquis : rejoue une mission seulement pour ce qui te manque.", "en": "Everything is in missions 1 to 8. What you find stays found: replay a mission only for what you are missing."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
-        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-hidden-items-locations"}
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     },
     {
       "achievement": "REWARD_45_STONE_CARVING",
-      "tip": {"fr": "Ce sont des aigles de pierre, trois par mission de la 1 à la 8, presque toujours perchés sur un toit. Cherche-les à la lunette depuis un point haut et tire dessus, même s'ils sont hors de la carte.", "en": "They are stone eagles, three per mission from 1 to 8, nearly always perched on a roof. Look for them through your scope from a high spot and shoot them, even when they are out of bounds."},
+      "tip": {"fr": "Tout se trouve dans les missions 1 à 8. Ce qui est trouvé reste acquis : rejoue une mission seulement pour ce qui te manque.", "en": "Everything is in missions 1 to 8. What you find stays found: replay a mission only for what you are missing."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
-        {"name": "GamingBolt", "url": "https://gamingbolt.com/sniper-elite-5-guide-all-collectibles-and-their-locations"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-stone-eagles-locations"}
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     },
     {
       "achievement": "REWARD_48_WORKBENCH_USER",
-      "tip": {"fr": "Trois établis par mission : un pour les fusils, un pour les armes secondaires, un pour les pistolets. Cherche d'abord les planques de la Résistance et leurs drapeaux.", "en": "Three workbenches per mission: one for rifles, one for secondary weapons, one for pistols. Look first for Resistance safehouses and their flags."},
+      "tip": {"fr": "Il y en a trois dans chacune des huit premières missions.", "en": "There are three in each of the first eight missions."},
       "sources": [
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sniper-elite-5-all-workbenches-locations"},
-        {"name": "Gamer Tweak", "url": "https://gamertweak.com/workbench-locations-sniper-elite-5/"}
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/319526/article/sniper-elite-5-all-workbench-locations-tinkerer-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sniper-elite-5-all-collectible-locations"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_53_ITLL_BUFF_RIGHT_OUT",
+      "tip": {"fr": "Mission 2 : elle est garée dans la cour du château. Une grenade ou un explosif suffit.", "en": "Mission 2: it is parked in the courtyard of the chateau. A grenade or an explosive is enough."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/310382/article/sniper-elite-5-how-to-destroy-mollers-shiny-new-car-itll-buff-right-out-achievement-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_56_SMOOTH_OPERATOR",
+      "tip": {"fr": "Mission 4, au sud : une charge pend à une grue au-dessus du train. Tire sur la grue ou sur la personne aux commandes pour la faire basculer.", "en": "Mission 4, in the south: a load hangs from a crane above the train. Shoot at the crane or its operator to make it swing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/310620/article/sniper-elite-5-how-to-destroy-the-train-in-the-storage-area-locomotion-commotion-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_64_KNIFE_ELITE",
+      "tip": {"fr": "Mission 6, au pont ouest. Marque les trois tireurs d'abord, et surtout n'en abats aucun à distance.", "en": "Mission 6, at the western bridge. Mark the three snipers first, and above all do not shoot any of them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/310632/article/sniper-elite-5-up-close-and-personal-achievement-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_66_VEHICULAR_OMNICIDE",
+      "tip": {"fr": "Mission 7. Il faut des chars, un camion, une voiture, une moto et un bateau. Emporte beaucoup d'explosifs.", "en": "Mission 7. You need tanks, a truck, a car, a motorbike and a boat. Bring plenty of explosives."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314940/article/sniper-elite-5-road-rage-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_67_NO_ASSISTANCE",
+      "tip": {"fr": "C'est le tout dernier tir de la mission 8. Ne retiens pas ta respiration, et baisse la difficulté pour que la balle aille droit.", "en": "It is the very last shot of mission 8. Do not hold your breath, and lower the difficulty so the bullet flies straight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_73A_FOR_YOUR_EYES_ONLY",
+      "tip": {"fr": "C'est la mission 9, la dernière de l'histoire. Joue-la en difficulté Civil et sauvegarde avant de tirer pour pouvoir recommencer.", "en": "This is mission 9, the last of the story. Play it on Civilian and save before you shoot so you can try again."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "REWARD_74_NO_SCOPE_REQUIRED",
+      "tip": {"fr": "C'est la mission 9. Équipe un fusil sans lunette, choisis la difficulté Civil et sauvegarde avant de tirer. Un tir à la tête valide aussi un autre succès.", "en": "This is mission 9. Take a rifle without a scope, pick Civilian and save before you shoot. A headshot also counts for another achievement."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sniper-elite-5/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sniper-elite-5-trophy-guide/"}
       ]
     }
   ]

@@ -31,55 +31,315 @@
   },
   "tips": [
     {
-      "achievement": "trophy.gem_blue",
-      "tip": {"fr": "Pour une fois, ne casse rien.", "en": "For once, break nothing."},
-      "spoiler": {"fr": "Finis le niveau 4-2 (Draggin' On) sans briser une seule caisse, pas même un point de contrôle. Entre dans le bonus puis ressors : il sert de sauvegarde.", "en": "Finish level 4-2 (Draggin' On) without breaking a single crate, not even a checkpoint. Enter the bonus stage and leave it: it works as a checkpoint."},
+      "achievement": "trophy.play_as_coco",
+      "tip": {"fr": "La carte des niveaux s'ouvre après les deux premiers. C'est là que tu changes de personnage, avant de lancer un niveau.", "en": "The level map opens after the first two levels. That is where you switch character, before starting a level."},
       "sources": [
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_tv_stations",
+      "tip": {"fr": "Au tout début du premier niveau, frappe la télévision plusieurs fois pour faire défiler toutes les chaînes.", "en": "At the very start of the first level, hit the TV several times to go through all the channels."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.bizarro_boss_first",
+      "tip": {"fr": "Il faut un mode qui s'ouvre en avançant dans l'histoire. Un seul niveau suffit.", "en": "You need a mode that opens as the story goes on. A single level is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.bizarro_level_all",
+      "tip": {"fr": "Il faut un mode qui s'ouvre en avançant dans l'histoire. Arriver au bout de chaque niveau suffit, sans rien ramasser.", "en": "You need a mode that opens as the story goes on. Just reaching the end of every level is enough, nothing to collect."},
+      "spoiler": {"fr": "Les 43 niveaux comptent, boss compris. Le décor est inversé : apprends d'abord le niveau normal.", "en": "All 43 levels count, bosses included. The scenery is mirrored: learn the normal level first."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.bizarro_level_first",
+      "tip": {"fr": "Il faut un mode qui s'ouvre en avançant dans l'histoire. Un seul niveau suffit.", "en": "You need a mode that opens as the story goes on. A single level is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.bonus_first",
+      "tip": {"fr": "Monte sur une plateforme ronde marquée d'un point d'interrogation, puis va au bout du passage.", "en": "Step on a round platform with a question mark on it, then reach the end of the path."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.checkpoint_race",
+      "tip": {"fr": "Le mode est dans le menu principal, sous Bataille Bandicoot. Une seule partie suffit, et tu peux la jouer sans une autre personne.", "en": "The mode is in the main menu, under Bandicoot Battle. One game is enough, and you can play it without another person."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.crate_combo_clash",
+      "tip": {"fr": "Le mode est dans le menu principal, sous Bataille Bandicoot. Une seule partie suffit, et tu peux la jouer sans une autre personne.", "en": "The mode is in the main menu, under Bandicoot Battle. One game is enough, and you can play it without another person."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.ending_100",
+      "tip": {"fr": "C'est long : il demande presque tout ce qu'il y a à gagner dans les niveaux. Ta progression s'affiche sur la carte.", "en": "This is long: it asks for almost everything there is to earn in the levels. Your progress shows on the map."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.ending_200",
+      "tip": {"fr": "C'est le dernier de tous : garde-le pour la fin.", "en": "This is the last one of all: save it for the end."},
+      "spoiler": {"fr": "Il faut toutes les gemmes des deux modes, les gemmes colorées, toutes les reliques de platine et toutes les reliques parfaites.", "en": "You need every gem in both modes, the colored gems, every platinum relic and every perfect relic."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_blue",
+      "tip": {"fr": "Elle se cache dans un niveau qu'il faut finir d'une façon très particulière.", "en": "It hides in a level you must finish in a very special way."},
+      "spoiler": {"fr": "Termine le niveau Draggin' On (nom anglais) sans casser une seule caisse, points de contrôle compris.", "en": "Finish the level Draggin' On without breaking a single crate, checkpoints included."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
       ]
     },
     {
-      "achievement": "trophy.gem_green",
-      "tip": {"fr": "Une poubelle bouge toute seule : elle cache quelque chose.", "en": "A trash can shakes by itself: it hides something."},
-      "spoiler": {"fr": "Niveau 2-3 (Hit the Road), à l'abri après la première poursuite. Frappe la poubelle de gauche, puis la télécommande, jusqu'à faire exploser la caisse Nitro.", "en": "Level 2-3 (Hit the Road), in the safe spot after the first chase. Hit the trash can on the left, then the remote control, until the Nitro crate explodes."},
+      "achievement": "trophy.gem_clear_50",
+      "tip": {"fr": "Chaque niveau a six gemmes : trois pour les fruits, une pour toutes les caisses, une pour moins de quatre morts et une cachée. Elles se gagnent en plusieurs passages.", "en": "Each level has six gems: three for fruit, one for every crate, one for dying three times at most and one hidden. You can earn them over several runs."},
       "sources": [
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_clear_100",
+      "tip": {"fr": "Chaque niveau a six gemmes : trois pour les fruits, une pour toutes les caisses, une pour moins de quatre morts et une cachée. Elles se gagnent en plusieurs passages.", "en": "Each level has six gems: three for fruit, one for every crate, one for dying three times at most and one hidden. You can earn them over several runs."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_clear_all_bizarro",
+      "tip": {"fr": "Les règles sont les mêmes que pour les gemmes ordinaires. Garde-les pour la fin, quand tu connais bien les niveaux.", "en": "The rules are the same as for the ordinary gems. Save them for the end, once you know the levels well."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.gem_green",
+      "tip": {"fr": "Elle se cache dans un niveau où un objet du décor réagit à tes coups.", "en": "It hides in a level where part of the scenery reacts to your hits."},
+      "spoiler": {"fr": "Niveau Hit the Road (nom anglais) : au premier point de contrôle, frappe la poubelle à gauche, puis la télécommande qui en sort, jusqu'à l'explosion.", "en": "Level Hit the Road: at the first checkpoint, hit the trash can on the left, then the remote that comes out of it, until the blast."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
       ]
     },
     {
       "achievement": "trophy.gem_red",
-      "tip": {"fr": "Regarde bien les murs : un dessin te donne la marche à suivre.", "en": "Look at the walls: a drawing tells you what to do."},
-      "spoiler": {"fr": "Niveau 1-2 (N. Sanity Peak), avant la porte de la salle de Lani-Loli. Marche sur les neuf plateformes dans l'ordre des flèches du dessin.", "en": "Level 1-2 (N. Sanity Peak), before the door to Lani-Loli's room. Step on the nine platforms in the order of the arrows on the drawing."},
+      "tip": {"fr": "Elle se cache vers la fin d'un des premiers niveaux, derrière une petite énigme.", "en": "It hides near the end of one of the first levels, behind a small puzzle."},
+      "spoiler": {"fr": "Niveau N. Sanity Peak (nom anglais) : près de la porte, saute sur les plateformes dans l'ordre montré par la carte au mur.", "en": "Level N. Sanity Peak: near the door, jump on the platforms in the order shown by the map on the wall."},
       "sources": [
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
       ]
     },
     {
       "achievement": "trophy.gem_yellow",
-      "tip": {"fr": "Ne pars pas tout de suite : elle est tout près du départ.", "en": "Do not leave right away: it is very close to the start."},
-      "spoiler": {"fr": "Niveau 5-3 (Run It Bayou), avant de monter sur l'engin. Glisse puis saute vers la droite, prends la plateforme mobile, et saute au-dessus des quatre caisses de gauche.", "en": "Level 5-3 (Run It Bayou), before you get on the ride. Slide jump to the right, take the moving platform, and jump above the four crates on the left."},
+      "tip": {"fr": "Elle flotte au-dessus de caisses : ne les casse pas, elles servent de marches.", "en": "It floats above some crates: do not break them, they work as steps."},
+      "spoiler": {"fr": "Elle est dans le niveau du bayou, Run It Bayou (nom anglais).", "en": "It is in the bayou level, Run It Bayou."},
       "sources": [
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-all-hidden-and-colored-gems-locations"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/210111/article/crash-bandicoot-4-how-to-get-all-4-colored-gems-blue-yellow-green-red-locations/"}
       ]
     },
     {
-      "achievement": "trophy.triple_spin_first",
-      "tip": {"fr": "Ce coup s'obtient en finissant l'histoire. N'appuie pas trop vite : relance le tourbillon quand le précédent se termine.", "en": "You get this move by finishing the story. Do not press too fast: start the next spin as the previous one ends."},
+      "achievement": "trophy.high_jump",
+      "tip": {"fr": "C'est un mouvement de base, qui viendra sans doute tout seul.", "en": "This is a basic move, which will likely come by itself."},
+      "spoiler": {"fr": "Glisse ou accroupis-toi, puis enchaîne un double saut : il monte plus haut.", "en": "Slide or crouch, then chain a double jump: it goes higher."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
-        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.mask_dark_matter",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.mask_gravity",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.mask_phase_shift",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.mask_time_slow",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.pass_and_play",
+      "tip": {"fr": "Active Passer et jouer dans le menu avec deux joueurs, puis termine n'importe quel niveau.", "en": "Turn on Pass N. Play in the menu with two players, then finish any level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.quisine",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_flashback_first",
+      "tip": {"fr": "Ramasse une cassette dans un niveau pour ouvrir son épreuve. N'importe quelle relique suffit.", "en": "Pick up a tape in a level to open its challenge. Any relic will do."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_flashback_platinum_all",
+      "tip": {"fr": "Il y a 21 épreuves, ouvertes par les cassettes des niveaux. Refais-les une par une jusqu'à la relique de platine.", "en": "There are 21 challenges, opened by the tapes in the levels. Replay them one at a time until you get the platinum relic."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_n_sane_all",
+      "tip": {"fr": "Toutes les caisses, toutes les gemmes, aucune mort, en un seul passage. Commence par un niveau court du début.", "en": "Every crate, every gem, no death, all in one run. Start with a short early level."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_n_sane_first",
+      "tip": {"fr": "Toutes les caisses, toutes les gemmes, aucune mort, en un seul passage. Commence par un niveau court du début.", "en": "Every crate, every gem, no death, all in one run. Start with a short early level."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_time_trial_any",
+      "tip": {"fr": "Termine un niveau une fois, relance-le et touche le chronomètre au départ. N'importe quelle relique suffit.", "en": "Finish a level once, start it again and touch the stopwatch at the beginning. Any relic will do."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.relic_time_trial_platinum_all",
+      "tip": {"fr": "Finis d'abord l'histoire : elle donne un mouvement qui fait gagner beaucoup de temps. Les 38 niveaux sans boss comptent.", "en": "Finish the story first: it gives you a move that saves a lot of time. The 38 levels without a boss count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.skin_first",
+      "tip": {"fr": "Gagne les six gemmes d'un niveau pour ouvrir une tenue, puis change-la depuis la carte des niveaux.", "en": "Earn the six gems of a level to open a skin, then put it on from the level map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.triple_spin_first",
+      "tip": {"fr": "Automatique à la fin de l'histoire.", "en": "Automatic at the end of the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
       "achievement": "trophy.triple_spin_win",
-      "tip": {"fr": "Ce coup s'obtient en finissant l'histoire. N'appuie pas trop vite : relance le tourbillon quand le précédent se termine.", "en": "You get this move by finishing the story. Do not press too fast: start the next spin as the previous one ends."},
+      "tip": {"fr": "Il faut un mouvement donné à la fin de l'histoire. Rejoue ensuite un niveau facile.", "en": "You need a move given at the end of the story. Then replay an easy level."},
+      "spoiler": {"fr": "Espace bien tes trois coups : c'est le troisième qui doit toucher l'ennemi.", "en": "Space out your three spins: the third one must hit the enemy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.undying",
+      "tip": {"fr": "N'importe quel niveau convient : rejoue l'un des tout premiers si besoin.", "en": "Any level will do: replay one of the very first if needed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.vhs_first",
+      "tip": {"fr": "La première se trouve dans le niveau Crash Compactor (nom anglais), le quatrième du jeu.", "en": "The first one is in the level Crash Compactor, the fourth of the game."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_bizaroo_tree",
+      "tip": {"fr": "Au tout début du niveau Off-Balance (nom anglais), frappe les branches de l'arbre.", "en": "At the very start of the level Off-Balance, hit the branches of the tree."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
-        {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_cat_in_dumpster",
+      "tip": {"fr": "Niveau Off Beat (nom anglais) : à droite d'un point de contrôle, frappe la benne jusqu'à entendre un miaulement.", "en": "Level Off Beat: to the right of a checkpoint, hit the dumpster until you hear a meow."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_dingo_target_practice",
+      "tip": {"fr": "Niveau Home Cookin' (nom anglais), avec Dingodile : tire sur les cinq panneaux en forme de chauve-souris.", "en": "Level Home Cookin', with Dingodile: shoot the five bat-shaped signs."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
       ]
     },
     {
@@ -89,6 +349,30 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/210112/article/crash-bandicoot-4-how-to-find-the-ridiculous-woah-meme-woah-yeah-easter-egg-guide/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_stfu_nbrio",
+      "tip": {"fr": "Niveau Give It a Spin (nom anglais) : après les premières caisses de TNT, casse le récipient vert d'où sort la voix.", "en": "Level Give It a Spin: after the first TNT crates, smash the green beaker the voice comes from."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_stfu_ngin",
+      "tip": {"fr": "Niveau A Real Grind (nom anglais) : casse le mégaphone à droite, peu après le départ.", "en": "Level A Real Grind: smash the megaphone on the right, soon after the start."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.z_temple_gongs",
+      "tip": {"fr": "Niveau Draggin' On (nom anglais) : frappe chaque gong doré au passage. Presque tous sont en hauteur, il faut sauter.", "en": "Level Draggin' On: hit every golden gong on your way. Most of them hang high up, so jump."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
       ]
     }
   ]

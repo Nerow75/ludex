@@ -1,7 +1,7 @@
 {
   "appid": 1088850,
   "game": "Marvel's Guardians of the Galaxy",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1": {"fr": "Un pari risqué", "en": "A Risky Gamble"},
     "NEW_ACHIEVEMENT_2": {"fr": "La main dans le sac", "en": "Busted"},
@@ -31,30 +31,460 @@
   },
   "tips": [
     {
-      "achievement": "NEW_ACHIEVEMENT_36",
-      "tip": {"fr": "Affaiblis l'animal jusqu'à voir le bouton au-dessus de sa tête, avec Drax tout près de toi. Le jeu choisit lui-même qui répond : si c'est un autre, recharge le point de passage.", "en": "Weaken the beast until the button shows above its head, with Drax close to you. The game picks who answers: if it is someone else, reload the checkpoint."},
-      "spoiler": {"fr": "Ces animaux vivent dans le chapitre 3.", "en": "These beasts appear in Chapter 3."},
+      "achievement": "NEW_ACHIEVEMENT_0",
+      "tip": {"fr": "Presque tout vient avec l'histoire. Le seul vrai piège est l'amende des Cohortes de Nova, qui demande de garder de l'argent. Le choix de chapitre rattrape le reste.", "en": "Almost everything comes with the story. The only real trap is the Nova Corps fine, which asks you to keep some money. Chapter select covers the rest."},
       "sources": [
-        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_5",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_6",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_7",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_8",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_9",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_10",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_11",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_12",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_13",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_14",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_15",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_16",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre.", "en": "Automatic during the story, at the end of a chapter."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_17",
+      "tip": {"fr": "Automatique à la fin de l'histoire, qui compte seize chapitres.", "en": "Automatic at the end of the story, which has sixteen chapters."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_18",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Il arrive à la fin du chapitre 1.", "en": "It comes at the end of Chapter 1."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_19",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est le boss du chapitre 4.", "en": "This is the boss of Chapter 4."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_20",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Le combat a lieu au chapitre 6.", "en": "The fight takes place in Chapter 6."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_21",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "L'affrontement a lieu au chapitre 8.", "en": "The encounter takes place in Chapter 8."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_22",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "L'affrontement a lieu vers la fin du chapitre 11.", "en": "The encounter takes place late in Chapter 11."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_23",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est le boss du chapitre 13.", "en": "This is the boss of Chapter 13."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_24",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est un boss du chapitre 15.", "en": "This is a boss of Chapter 15."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_25",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est le boss final, au chapitre 16.", "en": "This is the final boss, in Chapter 16."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_26",
+      "tip": {"fr": "Les combats donnent des points de capacité. Dépense les premiers dans le menu, onglet des capacités.", "en": "Fights give you ability points. Spend the first ones in the menu, on the abilities screen."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_27",
+      "tip": {"fr": "Chacun des quatre a une première capacité gratuite. Il faut en acheter une de plus à chacun avec tes points.", "en": "Each of the four starts with one free ability. You need to buy one more for every one of them with your points."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_28",
+      "tip": {"fr": "L'histoire donne assez de points pour tout acheter. La dernière capacité de chacun ne s'ouvre qu'en avançant : continue à jouer si elle est encore fermée.", "en": "The story gives enough points to buy everything. Each companion's last ability only opens as you progress: keep playing if it is still locked."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_29",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 3.", "en": "Automatic during the story, in Chapter 3."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_30",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 7.", "en": "Automatic during the story, in Chapter 7."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_31",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 10.", "en": "Automatic during the story, in Chapter 10."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_32",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 13.", "en": "Automatic during the story, in Chapter 13."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_33",
+      "tip": {"fr": "Un équipier à terre porte une icône rouge au-dessus de la tête. Approche-toi et réanime-le.", "en": "A downed teammate has a red icon above their head. Walk up and revive them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_34",
+      "tip": {"fr": "Les capacités de Drax sont les meilleures pour remplir la jauge de chancèlement, sous la barre de vie de l'ennemi.", "en": "Drax's abilities are the best way to fill the stagger meter, under the enemy's health bar."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_35",
+      "tip": {"fr": "Ces ennemis bleus à réacteur dorsal sont au chapitre 7. Affaiblis-en un pour faire apparaître l'Appel aux armes. Le Gardien qui répond est en partie tiré au sort : recharge si ce n'est pas Gamora.", "en": "These blue enemies with jetpacks are in Chapter 7. Weaken one until the Call to Action shows up. Who answers is partly luck: reload if it is not Gamora."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_36",
+      "tip": {"fr": "Ces grosses créatures bleues sont au chapitre 3. Affaiblis-en une, réponds à l'Appel aux armes, et recommence si Drax n'est pas celui qui frappe.", "en": "These big blue creatures are in Chapter 3. Weaken one, answer the Call to Action, and try again if Drax is not the one who strikes."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
       ]
     },
     {
       "achievement": "NEW_ACHIEVEMENT_37",
-      "tip": {"fr": "Affaiblis la brute jusqu'à voir le bouton au-dessus de sa tête. Le jeu choisit lui-même qui répond : si ce n'est pas Groot, recharge le point de passage et recommence.", "en": "Weaken the brute until the button shows above its head. The game picks who answers: if it is not Groot, reload the checkpoint and try again."},
-      "spoiler": {"fr": "Tu en croises dans le chapitre 10.", "en": "You meet them in Chapter 10."},
+      "tip": {"fr": "Les ennemis qui comptent sont aux chapitres 10 et 13. Groot répond rarement à l'Appel aux armes : recharge le point de contrôle jusqu'à ce que ce soit lui.", "en": "Enemies that count are in Chapters 10 and 13. Groot rarely answers the Call to Action: reload the checkpoint until he does."},
       "sources": [
-        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
-        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
       ]
     },
     {
       "achievement": "NEW_ACHIEVEMENT_38",
-      "tip": {"fr": "Affaiblis le robot jusqu'à voir le bouton au-dessus de sa tête. Le jeu choisit lui-même qui répond : si ce n'est pas Drax, recharge le point de passage et recommence.", "en": "Weaken the robot until the button shows above its head. The game picks who answers: if it is not Drax, reload the checkpoint and try again."},
-      "spoiler": {"fr": "Tu en croises dans le chapitre 7.", "en": "You meet them in Chapter 7."},
+      "tip": {"fr": "Ce robot à l'œil laser est au chapitre 7. Affaiblis-le, réponds à l'Appel aux armes, et recommence si ce n'est pas Drax.", "en": "This robot with a laser eye is in Chapter 7. Weaken it, answer the Call to Action, and try again if it is not Drax."},
       "sources": [
-        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/marvels-guardians-of-the-galaxy-all-playstation-trophy-how-to-get-platinum/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_39",
+      "tip": {"fr": "La jauge d'élan est à gauche de l'écran pendant les combats. Enchaîne capacités et éliminations sans temps mort pour la remplir.", "en": "The Momentum gauge is on the left of the screen during fights. Chain abilities and kills without a pause to fill it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_40",
+      "tip": {"fr": "La super attaque est proposée au-dessus d'un ennemi presque mort. Approche-toi et déclenche-la.", "en": "The Flair Attack prompt shows above an enemy that is almost dead. Get close and trigger it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_41",
+      "tip": {"fr": "Achète le Tir chargé à un établi. Fais ensuite chanceler un ennemi faible et achève-le avec ce tir, pas avec autre chose.", "en": "Buy the Charged Shot at a workbench. Then stagger a weak enemy and finish it with that shot, not with anything else."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_42",
+      "tip": {"fr": "Achète cette capacité, puis garde-la pour des ennemis faibles ou déjà blessés : c'est le coup fatal qui compte.", "en": "Buy this ability, then save it for weak or already hurt enemies: the killing blow is what counts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_43",
+      "tip": {"fr": "La capacité s'ouvre tard dans l'histoire. Utilise-la sur un groupe, puis achève les ennemis touchés avant la fin de l'effet.", "en": "The ability opens late in the story. Use it on a group, then finish the affected enemies before the effect ends."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_44",
+      "tip": {"fr": "La capacité s'ouvre tard dans l'histoire et frappe une seule cible très fort. Vise un ennemi ordinaire, ou un plus gros déjà affaibli.", "en": "The ability opens late in the story and hits one target very hard. Aim at an ordinary enemy, or a bigger one that is already weakened."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_45",
+      "tip": {"fr": "La capacité s'ouvre en avançant dans l'histoire et touche une large zone. Lance-la sur un groupe d'ennemis ordinaires.", "en": "The ability opens as the story goes on and hits a wide area. Use it on a group of ordinary enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_46",
+      "tip": {"fr": "C'est la dernière capacité de Groot, ouverte tard dans l'histoire. Lance-la dès qu'un équipier est blessé ou à terre, jusqu'à la fin du jeu.", "en": "This is Groot's last ability, opened late in the story. Use it whenever a teammate is hurt or down, until the end of the game."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_47",
+      "tip": {"fr": "La capacité ne tue pas toujours un ennemi en pleine forme. Blesse d'abord le groupe autour de toi, puis lance-la.", "en": "The ability does not always kill a healthy enemy. Hurt the group around you first, then use it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_48",
+      "tip": {"fr": "Tiens-toi près de Gamora et d'un ennemi, puis frappe au corps à corps sans t'arrêter jusqu'à ce qu'elle te rejoigne.", "en": "Stand near both Gamora and an enemy, then keep hitting in melee until she joins in."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_49",
+      "tip": {"fr": "Tiens-toi près de Drax et d'un ennemi, puis frappe au corps à corps sans t'arrêter jusqu'à ce qu'il te rejoigne.", "en": "Stand near both Drax and an enemy, then keep hitting in melee until he joins in."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_50",
+      "tip": {"fr": "Tiens-toi près de Rocket et d'un ennemi, puis frappe au corps à corps sans t'arrêter. Rocket se bat de loin : suis-le.", "en": "Stand near both Rocket and an enemy, then keep hitting in melee. Rocket fights from range: follow him."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_51",
+      "tip": {"fr": "Tiens-toi près de Groot et d'un ennemi, puis frappe au corps à corps sans t'arrêter jusqu'à ce qu'il te rejoigne.", "en": "Stand near both Groot and an enemy, then keep hitting in melee until he joins in."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_53",
+      "tip": {"fr": "Chaque objet appartient à un seul Gardien et se retrouve ensuite à bord du Milano. Choisis un personnage et cherche les siens d'abord.", "en": "Each item belongs to a single Guardian and then shows up aboard the Milano. Pick one character and look for theirs first."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_56",
+      "tip": {"fr": "Lieux, personnages et factions se remplissent presque seuls. Ramasse surtout les objets de Gardiens et les textes laissés dans les niveaux.", "en": "Places, characters and factions fill up almost by themselves. Focus on Guardian Collectibles and the text logs left in the levels."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_57",
+      "missable": true,
+      "tip": {"fr": "Dépense peu au marché du chapitre 6 et garde environ 9 000 unités jusqu'au chapitre 9, puis choisis de payer. Si tu n'as plus assez, reprends depuis le chapitre 6.", "en": "Spend little at the Chapter 6 market and keep about 9,000 units until Chapter 9, then choose to pay. If you run short, replay from Chapter 6."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_58",
+      "tip": {"fr": "Au chapitre 1, Rocket compte les cibles que chacun détruit dans la Zone de quarantaine. Cherche-les partout et tire avant lui : le score est en haut de l'écran.", "en": "In Chapter 1, Rocket counts the targets each of you destroys in the Quarantine Zone. Look everywhere and shoot first: the score is at the top of the screen."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-guardians-of-the-galaxy-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/marvels-guardians-of-the-galaxy/"}
       ]
     }
   ]

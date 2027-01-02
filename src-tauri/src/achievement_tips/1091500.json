@@ -27,6 +27,54 @@
   },
   "tips": [
     {
+      "achievement": "TheFool",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TheLovers",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TheHermit",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TheWheelOfFortune",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TheHightPriestess",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TheWorld",
+      "tip": {"fr": "Automatique à la fin de l'histoire principale.", "en": "Automatic at the end of the main story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
       "achievement": "TheDevil",
       "missable": true,
       "tip": {"fr": "Un personnage doit être encore en vie à la fin. Le jeu ne te dit pas que tu peux le sauver, et après la mission c'est trop tard.", "en": "One character must still be alive at the end. The game does not tell you that you can save them, and after the mission it is too late."},
@@ -128,11 +176,91 @@
       ]
     },
     {
+      "achievement": "YipMan",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
       "achievement": "IAmMaxTac",
       "tip": {"fr": "Il y en a 17. Approche-toi de la zone : un appel lance la mission et pose le marqueur. Les tuer ne fait pas échouer la mission.", "en": "There are 17. Get close to the area: a call starts the mission and sets the marker. Killing them does not fail it."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/214190/article/cyberpunk-2077-all-17-cyberpsycho-locations-i-am-the-law-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/cyberpunk-2077-cyberpsychos-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThisIsPacifica",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "NoMansLand",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "LittleTokyo",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "LikeFatherLikeSon",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TradeUnion",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "Bladerunner",
+      "tip": {"fr": "Les petits boulots ont une icône jaune et les contrats du NCPD une icône bleue. Filtre la carte et vide le quartier rue par rue.", "en": "Gigs have a yellow icon and NCPD hustles a blue one. Filter the map and clear the district street by street."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "Cyberjunkie",
+      "tip": {"fr": "Passe chez un charcudoc et mets quelque chose dans chaque emplacement. Le moins cher suffit.", "en": "Visit a ripperdoc and put something in every slot. The cheapest implant is enough."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "GunKata",
+      "tip": {"fr": "Les passages où tu joues Johnny Silverhand s'y prêtent bien : son revolver est très puissant. Tire sur trois ennemis groupés, de tout près.", "en": "The parts where you play as Johnny Silverhand suit it well, as his revolver is very strong. Shoot three grouped enemies from very close."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "Gunslinger",
+      "tip": {"fr": "Garde un revolver en main face à des ennemis qui lancent des grenades, et vise la grenade en vol.", "en": "Keep a revolver in hand against enemies who throw grenades, and aim at the grenade as it flies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
       ]
     },
     {
@@ -153,6 +281,15 @@
       ]
     },
     {
+      "achievement": "Roleplayer",
+      "missable": true,
+      "tip": {"fr": "Choisis les réponses marquées par l'origine de ton personnage dès qu'elles apparaissent. Il y en a plus de dix, mais elles ne reviennent pas.", "en": "Pick the answers marked with your character's origin whenever they show up. There are more than ten, but they do not come back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
       "achievement": "NotTheMobile",
       "tip": {"fr": "Ce piratage tombe au hasard sur des ennemis : il faut parfois recommencer plusieurs fois. Vise ensuite un groupe d'ennemis serrés.", "en": "Enemies drop this quickhack at random: you may have to try several times. Then aim at a tight group of enemies."},
       "spoiler": {"fr": "À Pacifica, depuis le point de voyage rapide de la Chapelle, monte l'escalier : les ennemis réunis là peuvent le laisser.", "en": "In Pacifica, from the Chapel fast travel point, climb the stairs: the enemies gathered there can drop it."},
@@ -163,11 +300,59 @@
       ]
     },
     {
+      "achievement": "MustBeTheRats",
+      "tip": {"fr": "Scanne les objets du décor près des ennemis, sans être vu, et sers-t'en pour les distraire. Commence tôt pour ne pas avoir à le refaire à la fin.", "en": "Scan objects near enemies without being seen, and use them as a distraction. Start early so you do not have to grind it later."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "TrueSoldier",
+      "tip": {"fr": "Le total se cumule sur toute la partie, et les ennemis neutralisés sans être tués comptent.", "en": "The total adds up over the whole game, and enemies you knock out without killing count too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "TrueWarrior",
+      "tip": {"fr": "Le total se cumule sur toute la partie, et les ennemis neutralisés sans être tués comptent.", "en": "The total adds up over the whole game, and enemies you knock out without killing count too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "Denied",
+      "tip": {"fr": "Il vient souvent seul. Retiens qui a lancé la grenade et vise cette personne en premier.", "en": "It often comes by itself. Remember who threw the grenade and aim at that person first."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
       "achievement": "Fortuneteller",
       "tip": {"fr": "La mission démarre pendant l'histoire. Il y a ensuite vingt fresques à trouver dans la ville et à scanner.", "en": "The job starts during the story. There are then twenty murals to find around the city and scan."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberpunk-2077-tarot-graffiti-locations/"}
+      ]
+    },
+    {
+      "achievement": "GetMeThereScottie",
+      "tip": {"fr": "Approche-toi de chaque borne pour l'enregistrer. Elles s'affichent sur la carte : fais un tour par quartier.", "en": "Get close to each terminal to register it. They show on the map: go through it district by district."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
+      ]
+    },
+    {
+      "achievement": "YouKnowWhoIAm",
+      "tip": {"fr": "L'histoire seule ne suffit pas. Les missions annexes et les combats contre les gangs font le reste.", "en": "The story alone is not enough. Side jobs and fights with gangs make up the rest."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/cyberpunk-2077/"}
       ]
     },
     {
