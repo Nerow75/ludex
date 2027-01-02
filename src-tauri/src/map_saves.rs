@@ -3,6 +3,7 @@
 //! de la liste faite ici.
 
 mod animal_well;
+mod cassette_beasts;
 mod celeste;
 mod elden_ring;
 mod ender_lilies;
@@ -324,6 +325,17 @@ const SOURCES: &[Source] = &[
         read: Read::Many(animal_well::read),
         title: None,
     },
+    Source {
+        map: 1_321_440,
+        links: include_str!("map_saves/1321440.json"),
+        base: Base::Roaming,
+        folders: &["CassetteBeasts"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Any(".gcpf"),
+        read: Read::One(cassette_beasts::read),
+        title: None,
+    },
 ];
 
 /// Points de la carte, chacun avec ses conditions : une seule vraie suffit.
@@ -379,6 +391,8 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
         }
         Naming::Any(end) => {
             let stem = file.strip_suffix(end).filter(|s| !s.is_empty())?;
+            // `file1.json.gz.gcpf`, chez Godot.
+            let stem = stem.split_once(".json").map_or(stem, |(name, _)| name);
             Some(Name { group: file.into(), number: None, label: Some(stem.into()) })
         }
     }
@@ -616,7 +630,7 @@ mod tests {
     }
 
     /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
-    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (553_420, &["shop"]), (813_230, &["telephone"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (553_420, &["shop"]), (813_230, &["telephone"]), (1_321_440, &["altar"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {

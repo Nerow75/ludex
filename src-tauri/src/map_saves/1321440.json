@@ -1,0 +1,732 @@
+{
+ "01c33bc5": [
+  "encounter_overworld_7_-2_battler"
+ ],
+ "02616a7a": [
+  "encounter_office_5"
+ ],
+ "029eb524": [
+  "harbourtown_apartment3_chest"
+ ],
+ "03bc6901": [
+  "encounter_commune_cultist_2"
+ ],
+ "05278420": [
+  "chest_overworld_6_-5"
+ ],
+ "05bf5e2d": [
+  "encounter_overworld_0_-6_battler"
+ ],
+ "066342fd": [
+  "encounter_aa_cube"
+ ],
+ "06efbaa5": [
+  "overworld_-2_-3_chest"
+ ],
+ "073a54ce": [
+  "chest_overworld_3_-7_mall_roof"
+ ],
+ "0804faa0": [
+  "encounter_overworld_8_-6_cultist"
+ ],
+ "087a5a9a": [
+  "overworld_7_0_chest"
+ ],
+ "0962d51a": [
+  "encounter_overworld_5_0_battler"
+ ],
+ "0af9178f": [
+  "encounter_overworld_1_-4_battler"
+ ],
+ "0c1bb6ac": [
+  "partner/dog"
+ ],
+ "0d836cb2": [
+  "encounter_captain_gladiola"
+ ],
+ "0d9952fa": [
+  "encounter_aa_alice"
+ ],
+ "1103ae2b": [
+  "overworld_6_-2_chest_2"
+ ],
+ "120e1c84": [
+  "encounter_commune_cultist_6"
+ ],
+ "12b52ad9": [
+  "chest_overworld_-4_0"
+ ],
+ "12fd4d73": [
+  "chest_overworld_4_-2"
+ ],
+ "149d3b03": [
+  "encounter_overworld_7_-3_landkeeper"
+ ],
+ "17fe6fdb": [
+  "encounter_office_2"
+ ],
+ "1838c505": [
+  "partner/kayleigh"
+ ],
+ "191ef5bb": [
+  "encounter_nwp_5_-4_cultist"
+ ],
+ "194b9db8": [
+  "cave_marsh_1_chest"
+ ],
+ "195a3174": [
+  "encounter_overworld_8_-1_battler_epicurus"
+ ],
+ "19d78d7d": [
+  "overworld_4_-5_chest1"
+ ],
+ "1aaa870b": [
+  "shipwreck_valve_2"
+ ],
+ "1b04bca1": [
+  "encounter_overworld_6_0_battler"
+ ],
+ "1b9ef643": [
+  "chest_overworld_-5_-3"
+ ],
+ "1bb2414f": [
+  "chest_overworld_-7_-7_b"
+ ],
+ "20333d2a": [
+  "chest_overworld_-5_-6_b"
+ ],
+ "240cc09c": [
+  "encounter_overworld_5_-3_battler_pair"
+ ],
+ "253935f3": [
+  "encounter_overworld_8_-2_battler"
+ ],
+ "25991ca8": [
+  "encounter_overworld_3_-5_battler"
+ ],
+ "2703c65d": [
+  "encounter_office_4"
+ ],
+ "274df137": [
+  "encounter_aa_tower"
+ ],
+ "27eda833": [
+  "chest_overworld_3_-2"
+ ],
+ "2965117c": [
+  "chest_kayleigh_home"
+ ],
+ "2a0ebe48": [
+  "encounter_overworld_7_-3_cultist_newbie"
+ ],
+ "2b2be017": [
+  "encounter_overworld_1_-7_landkeeper2"
+ ],
+ "2c423b05": [
+  "encounter_captain_cybil"
+ ],
+ "2ea42e79": [
+  "encounter_overworld_8_0_battler"
+ ],
+ "2fce2c36": [
+  "encounter_socrates_and_plato"
+ ],
+ "307646f2": [
+  "chest_overworld_4_-6"
+ ],
+ "3496a173": [
+  "encounter_overworld_2_-7_landkeeper"
+ ],
+ "363a647f": [
+  "mall_shop_miscshop_chest"
+ ],
+ "3645c630": [
+  "overworld_7_-1_chest"
+ ],
+ "36e86004": [
+  "overworld_-1_-7_chest_2"
+ ],
+ "37525430": [
+  "encounter_overworld_3_-4_madman"
+ ],
+ "3804fef2": [
+  "encounter_captain_buffy"
+ ],
+ "38748250": [
+  "encounter_overworld_-7_-7_battler"
+ ],
+ "390728de": [
+  "chest_overworld_-6_-5"
+ ],
+ "391e34b4": [
+  "chest_overworld_5_-5"
+ ],
+ "39757d19": [
+  "chest_office5"
+ ],
+ "3992d1a5": [
+  "encounter_overworld_-6_-3_landkeeper1"
+ ],
+ "3abc3864": [
+  "encounter_commune_cultist_8"
+ ],
+ "3c9d7b3f": [
+  "overworld_5_-1_chest"
+ ],
+ "3cd8a3e0": [
+  "OVERWORLD_0_-1_CHEST"
+ ],
+ "3d018168": [
+  "chest_waterloop_switch_grid_on"
+ ],
+ "3e7453e1": [
+  "encounter_nwp_4_-4_cultist"
+ ],
+ "3f8e4018": [
+  "encounter_captain_wallace"
+ ],
+ "404ad0c4": [
+  "overworld_2_-7_chest_1"
+ ],
+ "405de665": [
+  "encounter_captain_cleeo"
+ ],
+ "422e1d70": [
+  "chest_overworld_8_-3"
+ ],
+ "435e8c3f": [
+  "encounter_captain_lodestein"
+ ],
+ "44a3b273": [
+  "encounter_overworld_6_-1_battler"
+ ],
+ "45ee6c31": [
+  "overworld_0_-2_chest"
+ ],
+ "4637182e": [
+  "overworld_1_-1_chest"
+ ],
+ "467a059c": [
+  "chest_overworld_1_-6"
+ ],
+ "46e7b1f0": [
+  "encounter_aa_mourningstar"
+ ],
+ "472accaf": [
+  "chest_commune_key_rusted"
+ ],
+ "48cec33f": [
+  "chest_overworld_-6_-4"
+ ],
+ "48e79fe8": [
+  "cave_marsh_2_chest"
+ ],
+ "4b4d2db5": [
+  "chest_autumn_hill_gear_cave"
+ ],
+ "4bcef999": [
+  "encounter_aa_robin"
+ ],
+ "4cb845ed": [
+  "overworld_2_-2_rock_chest"
+ ],
+ "4ea1a34c": [
+  "encounter_overworld_1_-5_battler"
+ ],
+ "4eef9f09": [
+  "chest_office3"
+ ],
+ "4f919a04": [
+  "encounter_captain_zedd"
+ ],
+ "52551d17": [
+  "chest_overworld_-7_-7_a"
+ ],
+ "53828204": [
+  "chest_overworld_5_-3"
+ ],
+ "53b7871b": [
+  "mall_empty_shop_chest"
+ ],
+ "540d7948": [
+  "encounter_overworld_3_-4_wannabe"
+ ],
+ "541eb618": [
+  "encounter_overworld_-2_-5_battler_zhuangzi"
+ ],
+ "546a524e": [
+  "encounter_overworld_5_-2_battler"
+ ],
+ "55549305": [
+  "encounter_commune_cultist_7"
+ ],
+ "55e998ad": [
+  "chest_parkcave2_1"
+ ],
+ "56e0c5d8": [
+  "encounter_overworld_4_-6_battler_aristotle"
+ ],
+ "576fec73": [
+  "encounter_overworld_-7_-2_landkeeper"
+ ],
+ "58bfd850": [
+  "encounter_aa_monarch"
+ ],
+ "5a98c19b": [
+  "chest_overworld_8_-6"
+ ],
+ "5bc65dac": [
+  "encounter_overworld_-1_-6_battler2"
+ ],
+ "5d6d88eb": [
+  "HouseWest3_fridge"
+ ],
+ "5d6fb76b": [
+  "encounter_overworld_0_-5_battler"
+ ],
+ "61bfa43b": [
+  "encounter_commune_cultist_4"
+ ],
+ "62cc3466": [
+  "encounter_overworld_0_-5_battler_diogenes"
+ ],
+ "641aa47a": [
+  "encounter_overworld_7_-3_battler"
+ ],
+ "6467b99f": [
+  "encounter_commune_cultist_5"
+ ],
+ "6a274813": [
+  "chest_overworld_-7_0"
+ ],
+ "6cacd5ca": [
+  "chest_office1"
+ ],
+ "6e39363a": [
+  "encounter_office_3"
+ ],
+ "71210292": [
+  "chest_cave_averevoir"
+ ],
+ "721da0ed": [
+  "encounter_overworld_6_-6_cultist"
+ ],
+ "7260d357": [
+  "encounter_overworld_5_-6_battler"
+ ],
+ "740b597e": [
+  "encounter_nwp_ranger_recruiter_2_-4"
+ ],
+ "75935176": [
+  "overworld_7_-2_chest_2"
+ ],
+ "793431bf": [
+  "encounter_overworld_-4_-7_battler"
+ ],
+ "793fb8d3": [
+  "encounter_overworld_7_-7_landkeeper"
+ ],
+ "7a603646": [
+  "overworld_8_-1_chest_2"
+ ],
+ "7c9ffbb7": [
+  "chest_cave_meadow_1"
+ ],
+ "7eb2b0b7": [
+  "encounter_overworld_-1_-3_landkeeper"
+ ],
+ "7fe1c391": [
+  "encounter_overworld_6_-3_battler"
+ ],
+ "80581dd0": [
+  "encounter_commune_cultist_9"
+ ],
+ "805e436e": [
+  "chest_overworld_-1_-2"
+ ],
+ "814f0a44": [
+  "encounter_captain_heather"
+ ],
+ "81d8bcde": [
+  "chest_overworld_-3_-3"
+ ],
+ "82148306": [
+  "chest_overworld_3_0"
+ ],
+ "827f4668": [
+  "chest_overworld_-3_-1_b"
+ ],
+ "82abd554": [
+  "partner/felix"
+ ],
+ "83241200": [
+  "chest_overworld_5_-7"
+ ],
+ "832ceddb": [
+  "chest_overworld_0_-6"
+ ],
+ "848e877e": [
+  "encounter_overworld_5_-5_battler_darwin"
+ ],
+ "850ac837": [
+  "spider_cave_3_chest_1"
+ ],
+ "85297a3f": [
+  "chest_overworld_3_-7"
+ ],
+ "871453e2": [
+  "overworld_0_-3_chest"
+ ],
+ "88152b3a": [
+  "partner/eugene",
+  "partner/eugine"
+ ],
+ "89001f19": [
+  "overworld_-1_-6_chest_1"
+ ],
+ "8a489db9": [
+  "chest_overworld_-5_-7"
+ ],
+ "8ac08a76": [
+  "overworld_6_-2_chest"
+ ],
+ "8d3b2059": [
+  "chest_dungeon_meadow_room2"
+ ],
+ "9054880a": [
+  "encounter_overworld_4_-5_battler"
+ ],
+ "907b10b7": [
+  "encounter_office_3"
+ ],
+ "909ad31d": [
+  "encounter_overworld_-4_-4_battler"
+ ],
+ "914c95d4": [
+  "chest_woods_cave_1"
+ ],
+ "9215444e": [
+  "encounter_overworld_4_-7_landkeeper"
+ ],
+ "9239f084": [
+  "shipwreck_valve_1"
+ ],
+ "9377db71": [
+  "chest_waterloop_lying_right"
+ ],
+ "93b96795": [
+  "overworld_7_-2_chest_1"
+ ],
+ "9458afb9": [
+  "cave_deadlands_1_chest"
+ ],
+ "950d9f8b": [
+  "partner/meredith"
+ ],
+ "96102e1c": [
+  "dungeon_glowshroom_cave2_chest"
+ ],
+ "980255ea": [
+  "cave_new_wirral_park_1_chest"
+ ],
+ "983b6ebc": [
+  "cabinet_town_hall"
+ ],
+ "98814581": [
+  "overworld_8_-1_chest_1"
+ ],
+ "9a1696a0": [
+  "cave_outskirts_pipe_chest"
+ ],
+ "9a91bd96": [
+  "chest_overworld_-4_-6"
+ ],
+ "9bbe8dc9": [
+  "encounter_captain_codey"
+ ],
+ "9f857bd1": [
+  "encounter_overworld_6_-4_cultist"
+ ],
+ "9f8bf339": [
+  "chest_parkcave2_2"
+ ],
+ "a087ebf0": [
+  "overworld_-2_-6_chest"
+ ],
+ "a0a0f727": [
+  "chest_overworld_3_-3"
+ ],
+ "a1eb7754": [
+  "chest_overworld_4_-7"
+ ],
+ "a2fec8a7": [
+  "chest_dungeon_meadow_garden"
+ ],
+ "a3239ea2": [
+  "cave_lakeside_2_chest"
+ ],
+ "a55e942e": [
+  "chest_overworld_-4_-3"
+ ],
+ "a631870b": [
+  "encounter_overworld_-5_-6_battler"
+ ],
+ "a6f0718f": [
+  "encounter_office_5"
+ ],
+ "a6f69567": [
+  "overworld_-2_-3_chest_2"
+ ],
+ "a77f4d37": [
+  "chest_overworld_-3_-5"
+ ],
+ "a9652b74": [
+  "chest_overworld_-3_-1_a"
+ ],
+ "a9f26af9": [
+  "encounter_overworld_1_-7_landkeeper"
+ ],
+ "abfe9e67": [
+  "encounter_overworld_-2_-7_battler"
+ ],
+ "ad0c3a74": [
+  "cave_mt_wirral_2_chest"
+ ],
+ "ae337a57": [
+  "chest_overworld_-5_-6_a"
+ ],
+ "ae431975": [
+  "encounter_office_1"
+ ],
+ "ae51e4cc": [
+  "chest_overworld_6_-3"
+ ],
+ "ae5fc7a2": [
+  "chest_overworld_-6_-2"
+ ],
+ "aeb869de": [
+  "chest_overworld_-3_-7"
+ ],
+ "af4ebec0": [
+  "chest_viola_intro"
+ ],
+ "b0ea25f8": [
+  "encounter_overworld_2_-5_ranger"
+ ],
+ "b25bb713": [
+  "encounter_overworld_3_-4_landkeeper"
+ ],
+ "b292a5bd": [
+  "chest_office4"
+ ],
+ "b32fc964": [
+  "overworld_-2_-5_chest"
+ ],
+ "b3efdcbb": [
+  "overworld_2_-6_chest"
+ ],
+ "b408137a": [
+  "chest_overworld_2_-3"
+ ],
+ "b47e2819": [
+  "cave_mt_wirral_1_chest"
+ ],
+ "b4e9fe53": [
+  "chest_office2"
+ ],
+ "b627bda7": [
+  "overworld_6_0_chest"
+ ],
+ "b6b732ef": [
+  "overworld_-1_-7_chest_1"
+ ],
+ "b89d4f0f": [
+  "encounter_overworld_1_-6_battler_decartes"
+ ],
+ "b8ab5cb4": [
+  "chest_overworld_7_-3"
+ ],
+ "ba8d9ab8": [
+  "chest_overworld_0_-7"
+ ],
+ "bb0f1584": [
+  "encounter_overworld_3_-7_battler"
+ ],
+ "bb4c6370": [
+  "encounter_commune_cultist_1"
+ ],
+ "bb4ee96f": [
+  "chest_overworld_7_-4"
+ ],
+ "bbf33d6d": [
+  "encounter_overworld_5_-7_battler_pair"
+ ],
+ "be07af33": [
+  "encounter_office_4"
+ ],
+ "be1449c7": [
+  "encounter_overworld_-1_-6_battler_jackie"
+ ],
+ "bfd88c3c": [
+  "mall_chest_bookshop"
+ ],
+ "c349437a": [
+  "encounter_office_2"
+ ],
+ "c4bc1be4": [
+  "encounter_overworld_7_-4_cultist_newbie"
+ ],
+ "c6b6e361": [
+  "encounter_overworld_6_-2_historian"
+ ],
+ "c7b998ce": [
+  "chest_waterloop_switch_grid_off"
+ ],
+ "c7bcda70": [
+  "cave_deadlands_3_chest"
+ ],
+ "c83dd9d8": [
+  "encounter_overworld_-2_-4_battler_diveal_keeper"
+ ],
+ "c86dc9ed": [
+  "encounter_overworld_8_-5_cultist"
+ ],
+ "c9894e59": [
+  "encounter_aa_puppet"
+ ],
+ "c9a69289": [
+  "encounter_overworld_6_-5_cultist"
+ ],
+ "ca1f53c5": [
+  "encounter_overworld_4_-3_wannabe"
+ ],
+ "cb8225c8": [
+  "encounter_captain_skip"
+ ],
+ "cd205de9": [
+  "cave_lake_1_chest"
+ ],
+ "cd768ccc": [
+  "encounter_overworld_7_-1_nevermort_fan_npc"
+ ],
+ "ce69f5de": [
+  "overworld_-5_-4_chest"
+ ],
+ "cf3f93eb": [
+  "encounter_overworld_8_-3_cultist"
+ ],
+ "cfd1b5b4": [
+  "chest_autumn_hill_gate_autumn_cave_1"
+ ],
+ "d0a8b342": [
+  "overworld_-1_-6_chest_2"
+ ],
+ "d10952ab": [
+  "chest_overworld_-6_-1"
+ ],
+ "d1bf74c0": [
+  "encounter_captain_dreadful"
+ ],
+ "d1dde029": [
+  "chest_shipyard_ship_chimney"
+ ],
+ "d2627ea9": [
+  "chest_overworld_8_-7"
+ ],
+ "d2676dda": [
+  "chest_waterloop_optional_dash_reward"
+ ],
+ "d39fb9a8": [
+  "encounter_captain_judas"
+ ],
+ "d536ef9f": [
+  "encounter_overworld_3_-6_cultist"
+ ],
+ "d5b70e2b": [
+  "encounter_office_1"
+ ],
+ "d5d68eab": [
+  "harbourtown_station_chest1"
+ ],
+ "d82bfcc4": [
+  "encounter_overworld_-3_0"
+ ],
+ "deeece75": [
+  "encounter_nwp_ranger_wannabe_2_-4"
+ ],
+ "dfb69cfe": [
+  "encounter_commune_cultist_3"
+ ],
+ "e0f56d34": [
+  "encounter_overworld_0_-4_battler"
+ ],
+ "e189d018": [
+  "chest_overworld_-3_-6"
+ ],
+ "e20ac82a": [
+  "encounter_dungeon_graveyard_landkeeper"
+ ],
+ "e23f89ab": [
+  "partner/viola"
+ ],
+ "e5f40d30": [
+  "chest_overworld_-7_-3"
+ ],
+ "e664ff44": [
+  "encounter_overworld_-2_-3_battler"
+ ],
+ "e7ea7c98": [
+  "dungeon_landkeeper_secret_chest_2"
+ ],
+ "e9e585d1": [
+  "encounter_overworld_-6_-1_landkeeper1"
+ ],
+ "ebe239ce": [
+  "encounter_overworld_6_-2_landkeeper"
+ ],
+ "ebf89ba8": [
+  "encounter_aa_mammon"
+ ],
+ "ed153a6b": [
+  "shipwreck_chest_1"
+ ],
+ "ee23a688": [
+  "encounter_overworld_-4_-3_battler"
+ ],
+ "efe1a9f4": [
+  "chest_overworld_2_-4"
+ ],
+ "f0824116": [
+  "chest_parkcave3_1"
+ ],
+ "f10bd8bf": [
+  "encounter_overworld_7_-6_cultist_pair"
+ ],
+ "f147ab90": [
+  "overworld_5_-2_chest"
+ ],
+ "f14e81ad": [
+  "dungeon_landkeeper_secret_chest_1"
+ ],
+ "f47512b5": [
+  "encounter_overworld_-2_-6_landkeeper"
+ ],
+ "f65ff14d": [
+  "chest_overworld_-3_0"
+ ],
+ "f6d5c289": [
+  "chest_station_mountain_entrance"
+ ],
+ "f878a879": [
+  "chest_overworld_8_-5"
+ ],
+ "f88c1bf0": [
+  "encounter_overworld_-2_-1_landkeeper"
+ ],
+ "feab8768": [
+  "encounter_overworld_5_-1_battler"
+ ],
+ "ff6d851b": [
+  "encounter_aa_lamento_mori"
+ ]
+}
