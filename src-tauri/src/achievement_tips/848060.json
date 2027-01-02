@@ -5,6 +5,22 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ALLSTARS_ACH",
+      "tip": {"fr": "Le jeu en compte 108 : tu n'as pas besoin des trois étoiles partout.", "en": "The game has 108 of them: you do not need three stars everywhere."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FIRSTBLOOD_ACH",
+      "tip": {"fr": "Automatique dès le premier combat.", "en": "Automatic in the very first fight."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "DECAPITATION_ACH",
       "tip": {"fr": "Achète la compétence de décapitation à l'entraînement, puis achève les ennemis quand leur vie est basse : à pleine vie, le coup ne compte pas.", "en": "Buy the decapitation skill at the training ground, then finish enemies when their health is low: at full health the hit does not count."},
       "sources": [

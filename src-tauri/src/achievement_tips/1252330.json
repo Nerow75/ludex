@@ -51,12 +51,60 @@
       ]
     },
     {
+      "achievement": "ach_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
+      ]
+    },
+    {
       "achievement": "ach_7",
       "tip": {"fr": "Les symboles à relever changent d'une partie à l'autre : note les tiens, une solution lue ailleurs ne marchera pas.", "en": "The symbols to note down change from one game to the next: write down yours, a solution read elsewhere will not work."},
       "spoiler": {"fr": "Les quatre pictogrammes sont dans la forteresse de Fia. Ils donnent l'ordre des cassettes de la machine de Charlie, à Fristad Rock.", "en": "The four pictograms are in Fia's fortress. They give the tape order for Charlie's machine, in Fristad Rock."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/260235/article/deathloop-how-to-kill-charlie-fia-at-the-same-time-violent-delights-guide/"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-pictograms-charlie-fia-fortress-afternoon-delight/"}
+      ]
+    },
+    {
+      "achievement": "ach_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/deathloop-trophy-guide-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"}
       ]
     },
     {

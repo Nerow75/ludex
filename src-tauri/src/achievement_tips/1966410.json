@@ -21,6 +21,94 @@
   },
   "tips": [
     {
+      "achievement": "DA_ACH_END_CHAPTER01",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER02",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER03",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER04",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER05",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER06",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER07",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER08",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER09",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER10",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_END_CHAPTER11",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
       "achievement": "DA_ACH_ALL_GLYPH",
       "tip": {"fr": "Il y en a 8, tous à activer avec le scanner. Un chapitre terminé se rejoue depuis le menu.", "en": "There are 8, all activated with the scanner. A finished chapter can be replayed from the menu."},
       "sources": [
@@ -34,6 +122,33 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_FIRST_SING",
+      "tip": {"fr": "Il vient tôt dans l'histoire, dès ta première rencontre avec ce qui le déclenche.", "en": "It comes early in the story, the first time you meet what triggers it."},
+      "spoiler": {"fr": "L'occasion se présente dans le chapitre 2.", "en": "The chance comes in chapter 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_FIRST_GLYPH",
+      "tip": {"fr": "Il vient tôt dans l'histoire, dès ta première rencontre avec ce qui le déclenche.", "en": "It comes early in the story, the first time you meet what triggers it."},
+      "spoiler": {"fr": "L'occasion se présente dans le chapitre 2.", "en": "The chance comes in chapter 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_FIRST_ECHO",
+      "tip": {"fr": "Il vient tôt dans l'histoire, dès ta première rencontre avec ce qui le déclenche.", "en": "It comes early in the story, the first time you meet what triggers it."},
+      "spoiler": {"fr": "L'occasion se présente dans le chapitre 2.", "en": "The chance comes in chapter 2."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
       ]
     },
     {
@@ -77,6 +192,15 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/aphelion-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "DA_ACH_DIEFROZEN",
+      "tip": {"fr": "Il faut perdre exprès, plusieurs fois, dans un chapitre précis.", "en": "You have to lose on purpose, several times, in one specific chapter."},
+      "spoiler": {"fr": "Dans le chapitre 7, reste à découvert dans la tempête jusqu'à mourir, trois fois.", "en": "In chapter 7, stay exposed in the storm until you die, three times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/aphelion-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/aphelion"}
       ]
     },
     {

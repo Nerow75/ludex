@@ -16,6 +16,102 @@
   },
   "tips": [
     {
+      "achievement": "ach01",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach02",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach03",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach04",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach05",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach06",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach07",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach08",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach09",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach10",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach11",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach12",
+      "tip": {"fr": "Automatique à la fin du chapitre, impossible à rater.", "en": "Automatic at the end of the chapter, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/dead-space-remake-trophaeen-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ach13",
       "missable": true,
       "tip": {"fr": "C'est la mission annexe « Premeditated Malpractice » (nom anglais). Finis-la avant la fin de l'épisode 11.", "en": "This is the side mission \"Premeditated Malpractice\". Finish it before the end of chapter 11."},
@@ -167,6 +263,15 @@
       ]
     },
     {
+      "achievement": "ach36",
+      "tip": {"fr": "Il faut que le coup de pied achève l'ennemi. Garde-le pour les toutes petites créatures, qui en meurent d'un coup.", "en": "The stomp has to finish the enemy off. Save it for the very small creatures, which die from a single one."},
+      "spoiler": {"fr": "Les plus simples sont celles que lâchent les Guardians et les Dividers.", "en": "The easiest are the ones released by Guardians and Dividers."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "ach37",
       "tip": {"fr": "Il faut aussi les 21 améliorations à installer sur les armes. Les composants à dépenser sont dans de petites boîtes accrochées aux murs : lève les yeux.", "en": "You also need the 21 upgrades to install on your weapons. The nodes you spend are in small boxes hanging on walls, so look up."},
       "sources": [
@@ -216,12 +321,36 @@
       ]
     },
     {
+      "achievement": "ach42",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
       "achievement": "ach43",
       "tip": {"fr": "Impossible à rater. Avant de commencer, ramasse tout ce qui flotte dans la salle et garde de quoi te soigner.", "en": "Cannot be missed. Before you start, grab everything floating in the room and keep some healing."},
       "spoiler": {"fr": "Épisode 6. Esquive chaque tentacule sur le côté, puis tire sur sa partie jaune. Ensuite vise la gueule et renvoie ses projectiles avec la télékinésie. À la fin, l'air baisse vite : ne t'occupe que de la gueule.", "en": "Chapter 6. Strafe away from each tentacle, then shoot its yellow part. Next aim at the mouth and throw its projectiles back with Kinesis. At the end, air drops fast: focus on the mouth only."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/435899/article/dead-space-remake-how-to-beat-the-leviathan-boss-fight/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-beat-leviathan-dead-space-remake/"}
+      ]
+    },
+    {
+      "achievement": "ach44",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "ach45",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dead-space-2023-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dead-space-remake-guide-how-to-unlock-all-trophies-and-achievements"}
       ]
     },
     {

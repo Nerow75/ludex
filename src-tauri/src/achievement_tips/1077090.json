@@ -59,6 +59,30 @@
         {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
       ]
+    },
+    {
+      "achievement": "GOLD_1",
+      "tip": {"fr": "L'or vient tout seul en avançant : ramasse les pièces et les diamants que tu croises, sans refaire de niveau exprès.", "en": "Gold comes on its own as you progress: pick up the coins and diamonds you come across, no need to replay levels for it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GOLD_2",
+      "tip": {"fr": "L'or vient tout seul en avançant : ramasse les pièces et les diamants que tu croises, sans refaire de niveau exprès.", "en": "Gold comes on its own as you progress: pick up the coins and diamonds you come across, no need to replay levels for it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GOLD_3",
+      "tip": {"fr": "L'or vient tout seul en avançant : ramasse les pièces et les diamants que tu croises, sans refaire de niveau exprès.", "en": "Gold comes on its own as you progress: pick up the coins and diamonds you come across, no need to replay levels for it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
     }
   ]
 }

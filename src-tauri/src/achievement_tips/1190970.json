@@ -93,6 +93,14 @@
       ]
     },
     {
+      "achievement": "Hello",
+      "tip": {"fr": "Automatique au début du mode histoire : réponds au premier appel.", "en": "Automatic at the start of Story Mode: answer the first call."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "CharmingTalker",
       "tip": {"fr": "Décroche quand un client appelle pendant une mission, et laisse-le parler.", "en": "Pick up when a client calls during a job, and let them talk."},
       "sources": [
@@ -131,6 +139,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/house-flipper-2-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "FullyPrepared",
+      "tip": {"fr": "Il vient en enchaînant les missions du mode histoire, qui te donnent les outils un par un.", "en": "It comes as you go through the Story Mode jobs, which give you the tools one by one."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"}
       ]
     },
     {
@@ -174,6 +190,14 @@
       ]
     },
     {
+      "achievement": "TrickShot",
+      "tip": {"fr": "Mets-toi tout près d'une grande poubelle et lance trois sacs à la suite.", "en": "Stand very close to a large bin and throw three bags in a row."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "MarathonRunner",
       "tip": {"fr": "Ça vient presque seul avec l'histoire. S'il te manque des kilomètres, cours autour d'une grande propriété.", "en": "It almost comes by itself with the story. If you are a few kilometres short, run around a large property."},
       "sources": [
@@ -198,6 +222,14 @@
       ]
     },
     {
+      "achievement": "AsInstructed",
+      "tip": {"fr": "Automatique à la première mission où tu dois monter un meuble.", "en": "Automatic in the first job where you have to assemble something."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Tinkerer",
       "tip": {"fr": "Il y en a 12 dans l'onglet de montage, débloqués au fil du jeu. Inutile de viser trois étoiles.", "en": "There are 12 in the Assembly tab, unlocked as you play. No need for three stars."},
       "sources": [
@@ -211,6 +243,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "MoneySink",
+      "tip": {"fr": "Il vient tout seul en achetant des maisons et des meubles : rien à préparer.", "en": "It comes on its own as you buy houses and furniture: nothing to prepare."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"}
       ]
     }
   ]

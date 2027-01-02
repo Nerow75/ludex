@@ -5,11 +5,60 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ACH_THE_ADVENTURE_BEGINS",
+      "tip": {"fr": "Automatique à la fin du didacticiel, impossible à rater.", "en": "Automatic at the end of the tutorial, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TWINKLE_TWINKLE",
+      "tip": {"fr": "Inutile de chercher au hasard : une quête annexe t'y emmène.", "en": "No need to search at random: a side quest takes you there."},
+      "spoiler": {"fr": "C'est Nova, à la tour de guet, qui donne cette quête.", "en": "Nova, at the lookout tower, gives this quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNDER_THE_TABLE",
+      "tip": {"fr": "Le concours ne s'ouvre pas tout de suite : aide d'abord ce personnage en terminant sa quête annexe.", "en": "The contest does not open right away: help this character first by finishing their side quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_WUNGFU_MASTER",
       "tip": {"fr": "Enchaîne trois attaques spéciales différentes dans le même combat pour entrer dans cet état, qui ne dure pas longtemps. Affaiblis d'abord le groupe, puis déclenche-le pour finir tout le monde.", "en": "Chain three different special attacks in the same fight to enter this state, which does not last long. Weaken the group first, then trigger it to finish everyone."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-reach-super-wung-fu-state/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OLD_WORLD_RELICS",
+      "tip": {"fr": "Il y a quinze sortes d'appareils. Le premier de chaque sorte ouvre une quête annexe qui te guide vers les autres.", "en": "There are fifteen kinds of devices. The first of each kind opens a side quest that guides you to the others."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THUGS",
+      "tip": {"fr": "Vise leurs camps : une quête annexe t'emmène de l'un à l'autre.", "en": "Aim for their camps: a side quest takes you from one to the next."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TAR_UP",
+      "tip": {"fr": "Attire les ennemis au bord d'une nappe de pétrole, puis fais-les tomber dedans avec tes coups.", "en": "Lure the enemies to the edge of an oil pool, then knock them in with your hits."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
       ]
     },
     {
@@ -21,11 +70,91 @@
       ]
     },
     {
+      "achievement": "ACH_KNEEL",
+      "tip": {"fr": "Fouille les avant-postes des tribus avant d'en repartir : beaucoup d'autels s'y trouvent.", "en": "Search the tribe outposts before leaving them: many altars are there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PEW_PEW",
+      "tip": {"fr": "Ces compétences s'achètent avec des points d'amélioration. Mets-les dans les armes à distance au lieu de les éparpiller.", "en": "These skills are bought with upgrade points. Put them into ranged weapons instead of spreading them around."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HACK_N_SLASH",
+      "tip": {"fr": "Ces compétences s'achètent avec des points d'amélioration. Mets-les dans le corps à corps au lieu de les éparpiller.", "en": "These skills are bought with upgrade points. Put them into close combat instead of spreading them around."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DNA_OVERLOAD",
+      "tip": {"fr": "Ces tours sont dans des zones contaminées : viens avec une tenue qui protège de ce danger.", "en": "These towers stand in contaminated areas: come with an outfit that protects you from that hazard."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MAX_GAINS",
+      "tip": {"fr": "Choisis deux attributs et mets tous tes points dedans. Il y en a largement assez dans une partie.", "en": "Pick two attributes and put all your points into them. One playthrough gives you more than enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_ELECTRIFIED",
       "tip": {"fr": "Ce pouvoir s'achète avec des points Psi. Ils viennent des sanctuaires de la carte et de tes choix dans les dialogues, alors touche chaque sanctuaire que tu croises.", "en": "This power is bought with Psi points. They come from the shrines on the map and from your dialogue choices, so touch every shrine you come across."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-psi-points/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STICK_IT_TO_THEM",
+      "tip": {"fr": "Ce pouvoir s'achète avec des biopoints, dans les mutations de type biogénétique. Roule ensuite sur les ennemis.", "en": "This power is bought with Bio points, among the biogenetics mutations. Then roll over enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPROING",
+      "tip": {"fr": "Débloque le pouvoir de champignon, dans la biogénétique : il coûte 4 biopoints. Pose-le, saute dessus, et recommence quand il disparaît.", "en": "Unlock the mushroom power, in biogenetics: it costs 4 Bio points. Place it, jump on it, and repeat when it disappears."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NAUTICA",
+      "tip": {"fr": "Améliore d'abord ton engin avec les pièces trouvées dans les caisses. Roule ensuite sur les trois couleurs d'eau : bleue, verte et brune.", "en": "First upgrade your craft with the parts found in crates. Then ride on the three colours of water: blue, green and brown."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HEAVY_METAL",
+      "tip": {"fr": "Rien à combattre : reste simplement dans la machine pendant cinq minutes, même sans bouger.", "en": "Nothing to fight: just stay inside the machine for five minutes, even without moving."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RODEO",
+      "tip": {"fr": "N'importe laquelle de ces montures convient. Une quête t'en donne une, et la distance vient en voyageant.", "en": "Any of these mounts will do. A quest gives you one, and the distance comes as you travel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
       ]
     },
     {
@@ -45,12 +174,36 @@
       ]
     },
     {
+      "achievement": "ACH_ELEMENTARY",
+      "tip": {"fr": "Il n'y a que cinq ressources : métal, bois, plastique, électronique et engrenages. Tu les trouves en explorant.", "en": "There are only five resources: metal, wood, plastic, electronics and gears. You find them by exploring."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ZOO_DO",
+      "tip": {"fr": "Il y en a sur toute la carte : ramasse ceux que tu croises, sans faire de détour.", "en": "They live all over the map: pick up the ones you come across, no detour needed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_QUACK",
       "tip": {"fr": "Un même endroit en abrite plusieurs, et ils reviennent après un moment : il suffit d'y repasser.", "en": "A single place shelters several of them, and they come back after a while: just visit it again."},
       "spoiler": {"fr": "C'est le Gumquack Hollow, dans l'archipel. Une quête de Goop t'y emmène.", "en": "It is Gumquack Hollow, in the archipelago. A quest from Goop takes you there."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/230210/article/biomutant-how-to-farm-guppos-gumquacks-pippis-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BUGOLOGIST",
+      "tip": {"fr": "Il y en a sur toute la carte : ramasse ceux que tu croises, sans faire de détour.", "en": "They live all over the map: pick up the ones you come across, no detour needed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
       ]
     },
     {
@@ -72,12 +225,79 @@
       ]
     },
     {
+      "achievement": "ACH_BAGMAN",
+      "tip": {"fr": "Ce marchand ne vend rien au début : termine d'abord sa quête annexe, puis achète n'importe quoi.", "en": "This vendor sells nothing at first: finish their side quest, then buy anything."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ADVENTURER",
+      "tip": {"fr": "Les quêtes principales et annexes te font passer par toutes les régions : il suffit d'y entrer.", "en": "Main and side quests take you through every region: simply entering them is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EYE_ON_THE_ROAD",
+      "tip": {"fr": "Repère la bouche d'égout qui brille sur la route et entre dedans. Inutile d'explorer la suite.", "en": "Look for the glowing manhole on the road and go in. No need to explore further."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PARAGON",
+      "tip": {"fr": "C'est le but de l'histoire, tu ne peux pas le manquer. Sauvegarde à la main avant chaque combat : chacun cache un succès qu'on peut rater.", "en": "This is the goal of the story, you cannot miss it. Save manually before each fight: each one hides an achievement you can miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_THATS_MINE",
       "missable": true,
       "tip": {"fr": "Ce combat ne se joue qu'une fois : sauvegarde à la main juste avant. Traîne ou pose les bombes tout près du monstre, puis fais-les exploser à distance, trois fois.", "en": "This fight is only played once: save manually right before it. Tow or place the bombs close to the monster, then detonate them from a distance, three times."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/biomutant-beat-porky-puff/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SNACK_TIME",
+      "missable": true,
+      "tip": {"fr": "Sauvegarde à la main juste avant ce combat. Quand le monstre ouvre la gueule pour aspirer, tire les créatures dedans.", "en": "Save manually right before this fight. When the monster opens its mouth to inhale, shoot the creatures into it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MARINER",
+      "missable": true,
+      "tip": {"fr": "Sauvegarde à la main juste avant ce combat. Une fois le monstre bien entamé, tire les poissons vers sa gueule dès que le jeu te le propose.", "en": "Save manually right before this fight. Once the monster has lost some health, shoot the fish at its mouth whenever the game offers it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GUMSHOW",
+      "missable": true,
+      "tip": {"fr": "Sauvegarde à la main juste avant ce combat. Frappe les points faibles jusqu'à l'étourdir, puis arrache une dent. À faire quatre fois.", "en": "Save manually right before this fight. Hit the weak spots until it is stunned, then pull out a tooth. Do it four times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CONQUEST",
+      "tip": {"fr": "Chaque tribu a trois avant-postes : les deux premières tribus suffisent.", "en": "Each tribe has three outposts: the first two tribes are enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
       ]
     },
     {
@@ -89,6 +309,30 @@
       ]
     },
     {
+      "achievement": "ACH_CONSCIOUS",
+      "tip": {"fr": "Il y en a bien plus de vingt dans le jeu : tu peux en manquer sans crainte.", "en": "There are far more than twenty in the game: you can safely miss some."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_STARSTRUCK",
+      "tip": {"fr": "Garde tes meilleures pièces : ce sont celles qui ont le plus d'étoiles qui font monter la note de l'arme.", "en": "Keep your best parts: the ones with the most stars are what raises the weapon's rating."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HAMMERTIME",
+      "tip": {"fr": "Une quête annexe te guide vers les caisses de pièces. Pense ensuite à les équiper dans le menu de la machine.", "en": "A side quest guides you to the crates of parts. Then remember to equip them in the machine's menu."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_RIDING_THE_WAVE",
       "tip": {"fr": "Il y a neuf caisses de pièces sur la carte et cinq suffisent. Une fois trouvées, il reste à les monter toi-même sur l'engin.", "en": "There are nine boxes of parts on the map and five are enough. Once found, you still have to fit them on the vehicle yourself."},
       "sources": [
@@ -97,11 +341,28 @@
       ]
     },
     {
+      "achievement": "ACH_KNOCKOUT",
+      "tip": {"fr": "Il vient en améliorant tes armes au fil du jeu : rien à préparer.", "en": "It comes as you upgrade your weapons during the game: nothing to prepare."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
+      ]
+    },
+    {
       "achievement": "ACH_SOCIAL",
       "tip": {"fr": "Le jeu en cache plus de vingt, donc pas besoin de tous les trouver. Avance normalement, puis cherche les manquants en fin de partie.", "en": "The game hides more than twenty, so you do not need them all. Play normally, then look for the missing ones at the end."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/229870/article/biomutant-where-to-find-every-side-character-side-quest-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_END_OF_THE_RAINBOW",
+      "tip": {"fr": "C'est l'objet d'une quête annexe : suis ses marqueurs jusqu'au bout.", "en": "This is what a side quest is about: follow its markers to the end."},
+      "spoiler": {"fr": "C'est Jumble qui donne cette quête.", "en": "Jumble gives this quest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/biomutant-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/biomutant/"}
       ]
     }
   ]

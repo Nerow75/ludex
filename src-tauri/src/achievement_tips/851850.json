@@ -1,6 +1,6 @@
 {
   "appid": 851850,
-  "game": "Dragon Ball Z: Kakarot",
+  "game": "DRAGON BALL Z: KAKAROT",
   "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Adversaire du passé", "en": "Former Foe"},
@@ -24,6 +24,62 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/190318/article/dragon-ball-z-kakarot-theres-a-secret-alternate-universe-boss-fight-time-machine-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Aucune ne se perd : tu peux encore toutes les faire après le générique.", "en": "None of them can be lost: you can still do them all after the credits."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Aucune ne se perd : tu peux encore toutes les faire après le générique.", "en": "None of them can be lost: you can still do them all after the credits."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/dragon-ball-z-kakarot-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/dragon-ball-z-kakarot-trophy-guide/"}
       ]
     },
     {

@@ -60,6 +60,22 @@
       ]
     },
     {
+      "achievement": "ACH_LIVE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BEAST_OF_REINCARNATION",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/beast-of-reincarnation-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/beast-of-reincarnation-how-to-unlock-all-46-trophies-and-achievements/"}
+      ]
+    },
+    {
       "achievement": "ACH_CUT",
       "tip": {"fr": "Il y a 21 lames, et la dernière n'arrive qu'en Nouvelle partie+.", "en": "There are 21 blades, and the last one only comes in New Game+."},
       "sources": [

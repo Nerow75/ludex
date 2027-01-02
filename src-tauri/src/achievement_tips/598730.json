@@ -61,6 +61,14 @@
       ]
     },
     {
+      "achievement": "Inconspicuous",
+      "tip": {"fr": "Attire la police, puis sème-la : ramasse alors la pièce bleue qui apparaît.", "en": "Attract the police, then shake them off: pick up the blue coin that appears."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/shakedown-hawaii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/shakedown-hawaii-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Landlord",
       "tip": {"fr": "Achète ton premier commerce quand l'histoire te l'explique.", "en": "Buy your first business when the story explains it."},
       "sources": [
