@@ -45,12 +45,172 @@
       ]
     },
     {
+      "achievement": "CollectXCameras",
+      "missable": true,
+      "tip": {"fr": "Il y en a 30, et elles n'apparaissent que tard dans l'histoire. Trouve-les avant le dernier acte : on ne peut plus se promener après la fin.", "en": "There are 30, and they only appear late in the story. Find them before the last act: there is no free roam after the ending."},
+      "spoiler": {"fr": "Elles arrivent avec la quête principale « We Don't Do Ghost Stories ». Après ton entrée dans la Weaver Tower, impossible de ressortir.", "en": "They arrive with the main quest We Don't Do Ghost Stories. Once you enter Weaver Tower, you cannot leave."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-surveillance-cameras-unlocking-the-cutting-the-feed-trophy/"}
+      ]
+    },
+    {
       "achievement": "CollectSword",
       "tip": {"fr": "Il y en a neuf, toutes plantées dans le décor des grands lieux de l'histoire. Celles que voit Fabien ne comptent pas.", "en": "There are nine, all stuck into the scenery of the main story places. The ones Fabien sees don't count."},
       "spoiler": {"fr": "Refuge de Phyre (cadeau près du sapin), bar de Katsumi (cible de fléchettes), prêteur sur gages (affiche), café de Mrs. Thorn (livre ouvert), The Dutchman (miroir des toilettes), Makom (tonneau), garage (outils), hôtel de Lou (tableau du balcon), Weaver Tower (canapé du dernier étage).", "en": "Phyre's haven (present by the tree), Katsumi's bar (dartboard), pawn shop (poster), Mrs. Thorn's cafe (open book), The Dutchman (bathroom mirror), Makom (barrel), garage (tools), Lou's hotel (picture on the balcony), Weaver Tower (top floor couch)."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-every-cross-of-saint-james-location-in-seattle/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-cross-of-saint-james-locations-vampire-the-masquerade-bloodlines-2/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame1",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Une seule décision, vers les deux tiers du jeu, suffit à t'y mener.", "en": "One of the six endings. A single decision, about two thirds into the game, is enough to lead you there."},
+      "spoiler": {"fr": "Pendant « We Don't Do Ghost Stories », tue l'agent Baker au lieu de l'étreindre.", "en": "During We Don't Do Ghost Stories, kill Agent Baker instead of turning them."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame2",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Elle dépend de tes réponses pendant tout le jeu : choisis tôt ton camp et reste fidèle.", "en": "One of the six endings. It depends on your answers during the whole game: pick your side early and stay loyal."},
+      "spoiler": {"fr": "Sois du côté de Katsumi à chaque choix, et confie-lui Benny et Max. Étreins l'agent Baker, puis demande-lui de faire quitter Seattle à ses troupes.", "en": "Side with Katsumi at every choice, and hand Benny and Max to her. Turn Agent Baker, then ask for the troops to leave Seattle."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame3",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Elle dépend de tes réponses pendant tout le jeu, et de ce que tu veux faire ensuite de ta vie à Seattle.", "en": "One of the six endings. It depends on your answers during the whole game, and on what you want to do with your life in Seattle next."},
+      "spoiler": {"fr": "Reste du côté de Lou, contre Katsumi et Ryong. Vers la fin, dis à Ryong que tu quittes la ville.", "en": "Stay on Lou's side, against Katsumi and Ryong. Near the end, tell Ryong that you are leaving the city."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame4",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Elle dépend de tes réponses pendant tout le jeu : choisis tôt ton camp et reste fidèle.", "en": "One of the six endings. It depends on your answers during the whole game: pick your side early and stay loyal."},
+      "spoiler": {"fr": "Soutiens Lou partout, et sois hostile à Katsumi, Ryong et Max. Demande à Baker d'emmener ses troupes loin de Seattle, et dis à Ryong que tu restes.", "en": "Support Lou everywhere, and be hostile to Katsumi, Ryong and Max. Ask Baker to lead the troops out of Seattle, and tell Ryong you are staying."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame5",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Elle dépend de tes réponses pendant tout le jeu : vers la fin, affirme clairement ton ambition.", "en": "One of the six endings. It depends on your answers during the whole game: near the end, state your ambition clearly."},
+      "spoiler": {"fr": "Aide Lou au début, puis tourne-toi contre elle. Demande à Baker de détruire les Anarchs, dis à Ryong que tu restes, et réponds à Fabien que tu seras Prince.", "en": "Help Lou at first, then turn against her. Ask Baker to destroy the Anarchs, tell Ryong you are staying, and tell Fabien that you will be Prince."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "Fashionista",
+      "missable": true,
+      "tip": {"fr": "Les tenues se gagnent en débloquant des pouvoirs, même ceux des autres clans. Porte les douze dans la même partie.", "en": "Outfits are earned by unlocking abilities, even those of other clans. Wear all twelve in the same run."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-outfits-how-to-unlock-all-24-looks/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-outfits-unlocking-the-fashionista-trophy/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "GiveBenny",
+      "missable": true,
+      "tip": {"fr": "Ce succès et son contraire se jouent sur une réponse, au début du jeu. Il faut deux parties pour avoir les deux.", "en": "This achievement and its opposite come down to one answer, early in the game. You need two runs to get both."},
+      "spoiler": {"fr": "Dans la quête « A Star of Cold Aspect », après le combat, dis à Katsumi qu'elle peut garder Benny.", "en": "In the quest A Star of Cold Aspect, after the fight, tell Katsumi that she may keep Benny."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-the-justice-missable-trophies/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-trophies-the-full-list-and-what-it-means-for-100/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"}
+      ]
+    },
+    {
+      "achievement": "ReturnBenny",
+      "missable": true,
+      "tip": {"fr": "Ce succès et son contraire se jouent sur une réponse, au début du jeu. Il faut deux parties pour avoir les deux.", "en": "This achievement and its opposite come down to one answer, early in the game. You need two runs to get both."},
+      "spoiler": {"fr": "Dans la quête « A Star of Cold Aspect », après le combat, réponds que Benny vient avec toi, puis ramène-le.", "en": "In the quest A Star of Cold Aspect, after the fight, answer that Benny comes with you, then bring him back."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-the-justice-missable-trophies/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-trophies-the-full-list-and-what-it-means-for-100/"}
+      ]
+    },
+    {
+      "achievement": "ConvinceVerona",
+      "missable": true,
+      "tip": {"fr": "Un objectif facultatif pendant une quête principale : ne le saute pas. Ta réponse donne ce succès ou son contraire, jamais les deux.", "en": "An optional objective during a main quest: do not skip it. Your answer gives this achievement or its opposite, never both."},
+      "spoiler": {"fr": "Quand il faut trouver une victime pour Lou, va voir Verona à l'Atrium et propose de les présenter.", "en": "When you have to find a victim for Lou, go and see Verona at the Atrium and offer to introduce them."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-verona-unlocking-a-willing-victim-missable/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/verona-de-lancey-in-bloodlines-2-where-to-find-her-and-key-choices/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-trophies-the-full-list-and-what-it-means-for-100/"}
+      ]
+    },
+    {
+      "achievement": "WarnVerona",
+      "missable": true,
+      "tip": {"fr": "Un objectif facultatif pendant une quête principale : ne le saute pas. Ta réponse donne ce succès ou son contraire, jamais les deux.", "en": "An optional objective during a main quest: do not skip it. Your answer gives this achievement or its opposite, never both."},
+      "spoiler": {"fr": "Quand il faut trouver une victime pour Lou, va voir Verona à l'Atrium et conseille-lui de fuir Lou.", "en": "When you have to find a victim for Lou, go and see Verona at the Atrium and advise her to run from Lou."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-verona-unlocking-a-willing-victim-missable/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/verona-de-lancey-in-bloodlines-2-where-to-find-her-and-key-choices/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-trophies-the-full-list-and-what-it-means-for-100/"}
+      ]
+    },
+    {
+      "achievement": "SireAChilde",
+      "missable": true,
+      "tip": {"fr": "Une seule occasion, vers les deux tiers de l'histoire. Ce choix ferme une des fins pour cette partie.", "en": "There is a single chance, about two thirds into the story. This choice closes one of the endings for that run."},
+      "spoiler": {"fr": "Pendant « We Don't Do Ghost Stories », mords l'agent Baker au lieu de l'éliminer.", "en": "During We Don't Do Ghost Stories, bite Agent Baker instead of killing them."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-agent-baker-what-to-do-missable/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"}
+      ]
+    },
+    {
+      "achievement": "OndasSecret",
+      "missable": true,
+      "tip": {"fr": "Pendant l'enquête, ne pars pas après le premier indice : il y en a un deuxième, bien caché, tout près.", "en": "During the investigation, do not leave after the first clue: there is a second one, well hidden, close by."},
+      "spoiler": {"fr": "À St. Stephens, descends au sous-sol avec tes sens de vampire. Lis le mot caché, puis examine le mur et la dague qu'il dissimule.", "en": "At St. Stephens, go down to the basement with your vampire senses on. Read the hidden note, then examine the wall and the dagger inside it."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-the-blade-of-mercy-how-to-discover-ondas-secret/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "FinishGame6",
+      "missable": true,
+      "tip": {"fr": "Une des six fins. Évite les conflits et soigne tes relations, quêtes annexes comprises.", "en": "One of the six endings. Avoid conflicts and look after your relationships, side quests included."},
+      "spoiler": {"fr": "Termine les quêtes des contacts de clan et réponds-leur toujours avec bienveillance.", "en": "Finish the clan contacts' quests and always answer them kindly."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-endings-in-vampire-the-masquerade-bloodlines-2/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-endings-how-to-get-every-ending/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "DefeatYsabella",
+      "missable": true,
+      "tip": {"fr": "Joue au moins en normal. Avant ce moment, garde des élixirs et des soins, et entraîne-toi à esquiver.", "en": "Play on Normal at least. Before this moment, save elixirs and healing items, and practise your dodges."},
+      "spoiler": {"fr": "Au troisième étage de l'Atrium, refuse le rôle et menace ses œuvres : le combat se fait alors sans tes pouvoirs. Esquive, contre, puis frappe fort.", "en": "On the third floor of the Atrium, refuse the role and threaten the art: the fight then happens without your powers. Dodge, counter, then hit hard."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-ysabella-a-diva-defeated-missable/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/ysabella-moore-in-bloodlines-2-seattles-primogen-and-nightclub-trial/"}
       ]
     }
   ]

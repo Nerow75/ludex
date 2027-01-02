@@ -28,6 +28,22 @@
   },
   "tips": [
     {
+      "achievement": "ACH_GP_KillMuppyDoo",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/high-on-life-2"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/high-on-life-2-disable-hall-h-security"}
+      ]
+    },
+    {
+      "achievement": "ACH_GP_KillGwendolyn",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/high-on-life-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/high-on-life-2-every-step-of-the-rescue-your-dad-from-the-cult-mission/"}
+      ]
+    },
+    {
       "achievement": "ACH_MurderMysterySolved",
       "missable": true,
       "tip": {"fr": "Une seule chance par partie. Ramasse tous les indices et parle à chaque suspect avant d'accuser quelqu'un.", "en": "One chance per run. Pick up every clue and talk to every suspect before you accuse anyone."},
@@ -45,6 +61,16 @@
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/high-on-life-2-all-dr-gurgulas-transmission-locations"},
         {"name": "AllThings.How", "url": "https://allthings.how/high-on-life-2-every-step-of-the-rescue-your-dad-from-the-cult-mission/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WizardQuiz",
+      "missable": true,
+      "tip": {"fr": "On peut passer tout droit sans répondre : ne le fais pas. Une erreur n'est pas grave, les questions reviennent.", "en": "You can walk past without answering: do not. A mistake is fine, the questions come back."},
+      "spoiler": {"fr": "C'est devant le château du Magicien bleu : réponds à ses questions au lieu de contourner la porte.", "en": "It is in front of the Blue Wizard's castle: answer the questions instead of getting around the gate."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/high-on-life-2"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/blue-wizards-riddles-answer-high-on-life-2/"}
       ]
     },
     {

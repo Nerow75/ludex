@@ -84,6 +84,15 @@
       ]
     },
     {
+      "achievement": "GRENADE",
+      "tip": {"fr": "C'est la dernière arme. Elle est derrière une porte à deux serrures étranges.", "en": "It is the last weapon. It sits behind a door with two strange locks."},
+      "spoiler": {"fr": "Chapitre 4, au marché aux poissons : la porte de la salle de pesée demande deux bouteilles de Leyde.", "en": "Chapter 4, in the fish market: the door of the weighing station needs two Leyden jars."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-sinking-city-2/the-sinking-city-2-grenade-launcher-unlocking-the-blast-from-the-past-trophy/"}
+      ]
+    },
+    {
       "achievement": "KILLHEAVY",
       "tip": {"fr": "Rien ne t'oblige à les battre : compte-les avant de quitter les lieux.", "en": "Nothing forces you to beat them: count them before you leave the place."},
       "sources": [
@@ -141,6 +150,25 @@
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-storage-room-code-akeley-memorial-hospital-basement/"}
+      ]
+    },
+    {
+      "achievement": "OI_8",
+      "tip": {"fr": "Il faut mettre quatre symboles dans le bon ordre.", "en": "You have to put four symbols in the right order."},
+      "spoiler": {"fr": "Chapitre 4, à la boutique de pêche : coupe la chaîne avec le coupe-boulons. Le code est phare, cordage en rond, étoile de mer, pieuvre.", "en": "Chapter 4, in the fishing shop: cut the chain with the bolt cutters. The code is lighthouse, ring of rope, starfish, octopus."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-sinking-city-2/the-sinking-city-2-ezekiel-safe-code-unlocking-the-drowned-trophy/"}
+      ]
+    },
+    {
+      "achievement": "OI_9",
+      "tip": {"fr": "Une porte a seize boutons : il faut en presser quatre.", "en": "A door has sixteen buttons: you have to press four of them."},
+      "spoiler": {"fr": "Chapitre 4, au marché aux poissons. Presse I, IV, IX et XVI, puis écrase le corps cristallisé à l'intérieur.", "en": "Chapter 4, in the fish market. Press I, IV, IX and XVI, then crush the crystallised body inside."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-sinking-city-2/the-sinking-city-2-salt-storage-code-unlocking-the-damned-trophy/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-salt-storage-room-code-in-the-fish-market/"}
       ]
     },
     {

@@ -60,6 +60,15 @@
       ]
     },
     {
+      "achievement": "Mom",
+      "tip": {"fr": "Scène 3 : trois devinettes, posées en chemin. Il faut répondre juste aux trois.", "en": "Scene 3: three riddles, asked along the way. You have to answer all three correctly."},
+      "spoiler": {"fr": "Les réponses, dans l'ordre : le feu, le froid, puis son infante.", "en": "The answers, in order: fire, the cold, then her childe."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-mom-of-the-year-trophy-guide-halseys-riddle-solutions"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vampire-the-masquerade-swansong-all-correct-halsey-riddles-mom-of-the-year-guide/"}
+      ]
+    },
+    {
       "achievement": "Parley",
       "tip": {"fr": "Arrive sans faim et choisis toujours l'issue la moins violente.", "en": "Arrive without hunger and always pick the least violent way out."},
       "spoiler": {"fr": "Scène 2 : compose 78728432 devant le miroir. Pendant la fuite, trompe le premier, efface la mémoire, neutralise, puis prends en otage.", "en": "Scene 2: enter 78728432 at the mirror. During the escape, deceive the first one, erase the memory, neutralize, then take a hostage."},

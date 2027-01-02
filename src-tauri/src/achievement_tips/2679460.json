@@ -103,6 +103,15 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_37",
+      "tip": {"fr": "Il y en a 13. Huit viennent avec l'histoire. Les autres se débloquent en route vers des donjons facultatifs : accepte toutes les requêtes.", "en": "There are 13. Eight come with the story. The others unlock on the way to optional dungeons: accept every request."},
+      "spoiler": {"fr": "Les cinq à surveiller : Peregrine Falls, Sporico Cave, Prismatic Sea, Decaying Estate et Malibelo Slope.", "en": "The five to watch: Peregrine Falls, Sporico Cave, Prismatic Sea, Decaying Estate and Malibelo Slope."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metaphor-refantazio/metaphor-refantazio-how-to-get-vista-viewer-trophy-achievement/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_38",
       "missable": true,
       "tip": {"fr": "Chaque aspirant ne débat que pendant ton séjour dans sa ville. Va à l'estrade dès que c'est possible, et sauvegarde avant : une seule réponse gagne.", "en": "Each candidate only debates during your stay in their city. Go to the podium as soon as you can, and save first: only one answer wins."},
@@ -118,6 +127,15 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/metaphor-refantazio-all-requests-and-how-to-complete-them"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_43",
+      "missable": true,
+      "tip": {"fr": "À Martira, un jeune te propose de sauter du promontoire. Saute trois fois : chaque saut coûte plus cher.", "en": "In Martira, a youth dares you to jump off the ledge. Jump three times: each jump costs more."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metaphor-refantazio/metaphor-refantazio-at-your-own-risk-trophy-guide-missable/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16304-metaphor-refantazio-100-walkthrough"}
       ]
     },
     {

@@ -16,6 +16,66 @@
   },
   "tips": [
     {
+      "achievement": "Pegleg",
+      "missable": true,
+      "tip": {"fr": "Dès le prologue : une fois sorti des toilettes, remets la clé à sa place.", "en": "Right in the prologue: once you are done with the restroom, put the key back where it was."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-pegleg-restroom-obligations-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "LuckyDuck",
+      "tip": {"fr": "Près de la mare, trouve ce qui porte bonheur dans l'herbe, puis offre-le au canard.", "en": "Near the pond, find the lucky item in the grass, then offer it to the duck."},
+      "spoiler": {"fr": "C'est un trèfle à quatre feuilles. Il est dans l'herbe à côté du panneau de la mare.", "en": "It is a four-leaf clover. It is in the grass next to the sign by the pond."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-lucky-duck-shared-your-luck-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "FanService",
+      "tip": {"fr": "Il est au fond du Scumm Bar. Pose la question, puis insiste encore et encore : il finit par céder.", "en": "He sits at the back of the Scumm Bar. Ask the question, then keep insisting: he gives in after a while."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-fan-service-convince-cobb-about-loom-guide/"}
+      ]
+    },
+    {
+      "achievement": "CartographyNerd",
+      "tip": {"fr": "Clique sur tout dans la boutique, pas seulement sur les cartes. Affiche les objets interactifs pour n'en oublier aucun.", "en": "Click on everything in the shop, not only the maps. Highlight the interactive objects so you miss none."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-cartography-examined-wallys-stock-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "AlmostHadAHeartAttack",
+      "tip": {"fr": "Deuxième partie, pendant que tu cherches ton équipement. Attends que quelqu'un soit très occupé.", "en": "Part Two, while you look for your gear. Wait until someone is very busy."},
+      "spoiler": {"fr": "Donne au cuisinier du Scumm Bar le livre de recettes emprunté au manoir de la gouverneure. Pendant qu'il cuisine, prends sa serpillère et essaie de sortir du bar.", "en": "Give the cook at the Scumm Bar the cookbook borrowed from the governor's mansion. While he cooks, grab his mop and try to leave the bar."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-mop-heist-steal-the-cooks-mop-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "HeyWait",
+      "tip": {"fr": "Il te faut un double de la clé. Pour ça, lis le numéro minuscule gravé sur la serrure.", "en": "You need a copy of the key. For that, read the tiny number engraved on the lock."},
+      "spoiler": {"fr": "Prends un monocle chez Wally, regarde la serrure de la cellule avec, puis porte le numéro à la serrurière de la rue haute.", "en": "Take a monocle at Wally's shop, look at the cell's lock through it, then bring the number to the locksmith on High Street."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-hey-wait-freed-otis-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "SuperSwabbie",
+      "tip": {"fr": "Dans la cale du navire, nettoie la tache de graisse. On la resalit chaque fois : continue vingt fois de suite.", "en": "In the ship's hold, clean the grease stain. It gets dirty again every time: keep going, twenty times."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-to-monkey-island-achievement-guide.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/return-to-monkey-island-super-swabbie-swabbed-the-hold-trophy-achievement-guide/"}
+      ]
+    },
+    {
       "achievement": "DentalSamaritan",
       "tip": {"fr": "Quatrième partie. Passe par l'ancien chantier naval avant de quitter Mêlée, puis garde ce que tu y trouves pour son propriétaire.", "en": "Part Four. Go by the old shipyard before leaving Mêlée Island, then keep what you find there for its owner."},
       "spoiler": {"fr": "Stan est en prison à Brrr Muda.", "en": "Stan is in prison on Brrr Muda."},
