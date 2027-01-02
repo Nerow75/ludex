@@ -1,0 +1,473 @@
+{
+  "appid": 960910,
+  "game": "Heavy Rain",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Trophy_1": {"fr": "Joyeux anniversaire", "en": "Happy Birthday"},
+    "Trophy_3": {"fr": "Bon père", "en": "Good Father"},
+    "Trophy_4": {"fr": "Chevalier servant", "en": "White Knight"},
+    "Trophy_5": {"fr": "Détective", "en": "Private Eye"},
+    "Trophy_6": {"fr": "Agent du FBI", "en": "FBI Investigator"},
+    "Trophy_7": {"fr": "Bons amis", "en": "Good Friends"},
+    "Trophy_8": {"fr": "Excellente mémoire", "en": "Got To Remember!"},
+    "Trophy_9": {"fr": "Négociateur", "en": "Negotiator"},
+    "Trophy_10": {"fr": "VIP", "en": "VIP"},
+    "Trophy_11": {"fr": "Agoraphobie", "en": "Agoraphobia"},
+    "Trophy_12": {"fr": "Coup de chance", "en": "Lucky Locker"},
+    "Trophy_13": {"fr": "Bavure", "en": "Blunder"},
+    "Trophy_14": {"fr": "Sang-froid", "en": "Self Control"},
+    "Trophy_15": {"fr": "Nounou dans l'âme", "en": "Baby Master"},
+    "Trophy_16": {"fr": "Kamikaze", "en": "Kamikaze"},
+    "Trophy_17": {"fr": "Conducteur hors pair", "en": "Good Driver"},
+    "Trophy_18": {"fr": "Instinct de chasseur", "en": "Cat & Mouse"},
+    "Trophy_19": {"fr": "Dur à cuire", "en": "Tough Guy"},
+    "Trophy_20": {"fr": "Lâche !", "en": "Coward!"},
+    "Trophy_21": {"fr": "Électrisé", "en": "Electrified"},
+    "Trophy_22": {"fr": "Bon flic", "en": "Good Cop"},
+    "Trophy_23": {"fr": "Mauvais flic", "en": "Bad Cop"},
+    "Trophy_24": {"fr": "Doigt de fée", "en": "Gold Finger"},
+    "Trophy_25": {"fr": "Boucher", "en": "Butcher"},
+    "Trophy_26": {"fr": "Fugitif", "en": "Fugitive"},
+    "Trophy_27": {"fr": "Les mains en l'air !", "en": "Hands Up!"},
+    "Trophy_28": {"fr": "Ludwig van", "en": "Ludwig Von"},
+    "Trophy_29": {"fr": "Désintox", "en": "Detox"},
+    "Trophy_30": {"fr": "Sage décision", "en": "Wise Guy"},
+    "Trophy_31": {"fr": "Je suis un tueur...", "en": "I'm a Killer..."},
+    "Trophy_32": {"fr": "Je ne suis pas un tueur !", "en": "I'm not a Killer!"},
+    "Trophy_33": {"fr": "Fille futée", "en": "Smart Girl"},
+    "Trophy_34": {"fr": "Reine de l'évasion", "en": "Queen of Ropes"},
+    "Trophy_35": {"fr": "Adieu, Mad Jack", "en": "Goodbye Mad Jack"},
+    "Trophy_36": {"fr": "Cordon-bleu", "en": "The Chef"},
+    "Trophy_37": {"fr": "Même pas peur !", "en": "I'm not Scared!"},
+    "Trophy_38": {"fr": "L'honneur est sauf", "en": "Pride Saved"},
+    "Trophy_39": {"fr": "Impardonnable", "en": "Unforgivable"},
+    "Trophy_40": {"fr": "Homme à femmes", "en": "Lover Boy"},
+    "Trophy_41": {"fr": "Champion de l'évasion", "en": "Escape Master"},
+    "Trophy_42": {"fr": "Maître-nageur", "en": "Swimming Instructor"},
+    "Trophy_43": {"fr": "Scott l'invincible", "en": "Invincible Scott"},
+    "Trophy_44": {"fr": "Cœur en or", "en": "Kind Hearted"},
+    "Trophy_45": {"fr": "Sacrifice", "en": "Sacrifice"},
+    "Trophy_46": {"fr": "Père intelligent", "en": "Clever Dad"},
+    "Trophy_47": {"fr": "Refuge glacial", "en": "Cold as Ice"},
+    "Trophy_48": {"fr": "Naïveté", "en": "Simple Mind"},
+    "Trophy_49": {"fr": "À deux doigts...", "en": "So Close..."},
+    "Trophy_52": {"fr": "Maître des épreuves", "en": "Trial Master"},
+    "Trophy_53": {"fr": "Intello", "en": "Nerd"},
+    "Trophy_54": {"fr": "Shaun sauvé", "en": "Saved the Kid"},
+    "Trophy_55": {"fr": "Crime parfait", "en": "Perfect Crime"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy_1",
+      "tip": {"fr": "Il se joue dans le prologue. Ne descends pas tout de suite : commence par le bureau.", "en": "It happens in the prologue. Don't rush downstairs: start with the home office."},
+      "spoiler": {"fr": "Assieds-toi au bureau d'Ethan et termine le dessin, gomme comprise. Mets ensuite la table, puis sors jouer avec les enfants.", "en": "Sit at Ethan's desk and finish the drawing, eraser included. Then set the table and go outside to play with the children."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_3",
+      "tip": {"fr": "Chapitre « Père et fils » : lis l'emploi du temps au mur de la cuisine et respecte chaque heure.", "en": "\"Father and Son\" chapter: read the schedule on the kitchen wall and respect every time."},
+      "spoiler": {"fr": "Goûter à 16 h 30, devoirs à 18 h, dîner à 19 h, coucher à 20 h. Va ensuite voir Shaun dans son lit pour qu'il s'endorme de bonne humeur.", "en": "Snack at 4:30, homework at 6:00, dinner at 7:00, bed at 8:00. Then check on Shaun in bed so that he falls asleep in a good mood."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_4",
+      "tip": {"fr": "Chapitre « Hôtel sordide » : réussis la plupart des actions demandées à l'écran.", "en": "\"Sleazy Place\" chapter: get most of the on-screen prompts right."},
+      "spoiler": {"fr": "Suis Troy quand il force la porte de Lauren : la bagarre commence aussitôt.", "en": "Follow Troy when he forces his way into Lauren's room: the fight starts right away."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_5",
+      "tip": {"fr": "Chapitre « Hôtel sordide » : tout se joue sur le ton de tes questions.", "en": "\"Sleazy Place\" chapter: it all depends on the tone of your questions."},
+      "spoiler": {"fr": "Avec Lauren, choisis d'abord la compassion, puis la ruse.", "en": "With Lauren, choose the compassionate line first, then the trick."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_6",
+      "tip": {"fr": "Chapitre « Scène du crime » : mets les lunettes ARI et relance l'analyse sans arrêt en marchant.", "en": "\"Crime Scene\" chapter: put the ARI glasses on and keep scanning as you walk."},
+      "spoiler": {"fr": "Longe toute la voie ferrée, examine le corps de près et grimpe la pente boueuse jusqu'à la route.", "en": "Walk all along the railway, look closely at the body and climb the muddy slope up to the road."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_7",
+      "tip": {"fr": "Chapitre « Le parc » : fais deux jeux avec Shaun et achète-lui des bonbons avant la fin.", "en": "\"The Park\" chapter: play two games with Shaun and buy him candy before the end."},
+      "spoiler": {"fr": "Balançoire, balançoire à bascule ou tourniquet : deux des trois suffisent.", "en": "Swings, see-saw or merry-go-round: two of the three are enough."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_8",
+      "tip": {"fr": "Pendant le chapitre « Le parc », retiens l'heure et les vêtements de Shaun : on te les demandera.", "en": "During \"The Park\", remember the time and Shaun's clothes: you will be asked about them."},
+      "spoiler": {"fr": "Réponds 16 h 15, manteau beige et pantalon vert.", "en": "Answer 4:15, beige coat and green trousers."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_9",
+      "tip": {"fr": "Chapitre « Magasin de Hassan » : reste calme et parle, sans jamais attaquer.", "en": "\"Hassan's Shop\" chapter: stay calm and talk, without ever attacking."},
+      "spoiler": {"fr": "Approche-toi du voleur, lève les mains, calme-le et convaincs-le de baisser son arme.", "en": "Walk up to the robber, raise your hands, calm him down and talk him into lowering his gun."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_10",
+      "tip": {"fr": "Chapitre « Paparazzi » : ne sors pas par la porte principale.", "en": "\"Paparazzi\" chapter: don't leave through the front door."},
+      "spoiler": {"fr": "Prends la porte de derrière, saute la clôture du voisin et rejoins ta voiture par l'allée.", "en": "Take the back door, jump the neighbour's fence and reach your car by the walkway."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_11",
+      "tip": {"fr": "Chapitre « Gare de Lexington » : fonce dans la foule la plus dense, sans t'arrêter.", "en": "\"Lexington Station\" chapter: run through the thickest crowd without stopping."},
+      "spoiler": {"fr": "Tu n'as que le court moment de la crise de panique pour bousculer 50 personnes.", "en": "You only have the short panic attack to knock down 50 people."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_12",
+      "tip": {"fr": "Chapitre « Gare de Lexington » : cherche le bon numéro avant d'ouvrir quoi que ce soit, le premier essai compte.", "en": "\"Lexington Station\" chapter: find the right number before you open anything, only the first try counts."},
+      "spoiler": {"fr": "C'est la rangée 18, casier 3.", "en": "It is row 18, locker 3."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_13",
+      "tip": {"fr": "Chapitre « Nathaniel » : ce succès et son contraire demandent deux passages.", "en": "\"Nathaniel\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Tire quand Nathaniel pointe son arme sur Blake.", "en": "Shoot when Nathaniel points his gun at Blake."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_14",
+      "tip": {"fr": "Chapitre « Nathaniel » : ce succès et son contraire demandent deux passages.", "en": "\"Nathaniel\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Ne tire pas, même quand Nathaniel semble prêt à abattre Blake. Continue de lui parler.", "en": "Don't shoot, even when Nathaniel looks ready to kill Blake. Keep talking to him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_16",
+      "tip": {"fr": "Chapitre « L'ours » : c'est l'un des plus durs. Réussis toutes les actions à l'écran, du début à la fin.", "en": "\"The Bear\" chapter: one of the hardest. Get every on-screen prompt right, from start to finish."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_17",
+      "tip": {"fr": "Chapitre « L'ours » : va jusqu'au bout et suis bien chaque action à l'écran.", "en": "\"The Bear\" chapter: go all the way. Follow every on-screen prompt closely."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_18",
+      "tip": {"fr": "Chapitre « Marché couvert » : tiens-toi prêt après la poursuite, tu ne peux rater que peu d'actions.", "en": "\"Covered Market\" chapter: be ready after the chase, you can only miss a few prompts."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_19",
+      "tip": {"fr": "Chapitre « Soirée de Kramer » : la bagarre est courte, réussis les actions à l'écran.", "en": "\"Kramer's Party\" chapter: the fight is short, get the on-screen prompts right."},
+      "spoiler": {"fr": "Elle commence juste après ta discussion avec Gordi.", "en": "It starts right after your talk with Gordi."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/2"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_20",
+      "tip": {"fr": "Chapitre « Le papillon » : ne va pas au bout de l'épreuve.", "en": "\"The Butterfly\" chapter: don't finish the trial."},
+      "spoiler": {"fr": "Une fois dans la salle du générateur, sors par la porte au lieu de continuer.", "en": "Once in the generator room, leave by the door instead of going on."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_22",
+      "tip": {"fr": "Chapitre « Sale temps pour un psy » : ce succès et son contraire demandent deux passages.", "en": "\"Shrink and Punches\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Interviens dès que Blake s'en prend à Dupré.", "en": "Step in as soon as Blake goes after Dupré."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_23",
+      "tip": {"fr": "Chapitre « Sale temps pour un psy » : ce succès et son contraire demandent deux passages.", "en": "\"Shrink and Punches\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Laisse faire Blake sans dire un mot.", "en": "Let Blake do it without saying a word."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_26",
+      "tip": {"fr": "Chapitre « Ethan en fuite » : réussis les actions à l'écran et ne ralentis pas.", "en": "Once the chase starts, get the on-screen prompts right and don't slow down."},
+      "spoiler": {"fr": "Traverse la circulation jusqu'au métro et monte dans la rame avant Blake.", "en": "Cross the traffic to the subway and get on the train before Blake reaches you."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_27",
+      "tip": {"fr": "Chapitre « Ethan en fuite » : ne fais rien pour t'échapper.", "en": "Once the chase starts, do nothing to get away."},
+      "spoiler": {"fr": "Laisse la police rattraper Ethan.", "en": "Let the police catch Ethan."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_28",
+      "tip": {"fr": "Chapitre « En plein doute » : réussis toutes les notes, dans l'ordre affiché.", "en": "\"Jayden Blues\" chapter: hit every note, in the order shown."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_29",
+      "tip": {"fr": "Chapitre « En plein doute » : laisse Jayden tenir sans rien lui donner.", "en": "\"Jayden Blues\" chapter: let Jayden hold on without giving him anything."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_30",
+      "tip": {"fr": "Chapitre « Arrestation » : occupe-toi de la salle voisine avant de faire quoi que ce soit d'autre.", "en": "\"Under Arrest\" chapter: deal with the room next door before you do anything else."},
+      "spoiler": {"fr": "Coupe la caméra de la salle d'observation, puis seulement après, aide Ethan.", "en": "Switch off the camera in the surveillance room, and only then help Ethan."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_31",
+      "tip": {"fr": "Chapitre « Le requin » : ce succès et son contraire demandent deux passages.", "en": "\"The Shark\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Tire, sans céder à la pitié.", "en": "Shoot, without giving in to pity."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_32",
+      "tip": {"fr": "Chapitre « Le requin » : ce succès et son contraire demandent deux passages.", "en": "\"The Shark\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Ne tire pas et laisse-le en vie.", "en": "Don't shoot and let him live."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_33",
+      "tip": {"fr": "Chapitre « Le doc » : méfie-toi de ce qu'on te propose.", "en": "\"The Doc\" chapter: be wary of what you are offered."},
+      "spoiler": {"fr": "Ne bois pas le verre que le Doc sert à Madison.", "en": "Don't drink the glass the Doc pours for Madison."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_34",
+      "tip": {"fr": "Chapitre « Le doc » : le temps est compté, réussis chaque mouvement du premier coup.", "en": "\"The Doc\" chapter: time is short, get every move right the first time."},
+      "spoiler": {"fr": "Défais les liens de Madison avant que le Doc ne revienne.", "en": "Untie Madison before the Doc comes back."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_35",
+      "tip": {"fr": "Chapitre « Mad Jack » : prépare-toi à enchaîner les actions à l'écran.", "en": "\"Mad Jack\" chapter: be ready for a long string of on-screen prompts."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_36",
+      "tip": {"fr": "Chapitre « Eurêka » : commence la cuisine tout de suite et remue jusqu'à ce que les œufs soient bien cuits.", "en": "\"Eureka\" chapter: start cooking at once and stir until the eggs are fully cooked."},
+      "spoiler": {"fr": "Tout doit être prêt avant que Lauren sorte de la douche.", "en": "Everything must be ready before Lauren gets out of the shower."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_37",
+      "tip": {"fr": "Chapitre « Jumeaux » : traverse tout le chantier sans rater une seule action.", "en": "\"Twins\" chapter: cross the whole building site without missing a single prompt."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_39",
+      "tip": {"fr": "Chapitre « Course poursuite » : ce succès et son contraire demandent deux passages.", "en": "\"On the Loose\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Fouille les affaires de Madison pour apprendre son vrai métier, puis refuse ses excuses.", "en": "Look through Madison's things to learn her real job, then refuse her apology."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/3"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_40",
+      "tip": {"fr": "Chapitre « Course poursuite » : ce succès et son contraire demandent deux passages.", "en": "\"On the Loose\" chapter: this achievement and its opposite need two runs."},
+      "spoiler": {"fr": "Accepte les excuses de Madison.", "en": "Accept Madison's apology."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_41",
+      "tip": {"fr": "Chapitre « Course poursuite » : réussis les actions à l'écran jusqu'au toit.", "en": "\"On the Loose\" chapter: get the on-screen prompts right all the way to the roof."},
+      "spoiler": {"fr": "Monte sur le toit, puis saute.", "en": "Climb to the roof, then jump."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_42",
+      "tip": {"fr": "Chapitre « Pris au piège » : ne pars pas sans la deuxième personne.", "en": "\"Trapped\" chapter: don't leave without the other person."},
+      "spoiler": {"fr": "Détache d'abord Lauren, puis sors de la voiture avec elle.", "en": "Untie Lauren first, then get out of the car with her."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_43",
+      "tip": {"fr": "Chapitre « Face-à-face » : il faut des réflexes, réussis chaque action pendant la fusillade.", "en": "\"Face to Face\" chapter: you need quick reactions, get every prompt right during the shoot-out."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_44",
+      "tip": {"fr": "Chapitre « Face-à-face » : ne quitte pas la pièce trop vite à la fin.", "en": "\"Face to Face\" chapter: don't leave the room too soon at the end."},
+      "spoiler": {"fr": "Quand Kramer a son malaise, va chercher ses médicaments et donne-les-lui.", "en": "When Kramer has his attack, get his medicine and give it to him."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_46",
+      "tip": {"fr": "Réussis avant cela toutes les épreuves d'Ethan qui précèdent : chacune donne un morceau de la réponse.", "en": "Succeed in all of Ethan's earlier trials first: each gives a piece of the answer."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_47",
+      "tip": {"fr": "Chapitre « Domicile du tueur » : va vite vers la cuisine.", "en": "\"Killer's Place\" chapter: head for the kitchen fast."},
+      "spoiler": {"fr": "Vide le réfrigérateur et cache-toi dedans.", "en": "Empty the fridge and hide inside."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_48",
+      "tip": {"fr": "Chapitre « Le hangar désaffecté » : réussis toutes les actions à l'écran jusqu'au bout, même après le combat.", "en": "\"The Old Warehouse\" chapter: get every on-screen prompt right until the end, even after the fight."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_50",
+      "tip": {"fr": "Finis l'histoire, dans n'importe quelle difficulté.", "en": "Finish the story, on any difficulty."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_51",
+      "tip": {"fr": "Réussis presque toutes les actions à l'écran. Si tu bloques, baisse la difficulté au minimum.", "en": "Get almost every on-screen prompt right. If you struggle, lower the difficulty to the minimum."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_53",
+      "tip": {"fr": "Il demande une partie entière et beaucoup de patience : analyse chaque recoin avec ARI dans les trois chapitres cités.", "en": "It takes a whole run and a lot of patience: scan every corner with ARI in the three chapters named."},
+      "spoiler": {"fr": "Les trois lieux sont la scène du crime, l'entrepôt de Mad Jack et la salle de l'aquarium. Il faut aussi trouver le tueur avec Jayden.", "en": "The three places are the crime scene, Mad Jack's warehouse and the fish tank room. You must also find the killer with Jayden."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_54",
+      "tip": {"fr": "Il se joue dans le dernier chapitre, avec Ethan.", "en": "It happens in the last chapter, with Ethan."},
+      "spoiler": {"fr": "Trouve Shaun à temps et sors-le de l'eau de pluie.", "en": "Find Shaun in time and get him out of the rain water."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/71310-the-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy_55",
+      "missable": true,
+      "tip": {"fr": "Prépare une partie entière pour lui : il se joue dès le chapitre « Magasin de Hassan ».", "en": "Plan a whole run for it: it starts as early as the \"Hassan's Shop\" chapter."},
+      "spoiler": {"fr": "Laisse le voleur agir chez Hassan, efface toutes les traces chez Manfred, sors seul de la voiture, ne donne pas ses médicaments à Kramer, puis échoue avec Madison et Jayden à la fin.", "en": "Let the robber act at Hassan's, wipe every trace at Manfred's, get out of the car alone, don't give Kramer his medicine, then fail with Madison and Jayden at the end."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    },
+    {
+      "achievement": "Trophy_56",
+      "tip": {"fr": "Les guides parlent de 22 fins. Ne recommence pas tout : rejoue les derniers chapitres en changeant tes choix.", "en": "Guides speak of 22 endings. Don't start over: replay the last chapters and change your choices."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/02/23/heavy-rain-trophy-guide/4"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/heavy-rain/78242-cheats-tips-tricks-descriptions-of-all-the-gold-and-silver-trophies"}
+      ]
+    }
+  ]
+}

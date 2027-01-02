@@ -1,0 +1,202 @@
+{
+  "appid": 978300,
+  "game": "Saints Row: The Third Remastered",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Dead Presidents",
+      "tip": {"fr": "Mission de l'histoire, impossible à rater.", "en": "Story mission, you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/1-When-Good-Heist-Go-Bad.htm"}
+      ]
+    },
+    {
+      "achievement": "The Welcome Wagon",
+      "tip": {"fr": "Mission de l'histoire, impossible à rater.", "en": "Story mission, you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/2-Im-Free-Free-Falling.htm"}
+      ]
+    },
+    {
+      "achievement": "We're Takin' Over",
+      "tip": {"fr": "Mission de l'histoire, impossible à rater.", "en": "Story mission, you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/11-Weve-Only-Just-Begun.htm"}
+      ]
+    },
+    {
+      "achievement": "Tower Defense",
+      "missable": true,
+      "tip": {"fr": "Ce succès et « Badaboum » dépendent d'un seul choix, à la fin de l'acte 1 : tu n'en auras qu'un par partie.", "en": "This achievement and \"Kuh, Boom.\" depend on a single choice at the end of Act 1: you only get one per run."},
+      "spoiler": {"fr": "Désamorce la bombe. Le choix ne change pas la fin du jeu.", "en": "Disarm the bomb. The choice doesn't change the ending of the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/13-The-Belgian-Probelm.htm"}
+      ]
+    },
+    {
+      "achievement": "Kuh, Boom.",
+      "missable": true,
+      "tip": {"fr": "Ce succès et « Défense de la tour » dépendent d'un seul choix, à la fin de l'acte 1 : tu n'en auras qu'un par partie.", "en": "This achievement and \"Tower Defense\" depend on a single choice at the end of Act 1: you only get one per run."},
+      "spoiler": {"fr": "Laisse la bombe exploser. Le choix ne change pas la fin du jeu.", "en": "Let the bomb go off. The choice doesn't change the ending of the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/13-The-Belgian-Probelm.htm"}
+      ]
+    },
+    {
+      "achievement": "Gotta Break Em In",
+      "tip": {"fr": "Sur le bateau, tiens face aux vagues d'ennemis, puis protège tout le monde au lance-roquettes depuis l'hélicoptère. Le choix final ne change rien pour ce succès.", "en": "On the boat, hold out against the waves of enemies, then protect everyone with the rocket launcher from the helicopter. The final choice doesn't matter for this achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/24-The-Ho-Boat.htm"}
+      ]
+    },
+    {
+      "achievement": "I Heart Nyte Blayde",
+      "tip": {"fr": "Défends le QG contre les vagues d'ennemis et garde des roquettes pour les véhicules. Le choix final ne change rien pour ce succès.", "en": "Defend the headquarters against the waves of enemies and keep rockets for the vehicles. The final choice doesn't matter for this achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/28-STAG-Party.htm"}
+      ]
+    },
+    {
+      "achievement": "kill-deckers.exe",
+      "tip": {"fr": "Mission dans un monde virtuel : avance, nettoie chaque zone et prépare-toi à un combat de boss à la fin.", "en": "Mission in a virtual world: move on, clear each area and get ready for a boss fight at the end."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/37-HTT.htm"}
+      ]
+    },
+    {
+      "achievement": "Once Bitten... Braaaaaaains",
+      "tip": {"fr": "Pousse les conteneurs dans l'eau avec l'arme sonique que la mission te donne.", "en": "Push the containers into the water with the sonic weapon the mission gives you."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/41-Zombie-Attack.htm"}
+      ]
+    },
+    {
+      "achievement": "Murderbrawl 31",
+      "tip": {"fr": "La fin du combat se joue à l'écran : appuie vite sur les touches affichées. Le choix final ne change rien pour ce succès.", "en": "The end of the fight is played on screen: press the displayed keys fast. The final choice doesn't matter for this achievement."},
+      "spoiler": {"fr": "Si tu lui retires son masque, tu le gagnes dans ta garde-robe.", "en": "If you unmask him, you get the mask in your wardrobe."},
+      "sources": [
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/43-Murderbrawl-XXXI.htm"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Mr. Fury Would Be Proud",
+      "tip": {"fr": "Tu peux rejouer la dernière mission pour voir l'autre fin : aucune des deux ne se rate.", "en": "You can replay the last mission to see the other ending: neither can be missed."},
+      "spoiler": {"fr": "Choisis de poursuivre Killbane.", "en": "Choose to go after Killbane."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/What-To-Do-Next.htm"}
+      ]
+    },
+    {
+      "achievement": "Gangstas...  In Space!",
+      "tip": {"fr": "Tu peux rejouer la dernière mission pour voir l'autre fin : aucune des deux ne se rate.", "en": "You can replay the last mission to see the other ending: neither can be missed."},
+      "spoiler": {"fr": "Choisis de sauver Shaundi.", "en": "Choose to save Shaundi."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/What-To-Do-Next.htm"}
+      ]
+    },
+    {
+      "achievement": "Bright Lights, Big City",
+      "tip": {"fr": "L'histoire seule ne suffit pas. Il faut aussi les activités, les opérations gang, et acheter toutes les propriétés de la carte.", "en": "The story alone isn't enough. You also need the activities, the gang operations, and every property on the map."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/What-To-Do-Next.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/8-Takeover-The-City.htm"}
+      ]
+    },
+    {
+      "achievement": "Ouch.",
+      "tip": {"fr": "Jette-toi sous les voitures là où la circulation est dense. Saute depuis un toit de voiture et reste en mouvement pour prolonger la série.", "en": "Throw yourself at cars where traffic is heavy. Jump from a car roof and keep moving to extend the combo."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/21-Insurance-Fraud.htm"}
+      ]
+    },
+    {
+      "achievement": "Tune In, Drop Off",
+      "tip": {"fr": "Abats ceux qui s'approchent pendant chaque vente, et remonte en voiture dès que Pierce est prêt.", "en": "Shoot anyone who comes close during each deal, and get back in the car as soon as Pierce is ready."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/7-Trafficking.htm"}
+      ]
+    },
+    {
+      "achievement": "And Boom Goes The Dynamite",
+      "tip": {"fr": "Préfère la mitrailleuse de l'hélicoptère quand les ennemis sont près de la voiture à protéger : tes roquettes la blessent aussi.", "en": "Use the helicopter's machine gun when enemies are close to the car you protect: your rockets hurt it too."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/34-Heli-Assault.htm"}
+      ]
+    },
+    {
+      "achievement": "Fence Killa 2011",
+      "tip": {"fr": "Vise les véhicules, ils rapportent le plus. Tes grenades sont illimitées : lances-en sans arrêt.", "en": "Aim for vehicles, they pay the most. Your grenades are unlimited: keep throwing them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/32-Mayhem.htm"}
+      ]
+    },
+    {
+      "achievement": "Your Backseat Smells Funny",
+      "tip": {"fr": "Il y a deux versions. Avec un client, fais vite ce qu'il demande. Avec le tigre, roule vite sans t'arrêter et dérape pour le calmer.", "en": "There are two versions. With a client, quickly do what they ask. With the tiger, drive fast without stopping and powerslide to calm it down."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/17-Escort.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/22-Eye-Of-The-Tiger.htm"}
+      ]
+    },
+    {
+      "achievement": "Go Into The Light",
+      "tip": {"fr": "Commence au fusil de précision. Au lance-roquettes, ne tire que sur les ennemis loin de la voiture à protéger.", "en": "Start with the sniper rifle. With the rocket launcher, only shoot enemies far from the car you protect."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/33-Guardian-Angel.htm"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/6-Guardian-Angel.htm"}
+      ]
+    },
+    {
+      "achievement": "Tank You Very Much",
+      "tip": {"fr": "Tire sur les véhicules, et sur les groupes serrés pour faire monter le combo.", "en": "Shoot vehicles, and tight groups to raise the combo."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/9-Tank-Mayhem.htm"}
+      ]
+    },
+    {
+      "achievement": "Have A Reality Climax",
+      "tip": {"fr": "Vise la tête des mascottes et enchaîne vite pour gagner plus. Tire aussi sur les panneaux de bonus en chemin.", "en": "Aim for the mascots' heads and chain kills quickly to earn more. Shoot the bonus signs on the way too."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/10-Professor-Genki.htm"}
+      ]
+    },
+    {
+      "achievement": "Life of the Party",
+      "tip": {"fr": "Achète l'amélioration qui montre les objets sur la carte, puis ramasse-les depuis les airs. Il y en a 80 en tout.", "en": "Buy the upgrade that shows collectibles on the map, then pick them up from the air. There are 80 in all."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/What-To-Do-Next.htm"}
+      ]
+    },
+    {
+      "achievement": "Opulence, You Has It",
+      "tip": {"fr": "Mission de l'histoire, impossible à rater.", "en": "Story mission, you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/saints-row-the-third-remastered-trophy-guide/"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Saints-Row-The-Third/5-Party-Time.htm"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "appid": 409720,
+  "game": "BioShock 2 Remastered",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_141": {"fr": "Papa rentre à la maison", "en": "Daddy's Home"},
+    "ACHIEVEMENT_142": {"fr": "Protecteur", "en": "Protector"},
+    "ACHIEVEMENT_143": {"fr": "La Solution Sinclair", "en": "Sinclair's Solution"},
+    "ACHIEVEMENT_144": {"fr": "Confrontation avec Grace", "en": "Confronted Grace"},
+    "ACHIEVEMENT_145": {"fr": "Précheur rencontre son Créateur", "en": "Defeated the Preacher"},
+    "ACHIEVEMENT_146": {"fr": "Du flair", "en": "Nose for News"},
+    "ACHIEVEMENT_147": {"fr": "Planque de Lamb découverte", "en": "Found Lamb's Hideout"},
+    "ACHIEVEMENT_148": {"fr": "Retrouvailles", "en": "Reunion"},
+    "ACHIEVEMENT_149": {"fr": "La tête hors de l'eau", "en": "Heading to the Surface"},
+    "ACHIEVEMENT_150": {"fr": "La fuite", "en": "Escape"},
+    "ACHIEVEMENT_157": {"fr": "Pirate à distance", "en": "Distance Hacker"},
+    "ACHIEVEMENT_164": {"fr": "Père adoptif", "en": "Adopted a Little Sister"},
+    "ACHIEVEMENT_168": {"fr": "Incassable", "en": "Unbreakable"},
+    "ACHIEVEMENT_170": {"fr": "Pirater n'est pas tuer", "en": "Look at You, Hacker"},
+    "ACHIEVEMENT_172": {"fr": "Contre-attaque", "en": "Counterattack"},
+    "ACHIEVEMENT_177": {"fr": "Grand coeur", "en": "Savior"},
+    "ACHIEVEMENT_193": {"fr": "Ironique", "en": "9-Irony"},
+    "ACHIEVEMENT_207": {"fr": "Ange gardien", "en": "Guardian Angel"},
+    "ACHIEVEMENT_214": {"fr": "Connexion", "en": "Login"},
+    "ACHIEVEMENT_215": {"fr": "Accès autorisé", "en": "Root Access Granted"},
+    "ACHIEVEMENT_212": {"fr": "Libre penseur", "en": "SUDO"},
+    "ACHIEVEMENT_217": {"fr": "High Score", "en": "High Score"},
+    "ACHIEVEMENT_216": {"fr": "Déconnexion", "en": "Logout"},
+    "ACHIEVEMENT_1444": {"fr": "Maniaque de la foreuse", "en": "Brought a Drill to a Gun Fight"},
+    "ACHIEVEMENT_1666": {"fr": "Archéologue", "en": "Archaeologist"},
+    "ACHIEVEMENT_1111": {"fr": "En toute sécurité", "en": "Safe and Sound"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_141",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_142",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_143",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_144",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Réfléchis juste avant de décider du sort de la personne que tu affrontes : un autre succès en dépend.", "en": "Unlocks during the story, you can't miss it. Just think before you decide the fate of the person you face: another achievement depends on it."},
+      "spoiler": {"fr": "Ne la tue pas si tu vises le succès où il faut épargner tout le monde.", "en": "Don't kill them if you aim for the achievement that asks you to spare everyone."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_145",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_146",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Réfléchis avant le choix de la fin du niveau : un autre succès en dépend.", "en": "Unlocks during the story, you can't miss it. Think before the choice at the end of the level: another achievement depends on it."},
+      "spoiler": {"fr": "Épargne Stanley Poole si tu vises le succès où il faut sauver tout le monde.", "en": "Spare Stanley Poole if you aim for the achievement that asks you to save everyone."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "PortForward", "url": "https://portforward.com/games/walkthroughs/Bioshock-2/Dionysus-Park.htm"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_147",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Réfléchis juste avant de décider du sort de la personne que tu affrontes : un autre succès en dépend.", "en": "Unlocks during the story, you can't miss it. Just think before you decide the fate of the person you face: another achievement depends on it."},
+      "spoiler": {"fr": "Ne la tue pas si tu vises le succès où il faut épargner tout le monde.", "en": "Don't kill them if you aim for the achievement that asks you to spare everyone."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_148",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_149",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_150",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Unlocks during the story, you can't miss it."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_151",
+      "tip": {"fr": "Achète un emplacement au premier Jardin des Glaneuses que tu trouves, au Point de Chute.", "en": "Buy a slot at the first Gatherer's Garden you find, in Pauper's Drop."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_152",
+      "tip": {"fr": "Les emplacements manquants s'achètent un par un aux Jardins des Glaneuses, et chacun coûte plus d'ADAM que le précédent. Garde de l'ADAM pour eux avant d'acheter des fortifiants.", "en": "The missing slots are bought one by one at Gatherer's Gardens, and each costs more ADAM than the last. Keep ADAM for them before you buy tonics."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_154",
+      "tip": {"fr": "Il tombe dès la première station « Pouvoir au Peuple » que tu utilises. Chaque station ne sert qu'une fois.", "en": "It unlocks at the first Power to the People station you use. Each station works only once."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_155",
+      "tip": {"fr": "Mets deux améliorations sur la même arme : la troisième, la plus forte, se débloque alors. Ne disperse pas tes premières stations.", "en": "Put two upgrades on the same weapon: the third and strongest one then opens. Don't spread your first stations around."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_156",
+      "missable": true,
+      "tip": {"fr": "Il y a 14 stations « Pouvoir au Peuple » et tu ne peux pas revenir dans un niveau quitté. Compte-les : 2 au Parc Ryan, 3 au Point de Chute, puis 2 par niveau, sauf une seule dans Perséphone intérieur.", "en": "There are 14 Power to the People stations and you can't go back to a level you left. Count them: 2 in Ryan Amusements, 3 in Pauper's Drop, then 2 per level, except a single one in Inner Persephone."},
+      "sources": [
+        {"name": "PlayStation LifeStyle", "url": "https://www.playstationlifestyle.net/2010/04/10/bioshock-2-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-2-remastered/"}
+      ]
+    }
+  ]
+}
