@@ -1,0 +1,293 @@
+{
+  "appid": 409710,
+  "game": "BioShock Remastered",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACHIEVEMENT_20": {"fr": "Docteur Steinman vaincu", "en": "Defeated Dr. Steinman"},
+    "ACHIEVEMENT_22": {"fr": "Peach Wilkins vaincu", "en": "Defeated Peach Wilkins"},
+    "ACHIEVEMENT_55": {"fr": "Atlas vaincu", "en": "Defeated Atlas"},
+    "ACHIEVEMENT_24": {"fr": "Forêt sauvée", "en": "Restored the Forest"},
+    "ACHIEVEMENT_26": {"fr": "Chef d'oeuvre de Cohen achevé", "en": "Completed Cohen's Masterpiece"},
+    "ACHIEVEMENT_28": {"fr": "Andrew Ryan vaincu", "en": "Defeated Andrew Ryan"},
+    "ACHIEVEMENT_30": {"fr": "Briser l'emprise de Fontaine", "en": "Broke Fontaine's Mind Control"},
+    "ACHIEVEMENT_135": {"fr": "Transformation en Protecteur", "en": "Became a Big Daddy"},
+    "ACHIEVEMENT_137": {"fr": "L'arroseur arrosé", "en": "Irony"},
+    "ACHIEVEMENT_138": {"fr": "Trouver les quartiers de Cohen", "en": "Found Cohen's Room"},
+    "ACHIEVEMENT_141": {"fr": "Dur-à-cuire", "en": "Brass Balls"},
+    "ACHIEVEMENT_142": {"fr": "J'ai Choisi l'Impossible", "en": "I Chose the Impossible"},
+    "ACHIEVEMENT_200": {"fr": "L'Homme Choisit", "en": "A Man Chooses"},
+    "ACHIEVEMENT_1156": {"fr": "Récupération de boîte noire", "en": "Black Box Recovery"},
+    "ACHIEVEMENT_1116": {"fr": "Universitaire", "en": "Valedictorian"},
+    "ACHIEVEMENT_1155": {"fr": "Maniaque de la clef anglaise", "en": "Brought a Wrench to a Gun Fight"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_7",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_20",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_55",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_24",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_26",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_103",
+      "missable": true,
+      "tip": {"fr": "Il faut trouver et utiliser toutes les bornes d'amélioration d'armes. Fouille chaque niveau à fond avant d'en partir.", "en": "You need to find and use every weapon upgrade station. Search each level fully before you leave it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_111",
+      "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_114",
+      "tip": {"fr": "Une photo de chaque type suffit. Pense aussi aux caméras, aux tourelles et aux robots de sécurité.", "en": "One photo of each type is enough. Don't forget cameras, turrets and security bots."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_107",
+      "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_108",
+      "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_110",
+      "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_113",
+      "tip": {"fr": "Prends-le en photo à chaque rencontre jusqu'au dernier niveau de recherche.", "en": "Take its picture every time you meet one, until the last research level."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_129",
+      "missable": true,
+      "tip": {"fr": "Une seule fabrication de chaque type de munition suffit, à une machine U-Invent.", "en": "Crafting each ammo type just once is enough, at a U-Invent machine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_125",
+      "tip": {"fr": "Il vient tout seul dès que tu fabriques un premier objet à une machine U-Invent.", "en": "It comes on its own once you craft your first item at a U-Invent machine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_30",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_99",
+      "tip": {"fr": "Ça se passe aux bornes d'amélioration d'armes. Finis une arme avant de passer à la suivante.", "en": "This is done at the weapon upgrade stations. Finish one weapon before moving on to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_100",
+      "tip": {"fr": "Ça se passe aux bornes d'amélioration d'armes. Finis une arme avant de passer à la suivante.", "en": "This is done at the weapon upgrade stations. Finish one weapon before moving on to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_101",
+      "tip": {"fr": "Ça se passe aux bornes d'amélioration d'armes. Finis une arme avant de passer à la suivante.", "en": "This is done at the weapon upgrade stations. Finish one weapon before moving on to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_102",
+      "tip": {"fr": "Ça se passe aux bornes d'amélioration d'armes. Finis une arme avant de passer à la suivante.", "en": "This is done at the weapon upgrade stations. Finish one weapon before moving on to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_135",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_136",
+      "missable": true,
+      "tip": {"fr": "C'est du hasard : insiste jusqu'au gros lot.", "en": "It is pure luck: keep playing until the jackpot."},
+      "spoiler": {"fr": "Les machines à sous sont à Fort Frolic.", "en": "The slot machines are in Fort Frolic."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_139",
+      "tip": {"fr": "Attends qu'un ennemi ait les pieds dans l'eau, puis envoie-lui une décharge de ton plasmide électrique.", "en": "Wait until an enemy is standing in water, then hit them with your electric plasmid."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_132",
+      "missable": true,
+      "tip": {"fr": "On peut revenir dans presque tous les niveaux, mais pas partout : prends tout avant de quitter une zone.", "en": "You can go back to almost every level, but not all: grab everything before leaving an area."},
+      "spoiler": {"fr": "Trois journaux sont dans une zone au bout d'Hephaestus où l'on ne revient pas.", "en": "Three diaries are in an area at the end of Hephaestus that you cannot return to."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_124",
+      "tip": {"fr": "Pirate tout ce que tu croises : robots, distributeurs, coffres. Il tombe en chemin.", "en": "Hack everything you come across: bots, vending machines, safes. It comes along the way."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_130",
+      "missable": true,
+      "tip": {"fr": "Sauve chaque Petite Sœur, sans exception : une seule récoltée et il est perdu pour la partie.", "en": "Save every Little Sister, without exception: harvest just one and it is lost for this playthrough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_128",
+      "missable": true,
+      "tip": {"fr": "N'importe quel objet compte : passe à chaque machine U-Invent et fabrique ce que tu peux.", "en": "Any item counts: stop at every U-Invent machine and craft what you can."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_131",
+      "missable": true,
+      "tip": {"fr": "Ceux que tu ramasses et ceux que tu fabriques comptent tous les deux. Fouille chaque niveau avant de le quitter.", "en": "The ones you find and the ones you craft both count. Search each level before leaving it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_115",
+      "missable": true,
+      "tip": {"fr": "Sors l'appareil photo à chaque combat dès que tu l'as. Les caméras, tourelles et robots de sécurité ont aussi leur recherche.", "en": "Use the camera in every fight as soon as you have it. Cameras, turrets and security bots have their own research too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_141",
+      "tip": {"fr": "Sauvegarde souvent à la main, et recharge dès que ça tourne mal.", "en": "Save by hand often, and reload as soon as things go wrong."},
+      "spoiler": {"fr": "Joue en Survivant sans aucune Vita-Chambre : la même partie valide aussi le défi équivalent en Difficile.", "en": "Play on Survivor without any Vita-Chamber: the same run also counts for the matching Hard challenge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_142",
+      "tip": {"fr": "Sauvegarde souvent à la main, et recharge dès que ça tourne mal.", "en": "Save by hand often, and reload as soon as things go wrong."},
+      "spoiler": {"fr": "Joue en Survivant sans aucune Vita-Chambre : la même partie valide aussi le défi équivalent en Difficile.", "en": "Play on Survivor without any Vita-Chamber: the same run also counts for the matching Hard challenge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/bioshock-remastered/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/bioshock-remastered-trophy-guide/"}
+      ]
+    }
+  ]
+}

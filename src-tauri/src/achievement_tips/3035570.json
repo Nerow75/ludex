@@ -114,6 +114,14 @@
       ]
     },
     {
+      "achievement": "ACMirage_Ach_13",
+      "tip": {"fr": "Les marchands vendent des teintures, et les énigmes en donnent. Applique-la depuis l'inventaire, sur une tenue compatible.", "en": "Merchants sell dyes, and enigmas give some. Apply it from the inventory, on a matching outfit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_15",
       "tip": {"fr": "Il faut un jeton de faveur. Tu en gagnes avec les quêtes et en volant dans les poches des passants.", "en": "You need a favor token. You earn them from quests and by pickpocketing passers-by."},
       "sources": [
@@ -127,6 +135,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/assassins-creed-mirage-all-viewpoints"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_18",
+      "tip": {"fr": "Envoie Enkidou au-dessus des gardes et arrête-toi sur chacun, le temps de le marquer. Vise les lieux bien gardés.", "en": "Send Enkidu over the guards and hold on each one until they are tagged. Aim for heavily guarded places."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
       ]
     },
     {
@@ -206,11 +222,36 @@
       ]
     },
     {
+      "achievement": "ACMirage_Ach_28",
+      "tip": {"fr": "Il faut d'abord l'outil Piège. Les compétences qui ajoutent des emplacements d'outils te permettent de l'emporter avec les autres.", "en": "You need the Trap tool first. Skills that add tool slots let you carry it with the others."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_29",
+      "tip": {"fr": "Il faut d'abord l'outil Bombe fumigène, à débloquer comme les autres outils. Lance-la sur un groupe pour compter plusieurs gardes.", "en": "You need the Smoke Bomb tool first, unlocked like the other tools. Throw it at a group to count several guards."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACMirage_Ach_31",
       "tip": {"fr": "Active l'option qui rend le vol à la tire toujours réussi, dans les réglages de jeu. Repère ensuite les bourses qui brillent à la ceinture des passants, dans les quartiers riches et bondés.", "en": "Turn on the option that makes every pickpocket succeed, in the gameplay settings. Then look for the glowing pouches on passers-by, in rich and crowded districts."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/farm-money-ac-mirage/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_32",
+      "missable": true,
+      "tip": {"fr": "Les occasions sont rares : il faut un garde qui porte une clé. Endors-le à la sarbacane, puis fais-lui les poches.", "en": "Chances are rare: you need a guard who carries a key. Put them to sleep with a blowdart, then pick their pocket."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
       ]
     },
     {
@@ -260,6 +301,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/477656/article/assassins-creed-mirage-how-to-earn-infinite-money-tokens/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-all-ac-mirage-tokens/"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_39",
+      "tip": {"fr": "Mets-toi dans un groupe d'au moins trois personnes, siffle pour attirer un garde, puis assassine-le. Pars vite ensuite.", "en": "Stand in a group of at least three people, whistle to lure a guard, then assassinate them. Leave quickly afterwards."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
       ]
     },
     {
@@ -320,6 +369,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/assassins-creed-mirage-all-gameplay-achievements"}
+      ]
+    },
+    {
+      "achievement": "ACMirage_Ach_47",
+      "tip": {"fr": "Garde un seul ennemi en vie et contente-toi d'esquiver et de parer, sans le tuer, pendant dix minutes.", "en": "Keep a single enemy alive and just dodge and parry, without killing them, for ten minutes."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/assassins-creed-mirage/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 1332010,
   "game": "Stray",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_005": {"fr": "On joue à chat", "en": "Can't Cat-ch Me"},
     "ACH_006": {"fr": "Chat-loupé", "en": "Sneakitty"},
@@ -16,6 +16,22 @@
     "ACH_021": {"fr": "Je me rappelle !", "en": "I Remember!"}
   },
   "tips": [
+    {
+      "achievement": "ACH_001",
+      "tip": {"fr": "Miaule quand tu veux, les miaulements se cumulent. Tu peux aussi tout faire d'un coup, sans bouger.", "en": "Meow whenever you want, meows add up. You can also do them all at once, standing still."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_002",
+      "tip": {"fr": "Il vient presque tout seul. Saute partout où la touche s'affiche, même pour rien.", "en": "It comes almost on its own. Jump wherever the prompt shows, even for nothing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
     {
       "achievement": "ACH_003",
       "tip": {"fr": "Le chat ne dort qu'à certains endroits. Trouve un coin où il peut se coucher, puis pose la manette une heure : c'est du temps réel.", "en": "The cat only sleeps in certain spots. Find one where it can lie down, then put the controller aside for an hour: it is real time."},
@@ -34,6 +50,24 @@
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/stray-boom-chat-kalaka-trophy-guide"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/333136/article/stray-boom-chat-kalaka-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/dunk-basketball-stray/"}
+      ]
+    },
+    {
+      "achievement": "ACH_005",
+      "tip": {"fr": "Cours en zigzag sans jamais t'arrêter. Si tu te fais attraper, recharge le point de contrôle.", "en": "Run in zigzags and never stop. If you get caught, reload the checkpoint."},
+      "spoiler": {"fr": "C'est la poursuite de la fin du chapitre 2. Contourne les groupes de Zurks au lieu de les frôler.", "en": "This is the chase at the end of chapter 2. Go around groups of Zurks instead of brushing past them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_006",
+      "tip": {"fr": "Un passage d'infiltration : apprends les rondes et reste hors des faisceaux. Le chapitre se rejoue.", "en": "A stealth section: learn the patrols and stay out of the beams. The chapter can be replayed."},
+      "spoiler": {"fr": "Chapitre 10 : l'usine, puis l'entrée et la sortie des appartements.", "en": "Chapter 10: the factory, then the way in and out of the apartments."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
       ]
     },
     {
@@ -64,6 +98,22 @@
       ]
     },
     {
+      "achievement": "ACH_010",
+      "tip": {"fr": "Fais-le une fois le jeu connu, sans rien ramasser. Le temps s'affiche sur ta sauvegarde, au menu principal. Évite de mourir.", "en": "Do it once you know the game, without collecting anything. Your time shows on your save, in the main menu. Avoid dying."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_017",
+      "tip": {"fr": "Il y en a huit, cachées dans les Taudis. Cherche-les dès ta première visite.", "en": "There are eight, hidden in the Slums. Look for them on your first visit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_018",
       "missable": true,
       "tip": {"fr": "C'est dans le quartier où tu rencontres les premiers robots. Un sac en papier traîne par terre, près du musicien : approche et interagis.", "en": "It is in the district where you meet the first robots. A paper bag lies on the ground near the musician: walk up and interact."},
@@ -84,12 +134,45 @@
       ]
     },
     {
+      "achievement": "ACH_020",
+      "tip": {"fr": "Approche-toi des robots dans la ville : quand la touche s'affiche à leurs pieds, frotte-toi. Cinq robots différents.", "en": "Walk up to robots in town: when the prompt shows at their feet, nuzzle them. Five different robots."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_021",
+      "tip": {"fr": "Une collection, à suivre chapitre par chapitre.", "en": "A collection, to follow chapter by chapter."},
+      "spoiler": {"fr": "Les souvenirs apparaissent une fois B-12 avec toi. Le choix du chapitre permet de revenir chercher ceux qui manquent.", "en": "Memories appear once B-12 is with you. Chapter select lets you go back for the missing ones."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_022",
+      "tip": {"fr": "Dans les Taudis, cherche un canapé avec une télé, et appuie sur la télécommande jusqu'à avoir vu toutes les chaînes.", "en": "In the Slums, look for a sofa with a TV, and press the remote until you have seen every channel."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/stray-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_023",
       "tip": {"fr": "Il y en a six. L'un d'eux demande de rapporter toutes les partitions au musicien : fais les deux succès en même temps.", "en": "There are six. One of them asks you to bring every music sheet to the musician: work on both achievements together."},
       "spoiler": {"fr": "Un autre se gagne dans la Fourmilière, en rapportant trois fleurs de couleur à Malo.", "en": "Another one comes from Antvillage, by bringing three coloured flowers to Malo."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-all-badges-locations"},
         {"name": "ActuGaming", "url": "https://www.actugaming.net/emplacement-badges-stray-510086/"}
+      ]
+    },
+    {
+      "achievement": "ACH_024",
+      "tip": {"fr": "Un seul endroit par chapitre suffit : tapis, porte ou mur. Le choix du chapitre permet de rattraper un oubli.", "en": "One spot per chapter is enough: rug, door or wall. Chapter select lets you catch up on a missed one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/stray/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stray-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
       ]
     }
   ]

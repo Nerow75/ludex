@@ -37,6 +37,48 @@
   },
   "tips": [
     {
+      "achievement": "CrumbleSpiderKids",
+      "tip": {"fr": "Il y en a treize, tous dans la première salle. Écoute le bruit quand tu en casses un, certains sont dans l'ombre.", "en": "There are thirteen, all in the first room. Listen for the sound when you break one, some are in the shadows."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "KillMotherKids",
+      "tip": {"fr": "Renvoie-leur les lances qu'ils te jettent. Ne bats pas le boss avant d'avoir le succès.", "en": "Throw back the spears they hurl at you. Do not beat the boss before you get the achievement."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "BreakPopcorn",
+      "tip": {"fr": "Chapitre 2 : ramasse la pierre près de la porte du cinéma et lance-la sur la machine.", "en": "Chapter 2: pick up the brick near the cinema door and throw it at the machine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "PlayPiano",
+      "tip": {"fr": "Interagis plusieurs fois avec les objets qui font du bruit.", "en": "Interact several times with objects that make a sound."},
+      "spoiler": {"fr": "Chapitre 5, dans le couloir derrière la porte après la poursuite : joue trois fois de suite.", "en": "Chapter 5, in the corridor behind the door after the chase: play three times in a row."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "ComfortPig",
+      "tip": {"fr": "Suis ce qui s'enfuit devant toi.", "en": "Follow what runs away in front of you."},
+      "spoiler": {"fr": "Au début du chapitre 5, un petit cochon passe en courant. Suis-le et interagis avec lui.", "en": "At the start of chapter 5, a small pig runs by. Follow it and interact with it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
       "achievement": "AllCritters",
       "tip": {"fr": "Il y en a cinq, et elles se cachent dans des objets ordinaires. Frappe ce qui bouge tout seul. Chacune laisse un masque.", "en": "There are five, and they hide in ordinary objects. Hit whatever moves on its own. Each one drops a mask."},
       "spoiler": {"fr": "Un cône de chantier au chapitre 2, un épouvantail au chapitre 3, la tour de l'horloge au chapitre 4, une caisse à faire tomber près du générateur au chapitre 6, puis un four au chapitre 8.", "en": "A traffic cone in chapter 2, a scarecrow in chapter 3, the clock tower in chapter 4, a crate to push off near the generator in chapter 6, then an oven in chapter 8."},
@@ -120,12 +162,47 @@
       ]
     },
     {
+      "achievement": "PushChair",
+      "tip": {"fr": "Ne suis pas tout de suite le chemin principal : fais un détour.", "en": "Do not follow the main path right away: take a detour."},
+      "spoiler": {"fr": "Chapitre 1, juste après la sortie à l'extérieur : au lieu de suivre l'homme, contourne et donne un coup dans la chaise de celui qui est assis.", "en": "Chapter 1, right after you get outside: instead of following the man, go around and kick the chair of the one sitting down."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
       "achievement": "KillTheKing",
       "tip": {"fr": "Ne le laisse pas filer : occupe-toi de lui dès qu'il descend de son trône.", "en": "Do not let him slip away: deal with him as soon as he leaves his throne."},
       "spoiler": {"fr": "Il essaie de s'enfuir derrière le trône. Place-toi là et frappe-le au pied-de-biche.", "en": "He tries to escape behind the throne. Stand there and hit him with the crowbar."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-mask-locations-reanimal/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/reanimal-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "ShootPlayer",
+      "tip": {"fr": "Au chapitre 8, il se joue au moment où tu prends une arme.", "en": "In chapter 8, it happens when you pick up a weapon."},
+      "spoiler": {"fr": "Dans la galerie de tir, vise ton compagnon au lieu de la cible.", "en": "In the shooting gallery, aim at your companion instead of the target."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "BoatTravel",
+      "tip": {"fr": "Dix kilomètres en tout, dans les chapitres 1, 3 et 6. Le chapitre 6 est le meilleur endroit pour finir.", "en": "Ten kilometres in total, in chapters 1, 3 and 6. Chapter 6 is the best place to finish."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "FailToSave",
+      "tip": {"fr": "Parfois, il suffit de ne rien faire.", "en": "Sometimes, doing nothing is enough."},
+      "spoiler": {"fr": "Chapitre 4, dans la zone aux trois ennemis : laisse-les attraper ton compagnon sans intervenir.", "en": "Chapter 4, in the area with three enemies: let them grab your companion without stepping in."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
       ]
     },
     {
@@ -136,6 +213,42 @@
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-find-and-input-the-code-for-secret-bunker-reanimal/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-poster-locations-reanimal/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/561203/article/reanimal-how-to-solve-bunker-signal-puzzle/"}
+      ]
+    },
+    {
+      "achievement": "CannonTarget",
+      "tip": {"fr": "Un seul tir suffit, et la visée n'a pas besoin d'être précise.", "en": "A single shot is enough, and your aim does not need to be exact."},
+      "spoiler": {"fr": "Chapitre 6, sur l'île centrale : charge le missile dans le canon, tourne-le vers le bunker et tire.", "en": "Chapter 6, on the central island: load the missile into the cannon, turn it towards the bunker and fire."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "MineSweep",
+      "tip": {"fr": "Il en faut 20 dans la même partie, sur 24 en tout : tu peux en rater quatre.", "en": "You need 20 in the same playthrough, out of 24 in total: you can miss four."},
+      "spoiler": {"fr": "Elles sont aux chapitres 3 et 6. Tire dessus au harpon depuis la barque.", "en": "They are in chapters 3 and 6. Hit them with the harpoon from the boat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "DestructionDerby",
+      "tip": {"fr": "Ne laisse aucune voiture derrière toi, dès le début du passage.", "en": "Leave no car behind, right from the start of the section."},
+      "spoiler": {"fr": "Chapitre 9 : roule dessus avec le tank, y compris celles qui sont à l'écart.", "en": "Chapter 9: drive over them with the tank, including those off to the side."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
+      ]
+    },
+    {
+      "achievement": "KickSniper",
+      "tip": {"fr": "Après l'affrontement, avance jusqu'à lui avant de continuer.", "en": "After the fight, walk up to them before moving on."},
+      "spoiler": {"fr": "Chapitre 8 : une fois la tour touchée au lance-roquettes, va jusqu'au corps et donne un coup de pied.", "en": "Chapter 8: once the tower is hit with the rocket launcher, go to the body and kick it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/reanimal/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/reanimal"}
       ]
     },
     {

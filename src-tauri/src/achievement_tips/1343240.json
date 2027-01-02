@@ -19,6 +19,14 @@
   },
   "tips": [
     {
+      "achievement": "ACH_DEFEAT_BAT",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_DEFEAT_URD",
       "tip": {"fr": "Boss facultatif : il attend dans la mission secondaire de la troisième zone.", "en": "Optional boss: found in the third area's sub-quest."},
       "sources": [
@@ -106,11 +114,51 @@
       ]
     },
     {
+      "achievement": "ACH_FIRST_REAVE_WEAPON",
+      "tip": {"fr": "Maintiens l'attaque de griffe pour la charger, puis lâche-la sur un ennemi armé.", "en": "Hold the claw attack to charge it, then release it on an armed enemy."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_UNLOCK_WEAPON",
+      "tip": {"fr": "Les ennemis laissent des éclats de leur arme. Il vient vite en jouant.", "en": "Enemies drop shards of their weapon. It comes quickly as you play."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_MAX_LEVEL_WEAPON",
+      "tip": {"fr": "Choisis l'arme d'un ennemi très courant, comme la hallebarde : ses éclats tombent souvent.", "en": "Pick the weapon of a very common enemy, like the halberd: its shards drop often."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "ACH_FIRST_FULL_UPGRADE_POTION",
       "tip": {"fr": "Mets tout dans une seule potion. Les objets d'amélioration tombent d'ennemis costauds et isolés : ne les évite pas.", "en": "Put everything into a single potion. The upgrade items drop from tough, lone enemies: do not skip them."},
       "sources": [
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/348712/article/thymesia-how-to-fully-upgrade-your-potion-alchemy-enhancer-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ALL_WEAPONS",
+      "tip": {"fr": "Fais toutes les missions secondaires et bats au moins un ennemi de chaque type. Certaines viennent des boss.", "en": "Do every sub mission and beat at least one enemy of each type. Some come from bosses."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_MISC_BREAK_1000_BARRELS",
+      "tip": {"fr": "Casse-les tous en chemin. Pour finir, trouve un point de repos près de tonneaux : casse, repose-toi, recommence.", "en": "Break them all along the way. To finish, find a resting point near barrels: break, rest, repeat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
       ]
     },
     {

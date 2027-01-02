@@ -5,6 +5,54 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "ACH_SURVIVOR",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GROWING_UP",
+      "tip": {"fr": "Il faut le bon niveau, puis retourner à ta grotte : c'est là que tu grandis. Il vient avec l'histoire.", "en": "You need the right level, then go back to your grotto: that is where you grow. It comes with the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ON_YOU_OWN",
+      "tip": {"fr": "Il faut le bon niveau, puis retourner à ta grotte : c'est là que tu grandis. Il vient avec l'histoire.", "en": "You need the right level, then go back to your grotto: that is where you grow. It comes with the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WISER",
+      "tip": {"fr": "Il faut le bon niveau, puis retourner à ta grotte : c'est là que tu grandis. Il vient avec l'histoire.", "en": "You need the right level, then go back to your grotto: that is where you grow. It comes with the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OCEAN_TERROR",
+      "tip": {"fr": "Il faut le bon niveau, puis retourner à ta grotte : c'est là que tu grandis. Il vient avec l'histoire.", "en": "You need the right level, then go back to your grotto: that is where you grow. It comes with the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ADAPTATION",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_NEW_BREED",
       "tip": {"fr": "Les évolutions viennent des collections, des missions et des chasseurs battus. La moitié vient en jouant.", "en": "Evolutions come from collectibles, missions and the hunters you beat. Half of them come as you play."},
       "sources": [
@@ -148,11 +196,43 @@
       ]
     },
     {
+      "achievement": "ACH_THE_NEW_APEX_PREDATOR",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SURVIVED_AGAIN",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_VENGEANCE_IS_MINE",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_DEEP_SEA_EXPLORER",
       "tip": {"fr": "Ce sont des caisses fermées, sous l'eau : mords-les pour les ouvrir. Améliore ton sonar pour les voir de plus loin.", "en": "They are closed crates underwater: bite them open. Upgrade your sonar to see them from further away."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-nutrients-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_GARBAGE_COLLECTOR",
+      "tip": {"fr": "Nettoie chaque zone l'une après l'autre. Certaines plaques sont hors de l'eau : prends de l'élan et saute.", "en": "Clear each area one after the other. Some plates are out of the water: build up speed and jump."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/maneater/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
       ]
     },
     {

@@ -20,6 +20,94 @@
   },
   "tips": [
     {
+      "achievement": "ACHIEVEMENT_1",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_2",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_3",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_4",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_5",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_6",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_7",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_8",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_9",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_10",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_11",
+      "tip": {"fr": "Automatique en avançant dans l'histoire.", "en": "Automatic as you move through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_12",
       "tip": {"fr": "Accoste sur chaque île et chaque plage du lac qui porte un nom. Il vient souvent tout seul en cherchant le reste.", "en": "Dock at every named island and beach of the lake. It often comes by itself while you look for the rest."},
       "sources": [
@@ -45,6 +133,15 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_15",
+      "tip": {"fr": "Passe chez Brok ou Sindri dès la première boutique : une seule amélioration suffit.", "en": "Visit Brok or Sindri from the first shop on: a single upgrade is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_17",
       "tip": {"fr": "Il faut neuf pommes d'Idunn. Elles sont dans les coffres à trois runes : trouve et frappe les trois symboles, ou sonne les trois cloches à temps.", "en": "You need nine Idunn Apples. They are in the chests with three runes: find and hit the three symbols, or ring the three bells in time."},
       "sources": [
@@ -58,6 +155,31 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-all-horns-of-blood-mead-locations-for-maximum-rage"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_19",
+      "tip": {"fr": "Dans la boutique, passe sur l'onglet d'Atreus et fabrique n'importe quelle tenue.", "en": "In the shop, switch to the Atreus tab and craft any outfit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_20",
+      "tip": {"fr": "Il faut une armure avec un emplacement, ce qui arrive en l'améliorant. Place l'enchantement depuis le menu.", "en": "You need armor with a socket, which comes as you upgrade it. Slot the enchantment from the menu."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_21",
+      "tip": {"fr": "Il vient en visant le 100 %. S'il en manque à la fin, retourne te battre dans les zones déjà visitées.", "en": "It comes as you go for 100%. If you are short at the end, go back and fight in areas you have visited."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
       ]
     },
     {
@@ -94,12 +216,29 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_26",
+      "tip": {"fr": "Choisis une seule attaque et mets-y ton expérience, depuis le menu des armes. Pas besoin de boutique.", "en": "Pick a single attack and put your experience into it, from the weapon menu. No shop needed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-2018-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_27",
       "tip": {"fr": "L'arme progresse avec l'histoire, sauf le dernier niveau : il demande un objet rare d'un royaume facultatif.", "en": "The weapon grows with the story, except the last level: it needs a rare item from an optional realm."},
       "spoiler": {"fr": "Ouvre les coffres du centre de l'atelier, à Niflheim, puis échange l'objet chez Brok ou Sindri.", "en": "Open the chests at the centre of the Niflheim workshop, then trade the item with Brok or Sindri."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-how-to-fully-upgrade-the-leviathan-axe"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/285053/article/god-of-war-2018-100-achievement-trophy-guide-how-to-do-everything/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "tip": {"fr": "Le dernier palier demande un objet rare, gagné hors de l'histoire.", "en": "The last level needs a rare item, earned outside the story."},
+      "spoiler": {"fr": "Va à Muspelheim et termine les épreuves jusqu'au sommet : la récompense sert à la dernière amélioration.", "en": "Go to Muspelheim and finish the trials up to the top: the reward is used for the last upgrade."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/149066/article/god-of-war-2018-the-complete-father-and-son-platinum-trophy-guide/"}
       ]
     },
     {
