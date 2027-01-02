@@ -316,6 +316,38 @@
       ]
     },
     {
+      "achievement": "ACH38",
+      "tip": {"fr": "Prends la place de copilote : toi seul vois les repères de la course, et tu dois guider le conducteur à la voix. Joue avec un ami et un micro.", "en": "Take the co-driver seat: only you see the race markers, and you must guide the driver by voice. Play with a friend and a microphone."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Backseat_Driver"}
+      ]
+    },
+    {
+      "achievement": "ACH43",
+      "tip": {"fr": "Entre dans un magasin en mode libre, vise le vendeur avec une arme et attends qu'il remplisse le sac. Les 20 magasins doivent y passer.", "en": "Walk into a store in free roam, aim a gun at the clerk and wait for the bag to be filled. All 20 stores must be done."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Stick_Up_Kid"}
+      ]
+    },
+    {
+      "achievement": "ACH47",
+      "tip": {"fr": "Un joueur de rang 50 peut envoyer un voleur sur toi par téléphone : demande à un ami. Laisse-toi voler, puis tue le voleur avant qu'il ne s'échappe.", "en": "A rank 50 player can send a mugger after you by phone: ask a friend. Let yourself be robbed, then kill the mugger before they get away."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-level-unlocks-items-and-missions-2ec1"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Full_Refund"}
+      ]
+    },
+    {
+      "achievement": "ACH48",
+      "tip": {"fr": "L'hélicoptère s'ouvre vers le rang 20. Appelle ensuite Merryweather avec ton téléphone et demande-le.", "en": "The helicopter opens around rank 20. Then call Merryweather with your phone and ask for it."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-level-unlocks-items-and-missions-2ec1"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Dialling_Digits"}
+      ]
+    },
+    {
       "achievement": "ACH49",
       "tip": {"fr": "Il faut avoir les trois en même temps : un appartement, un garage et une voiture assurée.", "en": "You need all three at the same time: an apartment, a garage and an insured car."},
       "sources": [
@@ -330,6 +362,51 @@
         {"name": "GTA Top", "url": "https://gta-top.com/en/gta-5/achievements"},
         {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/achievements/"},
         {"name": "GTA Wiki", "url": "https://gta.wiki/w/A_New_Perspective"}
+      ]
+    },
+    {
+      "achievement": "ACHH2",
+      "tip": {"fr": "Ces deux braquages se jouent à quatre, ni plus ni moins. Prépare ton équipe avant de lancer.", "en": "Both of these heists need exactly four players. Get your crew ready before you start."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-humane-labs-raid-bc59"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Humane_Labs_Raid"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-series-a-funding-3ca4"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Series_A_Funding"}
+      ]
+    },
+    {
+      "achievement": "ACHH3",
+      "tip": {"fr": "Le premier se joue à deux, le second à quatre. Commence par le plus court avec un ami.", "en": "The first is for two players, the second for four. Start with the shorter one with a friend."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-the-fleeca-job-cbee"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Fleeca_Job"},
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-the-pacific-standard-job-0652"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Pacific_Standard_Job"}
+      ]
+    },
+    {
+      "achievement": "ACHH4",
+      "tip": {"fr": "Il faut quatre joueurs, ni plus ni moins. Prépare ton équipe avant de lancer.", "en": "It needs exactly four players. Get your crew ready before you start."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-the-prison-break-1643"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Prison_Break"}
+      ]
+    },
+    {
+      "achievement": "ACHH5",
+      "tip": {"fr": "Il faut être le chef du braquage. Le moins cher à préparer est celui de la Fleeca, le premier : 11 500 $, et il se joue à deux.", "en": "You must be the heist leader. The cheapest to set up is The Fleeca Job, the first one: $11,500, and it is for two players."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-the-fleeca-job-cbee"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Fleeca_Job"}
+      ]
+    },
+    {
+      "achievement": "ACHH6",
+      "tip": {"fr": "Choisis un braquage à quatre : le premier, qui se joue à deux, ne convient pas. Règle les parts sur le tableau juste avant la phase finale.", "en": "Pick a four-player heist: the first one, for two players, does not work. Set the cuts on the board right before the finale."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-online-heist-the-fleeca-job-cbee"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Fleeca_Job"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Four_Way"}
       ]
     },
     {
@@ -390,6 +467,22 @@
       "sources": [
         {"name": "GTA Wiki", "url": "https://gta.wiki/w/Cryptozoologist"},
         {"name": "GTA Master", "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/peyote-plants/"}
+      ]
+    },
+    {
+      "achievement": "ACHGO1",
+      "tip": {"fr": "Il faut d'abord acheter une « Facility » (nom anglais) dans GTA Online : c'est là que le braquage se prépare.", "en": "You must first buy a Facility in GTA Online: that is where the heist is set up."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/doomsday-heist-act-1-the-data-breaches-481e"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_Doomsday_Heist"}
+      ]
+    },
+    {
+      "achievement": "ACHGO6",
+      "tip": {"fr": "Il faut une « Facility » (nom anglais), puis y installer le canon, à 900 000 $. La visée manuelle coûte moins cher que l'automatique : 500 000 $ par tir au lieu de 750 000 $.", "en": "You need a Facility, then the cannon installed in it, at $900,000. Manual aiming is cheaper than automatic: $500,000 a shot instead of $750,000."},
+      "sources": [
+        {"name": "GTA Boom", "url": "https://www.gtaboom.com/gta-onlines-orbital-cannon-has-become-a-griefing-tool-6318"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Orbital_Obliteration"}
       ]
     }
   ]
