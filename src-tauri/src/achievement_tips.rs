@@ -1,7 +1,8 @@
-//! Astuces de succès écrites par Ludex : un fichier par appid Steam, embarqué dans l'app.
+//! Astuces de succès écrites par Ludex : un fichier par appid Steam (6 pour GTA VI), embarqué dans l'app.
 //! La partie qui dévoile le jeu reste à part, et un succès caché ne donne rien avant d'être révélé.
 
-use crate::achievement_guides::{api_name_ok, appid_of};
+use crate::achievement_guides::api_name_ok;
+use crate::achievement_lists::source_of;
 use crate::library::Achievement;
 use crate::{blocking, AppState};
 use serde::{Deserialize, Serialize};
@@ -10,6 +11,7 @@ use tauri::{AppHandle, Manager};
 use tauri_plugin_opener::OpenerExt;
 
 const FILES: &[(u32, &str)] = &[
+    (6, include_str!("achievement_tips/6.json")),
     (400, include_str!("achievement_tips/400.json")),
     (620, include_str!("achievement_tips/620.json")),
     (39_140, include_str!("achievement_tips/39140.json")),
@@ -535,7 +537,7 @@ pub async fn achievement_tips(app: AppHandle, id: String, revealed: Vec<String>)
     blocking(move || {
         let state = app.state::<AppState>();
         let game = crate::find_game(&state, &id)?;
-        let Some(file) = appid_of(&game).and_then(file_of) else { return Ok(None) };
+        let Some(file) = source_of(&game).and_then(file_of) else { return Ok(None) };
         let list = crate::achievement_marks::list_of(&state, &game)?;
         let revealed = revealed.into_iter().take(MAX_REVEALED).filter(|a| api_name_ok(a)).collect();
         Ok(Some(view(file, &list, &revealed)))
@@ -552,7 +554,7 @@ fn source_url(appid: u32, achievement: &str, source: usize) -> Option<String> {
 pub async fn open_tip_source(app: AppHandle, id: String, achievement: String, source: usize) -> Result<(), String> {
     blocking(move || {
         let game = crate::find_game(&app.state::<AppState>(), &id)?;
-        let url = appid_of(&game)
+        let url = source_of(&game)
             .and_then(|appid| source_url(appid, &achievement, source))
             .ok_or_else(|| tr!("Cette source n'existe pas.", "This source doesn't exist."))?;
         app.opener().open_url(url, None::<&str>).map_err(|e| tr!("Impossible d'ouvrir le navigateur : {e}", "Couldn't open the browser: {e}"))
@@ -647,6 +649,13 @@ mod tests {
         let v = view(file_of(HOLLOW).unwrap(), &list, &HashSet::from(["BANISHMENT".to_string()]));
         assert!(v.tips["BANISHMENT"].tip.is_some());
         assert!(v.tips["MR_MUSHROOM"].tip.is_some());
+    }
+
+    #[test]
+    fn gta_vi_a_une_astuce_par_trophee() {
+        let keys: Vec<String> = crate::achievement_lists::known(crate::achievement_lists::GTA_VI).into_iter().map(|i| i.key).collect();
+        let tips: Vec<String> = file_of(crate::achievement_lists::GTA_VI).unwrap().tips.into_iter().map(|t| t.achievement).collect();
+        assert_eq!(tips, keys);
     }
 
     #[test]

@@ -56,6 +56,9 @@ export const NOTE_MAX = 500;
 
 export const isGoal = (a: Achievement): boolean => a.apiName.startsWith(GOAL_PREFIX);
 
+/** Trophée d'un jeu absent de Steam, dont la liste est écrite dans Ludex (`src-tauri/src/achievement_lists/`). */
+export const isConsole = (a: Achievement): boolean => a.apiName.startsWith("GTAVI_");
+
 export function isSecret(a: Achievement): boolean {
   return a.hidden && !a.unlocked && a.name === "";
 }
