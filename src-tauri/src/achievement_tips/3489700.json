@@ -1,7 +1,7 @@
 {
   "appid": 3489700,
   "game": "Stellar Blade",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "03_KillCharacter_Opener": {"fr": "Abaddon", "en": "Abaddon"},
     "04_KillCharacter_GrubShooter": {"fr": "Corrupteur", "en": "Corrupter"},
@@ -90,6 +90,14 @@
       ]
     },
     {
+      "achievement": "24_Open_AllBox",
+      "tip": {"fr": "Lance un scan dès que tu entres dans une nouvelle zone, et fouille à l'écart du chemin principal.", "en": "Scan as soon as you enter a new area, and search away from the main path."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/stellar-blade-guide-15-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
       "achievement": "25_KillCharacter_AllNative",
       "missable": true,
       "tip": {"fr": "Il y a 67 fiches. Presque toutes viennent en explorant, mais pas les toutes dernières : elles dépendent de la façon dont tu finis l'histoire.", "en": "There are 67 entries. Almost all come from exploring, but not the very last ones: they depend on how you finish the story."},
@@ -106,6 +114,30 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "27_LevelUpMax_AllExoSpine",
+      "tip": {"fr": "Tu n'es pas obligé de toutes les trouver : le jeu en cache plus de dix.", "en": "You do not have to find them all: the game hides more than ten."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-exospine-locations"}
+      ]
+    },
+    {
+      "achievement": "28_WeaponMaxUpgrade",
+      "tip": {"fr": "Pas fini à temps ? Cette amélioration est gardée en New Game+.", "en": "Not done in time? This upgrade carries over to New Game+."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/stellar-blade-new-game-plus-detailed-new-outfits-beta-skills-enhancements-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15786-stellar-blade-endings-and-new-game-plus-guide-how-to-get-every-ending-efficiently"}
+      ]
+    },
+    {
+      "achievement": "29_TumblerMaxUpgrade",
+      "tip": {"fr": "Pas fini à temps ? Cette amélioration est gardée en New Game+.", "en": "Not done in time? This upgrade carries over to New Game+."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/stellar-blade-new-game-plus-detailed-new-outfits-beta-skills-enhancements-and-more"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15786-stellar-blade-endings-and-new-game-plus-guide-how-to-get-every-ending-efficiently"}
       ]
     },
     {
@@ -153,6 +185,14 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/stellar-blade-trophaeen-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-what-is-the-point-of-no-return"}
+      ]
+    },
+    {
+      "achievement": "39_CharKill_BetaSkill",
+      "tip": {"fr": "Ramasse les noyaux Bêta (en anglais : Beta Cores) : tous les trois, ta jauge s'agrandit et tu lances plus de ces attaques.", "en": "Pick up Beta Cores: every three, your gauge grows and you can use more of these attacks."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/stellar-blade-guide-15-tips-and-tricks-to-keep-in-mind"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/stellar-blade-all-beta-core-locations"}
       ]
     },
     {

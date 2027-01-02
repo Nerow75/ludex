@@ -1,7 +1,7 @@
 {
   "appid": 2277560,
   "game": "WUCHANG: Fallen Feathers",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_GOLDEN_01_F": {"fr": "Les doux mensonges du rêve", "en": "Dream's Sweet Deceit"},
     "ACH_SILVER_01_F": {"fr": "Héritière des Bo", "en": "Successor of the Bo"},
@@ -100,6 +100,56 @@
       ]
     },
     {
+      "achievement": "ACH_SILVER_07_F",
+      "tip": {"fr": "Étape de l'histoire, à la fin de la première région.", "en": "Story step, at the end of the first region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-hillswatch-collectables-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_08_F",
+      "tip": {"fr": "Ce combat se mérite : il faut suivre la quête annexe d'un personnage dès la première région.", "en": "You have to earn this fight: follow one character's side quest from the first region on."},
+      "spoiler": {"fr": "C'est l'homme en robe blanche. Parle-lui chaque fois que tu le croises, région après région.", "en": "It is the man in the white robe. Talk to him every time you meet him, region after region."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-weapon-locations-for-legendary-collector-trophy-wuchang-fallen-feathers/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-white-robed-elder-side-quest-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-dream-sweet-deceit-ending-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_09_F",
+      "tip": {"fr": "Boss de l'histoire, dans la deuxième région.", "en": "Story boss, in the second region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-weapon-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_10_F",
+      "tip": {"fr": "Boss de l'histoire, dans la troisième région.", "en": "Story boss, in the third region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_11_F",
+      "tip": {"fr": "Boss de l'histoire : il est sur ton chemin.", "en": "Story boss: it is on your way."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_12_F",
+      "tip": {"fr": "C'est le boss de fin. Garde-le pour quand tout le reste est fait.", "en": "This is the final boss. Save it for when everything else is done."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/wuchang-fallen-feathers-all-4-endings/"}
+      ]
+    },
+    {
       "achievement": "ACH_SILVER_14_F",
       "tip": {"fr": "Celui que tu croises au tout début du jeu ne compte pas. Perdre contre lui ne te fait donc rien rater.", "en": "The one you meet at the very start of the game does not count. Losing to it makes you miss nothing here."},
       "spoiler": {"fr": "Le bon combat vient bien plus tard, dans le domaine des Bai.", "en": "The right fight comes much later, in the Bai Estate."},
@@ -155,12 +205,63 @@
       ]
     },
     {
+      "achievement": "ACH_COPPER_16_F",
+      "tip": {"fr": "Boss de l'histoire, dans la première région.", "en": "Story boss, in the first region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-weapons-armours-spells-and-items-worships-rise-in-wuchang-fallen-feathers/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_18_F",
+      "tip": {"fr": "Ce boss est facultatif. Il se trouve dans la deuxième région.", "en": "This boss is optional. It is in the second region."},
+      "spoiler": {"fr": "Il garde le camp rebelle (en anglais : Rebel Camp) et donne une épée longue.", "en": "He guards the Rebel Camp and drops a longsword."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-weapon-locations"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/wuchang-fallen-feathers/wuchang-fallen-feathers-weapons-unlocking-the-legendary-collector-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_19_F",
+      "tip": {"fr": "Boss de l'histoire, dans la deuxième région.", "en": "Story boss, in the second region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-bamboozling-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_20_F",
+      "tip": {"fr": "Boss de l'histoire, dans la deuxième région.", "en": "Story boss, in the second region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/wuchang-fallen-feathers-beat-mistress-of-the-night-huang-yan"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_21_F",
+      "tip": {"fr": "Ce boss se trouve dans la troisième région.", "en": "This boss is in the third region."},
+      "spoiler": {"fr": "Il donne des lames doubles.", "en": "He drops dual blades."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-weapon-locations"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/wuchang-fallen-feathers/wuchang-fallen-feathers-weapons-unlocking-the-legendary-collector-trophy/"}
+      ]
+    },
+    {
       "achievement": "ACH_COPPER_22_F",
       "tip": {"fr": "Tu n'es pas obligé d'y aller seul : une quête suivie depuis le début t'apporte une aide pour ce combat.", "en": "You don't have to go alone: a quest followed from the start brings you help for this fight."},
       "spoiler": {"fr": "Parle au vieil homme en robe blanche dans chaque région, puis appelle-le avec le « Bone Whistle ».", "en": "Talk to the White-Robed Elder in every region, then call him with the Bone Whistle."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/bo-sorcerer-boss-fight-guide-wuchang-fallen-feathers/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COPPER_23_F",
+      "tip": {"fr": "Boss du quatrième chapitre, quand tu repasses par la première région.", "en": "Fourth chapter boss, when you go back through the first region."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/wuchang-fallen-feathers-story-walkthrough-chapters/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/wuchang-all-tao-wing-shop-expansion-items"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 2208920,
   "game": "Assassin's Creed Valhalla",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACValhalla_Ach_1": {"fr": "La saga débute", "en": "The Saga Begins"},
     "ACValhalla_Ach_2": {"fr": "Vers l'Angleterre !", "en": "To England!"},
@@ -37,6 +37,14 @@
   },
   "tips": [
     {
+      "achievement": "ACValhalla_Ach_9",
+      "tip": {"fr": "Fais construire la maison de la voyante dans ta colonie (en anglais : Seer's Hut). C'est elle qui ouvre la route.", "en": "Build the Seer's Hut in your settlement. It opens the way."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-get-supplies-and-raw-materials/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-legendary-animals-locations-find-kill-all/"}
+      ]
+    },
+    {
       "achievement": "ACValhalla_Ach_12",
       "tip": {"fr": "Ils sont 45 : 15 zélotes, qui patrouillent sur les routes, et 30 autres membres, à trouver grâce à des indices.", "en": "There are 45 of them: 15 Zealots who roam the roads, and 30 other members you find through clues."},
       "sources": [
@@ -59,6 +67,54 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-all-armor-sets-and-where-to-find-them"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-how-to-farm-silver-and-recommended-weapons-and-gears-locations"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_26",
+      "tip": {"fr": "Chaque montée de niveau donne deux points de compétence. Les quêtes et l'exploration rapportent aussi de l'expérience, pas seulement l'histoire.", "en": "Each level gives two skill points. Quests and exploration give experience too, not just the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-how-to-increase-power-and-charisma-and-recommended-skills-and-abilities"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-best-skills"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_28",
+      "tip": {"fr": "Les bâtiments se paient en provisions et en matières premières. Les deux se gagnent en lançant des raids.", "en": "Buildings cost supplies and raw materials. You earn both by launching raids."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-get-supplies-and-raw-materials/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-build-fishing-hut-ac-valhalla/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_29",
+      "tip": {"fr": "Les bâtiments se paient en provisions et en matières premières. Les deux se gagnent en lançant des raids.", "en": "Buildings cost supplies and raw materials. You earn both by launching raids."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-get-supplies-and-raw-materials/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-build-fishing-hut-ac-valhalla/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_33",
+      "tip": {"fr": "Les aptitudes s'apprennent dans des livres cachés dans le monde. Un deuxième exemplaire améliore l'aptitude : il n'en donne pas une nouvelle.", "en": "Abilities are learned from books hidden in the world. A second copy upgrades the ability: it does not give a new one."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-all-book-of-knowledge-locations-abilities/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/assassins-creed-valhalla-guide-how-to-increase-power-and-charisma-and-recommended-skills-and-abilities"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_34",
+      "tip": {"fr": "Garde tes lingots pour une seule pièce : il en faut en carbone, en nickel et en tungstène. Le titane sert aussi aux améliorations.", "en": "Save your ingots for a single piece: you need carbon, nickel and tungsten ones. Titanium is used for upgrades too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-where-to-find-nickel-ingots-gold-tungsten-ingots"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ac-valhalla-titanium-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACValhalla_Ach_39",
+      "tip": {"fr": "Construis d'abord la cabane de pêche dans ta colonie. Sans elle, pas de ligne de pêche.", "en": "Build the Fishing Hut in your settlement first. Without it, you have no fishing line."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/assassins-creed/ac-valhalla/how-to-get-supplies-and-raw-materials/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-build-fishing-hut-ac-valhalla/"}
       ]
     },
     {
