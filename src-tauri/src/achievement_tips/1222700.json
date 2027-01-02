@@ -1,0 +1,132 @@
+{
+  "appid": 1222700,
+  "game": "A Way Out",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Achievement_GOSCC_2": {"fr": "Comme deux frères", "en": "Take A Breather"},
+    "Achievement_GOSCC_3": {"fr": "En synchro", "en": "In Sync"},
+    "Achievement_GOSCC_4": {"fr": "Excalibur", "en": "Timeless Treasure"},
+    "Achievement_GOSCC_8": {"fr": "Colère canalisée", "en": "Managed Anger"},
+    "Achievement_GOSCC_9": {"fr": "Rêve éveillé", "en": "Live the Dream"},
+    "Achievement_GOSCC_11": {"fr": "Faut que ça tourne", "en": "Take It For A Spin"},
+    "Achievement_GOSCC_12": {"fr": "C’est toi qui as commencé !", "en": "You Started It"},
+    "Achievement_GOSCC_13": {"fr": "Sans mouiller la chemise", "en": "The Dip"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement_GOSCC_1",
+      "tip": {"fr": "À faire pendant l'évasion : fouille bien les pièces avant de partir.", "en": "To do during the escape: search the rooms well before you leave."},
+      "spoiler": {"fr": "Sur le balcon du bureau du directeur, ouvre la cage de l'oiseau.", "en": "On the balcony of the warden's office, open the bird cage."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_2",
+      "tip": {"fr": "Cherchez un endroit calme où vous arrêter tous les deux.", "en": "Look for a quiet spot where you can both stop."},
+      "spoiler": {"fr": "Dans la forêt, asseyez-vous tous les deux sur le gros rocher.", "en": "In the woods, both sit down on the large rock."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_3",
+      "tip": {"fr": "Il faut agir tous les deux en même temps.", "en": "You both have to act at the same time."},
+      "spoiler": {"fr": "Dans la maison de la ferme, jouez du piano et du banjo ensemble en suivant les touches affichées.", "en": "In the farmhouse, play the piano and the banjo together, following the buttons shown."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_4",
+      "tip": {"fr": "Cherchez un mécanisme qui demande deux personnes.", "en": "Look for a mechanism that needs two people."},
+      "spoiler": {"fr": "Dans la maison de la ferme, tirez à deux le levier près de l'horloge, puis ouvrez le coffre de la pièce secrète.", "en": "In the farmhouse, pull the lever by the clock together, then open the chest in the secret room."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_5",
+      "tip": {"fr": "Parle aux habitants du quartier, puis rapporte ce que tu as appris.", "en": "Talk to the people in the neighborhood, then report what you learned."},
+      "spoiler": {"fr": "Près des caravanes, une femme avec une batte cherche son mari : trouve-le dans une autre caravane, puis retourne la voir.", "en": "Near the trailers, a woman with a bat is looking for her husband: find him in another trailer, then go back to her."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_7",
+      "tip": {"fr": "À faire avec Leo, juste avant le grand départ.", "en": "To do with Leo, right before the big departure."},
+      "spoiler": {"fr": "Pendant les services à rendre à Emily, va dehors et fais monter Leo dans l'hélicoptère.", "en": "While doing the favors for Emily, go outside and have Leo get in the helicopter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_8",
+      "tip": {"fr": "Pendant une scène tendue, servez-vous de ce qui traîne autour de vous.", "en": "During a tense scene, use what is lying around you."},
+      "spoiler": {"fr": "Pendant l'interrogatoire, intimidez le prisonnier jusqu'à ce que Leo le pousse dans le vide.", "en": "During the interrogation, scare the captive until Leo pushes him off the building."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_9",
+      "tip": {"fr": "Prenez le temps de vous poser tous les deux.", "en": "Take the time to sit down, both of you."},
+      "spoiler": {"fr": "À l'hôpital, dans la salle d'attente, allumez la télé et restez assis sur le canapé jusqu'à la scène.", "en": "At the hospital, in the waiting area, turn on the TV and stay on the couch until the scene plays."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_10",
+      "tip": {"fr": "Avec Vincent, va chercher l'outil qu'on te demande et rapporte-le.", "en": "With Vincent, fetch the tool you are asked for and bring it back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_11",
+      "tip": {"fr": "Grimpe et insiste : il faut répéter le même geste plusieurs fois.", "en": "Climb and keep going: you have to repeat the same move several times."},
+      "spoiler": {"fr": "À la ferme, monte au petit moulin et fais tourner les pales jusqu'à la scène.", "en": "At the farm, climb the small windmill and spin the blades until the scene plays."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_12",
+      "tip": {"fr": "Il se fait à deux, dans un moment calme.", "en": "It takes both of you, in a quiet moment."},
+      "spoiler": {"fr": "Dans le quartier de la famille de Leo, asseyez-vous tous les deux sur les balançoires de l'aire de jeux.", "en": "In Leo's family's neighborhood, both sit on the swings of the playground."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_13",
+      "tip": {"fr": "À faire avec Leo, tout au début du jeu.", "en": "To do with Leo, right at the start of the game."},
+      "spoiler": {"fr": "Dans la cour de la prison, parle aux deux hommes qui s'entraînent et bats leur record à l'exercice.", "en": "In the prison yard, talk to the two men working out and beat their exercise record."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement_GOSCC_14",
+      "tip": {"fr": "Chacun doit réussir le sien : passez tous les deux à la batte.", "en": "Each of you needs your own: take turns at the bat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-way-out/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144017/article/a-way-out-how-to-unlock-all-trophies-achievements-walkthrough-guide/"}
+      ]
+    }
+  ]
+}

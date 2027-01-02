@@ -1,0 +1,117 @@
+{
+  "appid": 1299510,
+  "game": "Vampire: The Masquerade - Swansong",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Consequences": {"fr": "Faire face aux conséquences", "en": "Face the music"},
+    "DeadTravelFast": {"fr": "Car les morts vont vite", "en": "For the dead travel fast"},
+    "Despair": {"fr": "Le désespoir porte en lui son propre calmant", "en": "Despair has its own calms"},
+    "Dog": {"fr": "Ne pas caresser le chien", "en": "Don’t pet the dog"},
+    "Dose": {"fr": "Bon dosage", "en": "The right dose"},
+    "Ennemy": {"fr": "L'ennemi de mon ennemi", "en": "The enemy of my enemy"},
+    "FatBats": {"fr": "Manger les liches", "en": "Eat the liches"},
+    "FleshBlood": {"fr": "Ma chair, mon sang", "en": "My flesh and blood"},
+    "Forget": {"fr": "Comment oublier ?", "en": "How could I forget?"},
+    "Mom": {"fr": "Bonne Maman", "en": "Mom of the Year"},
+    "Parley": {"fr": "Pourparlers", "en": "Parley"},
+    "Pill": {"fr": "La pillule est dure à avaler", "en": "A hard pill to swallow"},
+    "Precision": {"fr": "Travail de précision", "en": "Precision job"},
+    "Prison": {"fr": "D'une prison à une autre", "en": "From one prison to another"},
+    "Promoted": {"fr": "Promue", "en": "Promotion"},
+    "Rattlers": {"fr": "Black Rattlers", "en": "Black Rattlers"},
+    "SeeYouEverAgain": {"fr": "Je ne veux plus jamais te recroiser", "en": "I never want to see you again"},
+    "Survivors": {"fr": "Pas de survivant", "en": "No survivors"},
+    "TooFar": {"fr": "“Tu es allée trop loin”", "en": "“You’ve gone too far”"}
+  },
+  "tips": [
+    {
+      "achievement": "Dose",
+      "tip": {"fr": "Va doucement : envoie les choses une par une, pas toutes à la fois.", "en": "Take it slow: send things one at a time, not all at once."},
+      "spoiler": {"fr": "Salon rouge : envoie deux tubes de TrajaX MG depuis le sous-sol, puis donne-les l'un après l'autre en parlant au micro entre les deux.", "en": "Red Salon: send two TrajaX MG tubes from the basement, then give them one after the other, talking through the mic in between."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-the-right-dose-trophy-guide-how-to-free-the-vessel-at-red-salon"}
+      ]
+    },
+    {
+      "achievement": "Ennemy",
+      "tip": {"fr": "Il te faut d'abord deux clés de la même sorte.", "en": "You first need two keys of the same kind."},
+      "spoiler": {"fr": "Scène 9 : trouve les deux clés de haute sécurité, ouvre les cellules, puis libère le prisonnier loup-garou.", "en": "Scene 9: find the two high-security keys, open the cells, then free the werewolf prisoner."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-the-enemy-of-my-enemy-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Forget",
+      "tip": {"fr": "Explore tout : il y a sept éléments à trouver dans la même scène.", "en": "Explore everything: there are seven things to find in the same scene."},
+      "spoiler": {"fr": "Trouve les sept souvenirs de la Chantrie.", "en": "Find the seven memories of the Chantry."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-how-could-i-forget-trophy-guide-all-memories-in-the-chantry"}
+      ]
+    },
+    {
+      "achievement": "MeetMeThere",
+      "tip": {"fr": "Il y en a vingt-quatre : fouille chaque scène avant d'en sortir.", "en": "There are twenty-four: search each scene before leaving it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-all-safe-zone-locations-meet-me-there-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Parley",
+      "tip": {"fr": "Arrive sans faim et choisis toujours l'issue la moins violente.", "en": "Arrive without hunger and always pick the least violent way out."},
+      "spoiler": {"fr": "Scène 2 : compose 78728432 devant le miroir. Pendant la fuite, trompe le premier, efface la mémoire, neutralise, puis prends en otage.", "en": "Scene 2: enter 78728432 at the mirror. During the escape, deceive the first one, erase the memory, neutralize, then take a hostage."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-parley-trophy-guide-exfiliate-moore"}
+      ]
+    },
+    {
+      "achievement": "Pill",
+      "tip": {"fr": "Deux succès pour un même choix : prends l'un, puis recharge pour avoir l'autre.", "en": "Two achievements for a single choice: take one, then reload to get the other."},
+      "spoiler": {"fr": "Scène 10 : trouve Richard Dunham derrière la porte secrète du bunker. Le détruire donne l'un, le laisser partir donne l'autre.", "en": "Scene 10: find Richard Dunham behind the secret door of the bunker. Destroying him gives one, letting him go gives the other."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-i-never-want-to-see-you-again-amp-a-hard-pillow-to-swallow-trophy"}
+      ]
+    },
+    {
+      "achievement": "PoliteVampires",
+      "tip": {"fr": "Certaines scènes en ont dès les premiers pas.", "en": "Some scenes have some from the very first steps."},
+      "spoiler": {"fr": "Au début de la scène de la Chantrie, tu en trouves tout de suite.", "en": "At the start of the Chantry scene, you find some right away."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-how-could-i-forget-trophy-guide-all-memories-in-the-chantry"}
+      ]
+    },
+    {
+      "achievement": "Rattlers",
+      "tip": {"fr": "Trois personnes à convaincre avant de quitter la scène.", "en": "Three people to convince before leaving the scene."},
+      "spoiler": {"fr": "Scène 8 : gagne Rafa, caché dans le bateau (porte : 568974), puis Cerys et Saule, et tiens-toi au plan du prince.", "en": "Scene 8: win over Rafa, hidden on the boat (door: 568974), then Cerys and Saule, and stick to the prince's plan."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-black-rattlers-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "SeeYouEverAgain",
+      "tip": {"fr": "Deux succès pour un même choix : prends l'un, puis recharge pour avoir l'autre.", "en": "Two achievements for a single choice: take one, then reload to get the other."},
+      "spoiler": {"fr": "Scène 10 : trouve Richard Dunham derrière la porte secrète du bunker. Le détruire donne l'un, le laisser partir donne l'autre.", "en": "Scene 10: find Richard Dunham behind the secret door of the bunker. Destroying him gives one, letting him go gives the other."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-i-never-want-to-see-you-again-amp-a-hard-pillow-to-swallow-trophy"}
+      ]
+    },
+    {
+      "achievement": "Survivors",
+      "tip": {"fr": "Il y a trois cibles dans la même scène : ne t'arrête pas à la première.", "en": "There are three targets in the same scene: do not stop at the first one."},
+      "spoiler": {"fr": "Scène 6 : prends l'implant de Chiara Favarone, tue Joseph Manneh, puis lance l'incinération avec la clé de la chambre froide.", "en": "Scene 6: take Chiara Favarone's implant, kill Joseph Manneh, then start the incineration with the key from the cold storage."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/vampire-the-masquerade-swansong/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/vampire-the-masquerade-swansong-no-survivors-trophy-guide-all-high-ranking-members-on-long-island"}
+      ]
+    }
+  ]
+}

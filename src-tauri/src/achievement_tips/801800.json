@@ -1,0 +1,129 @@
+{
+  "appid": 801800,
+  "game": "Atomfall",
+  "checked": "2027-01-01",
+  "hidden": {
+    "01": {"fr": "Porte dérobée", "en": "Back Door"},
+    "02": {"fr": "Extraction d'urgence", "en": "Emergency Extraction"},
+    "03": {"fr": "En harmonie avec la terre", "en": "At One with the Soil"},
+    "04": {"fr": "Opération Atomfall", "en": "Operation Atomfall"},
+    "05": {"fr": "Oubliette", "en": "Oubliette"},
+    "06": {"fr": "Hotline", "en": "Do you require the Operator?"},
+    "07": {"fr": "L'échangeur", "en": "The Interchange"},
+    "08": {"fr": "Alpha", "en": "Alpha"},
+    "09": {"fr": "Bravo", "en": "Bravo"},
+    "10": {"fr": "Charlie", "en": "Charlie"},
+    "11": {"fr": "Delta", "en": "Delta"},
+    "12": {"fr": "Inverser la polarité", "en": "Reverse the Polarity"},
+    "13": {"fr": "Oberon", "en": "Oberon"},
+    "22": {"fr": "Sortie rapide", "en": "Quick Exit"},
+    "23": {"fr": "Sans appel", "en": "Not Expecting a Call"},
+    "27": {"fr": "Débranchement", "en": "Unplugged"},
+    "28": {"fr": "Brise-fer", "en": "Any Old Iron"},
+    "37": {"fr": "L'esprit prime sur la matière", "en": "Mind Over Matter"},
+    "38": {"fr": "Un trône à la mesure de toutes choses", "en": "A Throne Fit For All Things"},
+    "39": {"fr": "En état de naviguer", "en": "Seaworthy"},
+    "40": {"fr": "Exhumation", "en": "Exhumation"},
+    "42": {"fr": "Souvenir du passé", "en": "Recalling Our Past"},
+    "46": {"fr": "L'effondrement des cieux", "en": "Collapsing the Heavens"},
+    "47": {"fr": "Créature de pensée", "en": "Creature of Thought"},
+    "48": {"fr": "Permission accordée", "en": "Permission Granted"}
+  },
+  "tips": [
+    {
+      "achievement": "01",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale. Suis les pistes d'un seul personnage jusqu'au bout : en aider un peut fermer la voie d'un autre. Garde une sauvegarde à part avant le dernier lieu.", "en": "One of the six endings of the main story. Follow one character's leads to the end: helping one can close another's path. Keep a separate save before the last location."},
+      "spoiler": {"fr": "Libère Garrow de la prison de Skethermoor et rends-lui ses notes, laissées à l'étage robotique. Au barrage de Casterfell, choisis « GEN ERA », ce qui bloque la fin de Joyce Tanner. Prélève ensuite un échantillon d'Oberon et rapporte-le-lui.", "en": "Free Garrow from the Skethermoor prison and return her notes, left in Robotics. At the Casterfell dam, choose \"GEN ERA\", which blocks Joyce Tanner's ending. Then take a sample of Oberon and bring it to her."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534440/article/atomfall-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "02",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale. Suis les pistes d'un seul personnage jusqu'au bout : en aider un peut fermer la voie d'un autre. Garde une sauvegarde à part avant le dernier lieu.", "en": "One of the six endings of the main story. Follow one character's leads to the end: helping one can close another's path. Keep a separate save before the last location."},
+      "spoiler": {"fr": "Au barrage de Casterfell, choisis « GEN MOVE », ce qui bloque la fin de Garrow. Rallume les trois tours radio, prélève un échantillon d'Oberon, détruis-le, puis rejoins Joyce dans les bois de Casterfell.", "en": "At the Casterfell dam, choose \"GEN MOVE\", which blocks Garrow's ending. Bring the three radio towers back online, take a sample of Oberon, destroy it, then meet Joyce in Casterfell Woods."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534440/article/atomfall-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "03",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale. Suis les pistes d'un seul personnage jusqu'au bout : en aider un peut fermer la voie d'un autre. Garde une sauvegarde à part avant le dernier lieu.", "en": "One of the six endings of the main story. Follow one character's leads to the end: helping one can close another's path. Keep a separate save before the last location."},
+      "spoiler": {"fr": "Rends son livre à mère Jago, puis prends le stimulant de croissance dans les tunnels médicaux. Sur le site d'Oberon, ouvre les valves, verse le stimulant dans le circuit incendie et lance-le. Retrouve-la sous les ruines du château.", "en": "Return Mother Jago's book, then take the Growth Stimulant from the medical tunnels. At the Oberon site, open the valves, put the stimulant into the fire system and start it. Meet her under the castle ruins."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534440/article/atomfall-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "04",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale. Suis les pistes d'un seul personnage jusqu'au bout : en aider un peut fermer la voie d'un autre. Garde une sauvegarde à part avant le dernier lieu.", "en": "One of the six endings of the main story. Follow one character's leads to the end: helping one can close another's path. Keep a separate save before the last location."},
+      "spoiler": {"fr": "Gagne la confiance de Sims en signalant le meurtre de l'église ou l'affaire de la boulangerie. Rapporte-lui la pièce de radio de la grotte de Casterfell, détruis Oberon, puis rejoins-le à Skethermoor.", "en": "Earn Sims's trust by reporting the church murder or the bakery affair. Bring him the radio part from the Casterfell cave, destroy Oberon, then meet him in Skethermoor."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534440/article/atomfall-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "05",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale. Suis les pistes d'un seul personnage jusqu'au bout : en aider un peut fermer la voie d'un autre. Garde une sauvegarde à part avant le dernier lieu.", "en": "One of the six endings of the main story. Follow one character's leads to the end: helping one can close another's path. Keep a separate save before the last location."},
+      "spoiler": {"fr": "Holder se cache sous l'église de Wyndham ; la clé est à l'étage médical. Rapporte-lui l'échantillon n° 1, puis verse la version empoisonnée dans le circuit incendie du site d'Oberon et lance-le. Il t'attend dans les tunnels médicaux.", "en": "Holder hides under the Wyndham church; the key is in Medical. Bring him Sample One, then put the poisoned version into the fire system at the Oberon site and start it. He waits in the medical tunnels."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534171/article/atomfall-how-to-poison-oberon-dr-holder-ending-guide/"}
+      ]
+    },
+    {
+      "achievement": "06",
+      "missable": true,
+      "tip": {"fr": "Une des six fins de l'histoire principale, et la plus directe : aucun personnage à aider. Garde une sauvegarde à part avant le dernier lieu pour voir aussi les autres.", "en": "One of the six endings of the main story, and the most direct one: no character to help. Keep a separate save before the last location to see the others too."},
+      "spoiler": {"fr": "Arme les charges sur le site d'Oberon, lance l'autodestruction, puis retourne au bunker où tu t'es réveillé au début.", "en": "Arm the charges at the Oberon site, start the self-destruct, then go back to the bunker where you woke up at the start."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/534440/article/atomfall-how-to-get-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Cet outil ouvre des portes et coupe des machines partout dans le monde : va le chercher tôt, mais bien équipé.", "en": "This tool opens doors and shuts down machines all over the world: get it early, but go well equipped."},
+      "spoiler": {"fr": "Dans Skethermoor, prends la carte « Windfall » sur le corps au fond du « Protocol Workshop », en rampant par l'ouverture. Elle ouvre la caisse du « Protocol Field Station ».", "en": "In Skethermoor, take the Windfall Keycard from the body at the back of the Protocol Workshop, crawling through the gap. It opens the crate in the Protocol Field Station."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533324/article/atomfall-where-to-find-the-signal-redirector-tool/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/signal-redirector-location-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Il se trouve dès la première région, Slatten Dale. Prends-le tôt, il sert aussi à d'autres succès.", "en": "It is in the very first region, Slatten Dale. Get it early, other achievements need it too."},
+      "spoiler": {"fr": "Il est sur un corps dans un étang, au nord-est de la région. Ne reste pas dans l'eau : des poissons mortels y nagent.", "en": "It is on a body in a pond, in the north-east of the region. Stay out of the water: deadly fish swim there."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533090/article/atomfall-where-to-find-the-flashlight-metal-detector-tools/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-get-metal-detector-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Il faut des stimulants d'entraînement pour payer les compétences, et des manuels pour en débloquer de nouvelles. Fouille bien les bunkers et les pièces fermées.", "en": "You need Training Stimulants to pay for skills, and manuals to unlock new ones. Search bunkers and locked rooms carefully."},
+      "spoiler": {"fr": "Un manuel facile : celui des consommables, dans la chambre fermée de la boulangerie de Wyndham. La clé est au garage du village.", "en": "An easy manual: Consumables, in the locked bedroom of the Wyndham bakery. The key is in the village garage."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533325/article/atomfall-mastery-manual-locations-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-skill-manual-locations-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "Apprends la compétence d'armurier grâce au manuel d'artisanat. Chaque amélioration fusionne deux armes de même état : de rouillée à standard, puis de standard à impeccable. Garde donc tes doubles.", "en": "Learn the Gunsmith skill from the crafting manual. Each upgrade merges two guns in the same condition: rusty to stock, then stock to pristine. So keep your duplicates."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533328/article/atomfall-how-to-upgrade-guns-stock-pristine-weapons/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-upgrade-weapons-in-atomfall/"}
+      ]
+    }
+  ]
+}
