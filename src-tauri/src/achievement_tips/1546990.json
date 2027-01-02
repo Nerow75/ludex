@@ -1,0 +1,259 @@
+{
+  "appid": 1546990,
+  "game": "Grand Theft Auto: Vice City - The Definitive Edition",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH01": {"fr": "Enfant des années 80", "en": "Born in the 80’s"},
+    "ACH03": {"fr": "Il faut battre le fer...", "en": "Iron-y"},
+    "ACH11": {"fr": "Elle va cracher, ma bonne copine", "en": "Salutations My Little Friend"},
+    "ACH19": {"fr": "Pas besoin de route", "en": "Don't Need Roads"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "Il se débloque en voiture, sans se battre. Tu peux le faire dès le début du jeu.", "en": "You unlock it in a car, without fighting. You can do it right from the start of the game."},
+      "spoiler": {"fr": "Change de station de radio jusqu'à avoir entendu les sept stations musicales : Wildstyle, Flash FM, Fever 105, V-Rock, Radio Espantoso, Emotion 98.3 et Wave 103. Les deux autres stations ne diffusent que des débats.", "en": "Switch radio stations until you have heard the seven music stations: Wildstyle, Flash FM, Fever 105, V-Rock, Radio Espantoso, Emotion 98.3 and Wave 103. The other two only air talk shows."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/radio-stations"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/radio-stations/"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite : un échec te ramène au premier. Ne reste jamais plus de 60 secondes hors d'un véhicule de police. En récompense, ton armure maximale passe à 150.", "en": "All 12 levels must be done in one go: a failure sends you back to the first. Never stay out of a police vehicle for more than 60 seconds. As a reward, your maximum armour goes up to 150."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/vigilante/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vigilante_in_GTA_Vice_City"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission facultative. Fais une sauvegarde à part avant chaque mission facultative du début du jeu.", "en": "It depends on a single optional mission. Make a separate save before each optional mission early in the game."},
+      "spoiler": {"fr": "La mission s'appelle « Quatre fers ». On te prend tes armes à l'entrée du club de golf : ne fonce pas sur la cible avec une voiturette, le coup fatal doit venir d'un club de golf.", "en": "The mission is \"Four Iron\". Your weapons are taken at the golf course entrance. Do not run the target over with a cart: the killing blow must come from a golf club."},
+      "sources": [
+        {"name": "GTA-Maps.com", "url": "https://www.gta-maps.com/gta-vice-city/vice-city/guides/achievements-trophies"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/four-iron/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Four_Iron"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "missable": true,
+      "tip": {"fr": "Cette mission se joue au studio de cinéma. Sauvegarde avant de la lancer. Prends la PCJ 600 du gardien, garde ta vitesse sur chaque toit et suis les repères roses. À la première chute, recharge.", "en": "This mission is played for the film studio. Save before you start it. Take the guard's PCJ 600, keep your speed on every roof and follow the pink markers. Reload at the first fall."},
+      "sources": [
+        {"name": "GTA-Maps.com", "url": "https://www.gta-maps.com/gta-vice-city/vice-city/guides/achievements-trophies"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/g-spotlight/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/G-Spotlight"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Le total se garde d'une fois sur l'autre. Chaque course réussie ajoute 10 secondes pour trouver le client suivant. Continue jusqu'à 100 : les 100 % du jeu les demandent.", "en": "The count carries over. Each completed fare adds 10 seconds to find the next customer. Carry on to 100: full completion asks for them."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/taxi-driver/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Dès le deuxième niveau, il y a plusieurs feux à éteindre. Vise les voitures et aussi les gens qui brûlent. Va jusqu'au niveau 12 d'une traite : tu ne craindras plus le feu.", "en": "From the second level on, there are several fires to put out. Aim at the cars and at burning people too. Go all the way to level 12 in one run and fire will no longer hurt you."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/firefighter/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Firefighter_in_GTA_Vice_City"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Lance les pizzas aux clients sans descendre du scooter, qui en porte six au maximum. Vise le niveau 10 tant que tu y es : ta santé maximale passe à 150.", "en": "Throw the pizzas to customers without getting off the scooter, which holds six at most. Aim for level 10 while you are there: your maximum health goes up to 150."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/pizza-boy/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH10",
+      "tip": {"fr": "La mission « Shakedown » (nom anglais) ouvre l'achat des commerces. Ils coûtent cher mais rapportent chaque jour une fois leurs missions finies. Commence par les moins chers, comme le chantier naval à 10 000 $.", "en": "The mission \"Shakedown\" opens the purchase of businesses. They are expensive but pay you every day once their missions are done. Start with the cheaper ones, such as the Boatyard at $10,000."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/assets/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/properties"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de l'histoire. Fais une sauvegarde à part avant chaque mission principale de la première moitié du jeu.", "en": "It depends on a single story mission. Make a separate save before each main mission in the first half of the game."},
+      "spoiler": {"fr": "La mission s'appelle « Liquidation ». Lance t'apporte des M4 au début : garde des balles pour la fin et n'utilise que cette arme sur Diaz quand il sort de son bureau.", "en": "The mission is \"Rub Out\". Lance brings you M4 rifles at the start: save some ammo for the end and use only that weapon on Diaz when he comes out."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA-Maps.com", "url": "https://www.gta-maps.com/gta-vice-city/vice-city/guides/achievements-trophies"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/rub-out/"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Au début du jeu, ton niveau de recherche est limité. La sixième étoile devient possible après la mission « Liquidation ».", "en": "At the start of the game your wanted level is capped. The sixth star becomes possible after the mission \"Rub Out\"."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/rub-out/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Wanted_Level_in_GTA_Vice_City"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite. L'ambulance ne prend que trois patients : regroupe ceux qui sont proches. Roule doucement, car les chocs les blessent et coûtent du temps. La récompense est la course illimitée.", "en": "All 12 levels must be done in one go. The ambulance only holds three patients, so group those that are close together. Drive gently, because bumps hurt them and cost time. The reward is unlimited sprint."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/paramedic/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Paramedic_in_GTA_Vice_City"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "tip": {"fr": "Monte dans la camionnette « Top Fun » garée près de la piste de terre, au nord de la grande plage de l'est. Il faut finir premier après deux tours, face à trois autres voitures.", "en": "Get into the \"Top Fun\" van parked by the dirt track, in the north of the big eastern beach. You must finish first after two laps against three other cars."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-vice-city-definitive-edition-just-like-the-real-thing-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/RC_Bandit_Race"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "Sur Starfish Island, l'île au milieu de la carte, va à la maison la plus à droite de la rive nord : un ballon attend dans la piscine vide. Touche-le, puis reste juste dessous à chaque rebond. Recule la caméra pour mieux voir.", "en": "On Starfish Island, in the middle of the map, go to the right-most house on the north shore: a ball waits in the empty pool. Walk into it, then stay right below it for each bounce. Zoom the camera out to see better."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-vice-city-definitive-edition-keepie-uppy-okie-dokie-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Keepie-Uppy_Beach_Ball"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Il y en a cinq, tous donnés par téléphone public. Les 100 % du jeu les demandent aussi.", "en": "There are five, all given over payphones. Full completion asks for them too."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/100-percent-checklist/"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "Il demande une voiture précise, qu'on gagne avec un commerce.", "en": "It needs one specific car, which you earn with a business."},
+      "spoiler": {"fr": "La Deluxo apparaît chez Sunshine Autos quand tu livres les six voitures de la première liste. Achète d'abord ce garage de Little Havana.", "en": "The Deluxo appears at Sunshine Autos once you deliver the six cars on the first list. Buy that garage in Little Havana first."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Sunshine_Autos_Import_Garage"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-vice-city-definitive-edition-all-import-export-car-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Un saut compte seulement si le message de bonus s'affiche à l'atterrissage. Une moto rapide est la plus facile à aligner. Tommy ne sait pas nager : sauvegarde avant les sauts au-dessus de l'eau.", "en": "A jump only counts if the bonus message shows when you land. A fast bike is the easiest to line up. Tommy cannot swim, so save before the jumps over water."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-vice-city-definitive-edition-all-unique-jump-locations-daredevil-trophy-guide"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/unique-stunt-jumps/"}
+      ]
+    },
+    {
+      "achievement": "ACH21",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. C'est l'une des premières missions.", "en": "Automatic during the story, and you cannot miss it. It is one of the first missions."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/riot/"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Arrive avec toute ta santé et ton armure : tu ne peux pas quitter le bateau.", "en": "Automatic during the story, and you cannot miss it. Arrive with full health and armour: you cannot leave the boat."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/all-hands-on-deck/"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Elle arrive avant le milieu du jeu.", "en": "Automatic during the story, and you cannot miss it. It comes before the middle of the game."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/missions"},
+        {"name": "GTA-Maps.com", "url": "https://www.gta-maps.com/gta-vice-city/vice-city/guides/achievements-trophies"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Elle est à part de l'histoire, mais les 100 % du jeu la demandent. C'est la dernière mission du gang cubain.", "en": "It sits outside the main story, but full completion asks for it. It is the last mission for the Cuban gang."},
+      "spoiler": {"fr": "Umberto Robina les donne dans son café de Little Havana. Il faut aussi avoir fait celles du camp haïtien.", "en": "Umberto Robina gives them at his café in Little Havana. You also need to have done those of the Haitian side."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/trojan-voodoo/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/100-percent-checklist/"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Elle est à part de l'histoire, mais les 100 % du jeu la demandent. Il faut d'abord avoir fini la mission « Bécane ».", "en": "It sits outside the main story, but full completion asks for it. You must first finish the mission \"Hog Tied\"."},
+      "spoiler": {"fr": "C'est la dernière mission du groupe Love Fist. La limousine ne doit pas ralentir : roule sur une longue route droite avec peu de circulation.", "en": "This is the last mission for the band Love Fist. The limo must not slow down: drive along a long straight road with little traffic."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/publicity-tour/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Publicity_Tour"}
+      ]
+    },
+    {
+      "achievement": "ACH26",
+      "tip": {"fr": "C'est la dernière mission des motards, à part de l'histoire. Viens avec une moto rapide comme la PCJ 600 : une moto lente ne passera pas le saut.", "en": "This is the last biker mission, outside the main story. Bring a fast bike such as the PCJ 600: a slow one will not make the jump."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/hog-tied/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Hog_Tied"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "tip": {"fr": "Achète d'abord Sunshine Autos, à Little Havana. Le garage affiche quatre listes de six voitures, une après l'autre, et chaque liste finie donne une voiture en cadeau.", "en": "Buy Sunshine Autos in Little Havana first. The garage shows four lists of six cars, one after the other, and each completed list gives you a free car."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Sunshine_Autos_Import_Garage"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-vice-city-definitive-edition-all-import-export-car-locations"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH30",
+      "tip": {"fr": "C'est la dernière mission de l'histoire. Elle s'ouvre quand tu possèdes assez de commerces qui rapportent, imprimerie comprise. Viens avec toute ton armure et beaucoup de balles.", "en": "This is the last story mission. It opens once you own enough businesses that earn money, the Print Works included. Bring full armour and plenty of ammo."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/assets/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/keep-your-friends-close/"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission facultative. Fais une sauvegarde à part avant chaque mission facultative du début du jeu.", "en": "It depends on a single optional mission. Make a separate save before each optional mission early in the game."},
+      "spoiler": {"fr": "La mission s'appelle « Demolition Man ». Approche les ouvriers et les gardes avec les pales, sans cogner les murs, car l'hélicoptère est fragile. Ramasser ou poser les bombes peut attendre, mais surveille le temps.", "en": "The mission is \"Demolition Man\". Touch the workers and guards with the blades without hitting the walls, because the helicopter is fragile. Picking up or placing the bombs can wait, but watch the clock."},
+      "sources": [
+        {"name": "GTA-Maps.com", "url": "https://www.gta-maps.com/gta-vice-city/vice-city/guides/achievements-trophies"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/missions/demolition-man/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Demolition_Man"}
+      ]
+    },
+    {
+      "achievement": "ACH32",
+      "tip": {"fr": "Les paquets aident toute la partie : tous les 10, une arme ou un équipement apparaît à tes planques. Le tank arrive à 90 et un hélicoptère de combat à 100.", "en": "Packages help the whole game: every 10, a weapon or piece of gear appears at your hideouts. The tank comes at 90 and an attack helicopter at 100."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Hidden_Packages_in_GTA_Vice_City"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/completion-rewards/"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "tip": {"fr": "En plus de l'histoire, il faut les 100 paquets, les 36 sauts, les 35 carnages, les 15 magasins à braquer, les courses, les métiers et tous les commerces. Le ballon de plage et les taux de criminalité ne comptent pas.", "en": "Besides the story, you need the 100 packages, 36 jumps, 35 rampages, 15 store robberies, the races, the odd jobs and every business. The beach ball and the criminal ratings do not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/vice-city/100-percent-walkthrough/100-percent-checklist/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH34",
+      "tip": {"fr": "N'utilise aucun code de triche sur cette partie : ils bloquent les succès dans cette version. Garde une sauvegarde à part si tu veux t'amuser avec.", "en": "Use no cheat codes on this save: they block achievements in this version. Keep a separate save if you want to play with them."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-vice-city/achievements"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-the-trilogy-the-definitive-edition-guide-best-tips-and-tricks-to-keep-in-mind"}
+      ]
+    }
+  ]
+}
