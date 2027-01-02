@@ -188,6 +188,7 @@ const FILES: &[(u32, &str)] = &[
     (975_470, include_str!("achievement_tips/975470.json")),
     (975_950, include_str!("achievement_tips/975950.json")),
     (976_310, include_str!("achievement_tips/976310.json")),
+    (976_730, include_str!("achievement_tips/976730.json")),
     (978_300, include_str!("achievement_tips/978300.json")),
     (990_080, include_str!("achievement_tips/990080.json")),
     (1_025_410, include_str!("achievement_tips/1025410.json")),

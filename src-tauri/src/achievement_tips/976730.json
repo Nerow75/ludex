@@ -1,0 +1,1024 @@
+{
+  "appid": 976730,
+  "game": "Halo: The Master Chief Collection",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "2_28_ARRIVAL",
+      "tip": {"fr": "Sur la passerelle du vaisseau, avant de poursuivre : c'est une des consoles, ses écrans clignotent en rouge.", "en": "On the ship's bridge, before moving on: it is one of the consoles, its screens flash red."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission1/"}
+      ]
+    },
+    {
+      "achievement": "2_29_SACRIFICE",
+      "tip": {"fr": "Dans le tunnel souterrain, ne saute pas tout de suite par-dessus le vide. Continue sur la route : le terminal est au fond d'un petit renfoncement.", "en": "In the underground tunnel, don't make the jump over the gap right away. Keep following the road: the terminal is at the end of a small alcove."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission2/"}
+      ]
+    },
+    {
+      "achievement": "2_30_SPLINTERS",
+      "tip": {"fr": "Dans la salle de contrôle du vaisseau, sur la partie surélevée : c'est l'écran rouge au milieu des affichages holographiques.", "en": "In the ship's control room, on the raised part: it is the red screen in the middle of the holographic displays."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission3/"}
+      ]
+    },
+    {
+      "achievement": "2_31_IDLE_HANDS",
+      "tip": {"fr": "Là où tu affrontes la première paire de Chasseurs, au centre de l'île : regarde sous la structure, contre sa partie ronde.", "en": "Where you fight the first pair of Hunters, near the centre of the island: look under the structure, against its round part."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission4/"}
+      ]
+    },
+    {
+      "achievement": "3_0_HITCHHIKERS_MAY_BE_ESCAPING_CONVICTS",
+      "tip": {"fr": "À la fin du niveau, avant d'entrer dans la salle de contrôle : descends dans le creux du champ enneigé, le terminal est au pied de la grande poutre inclinée.", "en": "At the end of the level, before entering the control room: go down into the pit in the snowy field, the terminal is at the foot of the large slanted strut."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission5/"}
+      ]
+    },
+    {
+      "achievement": "3_1_BEARLY_CONTAINED",
+      "tip": {"fr": "Sur le troisième ascenseur, celui qui remonte : saute au bon moment sur la plate-forme au-dessus de la porte que tu viens de franchir. Tu n'as qu'un essai par montée.", "en": "On the third lift, the one going up: jump at the right moment onto the platform above the door you came through. You only get one try per ride."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission6/"}
+      ]
+    },
+    {
+      "achievement": "3_2_QUIS_CUSTODIET_IPSOS_CUSTODES",
+      "tip": {"fr": "Au troisième étage, dans la grande salle ronde, une lumière jaune clignote de l'autre côté du vide. Fais le tour par le bord pour la rejoindre.", "en": "On the third floor, in the large round room, a yellow light flashes across the chasm. Go round the edge to reach it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission7/"}
+      ]
+    },
+    {
+      "achievement": "3_3_MEMORIES",
+      "tip": {"fr": "Dès le début du niveau, ne quitte pas la salle de contrôle : fais le tour de la plate-forme, le terminal est à l'opposé de la console centrale.", "en": "Right at the start of the level, don't leave the control room: walk around the platform, the terminal is opposite the central console."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission8/"}
+      ]
+    },
+    {
+      "achievement": "3_4_MIND_GAMES",
+      "tip": {"fr": "Dans la dernière grande salle, une fois ton objectif retrouvé : nettoie la zone, puis descends dans les fosses à côté de la plate-forme. Le terminal est sur une paroi.", "en": "In the last large room, once you have found your objective: clear the area, then drop into the pits beside the platform. The terminal is on a wall."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission9/"}
+      ]
+    },
+    {
+      "achievement": "3_5_KILOTONS_OF_FUN",
+      "tip": {"fr": "Dans la salle de cryogénie, monte au deuxième niveau, là où sont les ordinateurs : c'est un écran fixé au mur.", "en": "In the cryo bay, go up to the second level, where the computers are: it is a screen on the wall."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission10/"}
+      ]
+    },
+    {
+      "achievement": "3_6_DEAR_DIARY",
+      "tip": {"fr": "Il y a dix terminaux, un par niveau.", "en": "There are ten terminals, one per level."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission10/"}
+      ]
+    },
+    {
+      "achievement": "3_7_SKULLTAKER_HALO_CE_IRON",
+      "tip": {"fr": "Au tout début du Pillar of Autumn, ne suis pas le mouvement : le crâne est au fond de la salle de cryogénie, derrière une pile de caisses.", "en": "At the very start of The Pillar of Autumn, don't follow along: the skull is at the back of the cryo room, behind a stack of crates."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_8_SKULLTAKER_HALO_CE_MYTHIC",
+      "tip": {"fr": "Au début du niveau Halo, pars vers la cascade en sortant de la capsule. Le crâne est derrière un gros rocher, au pied de la falaise.", "en": "At the start of the Halo level, head for the waterfall as you leave the pod. The skull is behind a large boulder, by the cliff."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_9_SKULLTAKER_HALO_CE_BOOM",
+      "tip": {"fr": "Niveau Halo : avant d'entrer en Warthog dans le grand tunnel souterrain, descends et longe le bord de la falaise. Le crâne est dans l'herbe, juste au-dessus de l'entrée du tunnel.", "en": "Halo level: before driving the Warthog into the big underground tunnel, get out and follow the cliff edge. The skull is in the grass, right above the tunnel entrance."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_10_SKULLTAKER_HALO_CE_FOREIGN",
+      "tip": {"fr": "Truth and Reconciliation, au rez-de-chaussée du hangar : attends près de la porte d'où sortent les Chasseurs et fonce dans le couloir dès qu'elle s'ouvre. Le crâne est derrière.", "en": "The Truth and Reconciliation, bottom floor of the hangar: wait near the door the Hunters come through and rush into the hallway as soon as it opens. The skull is behind it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_11_SKULLTAKER_HALO_CE_FAMINE",
+      "tip": {"fr": "Le cartographe silencieux : à l'atterrissage, tourne le dos au combat et prends la rampe qui monte au sommet de la colline. Le crâne est tout en haut.", "en": "The Silent Cartographer: when you land, turn away from the fight and take the ramp that climbs to the top of the hill. The skull is at the very top."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_12_SKULLTAKER_HALO_CE_BANDANA",
+      "tip": {"fr": "Le cartographe silencieux, près de la console de sécurité : le crâne est sur le toit du couloir extérieur que tu viens de prendre. Il faut un saut à la grenade ou à la roquette pour y monter.", "en": "The Silent Cartographer, near the security console: the skull is on the roof of the outer hallway you just came through. You need a grenade or rocket jump to get up there."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_13_SKULLTAKER_HALO_CE_FOG",
+      "tip": {"fr": "Attaque de la salle de contrôle : après le premier pont et l'ascenseur qui descend, le crâne est sur une plate-forme surélevée de la salle. Fais un saut à la grenade pour l'atteindre.", "en": "Assault on the Control Room: after the first bridge and the lift down, the skull is on a raised platform in the room. Use a grenade jump to reach it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_14_SKULLTAKER_HALO_CE_MALFUNCTION",
+      "tip": {"fr": "Attaque de la salle de contrôle : dans la grande salle souterraine coupée par un gouffre, des tuyaux dépassent des parois. Le crâne est posé sur l'un d'eux.", "en": "Assault on the Control Room: in the large underground room split by a gorge, pipes stick out of the walls. The skull sits on one of them."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_15_SKULLTAKER_HALO_CE_RECESSION",
+      "tip": {"fr": "343 Guilty Spark : après l'arbre couché, n'entre pas dans le bâtiment. Longe la paroi à gauche jusqu'à une tourelle, puis laisse-toi glisser dans le petit creux derrière elle.", "en": "343 Guilty Spark: after the fallen tree, don't go into the building. Follow the wall on the left to a turret, then slide down into the small drop behind it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_16_SKULLTAKER_HALO_CE_BLACK_EYE",
+      "tip": {"fr": "La bibliothèque, premier étage traversé : avant la porte de la grande salle ronde jaune, repère la bouche d'aération du plafond la plus proche de cette porte et fais un saut à la grenade dedans.", "en": "The Library, first floor you cross: before the door to the big round yellow room, spot the ceiling vent closest to that door and grenade jump into it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_17_SKULLTAKER_HALO_CE_EYE_PATCH",
+      "tip": {"fr": "Fin de La bibliothèque : ne prends pas l'Index tout de suite. Contourne-le à distance sur la dernière plate-forme, le crâne est par terre juste derrière.", "en": "End of The Library: don't take the Index right away. Walk around it at a distance on the last platform, the skull is on the floor right behind it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2011/11/where-halo-ce-anniversary-skulls.html"}
+      ]
+    },
+    {
+      "achievement": "3_18_SKULLTAKER_HALO_CE_PINATA",
+      "tip": {"fr": "Fin de Deux trahisons : garde le Banshee et reviens à la sortie du tunnel par laquelle on arrive dans cette zone. Pose-toi sur le rebord au-dessus, le crâne y est.", "en": "End of Two Betrayals: keep the Banshee and fly back to the tunnel exit that led you into this area. Land on the ledge above it, the skull is there."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission8/"}
+      ]
+    },
+    {
+      "achievement": "3_19_SKULLTAKER_HALO_CE_GRUNT_BIRTHDAY_PARTY",
+      "tip": {"fr": "La Panse, pendant la course finale en Warthog : arrête-toi à mi-parcours, sur le grand pont où une scène se déclenche. Le crâne est là, et le Warthog t'aide à grimper sur la rambarde.", "en": "The Maw, during the final Warthog run: stop halfway, on the big bridge where a scene plays out. The skull is there, and the Warthog helps you climb the railing."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/CEA:Skulls"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo/mission10/"}
+      ]
+    },
+    {
+      "achievement": "4_3_MADRIGAL_DEBUT",
+      "tip": {"fr": "Fin d'Attaque de la salle de contrôle : trois rebords entourent le pilier au-dessus de l'entrée. Pose ton Banshee sur celui du milieu, va au bout à droite et ne bouge plus, la musique démarre.", "en": "End of Assault on the Control Room: three ledges surround the pillar above the entrance. Land your Banshee on the middle one, walk to its right end and stand still, the music starts."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Siege_of_Madrigal"},
+        {"name": "Halo.Bungie.Org", "url": "https://halo.bungie.org/tipsntricks/eggs.html"}
+      ]
+    },
+    {
+      "achievement": "4_5_NO_SMOKING",
+      "tip": {"fr": "Dans le niveau Keyes, quand tu retrouves le capitaine : sa pipe est tout près, au bord de la plate-forme.", "en": "In the level Keyes, when you find the captain: his pipe is right there, at the edge of the platform."},
+      "sources": [
+        {"name": "Halo.Bungie.Org", "url": "https://halo.bungie.org/tipsntricks/eggs.html"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/41923.html"}
+      ]
+    },
+    {
+      "achievement": "4_6_T-REX",
+      "tip": {"fr": "La Panse, juste après le grand saut en Warthog : pose-toi sur la structure sur le côté au lieu de repartir, entre dans le petit couloir et allume ta lampe. Le mot est écrit sur le mur.", "en": "The Maw, right after the big Warthog jump: get onto the structure at the side instead of driving on, enter the small corridor and turn on your flashlight. The word is on the wall."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Rex"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/42070.html"}
+      ]
+    },
+    {
+      "achievement": "4_7_THIRSTY_GRUNT",
+      "tip": {"fr": "La Panse, course finale en Warthog : après le grand pont où une scène se déclenche, prends le passage latéral à droite et descends du véhicule à mi-chemin. Le Grognard est au fond du cul-de-sac, ne le frappe pas.", "en": "The Maw, final Warthog run: after the big bridge where a scene plays out, take the side passage on the right and get out halfway. The Grunt is at the end of the dead end, don't hit him."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Thirsty_Grunt"},
+        {"name": "Halo.Bungie.Org", "url": "https://halo.bungie.org/tipsntricks/eggs.html"}
+      ]
+    },
+    {
+      "achievement": "4_8_MEGG",
+      "tip": {"fr": "Dans Le Pillar of Autumn, en Légendaire : c'est une longue suite de gestes précis, du cylindre jaune de la salle de cryogénie jusqu'à la passerelle. Suis une des deux sources pas à pas.", "en": "In The Pillar of Autumn, on Legendary: it is a long chain of exact steps, from the yellow cylinder in the cryo room to the bridge. Follow one of the two sources step by step."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Megg"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/47394.html"}
+      ]
+    },
+    {
+      "achievement": "5_27_CURIOUS",
+      "tip": {"fr": "Après l'armurerie, une des consoles murales clignote en rouge avec « INCOMING MESSAGE ». Regarde à gauche des portes qui mènent à la salle suivante.", "en": "After the armory, one of the wall consoles flashes \"INCOMING MESSAGE\" in red. Look to the left of the doors leading to the next room."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission3/"}
+      ]
+    },
+    {
+      "achievement": "5_28_INQUISITIVE",
+      "tip": {"fr": "Sur la partie en véhicule, avant les tunnels de l'autoroute : arrête-toi au petit bâtiment de la plage, le terminal est l'écran du rez-de-chaussée.", "en": "In the vehicle section, before the highway tunnels: stop at the small building by the beach, the terminal is the screen on its ground floor."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission4/"}
+      ]
+    },
+    {
+      "achievement": "5_30_INSPECTOR",
+      "tip": {"fr": "Dans la salle traversée par deux tapis roulants bleus : monte la rampe du fond, le terminal est en haut, près de la porte de sortie.", "en": "In the room crossed by two blue conveyor belts: go up the ramp at the far side, the terminal is at the top, near the exit door."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission6/"}
+      ]
+    },
+    {
+      "achievement": "5_31_FASCINATED",
+      "tip": {"fr": "Dans la grande salle juste après le long ascenseur : le terminal est derrière le mur en face de la porte de sortie. Nettoie d'abord la salle.", "en": "In the large room right after the long lift: the terminal is behind the wall opposite the exit door. Clear the room first."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission7/"}
+      ]
+    },
+    {
+      "achievement": "6_0_ENCHANTED",
+      "tip": {"fr": "Dans le bâtiment où se trouve l'interrupteur du pont : le terminal est dans la même salle, à gauche de l'hologramme.", "en": "In the building that holds the bridge switch: the terminal is in the same room, to the left of the hologram."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission8/"}
+      ]
+    },
+    {
+      "achievement": "6_2_DETERMINED",
+      "tip": {"fr": "Dans la salle calme du dernier piston, avant de l'activer : le terminal est derrière un mur, du côté droit.", "en": "In the quiet room with the last piston, before you activate it: the terminal is behind a wall, on the right side."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission10/"}
+      ]
+    },
+    {
+      "achievement": "6_3_DELIGHTED",
+      "tip": {"fr": "Entre à pied dans la grande épave. Le terminal est dans la première grande salle, au niveau du bas, sous la plate-forme du fond.", "en": "Enter the large wreck on foot. The terminal is in the first big room, on the lower level, under the platform at the far side."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission11/"}
+      ]
+    },
+    {
+      "achievement": "6_5_SCHOLAR",
+      "tip": {"fr": "Dans la zone de combat en extérieur, avant le pont de pierre qui mène à la salle aux tables couvertes d'armes : cherche dans les renfoncements de la paroi.", "en": "In the outdoor battle area, before the stone bridge to the room with tables full of weapons: look in the alcoves of the wall."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission13/"}
+      ]
+    },
+    {
+      "achievement": "6_6_REVIEWER",
+      "tip": {"fr": "Après la porte qui s'ouvre très lentement, entre dans la salle au piédestal : le terminal est juste à gauche de l'entrée.", "en": "After the door that opens very slowly, enter the room with the pedestal: the terminal is just left of the entrance."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission14/"}
+      ]
+    },
+    {
+      "achievement": "6_7_OBSESSED",
+      "tip": {"fr": "Dans la prison, monte à l'étage : le terminal est au fond d'une des cellules, celle du centre à droite.", "en": "In the prison, go to the upper level: the terminal is at the back of one of the cells, the centre right one."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission15/"}
+      ]
+    },
+    {
+      "achievement": "6_9_SKULLTAKER_HALO_2_THATS_JUSTWRONG",
+      "tip": {"fr": "Tout début de Halo 2, dans l'armurerie, en Légendaire : reste dans l'ascenseur jusqu'à la réplique « Would it help if I said please? ». Ensuite, dans le tram, tourne-toi vers le bâtiment et garde la touche d'action enfoncée.", "en": "The Armory, on Legendary: stay in the lift until you hear \"Would it help if I said please?\". Then, in the tram, face the building and keep holding the action button."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Bungie.org Forums", "url": "https://forums.bungie.org/halo/archive18.pl?read=513521"}
+      ]
+    },
+    {
+      "achievement": "6_10_SKULLTAKER_HALO_2_THUNDERSTORM",
+      "tip": {"fr": "Station Le Caire, en Légendaire : dans la grande salle qui suit l'armurerie, monte sur la plate-forme la plus haute. Le crâne est sous la poubelle.", "en": "Cairo Station, on Legendary: in the large room after the armory, climb to the highest platform. The skull is under the bin."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_11_SKULLTAKER_HALO_2_BLIND",
+      "tip": {"fr": "Banlieue, toutes difficultés : à la toute première porte, retourne-toi, saute sur la lampe puis sur le toit, et suis-le. Le crâne est au bout de la ruelle, près des grenades.", "en": "Outskirts, any difficulty: at the very first door, turn around, jump onto the light and then the roof, and follow it. The skull is at the end of the alley, near the grenades."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_13_SKULLTAKER_HALO_2_CATCH",
+      "tip": {"fr": "Métropole, en Légendaire : à la sortie du tunnel, grimpe la grande poutre courbe qui monte vers les deux tours. En haut, le crâne est au bout du rebord de la tour de gauche.", "en": "Metropolis, on Legendary: out of the tunnel, climb the large curved beam that rises to the two towers. At the top, the skull is at the end of the left tower's ledge."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_14_SKULLTAKER_HALO_2_GRUNT_BIRTHDAY_PARTY",
+      "tip": {"fr": "L'Arbiter, en Légendaire : avec le premier Banshee, descends sous la structure. Le crâne est sur la pièce centrale des trois parties les plus basses, au milieu de Grognards qui dansent.", "en": "The Arbiter, on Legendary: with the first Banshee, fly down under the structure. The skull is on the middle one of the three lowest parts, among dancing Grunts."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_15_SKULLTAKER_HALO_2_FAMINE",
+      "tip": {"fr": "L'Oracle, en Légendaire : après l'ascenseur très lent, dans la salle aux grandes vitres, brise les vitres et rejoins la corniche haute du côté opposé. Le crâne est au bout.", "en": "The Oracle, on Legendary: after the very slow lift, in the room with the large windows, shoot out the glass and reach the high ledge on the opposite side. The skull is at the end."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_16_SKULLTAKER_HALO_2_ENVY",
+      "tip": {"fr": "Halo Delta, en Légendaire : à gauche de la grande structure centrale, va jusqu'à la porte bloquée par une pierre. Monte sur la pierre, puis le rebord, puis saut à la grenade. Deux Élites camouflés gardent le crâne.", "en": "Delta Halo, on Legendary: left of the large central structure, go to the door blocked by a stone. Climb the stone, then the ledge, then grenade jump. Two cloaked Elites guard the skull."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_17_SKULLTAKER_HALO_2_ASSASSINS",
+      "tip": {"fr": "Regret, en Légendaire : après la première gondole, saute sur le cube de pierre puis sur le rebord du bâtiment, et suis ce rebord jusqu'à l'arrière.", "en": "Regret, on Legendary: after the first gondola, jump on the stone cube, then on the building's ledge, and follow that ledge round to the back."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_18_SKULLTAKER_HALO_2_MYTHIC",
+      "tip": {"fr": "L'Icône sacrée, en Légendaire : dans une salle pleine de gaz, juste après un piston, monte sur les caisses. Le crâne est dans un renfoncement.", "en": "Sacred Icon, on Legendary: in a gas-filled room, right after a piston, climb on the crates. The skull is in an alcove."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_19_SKULLTAKER_HALO_2_SPUTNIK",
+      "tip": {"fr": "Zone de quarantaine, en Légendaire : au départ, fais demi-tour et traverse le tunnel. Avance sur l'étroit rebord au-dessus du vide, le crâne est au bout.", "en": "Quarantine Zone, on Legendary: at the start, turn around and go through the tunnel. Walk along the narrow ledge over the pit, the skull is at its end."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_20_SKULLTAKER_HALO_2_ANGER",
+      "tip": {"fr": "Le Fossoyeur, en Légendaire : dans la première zone en extérieur, suis le mur de droite jusqu'au bout. Le crâne flotte dans un petit ascenseur gravitationnel.", "en": "Gravemind, on Legendary: in the first outdoor area, follow the wall on the right to its end. The skull floats in a small gravity lift."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_22_SKULLTAKER_HALO_2_IRON",
+      "tip": {"fr": "Grande Bonté, en Légendaire : dans le tout dernier ascenseur gravitationnel, regarde vers le haut et garde la touche d'action enfoncée pour attraper le crâne au passage.", "en": "High Charity, on Legendary: in the very last gravity lift, look up and keep holding the action button to grab the skull on the way."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_23_SKULLTAKER_HALO_2_BLACK_EYE",
+      "tip": {"fr": "Le Grand Voyage, en Légendaire : pose un Banshee au-dessus de la grande porte que tu dois faire ouvrir, puis grimpe la grosse poutre inclinée jusqu'au sommet.", "en": "The Great Journey, on Legendary: land a Banshee above the big door that has to be opened for you, then climb the large slanted beam to the top."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2:Skulls"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44339.html"}
+      ]
+    },
+    {
+      "achievement": "6_28_THE_WILL_OF_THE_PROPHETS",
+      "tip": {"fr": "Au début du niveau, dans la deuxième grande salle après les pistons : le jouet est dans un des conduits au-dessus de toi, à gauche, le plus éloigné. Monte par un saut à la grenade.", "en": "Early in the level, in the second large room after the pistons: the toy is in one of the conduits above you, on the left, the farthest one. Grenade jump up to it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Hidden_toys"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission10/"}
+      ]
+    },
+    {
+      "achievement": "6_30_DONT_MAKE_A_GIRL_A_PROMISE",
+      "tip": {"fr": "Dans la première zone en extérieur : pars à droite, grimpe les rochers jusqu'à la plate-forme de métal et suis-la jusqu'au bout, près du crâne Rage.", "en": "In the first outdoor area: go right, climb the rocks to the metal platform and follow it to the end, near the Anger skull."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Hidden_toys"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission12/"}
+      ]
+    },
+    {
+      "achievement": "6_31_MY_WORK_IS_DONE",
+      "tip": {"fr": "Dans la grande bataille en extérieur, monte tout en haut de la falaise par un saut à la grenade et suis son bord à droite. Le jouet est dans un petit creux.", "en": "In the large outdoor battle, get to the very top of the cliff with a grenade jump and follow its edge to the right. The toy is in a small alcove."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Hidden_toys"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission13/"}
+      ]
+    },
+    {
+      "achievement": "7_0_I_LIKE_CRAZY",
+      "tip": {"fr": "Dans la grande salle qui ressemble à un jardin, avec un étang et une arche de pierre : le jouet est posé sur l'arche.", "en": "In the large garden-like room with a pond and a stone arch: the toy sits on top of the arch."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Hidden_toys"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission14/"}
+      ]
+    },
+    {
+      "achievement": "7_1_PYRRHIC_SOLUTION",
+      "tip": {"fr": "Garde un Spectre depuis le début du niveau. Près de la fin, traverse l'eau tout à droite, suis la langue de terre et grimpe avec lui au sommet de la montagne.", "en": "Keep a Spectre from the start of the level. Near the end, cross the water on the far right, follow the land bridge and drive it up to the top of the mountain."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H2A:Hidden_toys"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission15/"}
+      ]
+    },
+    {
+      "achievement": "7_10_COWARDLY_GRUNT",
+      "tip": {"fr": "Dans les premières salles du niveau La révolte, tue d'abord toutes les Brutes, puis approche-toi du Grognard caché dans un coin. Ne le tue pas.", "en": "In the first rooms of the level Uprising, kill every Brute first, then go up to the Grunt hiding in a corner. Don't kill him."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Cowardly_Grunt"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo2/mission13/"}
+      ]
+    },
+    {
+      "achievement": "7_13_REX_SWORD",
+      "tip": {"fr": "Niveau Banlieue, sur les toits : cherche le bâtiment dont le toit est troué et laisse-toi tomber dedans. L'épée y est plantée.", "en": "Level Outskirts, on the rooftops: look for the building with a hole in its roof and drop in. The sword is stuck in the ground there."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Outskirts_Energy_Sword"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/52192.html"}
+      ]
+    },
+    {
+      "achievement": "7_15_HI_BEN",
+      "tip": {"fr": "Niveau Regret, au temple du pont brisé : saute à la grenade jusqu'à la salle sombre, puis zoome sur le coin du plafond avec la lampe allumée.", "en": "Level Regret, at the temple with the broken bridge: grenade jump up to the dark room, then zoom in on the corner of the ceiling with your flashlight on."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/HI_BEN"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/47983.html"}
+      ]
+    },
+    {
+      "achievement": "7_17_SID_GRAFFITI",
+      "tip": {"fr": "Sur Coagulation, entre dans la grotte avec l'eau, avance tout au bord du rebord qui la surplombe et regarde à gauche.", "en": "On Coagulation, enter the cave with the water, walk to the very edge of the ledge above it and look left."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Sid"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44978.html"}
+      ]
+    },
+    {
+      "achievement": "7_20_WHY_AM_I_HERE",
+      "tip": {"fr": "Sur Beaver Creek, grimpe sur la petite corniche de la falaise où sont posées des pierres et pousse-les : le message est gravé dessous.", "en": "On Beaver Creek, get up on the small cliff ledge where a few rocks lie and knock them away: the message is scratched underneath."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Why_Am_I_Here"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/45595.html"}
+      ]
+    },
+    {
+      "achievement": "7_21_GOOOAAAAALLLL",
+      "tip": {"fr": "Le ballon est tout en haut des bâtiments de Métropole. Arrive là-haut avec un Banshee, ou par des sauts à la grenade avec le crâne Spoutnik.", "en": "The ball is high up on the buildings of Metropolis. Get there with a Banshee, or with grenade jumps using the Sputnik skull."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Soccer_ball"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44520.html"}
+      ]
+    },
+    {
+      "achievement": "7_27_SCARAB_LORD",
+      "tip": {"fr": "Niveau Métropole : attire un Banshee derrière toi dans tout le tunnel sans le détruire, puis vole-le à la sortie. Le fusil flotte sur une des passerelles les plus hautes, au-dessus d'un cône.", "en": "Level Metropolis: lure a Banshee behind you through the whole tunnel without destroying it, then hijack it at the exit. The gun floats on one of the highest walkways, above a traffic cone."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Scarab_Gun"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/44814.html"}
+      ]
+    },
+    {
+      "achievement": "9_7_RISING_WATERS",
+      "tip": {"fr": "Après les Chasseurs, entre dans le bâtiment creusé dans la falaise : le terminal est dans une salle en demi-cercle, à gauche du couloir.", "en": "After the Hunters, enter the building set into the cliff: the terminal is in a half-circle room, to the left of the corridor."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo3/mission7/"}
+      ]
+    },
+    {
+      "achievement": "9_8_INUNDATION",
+      "tip": {"fr": "Dans le bâtiment où tu actives le pont de lumière : passe derrière l'interrupteur, le terminal est là.", "en": "In the building where you switch on the light bridge: go behind the switch, the terminal is there."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo3/mission7/"}
+      ]
+    },
+    {
+      "achievement": "9_11_UNTO_DUST",
+      "tip": {"fr": "Il est dans la deuxième tour, celle que tu n'as pas besoin de visiter. Fais-y un détour en Hornet, le crâne Orage est au même endroit.", "en": "It is in the second tower, the one you don't have to visit. Make a detour with the Hornet, the Thunderstorm skull is in the same place."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo3/mission8/"}
+      ]
+    },
+    {
+      "achievement": "9_13_SWORD_AND_SHIELD",
+      "tip": {"fr": "Au tout début du dernier niveau, près du crâne Mythique : cherche un passage en métal sur le côté avant de t'engager dans la vallée.", "en": "At the very start of the last level, near the Mythic skull: look for a metal passage at the side before heading into the valley."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo3/mission10/"}
+      ]
+    },
+    {
+      "achievement": "9_14_THE_COINS_FAULT",
+      "tip": {"fr": "Dans la grande salle ronde du crâne Tilt, nettoie tout, puis descends dans la salle du bas : le pilier où repose un marteau antigravité est le terminal.", "en": "In the large round room with the Tilt skull, clear everything, then go down to the lower room: the pillar with a gravity hammer on it is the terminal."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Terminals"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/53537.html"}
+      ]
+    },
+    {
+      "achievement": "9_16_SKULLTAKER_HALO_3_IRON",
+      "tip": {"fr": "Fin de Sierra 117, en Normal ou plus : au grand bâtiment après le pont, monte sur la droite et fais le tour par le toit. Le crâne est caché dans un coin.", "en": "End of Sierra 117, on Normal or harder: at the large building past the bridge, climb up on its right side and go round along the roof. The skull is hidden in a corner."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_17_SKULLTAKER_HALO_3_BLACK_EYE",
+      "tip": {"fr": "Dans la toute première salle de Nid de corbeaux : depuis l'étage, saute sur les supports, puis sur la poutre de métal rouge, puis sur le gros tuyau. Le crâne est au bout.", "en": "In the very first room of Crow's Nest: from the upper level, jump onto the racks, then the red metal beam, then the large pipe. The skull is at its end."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_18_SKULLTAKER_HALO_3_TOUGH_LUCK",
+      "tip": {"fr": "Autoroute de Tsavo : quand le croiseur te survole, regarde à gauche de la route. Descends sur les supports sous les gros tuyaux, suis le dernier jusqu'au bout, puis saute sur le rocher à gauche.", "en": "Tsavo Highway: when the cruiser flies over you, look left of the road. Drop onto the supports under the large pipes, follow one to its end, then jump to the rock on the left."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_19_SKULLTAKER_HALO_3_CATCH",
+      "tip": {"fr": "Dans la première zone avec des chars Apparition : le crâne est sur le toit du bâtiment rond, près de l'antiaérien. Ne détruis pas les Apparitions avant, et sers-toi d'un véhicule pour monter.", "en": "In the first area with Wraith tanks: the skull is on the roof of the round building, near the anti-air one. Don't destroy the Wraiths first, and use a vehicle to climb."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_20_SKULLTAKER_HALO_3_FOG",
+      "tip": {"fr": "Au début du Portail du Parasite, en entrant dans la ville : un Parasite saute d'un toit à l'autre quand un Marine crie. Abats-le en plein saut, il lâche le crâne dans la rue.", "en": "At the start of Floodgate, as you enter the city: a Flood form leaps from roof to roof when a Marine shouts. Shoot it mid-jump so it drops the skull in the street."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_21_SKULLTAKER_HALO_3_FAMINE",
+      "tip": {"fr": "Sur l'Arche, à la fourche, prends à droite et monte sur la grande structure par les rochers, en véhicule ou à la grenade. Le crâne est au bout de la dernière poutre.", "en": "The Ark: at the fork, go right and get up on the large structure by the rocks, with a vehicle or a grenade jump. The skull is at the end of the last beam."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_22_SKULLTAKER_HALO_3_THUNDERSTORM",
+      "tip": {"fr": "L'Alliance covenante : dès que tu as le Hornet, fais un détour par la deuxième tour. Le crâne est en haut de la rampe qui avance au-dessus de la mer.", "en": "The Covenant: as soon as you get the Hornet, make a detour to the second tower. The skull is at the top of the ramp that juts out over the sea."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_23_SKULLTAKER_HALO_3_TILT",
+      "tip": {"fr": "Niveau Cortana, dans la grande salle ronde : grimpe sur les excroissances du mur, à gauche de l'entrée, puis de plate-forme en plate-forme jusqu'au plafond.", "en": "Level Cortana, in the large round room: climb the growths on the wall, left of the entrance, then go from platform to platform up to the ceiling."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "9_24_SKULLTAKER_HALO_3_MYTHIC",
+      "tip": {"fr": "Au tout début du dernier niveau, longe la paroi de droite. Un petit passage s'ouvre à droite, le crâne est au fond parmi les rochers.", "en": "At the very start of the last level, hug the right wall. A small path opens on the right, the skull is at the end among the rocks."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "10_0_DIRGE_OF_MADRIGAL",
+      "tip": {"fr": "Fin de L'Alliance covenante : après les deux Scarabs, garde le Hornet et pose-toi sur le rebord à gauche de la citadelle. Avance jusqu'à la pente, la musique démarre en haut.", "en": "End of The Covenant: after the two Scarabs, keep the Hornet and land on the ledge left of the citadel. Walk to the slope, the music starts at its top."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Siege_of_Madrigal"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo3/mission8/"}
+      ]
+    },
+    {
+      "achievement": "10_1_PRIMATE",
+      "tip": {"fr": "Dans la jungle de Sierra 117, après les Rapaces snipers, reviens un peu en arrière et monte sur la partie surélevée : la petite famille est cachée dans les arbres.", "en": "In the jungle of Sierra 117, after the Jackal snipers, go back a little and climb onto the raised part: the small family is hidden in the trees."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Cavemen"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/51212.html"}
+      ]
+    },
+    {
+      "achievement": "10_2_HAPLORRHINI",
+      "tip": {"fr": "Fin de Sierra 117, près du grand bâtiment après le pont : il est assis seul sur une falaise hors du niveau. Cherche-le à la lunette du fusil de précision ou aux jumelles.", "en": "End of Sierra 117, near the large building past the bridge: he sits alone on a cliff outside the level. Look for him with a sniper scope or the binoculars."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Cavemen"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/53573.html"}
+      ]
+    },
+    {
+      "achievement": "10_8_MILK_CARTON",
+      "tip": {"fr": "Le portail du Parasite, au début : au tournant après les toits où saute le premier Parasite, prends le couloir étroit à gauche. L'affiche est par terre, près de la Brute morte au marteau.", "en": "Floodgate, near the start: at the turn past the rooftops where the first Flood form jumps, take the narrow corridor on the left. The poster is on the floor, near the dead Brute with the hammer."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Missing_person_poster"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/54142.html"}
+      ]
+    },
+    {
+      "achievement": "10_9_COOL_STORY_BRO",
+      "tip": {"fr": "Course finale en Warthog du dernier niveau : juste avant l'ultime saut, arrête-toi et va à pied sur le petit passage à droite. Éloigne le Warthog, sinon son tireur abat le Grognard.", "en": "Final Warthog run of the last level: right before the last jump, stop and walk to the small path on the right. Keep the Warthog away, or its gunner will kill the Grunt."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Final_Grunt"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/51595.html"}
+      ]
+    },
+    {
+      "achievement": "10_10_MAN_ON_THE_MOON",
+      "tip": {"fr": "En multijoueur, sur la carte Standoff : prends un fusil de précision et zoome sur la lune.", "en": "In multiplayer, on the map Standoff: take a sniper rifle and zoom in on the moon."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Face_on_the_Moon"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/51936.html"}
+      ]
+    },
+    {
+      "achievement": "10_13_ELDER_SIGNS",
+      "tip": {"fr": "Le dessin sur le mur de Valhalla change seulement à certaines dates, comme le 1er janvier, le 22 avril, le 7 juillet ou le 25 décembre. Passe le voir deux jours différents.", "en": "The drawing on Valhalla's wall only changes on certain dates, such as January 1, April 22, July 7 or December 25. Go and look on two different days."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Valhalla_wall_Easter_egg"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/59401.html"}
+      ]
+    },
+    {
+      "achievement": "11_10_WAR",
+      "tip": {"fr": "Dans la dernière salle du bâtiment final, avant de prendre l'ascenseur : le terminal est sous l'escalier qui y mène.", "en": "In the last room of the final building, before taking the lift: the terminal is under the stairs that lead to it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H4:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo4/mission3/"}
+      ]
+    },
+    {
+      "achievement": "11_11_LORD_OF_ADMIRALS",
+      "tip": {"fr": "En route vers le premier pylône, dans la grande arène : le terminal est sous la plate-forme de la porte de sortie.", "en": "On the way to the first pylon, in the large arena: the terminal is under the platform of the exit door."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H4:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo4/mission4/"}
+      ]
+    },
+    {
+      "achievement": "11_13_FLOOD",
+      "tip": {"fr": "Après avoir repris Cortana dans le grand bâtiment, n'entre pas tout de suite dans l'ascenseur : suis le couloir à droite jusqu'au bout.", "en": "After picking Cortana up again in the large building, don't take the lift right away: follow the corridor on the right to its end."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H4:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo4/mission6/"}
+      ]
+    },
+    {
+      "achievement": "11_15_JUSTICE",
+      "tip": {"fr": "Dans le grand atrium avec les Marines et les Mantis : une petite grotte s'ouvre en face de ton arrivée, le terminal est dedans.", "en": "In the large atrium with the Marines and the Mantises: a small cave opens across from where you come in, the terminal is inside."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H4:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo4/mission8/"}
+      ]
+    },
+    {
+      "achievement": "11_16_CRYPTUM",
+      "tip": {"fr": "Peu après la partie en vaisseau, à pied, avant le grand saut dans la lumière bleue : fouille le centre des premiers couloirs.", "en": "Shortly after the flying section, on foot, before the long drop into the blue light: search the centre of the first hallways."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H4:Terminals"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/halo4/mission9/"}
+      ]
+    },
+    {
+      "achievement": "12_10_THE_RETURN_OF_MEGG",
+      "tip": {"fr": "Niveau Station Le Caire, en Légendaire : ne laisse jamais ton bouclier tomber à zéro, jusqu'à la salle de la dernière bombe.", "en": "Level Cairo Station, on Legendary: never let your shields drop to zero, all the way to the room with the last bomb."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Megg"},
+        {"name": "Eeggs", "url": "https://eeggs.com/items/52575.html"}
+      ]
+    },
+    {
+      "achievement": "14_28_WITCH_DOCTOR",
+      "tip": {"fr": "Lance chaque niveau depuis le début, en Normal ou plus : si tu pars d'un point de ralliement, les crânes peuvent ne pas apparaître.", "en": "Start each level from its beginning, on Normal or harder: if you start from a rally point, the skulls may not appear."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "14_29_SKULLTAKER_HALO_3_BLIND",
+      "tip": {"fr": "Sierra 117 : à ton premier combat contre des Covenants, va vers l'eau. Saute sur le rocher qui avance au-dessus, le crâne est au bout.", "en": "Sierra 117: at your first fight against the Covenant, head for the water. Jump on the rock that juts out over it, the skull is at the end."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "14_30_SKULLTAKER_HALO_3_GRUNT_BIRTHDAY_PARTY",
+      "tip": {"fr": "Nid de corbeaux, salle des tuyaux d'où sortent les Drones : avant de sauter dans le grand puits, regarde juste en dessous. Un petit rebord mène à un passage où se trouve le crâne.", "en": "Crow's Nest, room with the pipes the Drones fly from: before dropping down the large shaft, look right below. A small ledge leads to a passage where the skull is."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "14_31_SKULLTAKER_HALO_3_COWBELL",
+      "tip": {"fr": "Sur l'Arche : après le Scarab, emporte un ascenseur gravitationnel portable. Après la salle aux caisses explosives, pose-le dans le couloir en pente : le crâne est dans l'ouverture la plus haute.", "en": "The Ark: after the Scarab, take a portable grav lift with you. After the room full of explosive crates, drop it in the sloping hallway: the skull is in the highest opening."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "15_0_SKULLTAKER_HALO_3_IWHBYD",
+      "tip": {"fr": "L'Alliance covenante, salle aux sept anneaux holographiques, vers la fin. Compte depuis l'anneau le plus proche de l'entrée et traverse-les dans cet ordre : 4, 6, 5, 4, 5, 3, 4.", "en": "The Covenant, room with the seven holographic rings, near the end. Count from the ring closest to the entrance and jump through them in this order: 4, 6, 5, 4, 5, 3, 4."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/H3:Skulls"},
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-3/70181-skull-locations/"}
+      ]
+    },
+    {
+      "achievement": "21_2_YOUR_HERESY_WILL_STAY_YOUR_FEET",
+      "tip": {"fr": "Dans la cour de l'usine, une flèche rouge marque l'Élite zélote en armure rouge. Concentre tous tes tirs sur lui avant qu'il s'enfuie.", "en": "In the courtyard of the mining facility, a red arrow marks the Elite Zealot in red armor. Focus all your fire on it before it flees."},
+      "sources": [
+        {"name": "Altered Gamer", "url": "https://www.alteredgamer.com/halo-reach/89220-achievements-guide-becoming-the-best-spartan/"},
+        {"name": "Almar's Guides", "url": "https://almarsguides.com/computer/games/halomasterchiefcollection/walkthroughs/reach/mission5/"}
+      ]
+    },
+    {
+      "achievement": "21_6_FORZA_IN_THE_FALL",
+      "tip": {"fr": "ONI : base Sword, à deux joueurs : il faut activer au même moment deux interrupteurs invisibles, un sur les rochers au bord de l'eau, l'autre au-delà du canon antiaérien. Seul un message à l'écran les révèle.", "en": "ONI: Sword Base, with two players: two invisible switches must be used at the same moment, one on the rocks by the water, the other past the anti-air gun. Only an on-screen prompt reveals them."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Reach_Racer"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188166/article/halo-reach-all-the-easter-eggs-youll-want-to-revisit-halo-mcc-secrets-guide/2/"}
+      ]
+    },
+    {
+      "achievement": "21_7_HBORG_SPECIAL",
+      "tip": {"fr": "Nouvelle Alexandrie : une fois l'hôpital visité, reviens-y et pose-toi sur la plate-forme plus basse, avec deux arbres fins. Active l'interrupteur vert, puis retourne au Club Errera.", "en": "New Alexandria: once you have been to the hospital, go back there and land on the lower platform with two slender trees. Use the green switch, then return to Club Errera."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Club_Errera_Easter_egg"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2010/08/halo-reach-easter-eggs.html"}
+      ]
+    },
+    {
+      "achievement": "21_8_PLAY_US_A_SAD_SONG_CLAUDE",
+      "tip": {"fr": "Après avoir lancé la fête au Club Errera, pose-toi sur le toit de la même tour : un second interrupteur vert est caché derrière les conduits. Retourne ensuite dans le club.", "en": "After starting the party at Club Errera, land on the roof of the same tower: a second green switch is hidden behind the ducts. Then go back into the club."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Club_Errera_Easter_egg"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2010/08/halo-reach-easter-eggs.html"}
+      ]
+    },
+    {
+      "achievement": "21_9_WERE_GONNA_NEED_A_BIGGER_SHIP",
+      "tip": {"fr": "Nouvelle Alexandrie : finis tous les objectifs sauf le dernier, puis cherche l'interrupteur au plafond d'un renfoncement, dans la tour voisine du Club Errera.", "en": "New Alexandria: finish every objective but the last, then look for the switch on the ceiling of a hollow area, in the tower next to Club Errera."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Flyable_Pelican_and_Phantom"},
+        {"name": "Halo Reach Secrets", "url": "https://haloreachsecrets.blogspot.com/p/easter-eggs.html"}
+      ]
+    },
+    {
+      "achievement": "21_13_FLY_YOU_FOOLS",
+      "tip": {"fr": "Le colis, à deux : détruis d'abord les canons antiaériens. Un interrupteur est au bord de l'eau, l'autre derrière une caisse à pousser. Active-les l'un après l'autre, vite : quatre Banshees arrivent sur le toit.", "en": "The Package, with two players: destroy the anti-air guns first. One switch is by the water, the other behind a crate you must push. Use them quickly one after the other: four Banshees appear on the roof."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Four_Banshees_on_The_Package"},
+        {"name": "Halo Reach Secrets", "url": "https://haloreachsecrets.blogspot.com/p/easter-eggs.html"}
+      ]
+    },
+    {
+      "achievement": "21_14_THIS_IS_NOT_THE_GREATEST_LAB_IN_THE_WORLD",
+      "tip": {"fr": "Le colis, en Légendaire : défends le laboratoire sans ouvrir sa porte, puis va à l'autre bout de la carte. L'interrupteur vert est hors limites : cours ou prends le jetpack, et reviens vite. À deux, c'est plus simple.", "en": "The Package, on Legendary: defend the lab without opening its door, then go to the far end of the map. The green switch is out of bounds: sprint or use the jetpack, and get back fast. It is easier with two players."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Tribute_Room"},
+        {"name": "Gears of Halo", "url": "https://www.gearsofhalo.com/2010/08/halo-reach-easter-eggs.html"}
+      ]
+    },
+    {
+      "achievement": "21_15_HEY_YOU_DROPPED_THIS",
+      "tip": {"fr": "Après le camion et le pont, fouille les bâtiments du petit hameau : le terminal de données est par terre, près d'un corps.", "en": "After the truck and the bridge, search the buildings of the small settlement: the data pad is on the floor, near a body."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_16_READ_HALSEYS_JOURNAL",
+      "tip": {"fr": "De retour à la base, monte au quatrième étage : le terminal de données est sous l'escalier, au fond du couloir.", "en": "Back at the base, go up to the fourth floor: the data pad is under the stairs, down the hallway."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_17_MEETING_OF_THE_(ARTIFICIAL)_MINDS",
+      "tip": {"fr": "Dès le départ, longe la paroi de droite jusqu'à un petit passage : le terminal de données est par terre, du côté gauche.", "en": "From the start, follow the right wall to a small side path: the data pad is on the ground, on its left side."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_18_RAMPANT_SPECULATION",
+      "tip": {"fr": "Dans l'usine où tu affrontes l'Élite zélote, saute dans le trou du sol. En bas, le terminal de données est sur une étagère.", "en": "In the facility where you fight the Elite Zealot, drop through the hole in the floor. At the bottom, the data pad is on a shelf."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_19_MINORITY_REPORT",
+      "tip": {"fr": "Dans la salle de contrôle avec le grand hologramme bleu, monte les marches à gauche : le terminal de données est devant le bureau éclairé en rouge.", "en": "In the control room with the large blue hologram, go up the steps on the left: the data pad is in front of the desk lit in red."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_20_INFO_DUMP",
+      "tip": {"fr": "Une fois le jetpack récupéré, avant d'entrer dans le bâtiment suivant : vole jusqu'à la passerelle au-dessus, au fond de la zone.", "en": "Once you have the jetpack, before entering the next building: fly up to the walkway above, at the back of the area."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_21_PAPER_TRAIL",
+      "tip": {"fr": "Parmi les immeubles autour de la grande tour à deux pointes, pose le Falcon sur celui au toit en pente : le terminal de données est au bord du toit.", "en": "Among the buildings around the tall two-pointed tower, land the Falcon on the one with the sloped roof: the data pad is at the edge of the roof."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_22_TERMINAL_CONDITIONS",
+      "tip": {"fr": "Dans la base dévastée, avant la porte que ton équipe ouvre pour toi : regarde par terre, juste à gauche.", "en": "In the wrecked base, before the door your squad gets open: look on the floor, just to its left."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_23_DIGITAL_DESTINIES",
+      "tip": {"fr": "Après la grande cour du chantier, de retour à l'intérieur : dans le couloir aux fenêtres, brise la vitre de la deuxième pièce. Le terminal est sur une table.", "en": "After the large shipyard area, back inside: in the corridor with windows, smash the glass of the second room. The pad is on a table."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_24_UNRELIABLE_NARRATOR",
+      "tip": {"fr": "Dès que tu poses le pied au sol, cours vers le bas de la colline, à l'opposé de l'objectif : un Élite camouflé s'enfuit. Tue-le vite, il lâche le terminal de données.", "en": "As soon as you land, sprint down the hill, away from the objective: a cloaked Elite is running off. Kill it quickly, it drops the pad."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_25_WHAT_DOES_IT_ALL_MEAN?",
+      "tip": {"fr": "Au premier poste humain en ruine, passe derrière les bâtiments : un pont brisé mène à la falaise d'en face. Saute en courant, le terminal de données est de l'autre côté.", "en": "At the first ruined human outpost, go behind the buildings: a broken bridge leads to the cliff opposite. Take a running jump, the data pad is on the other side."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_26_UNSOLVED_MYSTERIES",
+      "tip": {"fr": "Après le combat aux côtés de la milice, garde la droite de la vallée et saute de rocher en rocher. Le terminal est près de l'arche de pierre.", "en": "After the fight alongside the militia, keep to the right of the valley and jump from rock to rock. The pad is near the stone arch."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_27_MEDDLING_AND_MADNESS",
+      "tip": {"fr": "Dans la zone en véhicule, rejoins l'autoroute en ruine et grimpe par les colonnes de béton effondrées. Le terminal est en haut, sur le tronçon de pont.", "en": "In the vehicle area, reach the ruined highway and climb the collapsed concrete columns. The pad is at the top, on the section of bridge."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_28_THE_ANSWER_IS_SIMPLE",
+      "tip": {"fr": "Dans le hangar du Sabre, près du premier escalier : saute à gauche sur la plate-forme de métal, puis grimpe de support en support jusqu'en haut du pilier incliné.", "en": "In the Sabre hangar, by the first stairs: jump left onto the metal platform, then climb from one support to the next up to the top of the slanted pillar."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_29_OF_PATIENCE_AND_PARTIALITY",
+      "tip": {"fr": "Sur la place entre les deux grandes tours, n'entre pas encore : au jetpack, monte de poutre en poutre sur le côté droit. Le terminal est sur un bloc de ventilation, tout en haut.", "en": "On the plaza between the two tall buildings, don't go in yet: with the jetpack, climb from beam to beam on the right side. The pad is on a vent unit, at the very top."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_30_CURIOUS_COMPOSITION",
+      "tip": {"fr": "Dès le départ, fais demi-tour en Falcon et descends le long du bâtiment de la piste, du côté opposé. Le terminal est sur un tout petit rebord : vise bien en sortant.", "en": "Right at the start, turn the Falcon around and go down the far side of the building with the landing pad. The pad is on a tiny ledge: be careful when you get out."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "21_31_SILENT_SHEPHERDS",
+      "tip": {"fr": "Devant le laboratoire, prends le jetpack et passe par les rochers derrière une des tourelles. Le terminal est sur un rebord de la falaise, au-dessus du gouffre.", "en": "Outside the lab, take the jetpack and go over the rocks behind one of the turrets. The pad is on a ledge of the cliff, over the chasm."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "22_0_ASSEMBLED_THE_MAJORITY",
+      "tip": {"fr": "Dans la grande zone du chantier, le terminal de données est sur le toit d'un bâtiment : traverse son étage, puis monte par la rambarde.", "en": "In the large shipyard area, the data pad is on the roof of a building: cross its upper floor, then climb up by the railing."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "22_1_YES_NO_YOU_DECIDE",
+      "tip": {"fr": "Trouve le gros tuyau, près d'un fusil de précision posé sur des planches de métal : le terminal de données est à l'intérieur.", "en": "Find the large pipe, near a sniper rifle lying on metal planks: the data pad is inside it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "22_2_CANONICAL_CONUNDRUM",
+      "tip": {"fr": "Joue la campagne en Légendaire : les terminaux 1 à 9 y sont aussi, alors que les 10 à 19 n'existent que dans cette difficulté.", "en": "Play the campaign on Legendary: pads 1 to 9 are there too, while pads 10 to 19 only exist on that difficulty."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188250/article/halo-reach-mcc-all-19-datapad-collectibles-legendary-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "22_11_CLEAR_AND_PRESENT_DANGER",
+      "tip": {"fr": "Winter Contingency, en Légendaire : au départ, dévale la colline à l'opposé de l'objectif et tue l'Élite camouflé avant sa fuite. Il porte le terminal 10.", "en": "Winter Contingency, on Legendary: at the start, run down the hill away from the objective and kill the cloaked Elite before it escapes. It carries data pad 10."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Data_pads"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188166/article/halo-reach-all-the-easter-eggs-youll-want-to-revisit-halo-mcc-secrets-guide/"}
+      ]
+    },
+    {
+      "achievement": "22_14_WHAT_ABOUT_BOB?",
+      "tip": {"fr": "Cherche un Élite en armure dorée, un peu à l'écart, dans les niveaux de la campagne. Il disparaît au bout d'un moment : attaque dès que tu le vois.", "en": "Look for an Elite in gold armor, a little out of the way, in the campaign levels. It vanishes after a while: attack as soon as you see it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/BOB"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188166/article/halo-reach-all-the-easter-eggs-youll-want-to-revisit-halo-mcc-secrets-guide/2/"}
+      ]
+    },
+    {
+      "achievement": "22_15_JORGE_CANT_HAVE_ALL_THE_BIG_GUNS",
+      "tip": {"fr": "Longue nuit de réconfort : quand le Pelican se pose dans le hangar du vaisseau, accroupis-toi contre le côté du cockpit et garde la touche d'action enfoncée jusqu'à entrer.", "en": "Long Night of Solace: when the Pelican lands in the ship's hangar, crouch against the side of the cockpit and keep holding the action button until you get in."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Usable_Pelican_turret"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/188166/article/halo-reach-all-the-easter-eggs-youll-want-to-revisit-halo-mcc-secrets-guide/2/"}
+      ]
+    },
+    {
+      "achievement": "22_27_EASY_TO_OVERLOOK",
+      "tip": {"fr": "Sur des cartes multijoueur comme Tempest, Overlook ou Countdown, de petites radios diffusent des messages. Trouve-en une et approche-toi.", "en": "On multiplayer maps such as Tempest, Overlook or Countdown, small radios play messages. Find one and get close to it."},
+      "sources": [
+        {"name": "Halopedia", "url": "https://www.halopedia.org/Halo:_Reach_radio_conversations"},
+        {"name": "Halo Reach Secrets", "url": "https://haloreachsecrets.blogspot.com/p/easter-eggs.html"}
+      ]
+    }
+  ]
+}
