@@ -1,7 +1,7 @@
 {
   "appid": 1449110,
   "game": "The Outer Worlds 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_11": {"fr": "Capturer l’Archive à la dure", "en": "Capture The Archive The Hard Way"},
     "NEW_ACHIEVEMENT_1_17": {"fr": "Flâneur des failles", "en": "Rift Drifter"},
@@ -35,12 +35,86 @@
   },
   "tips": [
     {
+      "achievement": "NEW_ACHIEVEMENT_1_0",
+      "tip": {"fr": "Automatique à la fin de l'histoire, quelle que soit la difficulté.", "en": "Automatic at the end of the story, on any difficulty."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Automatique au début de l'histoire, impossible à rater.", "en": "Automatic early in the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-the-saboteur-of-paradise-all-viable-vox-relay-paths-and-outcomes/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "spoiler": {"fr": "Tu reçois l'appareil sur la planète Praetor, pendant la quête principale.", "en": "You get the device on the planet Praetor, during the main quest."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-rift-anomalies-what-they-are-and-how-to-deal-with-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-achievements-and-trophies-xbox-ps5-explained/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_9",
       "missable": true,
       "tip": {"fr": "Le jeu propose un défaut quand tu répètes une habitude : recharger trop tôt, rester accroupi, abuser des gadgets. Il reste pour toute la partie.", "en": "The game offers a flaw when you repeat a habit: reloading too early, staying crouched, overusing gadgets. It stays for the whole game."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-all-flaws-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "C'est le niveau maximum. Fais aussi les quêtes secondaires : elles donnent de l'expérience.", "en": "It is the maximum level. Do side quests too: they give experience."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-skills-what-each-one-does-and-how-to-pick/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Prends une arme silencieuse et tire sans te faire voir, sur des ennemis isolés.", "en": "Use a silenced weapon and shoot unseen, at enemies who are on their own."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-stealth-build-guide-how-to-become-a-silent-assassin/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Mets tes points dans la même compétence dès le début : tu n'en auras qu'une soixantaine pour douze compétences.", "en": "Put your points into the same skill from the start: you will only get about sixty for twelve skills."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-outer-worlds-2-skills-what-each-one-does-and-how-to-pick/"}
       ]
     },
     {
@@ -51,6 +125,14 @@
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/en/games-en/the-outer-worlds-2-find-every-companion-tips-tricks-for-the-perfect-party/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-recruit-all-6-companions-in-the-outer-worlds-2-2/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Ils sont six, et chacun a sa propre quête. Recrute tout le monde et avance leurs quêtes au fur et à mesure.", "en": "There are six of them, each with a quest of their own. Recruit everyone and move their quests along as you go."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/outer-worlds-2-complete-achievement-trophy-guide-all-48-unlocks/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-recruit-all-6-companions-in-the-outer-worlds-2/"}
       ]
     },
     {

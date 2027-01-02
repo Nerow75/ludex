@@ -1,7 +1,7 @@
 {
   "appid": 1643320,
   "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "GoodbyeLesserZone": {"fr": "Bonne chasse, Stalker", "en": "Good hunting, stalker"},
     "MeetShram": {"fr": "Tu veux un toast ?", "en": "Would you like some toast?"},
@@ -51,6 +51,22 @@
   },
   "tips": [
     {
+      "achievement": "PurchaseUpgrade",
+      "tip": {"fr": "Parle à un technicien dans un camp et paie une amélioration pour une arme. À Zalissya, le premier grand village, c'est Lens.", "en": "Talk to a technician in a settlement and pay for one weapon upgrade. In Zalissya, the first big village, that is Lens."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-upgrade-weapons-in-stalker-2-full-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/518128/article/stalker-2-best-guns-to-get-early/"}
+      ]
+    },
+    {
+      "achievement": "BreakEquipment",
+      "tip": {"fr": "Prends un pistolet sans valeur et tire avec sans jamais le faire réparer, jusqu'à ce qu'il casse.", "en": "Take a worthless pistol and keep firing it without ever repairing it, until it breaks."},
+      "sources": [
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-repair-weapons-in-stalker-2-easy-best-method/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/520134/article/stalker-2-what-do-to-with-broken-guns/"}
+      ]
+    },
+    {
       "achievement": "ArtiHoarder",
       "tip": {"fr": "Les quatre légendaires n'ont pas de place fixe : chacun sort au hasard dans son type d'anomalie (gravité, feu, acide, électricité).", "en": "The four legendary ones have no fixed place: each appears at random in its own type of anomaly (gravity, fire, acid, electricity)."},
       "sources": [
@@ -65,6 +81,15 @@
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-6-arch-anomaly-artifact-locations-in-stalker-2/"},
         {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-legendary-artifacts-all-locations-and-effects/"}
+      ]
+    },
+    {
+      "achievement": "Progressive_CouponsToBurn",
+      "tip": {"fr": "Chasse les artéfacts et vends-les : c'est ce qui rapporte le plus. Les réparations et les améliorations coûtent cher et font vite monter le total.", "en": "Hunt artifacts and sell them: nothing pays better. Repairs and upgrades are expensive and quickly raise the total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/518134/article/stalker-2-how-to-make-money/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-beginners-guide/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-upgrade-weapons-in-stalker-2-full-guide/"}
       ]
     },
     {
@@ -104,6 +129,15 @@
       ]
     },
     {
+      "achievement": "KillStrelok",
+      "tip": {"fr": "Lié à la fin que tu choisis. Garde une sauvegarde à part avant les dernières missions.", "en": "Tied to the ending you choose. Keep a separate save before the last missions."},
+      "spoiler": {"fr": "Tu l'affrontes dans toutes les fins, sauf la sienne.", "en": "You fight him in every ending except his own."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-legendary-artifacts-all-locations-and-effects/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-endings-in-stalker-2-heart-of-chornobyl/"}
+      ]
+    },
+    {
       "achievement": "DLC1_SideMavka",
       "tip": {"fr": "Un seul choix, vers le milieu de l'extension, décide de toute la suite. Garde une sauvegarde à part pour voir l'autre côté.", "en": "A single choice, around the middle of the expansion, decides everything after it. Keep a separate save to see the other side."},
       "spoiler": {"fr": "Dans le laboratoire X16, quand Mavka et Zulu se disputent, donne raison à Mavka.", "en": "In Laboratory X16, when Mavka and Zulu argue, back Mavka."},
@@ -137,6 +171,25 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/stalker-2-cost-of-hope-the-destructive-power-of-the-mind-walkthrough/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/stalker-2-cost-of-hope-all-main-side-missions/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_Assembler",
+      "tip": {"fr": "C'est dans une mission secondaire de l'extension. Il faut trouver cinq fragments.", "en": "It is in a side mission of the add-on. You need to find five fragments."},
+      "spoiler": {"fr": "La mission s'appelle « The Forgotten » (nom anglais). Les fragments de la Torche sont près d'anomalies : avance lentement.", "en": "The mission is called \"The Forgotten\". The Flare fragments lie near anomalies: move slowly."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-get-every-unique-artifact-in-stalker-2-cost-of-hope-the-forgotten/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/stalker-2-cost-of-hope-all-4-artifacts/"}
+      ]
+    },
+    {
+      "achievement": "DLC1_HeartHunter",
+      "missable": true,
+      "tip": {"fr": "Une mission principale de l'extension t'y mène. Fouille bien la dépouille avant de repartir.", "en": "A main mission of the add-on leads you there. Search the remains well before you leave."},
+      "spoiler": {"fr": "C'est pendant la mission « Shadows of the Past » (nom anglais), une fois la chimère de l'ombre morte.", "en": "It is during the mission \"Shadows of the Past\", once the shadow chimera is dead."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-get-every-unique-artifact-in-stalker-2-cost-of-hope-the-forgotten/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/stalker-2-cost-of-hope-all-4-artifacts/"}
       ]
     },
     {
