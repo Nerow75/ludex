@@ -1,7 +1,7 @@
 {
   "appid": 952060,
   "game": "Resident Evil 3",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Réveil difficile", "en": "First Escape"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "Vas-y, dans le métro", "en": "Somebody to Lean On"},
@@ -84,11 +84,30 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Sauvegarde à la machine à écrire juste avant l'entrepôt. Fais un premier tour pour apprendre le chemin, recharge, puis cours sans combattre : il y a trois fusibles.", "en": "Save at the typewriter just before the warehouse. Do a first lap to learn the route, reload, then run without fighting: there are three fuses."},
+      "spoiler": {"fr": "Quand le courant saute, appelle le monte-charge et laisse la créature derrière toi : le premier fusible est en haut, juste en face. Descends l'échelle, puis faufile-toi dans l'étroit passage à gauche et utilise les élévateurs comme ponts.", "en": "When the power goes out, call the lift and leave the creature behind: the first fuse is at the top, right in front of you. Go down the ladder, then squeeze through the narrow gap on the left and use the lifts as bridges."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-3-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/re3r-resident-evil-3-remake-electric-slide-all-fuses-within-5-minutes-trophy-achievement-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-restore-elevator-power-fuse-flash-drive-culture-sample-locations-vaccine-base-temperature-solution"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_20",
       "tip": {"fr": "La première est dans la station de métro où tu arrives au début de l'aventure : avant de suivre ton guide, fais demi-tour et cherche près des distributeurs.", "en": "The first one is in the subway station you reach early on: before following your guide, turn around and look near the vending machines."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/195821/article/resident-evil-3-remake-all-20-mr-charlie-locations-collectibles-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-charlie-doll-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_22",
+      "tip": {"fr": "Il y a 56 documents, répartis sur toute la partie de Jill et de Carlos. Ouvre-les pour les lire, même quand l'écran n'affiche qu'une affiche ou une brochure.", "en": "There are 56 files, spread over all of Jill's and Carlos's sections. Open each one to read it, even when it is only a pamphlet or a poster."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195904/article/resident-evil-3-remake-all-files-collectible-locations-bookworm-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/re3r-resident-evil-3-remake-all-56-file-locations-story-files-bookworm-trophy-achievement-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-3-trophy-guide/"}
       ]
     },
     {
@@ -98,6 +117,17 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/195821/article/resident-evil-3-remake-all-20-mr-charlie-locations-collectibles-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-3-all-charlie-doll-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "missable": true,
+      "tip": {"fr": "Quatre armes de Jill sont facultatives : un fusil à pompe, un lance-grenades, un pistolet à rafales et un magnum. Tu peux finir le jeu sans les voir.", "en": "Four of Jill's weapons are optional: a shotgun, a grenade launcher, a burst pistol and a magnum. You can finish the game without seeing them."},
+      "spoiler": {"fr": "Fusil à pompe : bureau du métro, coupe la chaîne avec le coupe-boulon. Lance-grenades : égouts, à gauche à la bifurcation, près de la salle de sauvegarde. Pistolet à rafales : pièce où Jill se réveille à l'hôpital. Magnum : 1er étage de l'hôpital, rampe sous les brancards et saute par la fenêtre dans la cour.", "en": "Shotgun: subway office, cut the chain with the bolt cutters. Grenade launcher: sewers, left at the fork, near the save room. Burst pistol: the hospital room where Jill wakes up. Magnum: second floor of the hospital, crawl under the gurneys and jump through the window into the courtyard."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-3-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195934/article/resident-evil-3-remake-all-weapon-locations-kendos-armory-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/resident-evil-3-guide-how-to-unlock-all-weapons-and-custom-weapon-part-locations"}
       ]
     },
     {

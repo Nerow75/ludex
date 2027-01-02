@@ -1,7 +1,7 @@
 {
   "appid": 606880,
   "game": "GreedFall",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "FinishPrologue": {"fr": "Toute voile dehors !", "en": "All sails set!"},
     "FinishMQ05": {"fr": "Les secrets du prince", "en": "The Prince's secrets"},
@@ -367,6 +367,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/greedfall/"}
+      ]
+    },
+    {
+      "achievement": "FirstLegendary",
+      "tip": {"fr": "Ouvre les coffres que tu croises : certains contiennent un objet légendaire, parfois dès les premières heures.", "en": "Open the chests you come across: some hold a legendary item, sometimes within the first hours."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/greedfall-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/greedfall-worthy-of-legends-trophy-achievement-guide/"}
       ]
     },
     {

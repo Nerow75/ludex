@@ -1,7 +1,7 @@
 {
   "appid": 2552450,
-  "game": "KINGDOM HEARTS III + Re Mind (DLC)",
-  "checked": "2027-01-01",
+  "game": "KINGDOM HEARTS III + Re Mind",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_11": {"fr": "Les cœurs liés au sien", "en": "The Hearts Joined to His"},
     "ACH_12": {"fr": "Quoi qu'il advienne", "en": "No Matter What"},
@@ -11,6 +11,86 @@
     "ACH_51": {"fr": "Au-delà du rideau", "en": "Beyond the Curtain"}
   },
   "tips": [
+    {
+      "achievement": "ACH_02",
+      "tip": {"fr": "Impossible à rater : c'est le premier monde de l'histoire. Tu en ressors avec une nouvelle Keyblade.", "en": "Cannot be missed: this is the first world of the story. You leave it with a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8223-kingdom-hearts-3-world-order-guide-what-order-should-you-tackle-the-worlds-in"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_03",
+      "tip": {"fr": "Impossible à rater : l'histoire t'y mène juste après l'Olympe. Le finir donne une nouvelle Keyblade.", "en": "Cannot be missed: the story takes you there right after Olympus. Finishing it gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8223-kingdom-hearts-3-world-order-guide-what-order-should-you-tackle-the-worlds-in"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_05",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_08",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_09",
+      "tip": {"fr": "Se débloque en suivant l'histoire. Terminer ce monde donne aussi une nouvelle Keyblade.", "en": "Unlocks as you follow the story. Finishing this world also gives a new Keyblade."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169281/article/kingdom-hearts-3-how-to-unlock-all-trophies-100-collectibles-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Profite de ce monde pour récolter carottes, citrouilles et miel : ils comptent pour le succès Corne d'abondance.", "en": "Use this world to harvest carrots, pumpkins and honey: they count towards the Cornucopia achievement."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kingdom-hearts-3-ingredients-locations-list/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/kh3-kingdom-hearts-3-all-recipe-ingredients-locations-cornucopia-trophy-achievement-guide/"}
+      ]
+    },
     {
       "achievement": "ACH_15",
       "tip": {"fr": "Il y en a 90 à photographier. Ne cherche pas seulement le dessin : certains sont formés par des objets du décor, vus sous le bon angle.", "en": "There are 90 to photograph. Do not only look for the drawing: some are made of objects in the scenery, seen from the right angle."},
@@ -28,11 +108,44 @@
       ]
     },
     {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Il y en a neuf, trois dans chacune des trois zones de l'espace. Sors le gummiphone dès que tu vois des étoiles bleutées reliées entre elles.", "en": "There are nine, three in each of the three areas of space. Take out the Gummiphone as soon as you see linked bluish stars."},
+      "spoiler": {"fr": "Première zone : Bombe près de l'Olympe, Pampa près du Royaume de Corona, puis le Mog. Deuxième zone : Endymion près des Caraïbes, le Diablotin et le Tomberry de part et d'autre du point de passage MST-01. Dernière zone : Ultros est juste au-dessus du dernier monde, puis Bismarck et Omega.", "en": "First area: Bomb near Olympus, Cactuar near the Kingdom of Corona, then the Moogle. Second area: Endymion near The Caribbean, Imp and Tonberry on either side of waypoint MST-01. Last area: Ultros sits right above the final world, then Bismarck and Omega."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8238-kingdom-hearts-3-constellations-guide-help-unlocking-the-stargazer-trophy"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-guide-how-to-unlock-secret-ending-all-constellations-and-hidden-mickey-locations"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Une fois Arendelle terminé, parle à Elsa pour lancer la descente. Ramasser les dix trésors de la piste rapporte aussi un Orichalcum+.", "en": "Once Arendelle is finished, talk to Elsa to start the run. Picking up the ten treasures on the track also earns an Orichalcum+."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/kingdom-hearts-iii-how-to-unlock-ultima-weapon"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8224-kingdom-hearts-3-keyblade-guide-keyblade-list-how-to-get-all-keyblades-including-dlc-and-craft-ultima-weapon"}
+      ]
+    },
+    {
+      "achievement": "ACH_38",
+      "tip": {"fr": "Beaucoup s'achètent dans les boutiques Mog, qui n'ont pas toutes le même stock. Plusieurs fruits viennent seulement des sept flans géants, visibles une fois leur monde terminé.", "en": "Many are sold in Moogle shops, which do not all carry the same stock. Several fruits only come from the seven giant flans, which show up once their world is finished."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/kingdom-hearts-3-ingredients-locations-list/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8243-kingdom-hearts-3-flantastic-seven-guide-where-to-find-every-flan-flan-high-scores"}
+      ]
+    },
+    {
       "achievement": "ACH_44",
       "tip": {"fr": "Récupère les 58 sortes de matériaux de synthèse pour débloquer sa recette. Elle demande ensuite sept Orichalcum+, qui sont rares : n'en dépense aucun avant.", "en": "Collect all 58 kinds of synthesis materials to unlock its recipe. It then needs seven Orichalcum+, which are rare: do not spend any before that."},
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/kingdom-hearts-3-all-keyblades-guide-how-to-make-ultima-weapon-orichalum-and-more"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/168992/article/kingdom-hearts-3-how-to-unlock-all-keyblades-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_45",
+      "tip": {"fr": "Refais en boucle les portails de combat (battlegates) qui s'ouvrent une fois l'histoire finie : c'est bien plus rapide que les ennemis ordinaires.", "en": "Repeat the battlegates that open once the story is done: it is far faster than fighting ordinary enemies."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/kingdom-hearts-iii-quick-leveling-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9412-kingdom-hearts-iii-re-mind-limit-cut-boss-guide"}
       ]
     }
   ]

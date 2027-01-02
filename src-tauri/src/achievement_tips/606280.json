@@ -1,7 +1,7 @@
 {
   "appid": 606280,
   "game": "Darksiders III",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Kill_Sin_Envy": {"fr": "Vert d’Envie", "en": "Green with Envy"},
     "Kill_Sin_Sloth": {"fr": "Apathie souveraine", "en": "Throne Potato"},
@@ -50,6 +50,69 @@
   },
   "tips": [
     {
+      "achievement": "Craft_Enhancement_Balanced_1",
+      "tip": {"fr": "Le dernier palier demande un objet rare, souvent gardé par un mini-boss.", "en": "The last tier needs a rare item, often guarded by a mini-boss."},
+      "spoiler": {"fr": "Il faut une Essence d'un Élu par optimisation. Il n'y en a que six dans le jeu : choisis bien où la dépenser.", "en": "It takes one Essence of a Chosen per Enhancement. There are only six in the game: choose well where to spend it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166099/article/darksiders-3-all-essence-of-a-chosen-locations-fully-upgraded-enhancements-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8039-darksiders-iii-enhancement-locations-every-essence-of-chosen-angelic-and-demonic-artifact-listed-for-weapon-upgrades"}
+      ]
+    },
+    {
+      "achievement": "Craft_Enhancement_Balanced_5",
+      "tip": {"fr": "Le jeu te laisse une seule marge d'erreur sur l'objet rare qu'il faut pour le dernier palier.", "en": "The game leaves you a single spare of the rare item needed for the last tier."},
+      "spoiler": {"fr": "Six Essences d'un Élu existent et il t'en faut cinq. Cinq sont gardées par des mini-boss, la sixième s'achète tard dans l'histoire.", "en": "Six Essences of a Chosen exist and you need five. Five are guarded by mini-bosses, the sixth can be bought late in the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166099/article/darksiders-3-all-essence-of-a-chosen-locations-fully-upgraded-enhancements-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8039-darksiders-iii-enhancement-locations-every-essence-of-chosen-angelic-and-demonic-artifact-listed-for-weapon-upgrades"}
+      ]
+    },
+    {
+      "achievement": "Save_Humans_1",
+      "tip": {"fr": "Explore les recoins à l'aller, puis reviens dans les zones déjà visitées quand tu gagnes un pouvoir.", "en": "Explore the side paths on the way, then return to areas you have already visited whenever you gain a power."},
+      "spoiler": {"fr": "Quelques humains sont presque sur ta route, les autres se cachent derrière un obstacle qui demande un des pouvoirs des Abysses. Il y en a 20 en tout.", "en": "A few humans are almost on your path, the others hide behind an obstacle that needs one of the Hollow powers. There are 20 in total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165999/article/darksiders-3-all-human-collectibles-locations-humanitarian-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8036-darksiders-iii-human-locations-all-human-rescue-locations-listed"}
+      ]
+    },
+    {
+      "achievement": "Save_Humans_5",
+      "tip": {"fr": "Explore les recoins à l'aller, puis reviens dans les zones déjà visitées quand tu gagnes un pouvoir.", "en": "Explore the side paths on the way, then return to areas you have already visited whenever you gain a power."},
+      "spoiler": {"fr": "Quelques humains sont presque sur ta route, les autres se cachent derrière un obstacle qui demande un des pouvoirs des Abysses. Il y en a 20 en tout.", "en": "A few humans are almost on your path, the others hide behind an obstacle that needs one of the Hollow powers. There are 20 in total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165999/article/darksiders-3-all-human-collectibles-locations-humanitarian-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8036-darksiders-iii-human-locations-all-human-rescue-locations-listed"}
+      ]
+    },
+    {
+      "achievement": "Save_Humans_10",
+      "tip": {"fr": "Explore les recoins à l'aller, puis reviens dans les zones déjà visitées quand tu gagnes un pouvoir.", "en": "Explore the side paths on the way, then return to areas you have already visited whenever you gain a power."},
+      "spoiler": {"fr": "Quelques humains sont presque sur ta route, les autres se cachent derrière un obstacle qui demande un des pouvoirs des Abysses. Il y en a 20 en tout.", "en": "A few humans are almost on your path, the others hide behind an obstacle that needs one of the Hollow powers. There are 20 in total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165999/article/darksiders-3-all-human-collectibles-locations-humanitarian-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8036-darksiders-iii-human-locations-all-human-rescue-locations-listed"}
+      ]
+    },
+    {
+      "achievement": "Save_Humans_15",
+      "tip": {"fr": "Explore les recoins à l'aller, puis reviens dans les zones déjà visitées quand tu gagnes un pouvoir.", "en": "Explore the side paths on the way, then return to areas you have already visited whenever you gain a power."},
+      "spoiler": {"fr": "Quelques humains sont presque sur ta route, les autres se cachent derrière un obstacle qui demande un des pouvoirs des Abysses. Il y en a 20 en tout.", "en": "A few humans are almost on your path, the others hide behind an obstacle that needs one of the Hollow powers. There are 20 in total."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165999/article/darksiders-3-all-human-collectibles-locations-humanitarian-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8036-darksiders-iii-human-locations-all-human-rescue-locations-listed"}
+      ]
+    },
+    {
+      "achievement": "Save_Humans_20",
+      "tip": {"fr": "Il les faut tous : garde le tour complet des zones pour le moment où tu as tous les pouvoirs.", "en": "You need every one of them: keep the full tour of the areas for when you have all the powers."},
+      "spoiler": {"fr": "Il y a 20 humains dans le jeu, pas un de plus : six dans la première zone (Haven en anglais), le reste réparti entre les autres régions. Plusieurs demandent deux pouvoirs différents pour être atteints.", "en": "There are 20 humans in the game and no more: six in Haven, the rest spread over the other regions. Several need two different powers to be reached."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/165999/article/darksiders-3-all-human-collectibles-locations-humanitarian-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8036-darksiders-iii-human-locations-all-human-rescue-locations-listed"}
+      ]
+    },
+    {
       "achievement": "Upgrade_Weapon_Max",
       "tip": {"fr": "Le dernier palier, le niveau 10, demande un bloc d'Adamantine. Comme ce matériau est très rare, choisis bien l'arme avant de le dépenser.", "en": "The last step, level 10, needs a Chunk of Adamantine. This material is very rare, so choose the weapon carefully before you spend it."},
       "sources": [
@@ -58,11 +121,92 @@
       ]
     },
     {
+      "achievement": "Collect_Artifact_EpicShard",
+      "tip": {"fr": "La plupart sont gardées par un mini-boss, dans un endroit à l'écart.", "en": "Most of them are guarded by a mini-boss, in an out-of-the-way spot."},
+      "spoiler": {"fr": "La première possible est dans la zone de feu (Hollows en anglais), là où coule la lave : en haut du petit escalier, un trou au ras du sol mène à un levier qui ouvre une porte cachée. Le mini-boss est derrière.", "en": "The first one you can get is in the Hollows, where the lava flows: at the top of the small stairs, a low hole leads to a lever that opens a hidden door. The mini-boss is behind it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166099/article/darksiders-3-all-essence-of-a-chosen-locations-fully-upgraded-enhancements-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8039-darksiders-iii-enhancement-locations-every-essence-of-chosen-angelic-and-demonic-artifact-listed-for-weapon-upgrades"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/darksiders-iii-3-how-to-unlock-essence-of-a-chosen-one-of-the-chosen-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "Spend_AttributePoint_25",
+      "tip": {"fr": "Monter de niveau n'est pas la seule façon d'en gagner : fouille bien les recoins.", "en": "Leveling up is not the only way to earn some: search the side areas well."},
+      "spoiler": {"fr": "Certains objets cachés, les Luminous Visages (nom anglais), donnent un point d'attribut gratuit. Il y en a dans presque toutes les régions.", "en": "Some hidden items, the Luminous Visages, give a free attribute point. There are some in almost every region."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8038-darksiders-iii-luminous-visage-locations-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-guide-where-to-find-chunks-of-adamantine-and-luminous-visage"}
+      ]
+    },
+    {
+      "achievement": "Spend_AttributePoint_50",
+      "tip": {"fr": "Monter de niveau n'est pas la seule façon d'en gagner : fouille bien les recoins.", "en": "Leveling up is not the only way to earn some: search the side areas well."},
+      "spoiler": {"fr": "Certains objets cachés, les Luminous Visages (nom anglais), donnent un point d'attribut gratuit. Il y en a dans presque toutes les régions.", "en": "Some hidden items, the Luminous Visages, give a free attribute point. There are some in almost every region."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8038-darksiders-iii-luminous-visage-locations-guide"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-guide-where-to-find-chunks-of-adamantine-and-luminous-visage"}
+      ]
+    },
+    {
+      "achievement": "Collect_HealthStone_CapacityUpgrade_1",
+      "tip": {"fr": "Le nombre de charges augmente avec des objets rares à trouver en explorant.", "en": "The number of charges grows with rare items found while exploring."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8037-darksiders-iii-rejuvenation-and-invigoration-core-locations-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/darksiders-3-health-restore/"}
+      ]
+    },
+    {
+      "achievement": "Collect_HealthStone_CapacityUpgrade_4",
+      "tip": {"fr": "Le nombre de charges augmente avec des objets rares à trouver en explorant.", "en": "The number of charges grows with rare items found while exploring."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8037-darksiders-iii-rejuvenation-and-invigoration-core-locations-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/darksiders-3-health-restore/"}
+      ]
+    },
+    {
+      "achievement": "Kill_Demon_Abraxis",
+      "missable": true,
+      "tip": {"fr": "Une rencontre facultative : à faire avant les derniers combats de l'histoire.", "en": "An optional meeting: do it before the last fights of the story."},
+      "spoiler": {"fr": "Dans la zone appelée Scar en anglais, prends la tornade avec le pouvoir des Tempêtes pour atteindre un passage à l'écart : Abraxis est au bout. Une fois parti affronter l'Orgueil, c'est trop tard.", "en": "In the Scar, ride the tornado with the Storm power to reach a side passage: Abraxis is at the end of it. Once you have left to face Pride, it is too late."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8051-darksiders-iii-abraxis-the-lord-of-the-hollows-and-the-secret-ending-explained"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166044/article/darksiders-3-how-to-get-the-mysterious-stone-sigil-a-parting-gift-achievement-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "Collect_AdamantinePure_3",
       "tip": {"fr": "Il n'y en a que trois dans tout le jeu, tous bien cachés. Il suffit de les ramasser : tu peux ensuite les dépenser.", "en": "There are only three in the whole game, all well hidden. Picking them up is enough: you can spend them afterwards."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/166089/article/darksiders-3-all-chunks-of-adamantine-locations-fully-upgraded-weapons-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-guide-where-to-find-chunks-of-adamantine-and-luminous-visage"}
+      ]
+    },
+    {
+      "achievement": "Collect_Soulmulet",
+      "missable": true,
+      "tip": {"fr": "Deux choix facultatifs décident de ce succès, avant les derniers combats de l'histoire.", "en": "Two optional choices decide this achievement, before the last fights of the story."},
+      "spoiler": {"fr": "Choisis de tuer Abraxis, rapporte son âme au Seigneur des Abysses, puis épargne ce dernier quand le jeu te demande.", "en": "Choose to kill Abraxis, bring his soul back to the Lord of the Hollows, then spare the Lord when the game asks."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8051-darksiders-iii-abraxis-the-lord-of-the-hollows-and-the-secret-ending-explained"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/166044/article/darksiders-3-how-to-get-the-mysterious-stone-sigil-a-parting-gift-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Game_CompleteNGPlus",
+      "tip": {"fr": "C'est le mode Nouvelle partie +, à neuf niveaux. Les ennemis y sont plus durs, mais tes objets et leurs améliorations te suivent.", "en": "This is the New Game Plus mode, with nine levels. Enemies are tougher there, but your items and their upgrades carry over."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/darksiders-3-armageddon-game-mode/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-gets-new-game-plus-with-armageddon-mode"}
+      ]
+    },
+    {
+      "achievement": "Upgrade_Armor_First",
+      "tip": {"fr": "C'est une affaire de Nouvelle partie + : avant ça, les armures ne s'améliorent pas.", "en": "This belongs to New Game Plus: before that, armor cannot be upgraded."},
+      "spoiler": {"fr": "En mode Armageddon, certains ennemis lâchent un minerai spécial. Apporte-le à Ulthane, il améliore alors l'armure de ton choix.", "en": "In Armageddon mode, some enemies drop a special ore. Take it to Ulthane, who can then upgrade the armor of your choice."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/darksiders-3-armageddon-game-mode/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/darksiders-3-gets-new-game-plus-with-armageddon-mode"}
       ]
     }
   ]

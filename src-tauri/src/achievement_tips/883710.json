@@ -1,7 +1,7 @@
 {
   "appid": 883710,
   "game": "Resident Evil 2",
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Mais que fait la police ?", "en": "Welcome to the City of the Dead"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "Chemin de la déesse", "en": "Path to the Goddess"},
@@ -142,6 +142,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Tu peux l'avoir dès le début : le premier est au rez-de-chaussée du commissariat, dans le bureau ouest, posé en haut d'un meuble dans le noir. Tire dessus.", "en": "You can get it right away: the first one is on the ground floor of the police station, in the West Office, up on a shelf in the dark. Shoot it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-2-all-mr-raccoon-locations"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/168977/article/resident-evil-2-remake-all-mr-raccoons-locations-collectibles-guide/"}
       ]
     },
     {
@@ -287,6 +295,16 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_33",
+      "tip": {"fr": "Huit en tout, tous ouvrables sans avoir trouvé les indices. Les petits coffres portables à boutons lumineux ne comptent pas.", "en": "Eight in all, and you can open them without finding the clues. The small portable safes with lit buttons do not count."},
+      "spoiler": {"fr": "Bureau ouest, tiroir de Leon : NED à gauche, MRG à droite. Coffre du bureau ouest : gauche 9, droite 15, gauche 7. Douches du 1er étage : CAP. Escalier du 2e étage : DCM. Salle d'attente : gauche 6, droite 2, gauche 11. Salle de contrôle des égouts : SZF. Bassin de traitement : gauche 2, droite 12, gauche 8.", "en": "West Office, Leon's desk: NED on the left, MRG on the right. West Office safe: left 9, right 15, left 7. 2F shower room: CAP. 3F stairwell: DCM. Waiting room: left 6, right 2, left 11. Sewer control room: SZF. Treatment pool room: left 2, right 12, left 8."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-2-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-2-all-safe-codes-and-locker-combinations"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/resident-evil-2-2019-all-lock-safe-portable-safes-and-leons-desk-combination"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_34",
       "tip": {"fr": "Joue la première campagne en Normal : tu as 3 h 30, la limite la plus large.", "en": "Play the first campaign on Standard: you get 3 h 30, the most generous limit."},
       "sources": [
@@ -300,6 +318,22 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3784-re2.html"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_36",
+      "tip": {"fr": "Garde-le pour la fin : tu encaisses très peu, les munitions sont rares et chaque sauvegarde coûte un ruban encreur. Étourdis les zombies et passe au lieu de les achever.", "en": "Leave it for last: you can take very little damage, ammo is scarce and each save costs an ink ribbon. Stagger the zombies and run past instead of finishing them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-2-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_37",
+      "tip": {"fr": "Garde-le pour la fin : tu encaisses très peu, les munitions sont rares et chaque sauvegarde coûte un ruban encreur. Étourdis les zombies et passe au lieu de les achever.", "en": "Leave it for last: you can take very little damage, ammo is scarce and each save costs an ink ribbon. Stagger the zombies and run past instead of finishing them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/resident-evil-2-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/169799/article/resident-evil-2-remake-how-to-unlock-all-achievements-trophies-100-completion-guide/"}
       ]
     },
     {

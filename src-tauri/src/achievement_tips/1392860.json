@@ -1,7 +1,7 @@
 {
   "appid": 1392860,
   "game": "Little Nightmares III",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "0001": {"fr": "Un jeu d'enfant", "en": "Child's Play"},
     "0002": {"fr": "Sans surveillance", "en": "Unsupervised"},
@@ -179,6 +179,15 @@
       ]
     },
     {
+      "achievement": "0025",
+      "tip": {"fr": "Chapitre 2 : des friandises traînent dans un couloir. Elles peuvent se ramasser et se lancer.", "en": "Chapter 2: candies lie around in a hallway. They can be picked up and thrown."},
+      "spoiler": {"fr": "Juste après la poursuite avec la vieille dame, lance des friandises par la bouche d'aération à droite, passe de l'autre côté et jette-les aux petites bêtes.", "en": "Right after the chase with the old lady, throw candies through the vent on the right, go to the other side and toss them to the critters."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/little-nightmares-3/little-nightmares-3-unlocking-the-unsavory-delicacies-trophy/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/little-nightmares-3-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "0026",
       "tip": {"fr": "Trouve et détruis les dix statuettes cachées dans le troisième chapitre.", "en": "Find and destroy the ten statuettes hidden in the third chapter."},
       "spoiler": {"fr": "Ce sont des statuettes de la Dame du premier jeu.", "en": "They are statuettes of the Lady from the first game."},
@@ -193,6 +202,16 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-complete-carnival-game-chapter-3"}
+      ]
+    },
+    {
+      "achievement": "0030",
+      "tip": {"fr": "Chapitre 4 : six silhouettes à trouver, très difficiles à voir sans lumière.", "en": "Chapter 4: six figures to find, very hard to see without a light."},
+      "spoiler": {"fr": "Ce sont des enfants fantômes : éclaire les coins sombres. Le premier est tout au début, avant d'entrer dans le bâtiment : avance vers l'écran et regarde à droite du grand escalier.", "en": "They are ghost children: light up the dark corners. The first is right at the start, before entering the building: walk toward the screen and look to the right of the large staircase."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/little-nightmares-3/little-nightmares-3-ghosts-unlocking-the-institutionalized-trophy/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/little-nightmares-3-all-chapter-4-ghosts"},
+        {"name": "AllThings.How", "url": "https://allthings.how/little-nightmares-3-platinum-roadmap-and-trophy-guide/"}
       ]
     },
     {

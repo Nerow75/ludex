@@ -1,7 +1,7 @@
 {
   "appid": 1370050,
   "game": "Trek to Yomi",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_COMPLETE_GAME_LOVE_PATH": {"fr": "Suivre son cœur", "en": "Follow your heart"},
     "ACH_COMPLETE_GAME_FURY_PATH": {"fr": "Suivre sa lame", "en": "Follow your blade"},
@@ -59,6 +59,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/301665/article/trek-to-yomi-how-to-get-all-4-endings-all-endings-explained/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/trek-to-yomi-select-path-endings/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_THREE_OZUTSU",
+      "tip": {"fr": "Tu reçois l'ozutsu vers la fin du chapitre 4. Un groupe arrive juste après : attends que trois ennemis soient alignés avant de tirer. Raté ? Recharge le point de contrôle.", "en": "You get the ozutsu near the end of chapter 4. A group comes right after: wait for three enemies to line up before shooting. Missed it? Reload the checkpoint."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/trek-to-yomi-big-bertha-3-enemies-at-once-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/trek-to-yomi-big-bertha-trophy-guide"}
       ]
     },
     {

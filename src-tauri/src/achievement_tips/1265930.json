@@ -1,0 +1,93 @@
+{
+  "appid": 1265930,
+  "game": "Life is Strange: Before the Storm Remastered",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "e2_s01D_lightgraffiti",
+      "tip": {"fr": "Le premier de l'épisode : regarde le camion garé sur le parking.", "en": "The first one of the episode: look at the truck in the parking lot."},
+      "spoiler": {"fr": "C'est le camion qui transporte le matériel de scène : les projecteurs posés à l'arrière se laissent taguer.", "en": "It is the truck carrying the stage gear: you can tag the lights at the back of it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s02_hoodgraffiti",
+      "tip": {"fr": "À la casse : grimpe sur le bateau et regarde autour de toi.", "en": "At the junkyard: climb onto the boat and look around."},
+      "spoiler": {"fr": "Le tag se fait sur un capot de voiture, accessible une fois en haut du bateau.", "en": "The tag goes on a car hood, within reach once you are on top of the boat."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s02_graffititruck",
+      "tip": {"fr": "À la casse, dans ton pick-up : regarde vers l'arrière de la cabine.", "en": "At the junkyard, inside your truck: look at the back of the cab."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s02_shackgraffito",
+      "tip": {"fr": "Dans la cabane de la casse : regarde le mur de droite.", "en": "In the junkyard hideout: look at the right wall."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s03_rvgraffiti",
+      "tip": {"fr": "Dans le camping-car : cherche un papier sur le plan de travail de la cuisine.", "en": "In the RV: look for a piece of paper on the kitchen counter."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "E2_S04A_GRAFFITISAMUELDOOR",
+      "tip": {"fr": "Devant les dortoirs : il faut d'abord faire sortir le gardien de sa remise.", "en": "Outside the dormitories: you first have to get the janitor out of his shed."},
+      "spoiler": {"fr": "Une fois le gardien occupé dehors, entre dans la remise et tague la porte blanche, de l'intérieur.", "en": "Once the janitor is busy outside, go into the shed and tag the white door from the inside."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "E2_S04A_GRAFFITICONCRETE",
+      "tip": {"fr": "Devant les dortoirs, cherche le bout de trottoir qui vient d'être refait.", "en": "Outside the dormitories, look for the stretch of sidewalk that has just been redone."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s04b_eliotgraffiti",
+      "tip": {"fr": "Dortoir des garçons : fouille une chambre ouverte, puis regarde le tableau blanc de sa porte en sortant.", "en": "Boys' dormitory: search an open room, then look at the whiteboard on its door on your way out."},
+      "spoiler": {"fr": "C'est la chambre d'Eliot, la 105. Lis d'abord le carnet dans le bureau, puis ressors : le tableau devient disponible.", "en": "It is Eliot's room, 105. First read the journal in the desk, then go back out: the whiteboard becomes available."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s05_mirrorgraffiti",
+      "tip": {"fr": "Dans les coulisses, une fois en costume : regarde les miroirs.", "en": "Backstage, once in costume: look at the mirrors."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    },
+    {
+      "achievement": "e2_s07_jamesgraffiti",
+      "tip": {"fr": "Pendant le dîner : il faut se retrouver sans personne devant le réfrigérateur.", "en": "During dinner: you need the fridge to yourself, with nobody around."},
+      "spoiler": {"fr": "Une fois la mère de Rachel partie vers l'évier, tague l'article de journal accroché au réfrigérateur.", "en": "Once Rachel's mother has gone to the sink, tag the newspaper article on the fridge."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/143140/article/life-is-strange-before-the-storm-episode-2-brave-new-world-optional-graffiti-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/life-is-strange-before-the-storm-episode-2-brave-new-world-all-graffiti-locations"}
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "appid": 3008130,
   "game": "Dying Light: The Beast",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_1": {"fr": "Enfin libre", "en": "Free at Last"},
     "ACH_2": {"fr": "Nouveaux copains", "en": "New Friends"},
@@ -140,6 +140,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-castor-woods-beavers-locations-for-know-what-castor-means-trophy-dying-light-the-beast/"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Un défi de grimpe, faisable quand tu veux pendant l'exploration.", "en": "A climbing challenge, doable whenever you like while exploring."},
+      "spoiler": {"fr": "Monte tout en haut du mémorial de la colline des héros, en passant d'un pilier à l'autre.", "en": "Climb to the very top of the memorial on the Hill of Heroes, moving from one pillar to the other."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/dying-light-the-beast/dying-light-the-beast-unlocking-the-crane-on-a-monument-trophy/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/how-to-unlock-every-achievement-in-dying-light-the-beast/"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 1845910,
   "game": "Dragon Age: The Veilguard",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_01": {"fr": "1re partie : le cas Minrathie", "en": "Part 1: The Minrathous Job"},
     "ACH_02": {"fr": "2e partie : la Ruine", "en": "Part 2: Ruin's Reach"},
@@ -93,6 +93,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/515446/article/dragon-age-the-veilguard-how-to-get-the-secret-post-credits-cutscene/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-how-to-get-secret-post-credits-ending-scene"}
+      ]
+    },
+    {
+      "achievement": "ACH_51",
+      "tip": {"fr": "Quatre dragons précis comptent, pas tous ceux que tu croises. Aucun n'est sur la route principale : suis les quêtes secondaires.", "en": "Four specific dragons count, not every one you meet. None is on the main path: follow the side quests."},
+      "spoiler": {"fr": "Trois viennent des quêtes de Taash : Fangscorcher, Kataranda et Kaltenzahn. Le quatrième, The Formless One, est dans les Necropolis Halls, derrière une quête secondaire. Noms anglais.", "en": "Three come from Taash's quests: Fangscorcher, Kataranda and Kaltenzahn. The fourth, The Formless One, is in the Necropolis Halls, behind a side quest."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/datv-dragon-age-the-veilguard/dragon-age-the-veilguard-high-dragons-bringing-down-the-sky-trophy/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/dragon-age-the-veilguard-all-high-dragon-locations-and-how-to-defeat-them"}
       ]
     },
     {

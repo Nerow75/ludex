@@ -1,7 +1,7 @@
 {
   "appid": 2947440,
   "game": "SILENT HILL f",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "0001": {"fr": "En plein brouillard", "en": "Surrounded by Fog"},
     "0002": {"fr": "Les conseils du renard", "en": "The Fox's Guidance"},
@@ -46,6 +46,110 @@
     "0051": {"fr": "Les secrets d'Inari-sama", "en": "Inari-sama's Secrets"}
   },
   "tips": [
+    {
+      "achievement": "0001",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0002",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0003",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0004",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0005",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0006",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0007",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0008",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0009",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0010",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0011",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0012",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
+    {
+      "achievement": "0013",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"}
+      ]
+    },
     {
       "achievement": "0014",
       "tip": {"fr": "C'est la fin de la première partie, quoi que tu fasses : rien à préparer.", "en": "This is how a first playthrough ends, whatever you do: nothing to prepare."},
@@ -94,6 +198,31 @@
       ]
     },
     {
+      "achievement": "0019",
+      "tip": {"fr": "Une fin obtenue dans une difficulté de combat plus haute donne aussi celles du dessous : tu peux viser directement la plus dure.", "en": "An ending reached on a higher action difficulty also grants the lower ones: you can aim straight for the hardest."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0020",
+      "tip": {"fr": "Une fin obtenue dans une difficulté de combat plus haute donne aussi celles du dessous : tu peux viser directement la plus dure.", "en": "An ending reached on a higher action difficulty also grants the lower ones: you can aim straight for the hardest."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "0021",
+      "tip": {"fr": "Cette difficulté se débloque après une première fin. Garde-la pour une Nouvelle partie +, et refuse si le jeu propose de baisser la difficulté après plusieurs défaites.", "en": "This difficulty unlocks after a first ending. Keep it for a New Game Plus, and decline if the game offers to lower the difficulty after several defeats."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-f-difficulty-modes-story-hard-and-lost-in-the-fog/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-f-change-difficulty-action-and-puzzle-settings/"}
+      ]
+    },
+    {
       "achievement": "0022",
       "tip": {"fr": "Un réglage par partie : les trois trophées d'énigmes ne se cumulent pas. Il faut de toute façon trois parties pour voir toutes les fins.", "en": "One setting per playthrough: the three puzzle trophies don't stack. You need three playthroughs anyway to see every ending."},
       "sources": [
@@ -115,6 +244,15 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/554405/article/silent-hill-f-how-to-unlock-all-endings/"}
+      ]
+    },
+    {
+      "achievement": "0026",
+      "tip": {"fr": "Ton poursuivant est aveugle : il te repère au bruit de tes pas. Ne bouge plus quand il s'arrête.", "en": "Your pursuer is blind: it finds you by the sound of your footsteps. Stand still when it stops."},
+      "spoiler": {"fr": "Tu peux l'abattre, mais il se relève au bout d'un moment. Seule l'énigme du reliquaire t'en débarrasse pour de bon.", "en": "You can take it down, but it gets back up after a while. Only solving the vault puzzle gets rid of it for good."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553798/article/silent-hill-f-shrine-vault-puzzle-guide/"}
       ]
     },
     {
@@ -216,12 +354,32 @@
       ]
     },
     {
+      "achievement": "0039",
+      "tip": {"fr": "Faisable seulement en Nouvelle partie +, sur la route d'une des fins.", "en": "Only doable in New Game Plus, on the way to one of the endings."},
+      "spoiler": {"fr": "C'est le combat de la troisième fin. Entre chaque phase, le boss fait apparaître des monstres : achève-les tous avant qu'il revienne, sans t'occuper de lui.", "en": "It is the fight of the third ending. Between phases, the boss summons monsters: finish them all before he returns, and ignore him meanwhile."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554875/article/silent-hill-f-shichibi-boss-fight-guide/"}
+      ]
+    },
+    {
       "achievement": "0040",
       "tip": {"fr": "Quand l'adversaire s'éloigne pour tirer, cours vers lui en esquivant : il reprend alors le corps à corps.", "en": "When your opponent moves away to shoot, run towards them while dodging: they then go back to close combat."},
       "spoiler": {"fr": "Tsukumogami tire de trois façons : une pluie de flèches, une rafale droit sur toi, et trois flèches qui partent l'une après l'autre. Garde une esquive pour chacune.", "en": "Tsukumogami shoots in three ways: a rain of arrows, a volley straight at you, and three arrows that leave one after the other. Keep a dodge for each."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/554787/article/silent-hill-f-tsukumogami-boss-fight-guide/"}
+      ]
+    },
+    {
+      "achievement": "0041",
+      "tip": {"fr": "Il faut avoir déjà terminé le jeu plusieurs fois : ce combat n'arrive que sur la route d'une fin précise.", "en": "You need to have finished the game several times already: this fight only happens on the way to one specific ending."},
+      "spoiler": {"fr": "C'est le combat de la quatrième fin, en Nouvelle partie +2. Les deux boss se relaient d'une phase à l'autre : apprends chaque phase avant de chercher la vitesse.", "en": "It is the fight of the fourth ending, in New Game +2. The two bosses take turns from one phase to the next: learn each phase before going for speed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/silent-hill-f-trophy-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/silent-hill-f-trophaeen-leitfaden/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/554876/article/silent-hill-f-kyubi-tsukumogami-boss-fight-guide/"}
       ]
     },
     {

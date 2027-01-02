@@ -234,6 +234,15 @@
       ]
     },
     {
+      "achievement": "ACH_044",
+      "tip": {"fr": "Retourne parler au personnage de la forge entre les missions : ses quêtes secondaires suffisent.", "en": "Go back and talk to the character at the forge between missions: the side quests from there are enough."},
+      "spoiler": {"fr": "La quête qui débloque le succès demande trois lames cachées dans la région de Heian. L'une est à Hachijo, derrière une maison en hauteur, au nord-ouest.", "en": "The quest that unlocks the achievement asks for three blades hidden in the Heian region. One is in Hachijo, behind a house on high ground, to the north-west."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/nioh-3/nioh-3-memories-in-the-blade-unlocking-the-senji-toyo-trophy/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-senji-toyo-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "ACH_045",
       "tip": {"fr": "Chasse-les tous avant d'affronter le boss. Si tu en oublies un, la mission se rejoue.", "en": "Drive them all out before facing the boss. If you forget one, you can replay the mission."},
       "sources": [
