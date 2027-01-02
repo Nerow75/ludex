@@ -96,6 +96,46 @@
       ]
     },
     {
+      "achievement": "trophy.defeat_cortex_final",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.defeat_cortex_first",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.defeat_nbrio",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.defeat_ngin",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
+      "achievement": "trophy.defeat_tropies",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/crash-bandicoot-4-its-about-time-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/crash-bandicoot-4-its-about-time/"}
+      ]
+    },
+    {
       "achievement": "trophy.ending_100",
       "tip": {"fr": "C'est long : il demande presque tout ce qu'il y a à gagner dans les niveaux. Ta progression s'affiche sur la carte.", "en": "This is long: it asks for almost everything there is to earn in the levels. Your progress shows on the map."},
       "sources": [

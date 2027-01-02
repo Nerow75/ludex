@@ -19,6 +19,94 @@
   },
   "tips": [
     {
+      "achievement": "PROLOGUE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "ACT10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-quarry-trophy-guide-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
       "achievement": "ROUGHNIGHT",
       "tip": {"fr": "Fouille avant de fuir, et réfléchis avant de tirer : plusieurs choix des premiers chapitres décident de la fin.", "en": "Search before you flee, and think before you shoot: several choices in the early chapters decide the ending."},
       "spoiler": {"fr": "Chapitre 1 : force la porte de la cabane. Chapitre 4 : fouille le sac avant d'ouvrir la trappe. Chapitre 6 : tire sur Nick, sinon il tue Abigail. Chapitre 8 : empêche Laura d'abattre Nick, puis ouvre la cage avec les disjoncteurs 1 et 2, puis 2 et 3.", "en": "Chapter 1: break into the cabin. Chapter 4: search the bag before opening the trapdoor. Chapter 6: shoot Nick, or he kills Abigail. Chapter 8: stop Laura from shooting Nick, then open the cage with breakers 1 and 2, then 2 and 3."},
@@ -202,12 +290,36 @@
       ]
     },
     {
+      "achievement": "COMINGTOGETHER",
+      "tip": {"fr": "Certains objets à collectionner en complètent d'autres dans le menu. Le succès arrive tout seul en cherchant la collection entière.", "en": "Some collectibles fill in details about others in the menu. It comes on its own while you go for the full collection."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/313234/article/the-quarry-how-to-find-all-10-pieces-of-evidence/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
+      "achievement": "WHATSTHIS",
+      "tip": {"fr": "Se débloque tout seul au premier indice ramassé. Garde l'habitude de fouiller : un autre succès demande de tous les trouver.", "en": "Unlocks on its own with the first clue you pick up. Keep searching: another achievement asks for all of them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/314496/article/the-quarry-how-to-find-all-the-clues/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
+      ]
+    },
+    {
       "achievement": "CONSPIRACYTHEORIST",
       "tip": {"fr": "Il y en a dix, à trouver dans une seule partie. Un personnage mort trop tôt peut en faire perdre une.", "en": "There are ten, to find in a single run. A character who dies too early can cost you one."},
       "spoiler": {"fr": "Avec Jacob, vole le rotor du van au chapitre 1, puis plonge le chercher au chapitre 3 : la preuve la plus cachée est au fond du lac.", "en": "As Jacob, steal the van's rotor arm in Chapter 1, then dive in after it in Chapter 3: the best hidden evidence is in the lake."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/313234/article/the-quarry-how-to-find-all-10-pieces-of-evidence/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/the-quarry-guide-all-clues-evidence-and-tarot-card-locations"}
+      ]
+    },
+    {
+      "achievement": "TRUTHISOUTTHERE",
+      "tip": {"fr": "Se débloque tout seul à la première preuve ramassée. Un autre succès demande de toutes les trouver.", "en": "Unlocks on its own with the first piece of evidence you pick up. Another achievement asks for all of them."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/313234/article/the-quarry-how-to-find-all-10-pieces-of-evidence/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-quarry/"}
       ]
     }
   ]

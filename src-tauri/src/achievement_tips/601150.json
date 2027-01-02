@@ -126,6 +126,15 @@
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/171486/article/devil-may-cry-5-tips-to-help-you-s-rank-every-mission-hell-of-a-hunter-guide/"}
       ]
+    },
+    {
+      "achievement": "Achievements_44",
+      "tip": {"fr": "Cette arme arrive au début de la mission 13, impossible à manquer. Elle consomme des démonites rouges à chaque usage : mets-en de côté avant de t'en servir.", "en": "This weapon comes at the start of Mission 13 and cannot be missed. It uses up Red Orbs every time, so save some before you use it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171419/article/devil-may-cry-5-dantes-complete-arsenal-all-weapon-locations-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/171420/article/devil-may-cry-5-how-to-farm-infinite-red-orbs-fast-dr-faust-trick-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"}
+      ]
     }
   ]
 }

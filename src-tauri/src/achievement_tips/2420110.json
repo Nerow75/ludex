@@ -539,6 +539,14 @@
       ]
     },
     {
+      "achievement": "Trophy062",
+      "tip": {"fr": "L'histoire du DLC ne suffit pas : ses quêtes annexes comptent aussi.", "en": "The DLC story alone is not enough: its side quests count too."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "Trophy063",
       "tip": {"fr": "Automatique pendant l'histoire du DLC : impossible à rater.", "en": "Automatic during the DLC's story: you can't miss it."},
       "sources": [
@@ -549,6 +557,22 @@
     {
       "achievement": "Trophy064",
       "tip": {"fr": "Automatique pendant l'histoire du DLC : impossible à rater.", "en": "Automatic during the DLC's story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy067",
+      "tip": {"fr": "Garde tes points de compétence pour les nouveautés du DLC : il te les faut toutes.", "en": "Save your skill points for what the DLC adds: you need all of it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy069",
+      "tip": {"fr": "Il faut deux achats, une tenue et une arme. Ne dépense pas cette ressource ailleurs avant.", "en": "You need two purchases, one outfit and one weapon. Do not spend this resource elsewhere first."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
