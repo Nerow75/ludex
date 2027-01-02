@@ -5,11 +5,115 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "YAZAWA_SUBSTORY_A",
+      "tip": {"fr": "Les quêtes annexes s'ouvrent au fil des chapitres et restent disponibles jusqu'après la fin. Plusieurs font partie de l'histoire et comptent aussi.", "en": "Substories open chapter after chapter and stay available even after the ending. Several are part of the story and count too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_SUBSTORY_B",
+      "tip": {"fr": "Les quêtes annexes s'ouvrent au fil des chapitres et restent disponibles jusqu'après la fin. Plusieurs font partie de l'histoire et comptent aussi.", "en": "Substories open chapter after chapter and stay available even after the ending. Several are part of the story and count too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_SUBSTORY_C",
+      "tip": {"fr": "Il y en a une cinquantaine : tu peux en laisser quelques-unes. Aucune ne se perd, et tu peux finir après l'histoire.", "en": "There are about fifty of them, so you can skip a few. None can be lost, and you can finish after the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KIZUNA_NANBA",
+      "tip": {"fr": "Le lien monte avec les combats et les repas partagés. Quand la jauge est pleine, va parler à ton allié au bar de l'équipe pour passer au niveau suivant. Il y a cinq niveaux, et le dernier se termine par un combat.", "en": "The bond grows with battles and shared meals. When the gauge is full, talk to your ally at the team's bar to reach the next level. There are five levels, and the last one ends with a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10467-yakuza-like-a-dragon-how-to-raise-bond-levels-with-drink-links"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KIZUNA_ADACHI",
+      "tip": {"fr": "Le lien monte avec les combats et les repas partagés. Quand la jauge est pleine, va parler à ton allié au bar de l'équipe pour passer au niveau suivant. Il y a cinq niveaux, et le dernier se termine par un combat.", "en": "The bond grows with battles and shared meals. When the gauge is full, talk to your ally at the team's bar to reach the next level. There are five levels, and the last one ends with a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10467-yakuza-like-a-dragon-how-to-raise-bond-levels-with-drink-links"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KIZUNA_SAEKO",
+      "tip": {"fr": "Le lien monte avec les combats et les repas partagés. Quand la jauge est pleine, va parler à ton allié au bar de l'équipe pour passer au niveau suivant. Il y a cinq niveaux, et le dernier se termine par un combat.", "en": "The bond grows with battles and shared meals. When the gauge is full, talk to your ally at the team's bar to reach the next level. There are five levels, and the last one ends with a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10467-yakuza-like-a-dragon-how-to-raise-bond-levels-with-drink-links"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KIZUNA_HAN",
+      "tip": {"fr": "Le lien monte avec les combats et les repas partagés. Quand la jauge est pleine, va parler à ton allié au bar de l'équipe pour passer au niveau suivant. Il y a cinq niveaux, et le dernier se termine par un combat.", "en": "The bond grows with battles and shared meals. When the gauge is full, talk to your ally at the team's bar to reach the next level. There are five levels, and the last one ends with a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10467-yakuza-like-a-dragon-how-to-raise-bond-levels-with-drink-links"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KIZUNA_CHO",
+      "tip": {"fr": "Le lien monte avec les combats et les repas partagés. Quand la jauge est pleine, va parler à ton allié au bar de l'équipe pour passer au niveau suivant. Il y a cinq niveaux, et le dernier se termine par un combat.", "en": "The bond grows with battles and shared meals. When the gauge is full, talk to your ally at the team's bar to reach the next level. There are five levels, and the last one ends with a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10467-yakuza-like-a-dragon-how-to-raise-bond-levels-with-drink-links"}
+      ]
+    },
+    {
       "achievement": "YAZAWA_KIZUNA_ERI",
       "tip": {"fr": "Eri ne rejoint pas l'équipe toute seule : il faut faire progresser la société de Kasuga dans le mini-jeu de gestion.", "en": "Eri does not join the party on her own: you have to move Kasuga's company up in the management minigame."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10471-yakuza-like-a-dragon-how-to-unlock-eri-the-optional-party-member"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_PART_TIME_RANK_A",
+      "tip": {"fr": "Ce travail de héros s'ouvre au chapitre 5, avec une quête obligatoire. Prends ensuite chaque mission proposée : elles donnent aussi de l'argent.", "en": "This hero work opens in chapter 5 with a required quest. Then take every mission on offer: they also give money."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10491-yakuza-like-a-dragon-money-farming-how-to-get-lots-of-cash-fast"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_PART_TIME_RANK_B",
+      "tip": {"fr": "Ce travail de héros s'ouvre au chapitre 5, avec une quête obligatoire. Prends ensuite chaque mission proposée : elles donnent aussi de l'argent.", "en": "This hero work opens in chapter 5 with a required quest. Then take every mission on offer: they also give money."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10491-yakuza-like-a-dragon-money-farming-how-to-get-lots-of-cash-fast"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KASUGA_LEVEL_A",
+      "tip": {"fr": "Il vient tout seul avec les combats de l'histoire.", "en": "It comes on its own with the story's fights."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KASUGA_LEVEL_B",
+      "tip": {"fr": "Les souterrains de Yokohama, ouverts au chapitre 7, sont le meilleur endroit pour s'entraîner avant le chapitre 12.", "en": "The Yokohama underground, open from chapter 7, is the best place to train before chapter 12."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_KASUGA_LEVEL_C",
+      "tip": {"fr": "À partir du chapitre 12, l'arène de Sotenbori se refait autant que tu veux. Rejoue ses derniers étages : ils donnent beaucoup d'expérience et d'argent.", "en": "From chapter 12, the Sotenbori arena can be replayed as often as you like. Repeat its last floors: they give a lot of experience and money."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
       ]
     },
     {
@@ -21,11 +125,110 @@
       ]
     },
     {
+      "achievement": "YAZAWA_KASUGA_NINGENRYOKU_MAX",
+      "tip": {"fr": "Chaque trait monte jusqu'au niveau 10. Le plus rapide est de passer les examens de l'école : chacun en augmente un.", "en": "Each trait goes up to level 10. The fastest way is to pass the school's exams: each one raises a trait."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10465-yakuza-like-a-dragon-personality-stats-how-to-raise-passion-confidence-charisma-kindness-intellect-style"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-max-out-personality-stats-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
       "achievement": "YAZAWA_KASUGA_NINGENRYOKU_ALL_MAX",
       "tip": {"fr": "Passe d'abord tous les examens de l'école, puis complète avec les choix de dialogue, les mini-jeux et les honk-honk. La carte indique quelle statistique chaque mini-jeu augmente.", "en": "Take all the school exams first, then top up with dialogue choices, minigames and honk-honks. The map shows which stat each minigame raises."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10465-yakuza-like-a-dragon-personality-stats-how-to-raise-passion-confidence-charisma-kindness-intellect-style"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-max-out-personality-stats-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JOB_CHANGE_A",
+      "tip": {"fr": "Le changement de job s'ouvre au chapitre 5, à l'agence pour l'emploi. Change trois fois de suite : inutile de faire monter chaque job.", "en": "Changing jobs opens in chapter 5, at the job center. Change three times in a row: no need to level each job."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10481-yakuza-like-a-dragon-jobs-guide-every-job-and-the-best-classes-for-each-character"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JOB_CHANGE_B",
+      "tip": {"fr": "Certains jobs demandent un niveau assez haut et des traits de personnalité développés. Passe les examens de l'école, puis reviens essayer ceux qui étaient fermés.", "en": "Some jobs need a fairly high level and developed personality traits. Pass the school's exams, then come back to try the ones that were locked."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10481-yakuza-like-a-dragon-jobs-guide-every-job-and-the-best-classes-for-each-character"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JOB_MASTER_A",
+      "tip": {"fr": "Chaque nouveau job repart du niveau 1, mais ceux de tes alliés comptent aussi. Entraîne toute l'équipe à l'arène de Sotenbori, ouverte au chapitre 12.", "en": "Each new job starts again from level 1, but your allies' jobs count too. Train the whole team in the Sotenbori arena, open from chapter 12."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JOB_MASTER_B",
+      "tip": {"fr": "Chaque nouveau job repart du niveau 1, mais ceux de tes alliés comptent aussi. Entraîne toute l'équipe à l'arène de Sotenbori, ouverte au chapitre 12.", "en": "Each new job starts again from level 1, but your allies' jobs count too. Train the whole team in the Sotenbori arena, open from chapter 12."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JOB_MASTER_C",
+      "tip": {"fr": "Chaque nouveau job repart du niveau 1, mais ceux de tes alliés comptent aussi. Entraîne toute l'équipe à l'arène de Sotenbori, ouverte au chapitre 12.", "en": "Each new job starts again from level 1, but your allies' jobs count too. Train the whole team in the Sotenbori arena, open from chapter 12."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_BUKI_ROMAN_SEISAKUJO",
+      "tip": {"fr": "Compte environ 22 millions de yens à investir dans l'atelier. L'arène de Sotenbori et la société de Kasuga sont les meilleurs moyens de les gagner.", "en": "Plan about 22 million yen to invest in the workshop. The Sotenbori arena and Kasuga's company are the best ways to earn it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10491-yakuza-like-a-dragon-money-farming-how-to-get-lots-of-cash-fast"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_DELIHELP_A",
+      "tip": {"fr": "Le service s'ouvre au chapitre 4 avec une quête obligatoire. Chaque appel coûte de l'argent : prends les moins chers et répartis les appels sur toute la partie.", "en": "The service opens in chapter 4 with a required quest. Each call costs money: pick the cheapest ones and spread your calls over the whole game."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10472-yakuza-like-a-dragon-poundmates-guide-how-to-unlock-all-the-summons"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_DUNGEON_ALL_CLEAR",
+      "tip": {"fr": "L'arène s'ouvre au chapitre 12 et compte trente étages, avec des points de reprise. Chaque étage rapporte de l'argent et de l'équipement.", "en": "The arena opens in chapter 12 and has thirty floors, with checkpoints. Every floor gives money and gear."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10491-yakuza-like-a-dragon-money-farming-how-to-get-lots-of-cash-fast"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_DUNGEON_FINAL_MILLENNIUM",
+      "tip": {"fr": "La tour s'ouvre après la fin de l'histoire, en mode Aventure premium. Elle est longue et dure : monte d'abord ton équipe vers le niveau 80.", "en": "The tower opens after the story, in Premium Adventure. It is long and hard: bring your team to around level 80 first."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_JUNTAKUNA_SHIKIN",
+      "tip": {"fr": "Hisse d'abord la société au premier rang. Garde ensuite les commerces qui rapportent le plus et des employés contents : l'argent monte à chaque tour.", "en": "Take the company to first place before anything else. Then keep the shops that earn most and happy employees: the money grows each round."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/helpful-tips-for-the-yakuza-like-a-dragon-business-management-mini-game"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_OWN_BUILDING",
+      "tip": {"fr": "Le déménagement arrive tout seul quand la société grimpe dans le classement. Réussis les réunions d'actionnaires : ce sont elles qui font monter le cours.", "en": "The move comes on its own as the company climbs the ranking. Win the shareholder meetings: they are what raises the share price."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/helpful-tips-for-the-yakuza-like-a-dragon-business-management-mini-game"}
       ]
     },
     {
@@ -37,11 +240,60 @@
       ]
     },
     {
+      "achievement": "YAZAWA_M_AND_A",
+      "tip": {"fr": "Tes emplacements sont limités. Revends un commerce pour en acheter un autre : les achats s'additionnent.", "en": "Your slots are limited. Sell one business to buy another: purchases add up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/helpful-tips-for-the-yakuza-like-a-dragon-business-management-mini-game"}
+      ]
+    },
+    {
       "achievement": "YAZAWA_QUALIFICATION_A",
       "tip": {"fr": "Chaque examen pose cinq questions, et trois bonnes réponses suffisent en général. Les réponses sont listées dans les guides en source : commence par les matières que tu connais.", "en": "Each exam asks five questions, and three right answers are usually enough. The answers are listed in the source guides: start with the subjects you know."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10463-yakuza-like-a-dragon-test-answers-all-exam-solutions-for-ounabara-vocational-school"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/yakuza-like-a-dragon-exam-guides-sports-answers"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_DRAGON_CART_ALL_CLAER",
+      "tip": {"fr": "Les courses s'ouvrent au chapitre 4, mais les dernières attendent le chapitre 15. Chaque coupe gagnée débloque un duel : reviens au circuit après chaque victoire.", "en": "Races open in chapter 4, but the last ones wait until chapter 15. Each cup you win unlocks a duel: return to the track after every victory."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_HOMELESS_ALL_CLAER",
+      "tip": {"fr": "Ce mini-jeu s'ouvre tôt, au chapitre 4, avec une quête obligatoire. Tu peux donc t'en occuper dès le début.", "en": "This minigame opens early, in chapter 4, with a required quest, so you can deal with it from the start."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_MEIGAZA_ALL_CLEAR",
+      "tip": {"fr": "Le cinéma s'ouvre avec une quête annexe du chapitre 4. Pendant le film, appuie sur les touches affichées pour rester éveillé.", "en": "The theater opens with a chapter 4 substory. During the film, press the buttons shown to stay awake."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10478-yakuza-like-a-dragon-substories-guide-substory-walkthroughs-how-to-start-every-quest-and-missables"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_NIGINIGI_COMPLETE",
+      "tip": {"fr": "Il y en a cinq : trois à Ijincho, une à Sotenbori et une à Kamurocho. Leur présence est due au hasard : prends un taxi et reviens si l'endroit est vide.", "en": "There are five: three in Ijincho, one in Sotenbori and one in Kamurocho. Whether they show up is random: take a taxi and come back if the spot is empty."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10506-yakuza-like-a-dragon-honk-honk-locations-where-to-find-all-the-honk-honk-personality-trait-boosts"}
+      ]
+    },
+    {
+      "achievement": "YAZAWA_EX_DENSETSU_HA_KURIKESU",
+      "tip": {"fr": "Termine d'abord la première tour. Pour celle-ci, vise le niveau 99 pour toute l'équipe, des jobs très hauts et les meilleures armes. Apprends aussi la garde parfaite.", "en": "Finish the first tower before this one. Aim for level 99 for the whole team, very high jobs and the best weapons. Learn the perfect guard too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/yakuza-like-a-dragon/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/how-to-prepare-for-the-true-final-millennium-tower-in-yakuza-like-a-dragon-how-to-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10492-yakuza-like-a-dragon-xp-grinding-tips-how-to-grind-experience-as-fast-as-possible"}
       ]
     }
   ]

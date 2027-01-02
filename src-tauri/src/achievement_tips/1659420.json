@@ -1,0 +1,161 @@
+{
+  "appid": 1659420,
+  "game": "UNCHARTED: Legacy of Thieves Collection",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TROPHY_NAME_TREASURE_RELIC": {"fr": "Chercheur de reliques", "en": "Relic Finder"},
+    "TROPHY_NAME_COMBAT_NO_KILL_HARD": {"fr": "Pacifiste", "en": "Peaceful Resolution"},
+    "TROPHY_NAME_LUDONARRATIVE": {"fr": "Dissonance ludo-narrative", "en": "Ludonarrative Dissonance"},
+    "TROPHY_NAME_LEMUR_CITY": {"fr": "Ne pas nourrir les animaux", "en": "Don't Feed the Animals"},
+    "TROPHY_NAME_EVERY_WEAPON": {"fr": "J'aime les armes", "en": "I Accidentally All the Guns"},
+    "TROPHY_NAME_KNOCK_ROCKS_DOWN": {"fr": "À bas les cairns", "en": "Not a Cairn in the World"},
+    "TROPHY_NAME_TOP_CLOCKTOWER_CITY": {"fr": "Je peux voir ma maison d'ici !", "en": "I Can See My House From Here!"},
+    "TROPHY_NAME_SCO_TRIAL_SOLVE": {"fr": "À toute épreuve", "en": "Trials and Tribulations"},
+    "TROPHY_NAME_BANDICOOT_HIGH_SCORE": {"fr": "Meilleur score !", "en": "Best Score!"},
+    "TROPHY_NAME_OPTIONAL_DIALOG": {"fr": "Moulin à paroles", "en": "Gift of Gab"},
+    "TROPHY_NAME_MARCO_POLO": {"fr": "Marco Polo est de retour !", "en": "Marco Polo Returns!"},
+    "TROPHY_NAME_E3_DEMO_FAIL": {"fr": "C'est le trac", "en": "Stage Fright"},
+    "TROPHY_NAME_ELENA_JEEP": {"fr": "Pied au plancher !", "en": "Just Floor It!"},
+    "TROPHY_NAME_DOLPHINS": {"fr": "Trois, c'est assez !", "en": "On Porpoise"},
+    "TROPHY_NAME_TOY_GUN_TARGETS": {"fr": "J'ai pas perdu la main !", "en": "Still Got It!"},
+    "TROPHY_NAME_SULLY_PHOTO": {"fr": "Cliché glamour", "en": "Glamour Shot"},
+    "TROPHY_NAME_SWORD_FIGHT": {"fr": "Maître de l'épée", "en": "Swordmaster"},
+    "TROPHY_NAME_RELIC_FINDER": {"fr": "Bonne fortune", "en": "Shake For Your Fortune"},
+    "TROPHY_NAME_HOYSALA_TOKEN": {"fr": "T'as les jetons ?", "en": "Token For Granted"},
+    "TROPHY_NAME_TREASURE_FINDER": {"fr": "C'est moi la reine", "en": "Yas Queen"},
+    "TROPHY_NAME_OPTIONAL_CONVO": {"fr": "Apprendre à aimer", "en": "Getting to Know You"},
+    "TROPHY_NAME_ALL_WEAPONS": {"fr": "Si Vis Pacem Para Bellum", "en": "Si Vis Pacem Para Bellum"},
+    "TROPHY_NAME_LAST_BULLET": {"fr": "T'avais compté ?", "en": "Were You Counting?"},
+    "TROPHY_NAME_PICK_LOCK_DANGER": {"fr": "Je ne suis pas là", "en": "I Was Never Here"},
+    "TROPHY_NAME_REENTER_STEALTH": {"fr": "Cache-cache", "en": "Now You See Me..."},
+    "TROPHY_NAME_MELEE_ONLY": {"fr": "La voie du guerrier", "en": "The Way of the Warrior"},
+    "TROPHY_NAME_GOLD_WEAPONS": {"fr": "Goldflingueur", "en": "Bring in the Big Guns"},
+    "TROPHY_NAME_JEEP_QUICK_KILL": {"fr": "4x4x4", "en": "4x4x4"},
+    "TROPHY_NAME_ZIPLINES": {"fr": "Maître des tyroliennes", "en": "Drop Me a Line"},
+    "TROPHY_NAME_JEEP_JUMP_TIME": {"fr": "Cascadeur", "en": "Stunt It!"},
+    "TROPHY_NAME_SHADOW_PUZZLE_FAST": {"fr": "Théâtre d'ombres", "en": "Shadow Theater"},
+    "TROPHY_NAME_MARCO_AQUEDUCT": {"fr": "Marco dans l'eau", "en": "Marco Po-No"},
+    "TROPHY_NAME_FAST_LOCKPICK": {"fr": "Doigts de fée", "en": "Fingersmith"},
+    "TROPHY_NAME_C4_APC_EXPLOSIONS": {"fr": "Et boum !", "en": "Overkill"},
+    "TROPHY_NAME_GRENADE_VEHICLE": {"fr": "Réflexe !", "en": "Here, Catch!"}
+  },
+  "tips": [
+    {
+      "achievement": "TROPHY_NAME_TREASURE_50",
+      "tip": {"fr": "Le jeu en cache 109 : moins de la moitié suffit. Ils brillent quand tu passes à côté.", "en": "The game hides 109: less than half is enough. They glint when you walk by."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/uncharted-4-guide-all-treasure-locations"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_TREASURE_ALL",
+      "tip": {"fr": "Il y en a 109. Plusieurs chapitres n'en ont aucun : le 1, le 4, le 5, le 7, le prologue et l'épilogue. L'écran des chapitres montre ce qui manque.", "en": "There are 109. Several chapters have none: 1, 4, 5, 7, the prologue and the epilogue. The chapter screen shows what is missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/uncharted-4-guide-all-treasure-locations"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_TREASURE_RELIC",
+      "tip": {"fr": "Trois objets très bien cachés, un par chapitre concerné. Après une grande énigme ou une glissade, regarde toujours du côté où le chemin ne va pas.", "en": "Three very well hidden objects, one in each chapter involved. After a big puzzle or a slide, always look where the path does not go."},
+      "spoiler": {"fr": "Chapitre 9 : après l'énigme des croix et du seau, falaise à droite, prise pour la corde. Chapitre 12 : après la glissade dans la boue, pars à gauche et saute vers une prise lointaine. Le dernier est au chapitre 21.", "en": "Chapter 9: after the crosses and bucket puzzle, cliff on the right, rope point. Chapter 12: after the mud slide, go left and jump to a distant rope point. The last one is in chapter 21."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52313/article/uncharted-4-all-3-strange-relic-locations-relic-finder-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_EVERY_WEAPON",
+      "tip": {"fr": "Termine le jeu d'abord.", "en": "Finish the game first."},
+      "spoiler": {"fr": "La sélection d'armes, débloquée après la fin, en fournit 21. Les autres se trouvent sur place : mitrailleuse lourde des soldats blindés, tourelle, dynamite, barils et bonbonnes. Un ennemi vaincu avec chacune suffit.", "en": "Weapon select, unlocked after the ending, gives you 21. The others are found on site: the armored soldiers' heavy machine gun, turret, dynamite, barrels and tanks. One enemy defeated with each is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/52516/article/uncharted-4-weapon-locations-all-the-guns-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_MARCO_POLO",
+      "tip": {"fr": "Un simple détour pendant une balade.", "en": "Just a detour during a ride."},
+      "spoiler": {"fr": "Au début du chapitre 12, contourne la grande île par la gauche avec le bateau, jusqu'à une épave. Saute à l'eau à côté.", "en": "At the start of chapter 12, steer the boat around the left of the big island to a shipwreck. Jump into the water next to it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/51666/article/uncharted-4-last-of-us-crash-bandicoot-more-easter-eggs-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_E3_DEMO_FAIL",
+      "tip": {"fr": "Parfois, ne rien faire est la bonne idée.", "en": "Sometimes doing nothing is the right idea."},
+      "spoiler": {"fr": "Au chapitre 11, après l'énigme, Nathan et Sully ressortent au-dessus du marché. Ne touche plus à rien pendant 30 secondes.", "en": "In chapter 11, after the puzzle, Nathan and Sully step out above the market. Do not touch anything for 30 seconds."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-4-el-desenlace-del-ladron/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/51666/article/uncharted-4-last-of-us-crash-bandicoot-more-easter-eggs-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_RELIC_FINDER",
+      "tip": {"fr": "Un seul trésor compte, et il est loin du chemin.", "en": "A single treasure counts, and it is far off the path."},
+      "spoiler": {"fr": "Vers la fin du chapitre 8, avant de sauter vers le bâtiment, descends avec la corde vers la petite corniche en dessous. Ramasse le crâne, puis examine-le dans ton inventaire.", "en": "Near the end of chapter 8, before jumping to the building, lower yourself with the rope to the small ledge below. Take the skull, then examine it in your inventory."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117212/article/uncharted-the-lost-legacy-last-of-us-marco-polo-more-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_HOYSALA_TOKEN",
+      "tip": {"fr": "Il viendra avec l'exploration.", "en": "It will come with exploration."},
+      "spoiler": {"fr": "Au chapitre 4, suis les repères de la carte : 11 jetons sont répartis dans la grande zone ouverte.", "en": "In chapter 4, follow the map markers: 11 tokens are spread over the large open area."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117504/article/uncharted-the-lost-legacy-all-11-hoysala-token-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_TREASURE_FINDER",
+      "tip": {"fr": "Prends ton temps dans la plus grande zone du jeu avant de passer au chapitre suivant.", "en": "Take your time in the largest area of the game before moving to the next chapter."},
+      "spoiler": {"fr": "Les 11 jetons sont tous au chapitre 4. Une fois réunis, retourne à l'endroit de la carte murale pour prendre le bracelet.", "en": "All 11 tokens are in chapter 4. Once you have them, go back to the wall map to take the bracelet."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117504/article/uncharted-the-lost-legacy-all-11-hoysala-token-locations-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_ALL_WEAPONS",
+      "tip": {"fr": "Termine le jeu d'abord.", "en": "Finish the game first."},
+      "spoiler": {"fr": "La sélection d'armes en donne 22 sur 24. Il reste la mitrailleuse lourde, portée par les soldats très blindés au début du chapitre 7, et la tourelle, obligatoire au chapitre 9.", "en": "Weapon select gives you 22 out of 24. That leaves the heavy machine gun, carried by the heavily armored soldiers early in chapter 7, and the turret, mandatory in chapter 9."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117214/article/uncharted-the-lost-legacy-all-24-guns-weapon-select-unlock-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_TOWER_YOGA",
+      "tip": {"fr": "Ouvre les portes en haut de la tour, sers-toi de l'une d'elles pour grimper tout au sommet, puis ne bouge plus.", "en": "Open the doors at the top of the tower, use one of them to climb to the very summit, then stand still."},
+      "spoiler": {"fr": "C'est la tour au centre de la carte du chapitre 4. Chloe finit par faire du yoga.", "en": "It is the tower in the middle of the chapter 4 map. Chloe ends up doing yoga."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/116553/article/uncharted-the-lost-legacy-how-to-unlock-your-prize-trophy-trophy-guide-chloe-easter-egg/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/uncharted-the-lost-legacy-chloe-yoga-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117212/article/uncharted-the-lost-legacy-last-of-us-marco-polo-more-easter-eggs/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_PUZZLE_NO_DAMAGE",
+      "tip": {"fr": "L'ordre des piliers est toujours le même : apprends-le, puis refais les trois salles sans une erreur. Sauvegarde avant d'entrer.", "en": "The order of the pillars is always the same: learn it, then do the three rooms without a mistake. Save before going in."},
+      "spoiler": {"fr": "Le fort est au nord de la carte du chapitre 4.", "en": "The fort is in the north of the chapter 4 map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/116317/article/uncharted-the-lost-legacy-all-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_NAME_MARCO_AQUEDUCT",
+      "tip": {"fr": "Quand tout le monde part d'un côté, regarde de l'autre.", "en": "When everyone goes one way, look the other way."},
+      "spoiler": {"fr": "Fin du chapitre 5, après l'énigme des ombres et la fuite : au lieu de suivre Nadine, fais demi-tour et saute dans le petit bassin.", "en": "End of chapter 5, after the shadow puzzle and the escape: instead of following Nadine, turn around and jump into the small pool."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/uncharted-el-legado-perdido/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/117212/article/uncharted-the-lost-legacy-last-of-us-marco-polo-more-easter-eggs/"}
+      ]
+    }
+  ]
+}

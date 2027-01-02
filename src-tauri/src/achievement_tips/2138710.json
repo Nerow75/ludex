@@ -74,6 +74,41 @@
       ]
     },
     {
+      "achievement": "MidAge",
+      "tip": {"fr": "Chaque mort ajoute ton compteur de morts à ton âge. Fais-le baisser en battant les ennemis les plus forts ou aux autels, et refais un niveau si tu en sors trop vieux.", "en": "Each death adds your death counter to your age. Lower it by beating the strongest enemies or at shrines, and redo a level if you come out of it too old."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-younger-sifu/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sifu-guide-how-to-beat-sifu-essential-tips-for-this-brutal-action-game"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sifu/"}
+      ]
+    },
+    {
+      "achievement": "LowAge",
+      "tip": {"fr": "Prépare d'abord plusieurs compétences permanentes. Refais ensuite chaque niveau jusqu'à le finir presque sans mourir : l'âge de fin est gardé pour le suivant.", "en": "Get several permanent skills first. Then redo each level until you finish it with almost no deaths: your final age carries over to the next one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sifu/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-younger-sifu/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sifu-guide-how-to-beat-sifu-essential-tips-for-this-brutal-action-game"}
+      ]
+    },
+    {
+      "achievement": "AnySkill_Trophy",
+      "tip": {"fr": "L'arbre de compétences s'ouvre après chaque mort. Achètes-en une dès que tu as assez d'expérience.", "en": "The skill tree opens after each death. Buy one as soon as you have enough experience."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sifu/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287357/article/sifu-10-tips-to-overcome-the-starting-levels-beginners-guide/"}
+      ]
+    },
+    {
+      "achievement": "PermaSkill_Trophy",
+      "tip": {"fr": "Achète une compétence une première fois, puis paie-la encore cinq fois. Ces paiements restent acquis même après une défaite : vise une seule compétence à la fois.", "en": "Buy a skill once, then pay for it five more times. Those payments are kept even after a defeat: aim for one skill at a time."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/sifu/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/287557/article/sifu-best-skills-you-need-to-permanently-unlock-first/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/sifu-guide-how-to-beat-sifu-essential-tips-for-this-brutal-action-game"}
+      ]
+    },
+    {
       "achievement": "ReachMaxAge",
       "tip": {"fr": "Ton compteur de morts s'ajoute à ton âge à chaque chute : enchaîne les morts sans chercher à le faire baisser. La dernière apparence est celle de tes 70 ans.", "en": "Your death counter is added to your age every time you fall: keep dying without trying to lower it. The last look is the one of your seventies."},
       "sources": [

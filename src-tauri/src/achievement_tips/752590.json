@@ -1,7 +1,7 @@
 {
   "appid": 752590,
   "game": "A Plague Tale: Innocence",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_01": {"fr": "L'héritage des de Rune", "en": "The de Rune Legacy"},
     "ACH_02": {"fr": "Les étrangers", "en": "The Strangers"},
@@ -21,6 +21,142 @@
     "ACH_16": {"fr": "Le sacre", "en": "Coronation"}
   },
   "tips": [
+    {
+      "achievement": "ACH_01",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_02",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_03",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_05",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_08",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_09",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin d'un chapitre. Impossible à rater.", "en": "Automatic during the story, at the end of a chapter. Cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Termine les seize chapitres, sans choix de difficulté à faire. Rejoue ensuite les chapitres pour les objets oubliés.", "en": "Finish all sixteen chapters, with no difficulty to choose. Then replay chapters for the items you left behind."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
+      ]
+    },
     {
       "achievement": "ACH_18",
       "tip": {"fr": "Il y en a 13 dans tout le jeu. Fouille les maisons vides et les chemins à l'écart. Un chapitre se relance à tout moment pour celle qui manque.", "en": "There are 13 in the whole game. Search empty houses and side paths. You can replay a chapter at any time for a missing one."},
@@ -75,6 +211,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-plague-tale-innocence-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/unlock-crafting-plague-tale-innocence/"}
+      ]
+    },
+    {
+      "achievement": "ACH_25",
+      "tip": {"fr": "Le total se cumule sur toute la partie et compte toutes les munitions de fronde. Fabriques-en dès que tu as des matériaux en trop.", "en": "The total adds up over the whole game and counts every kind of sling ammunition. Craft some whenever you have spare materials."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/a-plague-tale-innocence/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-innocence-trophy-guide/"}
       ]
     },
     {

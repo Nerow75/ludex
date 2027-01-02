@@ -25,12 +25,48 @@
   },
   "tips": [
     {
+      "achievement": "ach_1",
+      "tip": {"fr": "Jouer hors ligne suffit : quand aucun autre joueur ne s'invite, c'est le jeu qui dirige Julianna.", "en": "Playing offline is enough: when no other player joins in, the game itself controls Julianna."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/multiplayer-deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_2",
+      "tip": {"fr": "Au menu principal, choisis l'option qui protège la boucle : tu envahis alors la partie de quelqu'un d'autre. C'est bien plus simple avec un ami, qui règle sa partie sur « amis seulement ».", "en": "In the main menu, pick \"Protect the Loop\": you then invade someone else's game. It is much easier with a friend who sets their game to \"Friends Only\"."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/multiplayer-deathloop/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/does-deathloop-have-multiplayer-and-crossplay/"}
+      ]
+    },
+    {
+      "achievement": "ach_3",
+      "tip": {"fr": "L'ordre des lieux compte autant que les combats : fais chaque étape au bon moment de la journée.", "en": "The order of the places matters as much as the fights: do each step at the right time of day."},
+      "spoiler": {"fr": "Matin à Karl's Bay : tue Harriet et sabote les feux d'artifice de Frank. Midi au Complexe : gâche l'expérience d'Egor. Après-midi à Fristad Rock : Fia et Charlie. Soir à Updaam : Aleksis, Wenjie et Egor, puis le final.", "en": "Morning in Karl's Bay: kill Harriet and sabotage Frank's fireworks. Noon at The Complex: ruin Egor's experiment. Afternoon in Fristad Rock: Fia and Charlie. Evening in Updaam: Aleksis, Wenjie and Egor, then the finale."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/262075/article/deathloop-how-to-break-the-loop-walkthrough/"}
+      ]
+    },
+    {
       "achievement": "ach_7",
       "tip": {"fr": "Les symboles à relever changent d'une partie à l'autre : note les tiens, une solution lue ailleurs ne marchera pas.", "en": "The symbols to note down change from one game to the next: write down yours, a solution read elsewhere will not work."},
       "spoiler": {"fr": "Les quatre pictogrammes sont dans la forteresse de Fia. Ils donnent l'ordre des cassettes de la machine de Charlie, à Fristad Rock.", "en": "The four pictograms are in Fia's fortress. They give the tape order for Charlie's machine, in Fristad Rock."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/260235/article/deathloop-how-to-kill-charlie-fia-at-the-same-time-violent-delights-guide/"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-pictograms-charlie-fia-fortress-afternoon-delight/"}
+      ]
+    },
+    {
+      "achievement": "ach_12",
+      "tip": {"fr": "Il viendra sans y penser.", "en": "It will come without trying."},
+      "spoiler": {"fr": "Colt peut revenir deux fois par lieu. À la troisième mort, la boucle recommence et le succès tombe.", "en": "Colt can come back twice per area. On the third death, the loop restarts and the achievement unlocks."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/keep-weapons-infuse-deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"}
       ]
     },
     {
@@ -43,6 +79,15 @@
       ]
     },
     {
+      "achievement": "ach_17",
+      "tip": {"fr": "Il te faut un pouvoir capable de tuer.", "en": "You need a power that can kill."},
+      "spoiler": {"fr": "Frank est à Fristad Rock, le matin. Chaos est un choix sûr pour l'achever.", "en": "Frank is in Fristad Rock in the morning. Havoc is a safe pick to finish him."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259650/article/deathloop-how-to-kill-frank-with-a-slab-ability-signature-assassination-guide/"}
+      ]
+    },
+    {
       "achievement": "ach_18",
       "tip": {"fr": "Va le faire tôt dans la journée : Harriet n'est à sa place qu'à un moment précis.", "en": "Do it early in the day: Harriet is only in place at one specific time."},
       "spoiler": {"fr": "Elle est à Karl's Bay, le matin.", "en": "She is in Karl's Bay, in the morning."},
@@ -50,6 +95,15 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/259660/article/deathloop-how-to-kill-harriet-with-poison-gas-signature-assassination-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_19",
+      "tip": {"fr": "Ce n'est pas à toi de tirer : il faut changer les règles du jeu.", "en": "You are not the one who shoots: the rules of the game have to change."},
+      "spoiler": {"fr": "L'après-midi à Fristad Rock, lance la liaison au poste de transmission, pirate les trois antennes et défends-les. Ensuite, à midi à Updaam, désigne Charlie comme envahisseur sur la console de 2-BIT : les Éternalistes s'en chargent.", "en": "In the afternoon in Fristad Rock, start the uplink at the transmission post, hack the three dishes and defend them. Then, at noon in Updaam, make Charlie the invader on 2-BIT's console: the Eternalists do the rest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259705/article/deathloop-how-to-kill-charlie-by-changing-the-rules-of-the-game-signature-assassination-guide/"}
       ]
     },
     {
@@ -89,6 +143,16 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/260235/article/deathloop-how-to-kill-charlie-fia-at-the-same-time-violent-delights-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-how-to-find-all-pictograms-and-spy-hideouts"}
+      ]
+    },
+    {
+      "achievement": "ach_24",
+      "tip": {"fr": "Il faut d'abord que les trois cibles soient réunies, ce qui demande d'avancer dans l'histoire.", "en": "The three targets must be gathered first, which takes story progress."},
+      "spoiler": {"fr": "Les trois sont Aleksis, Wenjie et Egor, le soir à Updaam. Les deux derniers n'y viennent que si tu as changé leurs plans.", "en": "The three are Aleksis, Wenjie and Egor, in the evening in Updaam. The last two only come if you changed their plans."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260610/article/deathloop-how-to-kill-wenjie-egor-aleksis-at-the-party-walkthrough/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/262075/article/deathloop-how-to-break-the-loop-walkthrough/"}
       ]
     },
     {
@@ -155,6 +219,116 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/deathloop-guide-all-slabs-and-their-locations-and-the-best-powers"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/deathloop-slabs-upgrades-how-to-get/"}
+      ]
+    },
+    {
+      "achievement": "ach_33",
+      "tip": {"fr": "Tu peux porter quatre breloques de personnage à la fois, en plus de celles de tes armes. Dès que tu en trouves une nouvelle, équipe-la pour la sortie suivante.", "en": "You can wear four character trinkets at once, on top of the ones on your weapons. As soon as you find a new one, equip it for the next outing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/equip-trinkets-deathloop/"}
+      ]
+    },
+    {
+      "achievement": "ach_34",
+      "tip": {"fr": "Commence par débloquer l'infusion, sinon les armes disparaissent à chaque boucle.", "en": "Unlock infusion first, otherwise weapons vanish with every loop."},
+      "spoiler": {"fr": "Elle s'obtient en battant les 15 Wenjie dans le labo du Complexe, l'après-midi.", "en": "You get it by beating the 15 Wenjies in the lab at The Complex, in the afternoon."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/keep-weapons-infuse-deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260225/article/deathloop-how-to-keep-weapons-slabs-after-each-loop-infusion-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_37",
+      "tip": {"fr": "Vérifie l'écran d'équipement avant de partir : quatre breloques de personnage, deux modules, et aucune place vide sur tes armes.", "en": "Check the loadout screen before you leave: four character trinkets, two Slabs, and no empty slot on your weapons."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/equip-trinkets-deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/260885/article/deathloop-which-slab-powers-you-need-to-get-first-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ach_39",
+      "tip": {"fr": "Retire tout avant d'entrer : armes, breloques et modules. Une arme de départ se remet toute seule à chaque nouvelle journée. Une fois sur place, tu peux ramasser ce que tu veux.", "en": "Remove everything before going in: guns, trinkets and Slabs. A starting gun equips itself again every new day. Once inside, you can pick up anything."},
+      "spoiler": {"fr": "Le plus simple, une fois leur rendez-vous secret découvert : Fristad Rock, l'après-midi. Entre dans le bunker où Fia et Charlie se retrouvent, lance l'inondation depuis la salle de contrôle, puis ressors.", "en": "The easiest spot, once you have found out about their secret meeting: Fristad Rock in the afternoon. Enter the bunker where Fia and Charlie meet, start the flooding from the control room, then leave."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/263800/article/deathloop-how-to-unlock-the-g-o-d-of-o-s-p-trophy-on-site-procurement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_40",
+      "tip": {"fr": "Le décor peut tuer à ta place : cherche le lieu où une seule manette règle le problème.", "en": "The scenery can kill for you: look for the place where one switch solves the problem."},
+      "spoiler": {"fr": "Fristad Rock, l'après-midi : l'inondation du bunker, lancée depuis la salle de contrôle, élimine Fia et Charlie sans un coup de feu.", "en": "Fristad Rock in the afternoon: flooding the bunker from the control room takes out Fia and Charlie without a shot."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/263800/article/deathloop-how-to-unlock-the-g-o-d-of-o-s-p-trophy-on-site-procurement-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/262075/article/deathloop-how-to-break-the-loop-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ach_42",
+      "tip": {"fr": "Évite les combats et laisse un piège du décor faire le travail.", "en": "Avoid fights and let a trap in the scenery do the work."},
+      "spoiler": {"fr": "Fristad Rock, l'après-midi : faufile-toi jusqu'à la salle de contrôle du bunker et lance l'inondation. Fia et Charlie y restent, tu n'as plus qu'à sortir.", "en": "Fristad Rock in the afternoon: sneak to the bunker's control room and start the flooding. Fia and Charlie are done for, you just walk out."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/263800/article/deathloop-how-to-unlock-the-g-o-d-of-o-s-p-trophy-on-site-procurement-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/262075/article/deathloop-how-to-break-the-loop-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ach_44",
+      "tip": {"fr": "Le passeVIP bloque les pouvoirs des modules : compte sur tes armes, ou ressors aussitôt de chaque lieu.", "en": "The ClassPass blocks Slab powers: rely on your guns, or leave each place right away."},
+      "spoiler": {"fr": "Tu l'obtiens à Fristad Rock, le matin, au club de Frank.", "en": "You get it in Fristad Rock in the morning, at Frank's club."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/259650/article/deathloop-how-to-kill-frank-with-a-slab-ability-signature-assassination-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_45",
+      "tip": {"fr": "Il ne compte qu'après la fin. Vise un lieu où une seule action élimine tous les Visionnaires.", "en": "It only counts after the ending. Pick a place where one action takes out every Visionary."},
+      "spoiler": {"fr": "Fristad Rock, l'après-midi : l'inondation du bunker règle le sort de Fia et Charlie en une fois.", "en": "Fristad Rock in the afternoon: flooding the bunker deals with Fia and Charlie in one go."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/263800/article/deathloop-how-to-unlock-the-g-o-d-of-o-s-p-trophy-on-site-procurement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_46",
+      "tip": {"fr": "Reprends le plan qui élimine tout le monde en une seule journée, et laisse les pièges tuer pour toi dès que c'est possible.", "en": "Reuse the plan that takes out everyone in a single day, and let traps kill for you whenever you can."},
+      "spoiler": {"fr": "Les feux d'artifice sabotés le matin éliminent Frank le soir, et l'inondation du bunker se charge de Fia et Charlie.", "en": "The fireworks sabotaged in the morning take out Frank in the evening, and flooding the bunker deals with Fia and Charlie."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/262075/article/deathloop-how-to-break-the-loop-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ach_47",
+      "tip": {"fr": "Cinq jeux, répartis sur plusieurs moments de la journée. Les réponses du quiz Yerhva ne changent jamais, seul l'ordre des questions change.", "en": "Five games, spread over several times of day. The answers of the Yerhva quiz never change, only the order of the questions does."},
+      "spoiler": {"fr": "Le défi des caisses se joue au Complexe le matin, le Moxie à Updaam l'après-midi. Le mannequin et le Yerhva sont à Karl's Bay. Le mannequin se répare en trois passages : matin, après-midi et soir.", "en": "The crate challenge is at The Complex in the morning, the Moxie in Updaam in the afternoon. Haul-A-Quinn and the Yerhva are in Karl's Bay. Haul-A-Quinn takes three visits: morning, afternoon and evening."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/261985/article/deathloop-how-to-complete-all-charlies-challenges-a-charlie-montague-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_48",
+      "tip": {"fr": "Cherche un endroit où le gaz est déjà répandu et où quelqu'un va y tomber, puis tire dedans.", "en": "Look for a place where gas is already out and someone is about to end up in it, then shoot it."},
+      "spoiler": {"fr": "Karl's Bay, le matin : Harriet fait descendre un Éternaliste dans le gaz, au hangar 2.", "en": "Karl's Bay in the morning: Harriet has an Eternalist lowered into the gas in Hangar 2."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/261985/article/deathloop-how-to-complete-all-charlies-challenges-a-charlie-montague-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_52",
+      "tip": {"fr": "Il peut tomber dès le tout premier digicode.", "en": "It can unlock at the very first keypad."},
+      "spoiler": {"fr": "Tape 0451 sur un digicode, même si ce n'est pas le bon code. C'est un clin d'œil à d'anciens jeux d'infiltration.", "en": "Type 0451 on a keypad, even if it is not the right code. It is a nod to older stealth games."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/deathloop/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/258635/article/deathloop-dont-miss-the-you-know-the-code-easter-egg-old-habits-die-hard-trophy-guide/"}
       ]
     },
     {

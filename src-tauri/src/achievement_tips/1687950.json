@@ -16,6 +16,17 @@
   },
   "tips": [
     {
+      "achievement": "TrophyTitle_09_fiber_Steam",
+      "missable": true,
+      "tip": {"fr": "Une partie de l'histoire reste fermée si tu négliges certains Confidents. Garde une sauvegarde à part, début novembre.", "en": "Part of the story stays closed if you neglect some Confidants. Keep a separate save in early November."},
+      "spoiler": {"fr": "Monte Takuto Maruki, le conseiller du lycée, au rang 9 avant le 17 novembre. Sans cela, le dernier Palais ne s'ouvre pas. Avance aussi Akechi et Kasumi.", "en": "Raise Takuto Maruki, the school counselor, to rank 9 before November 17. Without that, the last Palace does not open. Move Akechi and Kasumi forward too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/195234/article/persona-5-royal-how-to-unlock-the-third-semester-palace-alternate-final-boss-new-endgame-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-third-semester-in-persona-5-royal/"}
+      ]
+    },
+    {
       "achievement": "TrophyTitle_14_fiber_Steam",
       "tip": {"fr": "Réponds juste à chaque question en classe : tu gagnes des connaissances, et les examens reprennent le même genre de questions.", "en": "Answer every classroom question right: you gain knowledge, and the exams use the same kind of questions."},
       "spoiler": {"fr": "Les réponses de Royal sont différentes de celles du jeu d'origine : prends une liste faite pour Royal.", "en": "The answers in Royal differ from the original game: use a list made for Royal."},
@@ -97,6 +108,38 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/beat-reaper-persona-5-royal/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/104344/article/persona-5-heres-the-fastest-way-to-farm-xp-lvl-99-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_37_fiber_Steam",
+      "tip": {"fr": "L'alarme se déclenche au hasard, à force de battre des ennemis. Dès qu'elle sonne, va au Salon de velours et fusionne une Persona.", "en": "The alarm goes off at random as you beat enemies. As soon as it rings, go to the Velvet Room and fuse a Persona."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/13388-persona-5-royal-electric-chair-item-list-database-for-itemization"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_40_fiber_Steam",
+      "tip": {"fr": "Les petits boulots s'ouvrent en avril. Lis les présentoirs de dépliants dans le métro de Shibuya, choisis une offre, puis va travailler une fois.", "en": "Part-time jobs open in April. Read the leaflet stands in the Shibuya underground, pick an offer, then go to work once."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5481-persona-5-royal-jobs-guide-part-time-job-list-unlocks"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_41_fiber_Steam",
+      "tip": {"fr": "Les cages sont à Yongen-Jaya, tout près du café. Une seule balle touchée suffit : prends la machine la plus lente.", "en": "The cages are in Yongen-Jaya, close to the café. Hitting a single ball is enough: pick the slowest machine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
+        {"name": "VGKami", "url": "https://vgkami.com/persona-5-royal-complete-mini-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "TrophyTitle_45_fiber_Steam",
+      "tip": {"fr": "La boutique se trouve à Kichijoji. Garde les vieux vêtements ramassés dans les Palais et vends-en un là-bas.", "en": "The shop is in Kichijoji. Keep the old clothes you find in Palaces and sell one there."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-royal/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-unlock-thieves-den-awards-persona-5-royal/"}
       ]
     },
     {
