@@ -1,7 +1,7 @@
 {
   "appid": 1569580,
   "game": "Blue Prince",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Dare Bird Trophy": {"fr": "Dare Bird Trophy", "en": "Dare Bird Trophy"},
     "Cursed Trophy": {"fr": "Cursed Trophy", "en": "Cursed Trophy"},
@@ -24,6 +24,15 @@
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-open-room-46-in-blue-prince/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/535373/article/blue-prince-how-to-unlock-room-46-underground-lever-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/blue-prince-how-to-open-room-46"}
+      ]
+    },
+    {
+      "achievement": "Trophy 8",
+      "tip": {"fr": "Il faut d'abord une clé spéciale, gagnée en résolvant les tableaux d'une autre pièce rare. Cette première énigme n'est à faire qu'une fois.", "en": "You first need a special key, won by solving the paintings in another rare room. That first puzzle only has to be done once."},
+      "spoiler": {"fr": "La clé vient de la Gallery. Dans la pièce, mets chaque statue dans sa boîte : singe Hubris, lion Envy, cygne Lust, éléphant Wrath, pingouin Gluttony, ours Sloth, lapin Avarice, chien Mundanity.", "en": "The key comes from the Gallery. In the room, put each statue in its box: monkey Hubris, lion Envy, swan Lust, elephant Wrath, penguin Gluttony, bear Sloth, rabbit Avarice, dog Mundanity."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/blue-prince/blue-prince-trophy-8-achievement-how-to-unlock-and-solve-the-room-8-puzzle/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/537717/article/blue-prince-how-to-solve-the-gallery-puzzle-room-8/"}
       ]
     },
     {

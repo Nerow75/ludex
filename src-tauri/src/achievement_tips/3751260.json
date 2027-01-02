@@ -1,7 +1,7 @@
 {
   "appid": 3751260,
   "game": "The Blood of Dawnwalker",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_Selfish": {"fr": "Requin de la finance", "en": "Selfish"},
     "ACH_A_Dawnwalker_is_Born": {"fr": "Naissance d'un Vespéral", "en": "A Dawnwalker is Born"},
@@ -154,6 +154,15 @@
       ]
     },
     {
+      "achievement": "ACH_Burst_like_a_Bubble",
+      "tip": {"fr": "Le talent qu'il faut s'appelle Blood Surge, dans l'arbre du vampire. Utilise-le sur un ennemi ordinaire.", "en": "The ability you need is called Blood Surge, in the vampire tree. Use it on a regular enemy."},
+      "spoiler": {"fr": "Il se débloque en buvant le sang de Xanthe. Une fiole se trouve aussi dans un coffre du trésor de la cathédrale de Svartrau, avec une clé à prendre dans la cathédrale.", "en": "You unlock it by drinking Xanthe's blood. There is also a phial in a chest in the treasury of Svartrau Cathedral, with a key to pick up inside the cathedral."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-blood-of-dawnwalker/the-blood-of-dawnwalker-make-it-rain-how-to-make-an-enemy-explode/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/the-blood-of-dawnwalker-guide-legendary-equipment-weapons-armor-rings-amulets/"}
+      ]
+    },
+    {
       "achievement": "ACH_Arbiters_Blade",
       "tip": {"fr": "Il te faut l'épée brisée et trois éclats, chacun lié à un objectif de la même quête. Une forgeronne la répare ensuite.", "en": "You need the broken sword and three shards, each tied to an objective of the same quest. A blacksmith then repairs it."},
       "sources": [
@@ -211,6 +220,16 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/the-heart-wants-what-it-wants-quest-blood-of-dawnwalker/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-blood-of-dawnwalker-the-heart-wants-what-it-wants-ocha-quest-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Eternal_Bliss",
+      "tip": {"fr": "C'est une fin secrète, cachée dans une quête annexe. Sauvegarde avant de la commencer.", "en": "This is a secret ending, hidden in a side quest. Save before you start it."},
+      "spoiler": {"fr": "La quête Home Sweet Home se lance en haut de la tour des Silts. Le rêve se répète : continue à te battre au lieu de chercher la sortie.", "en": "The Home Sweet Home quest starts at the top of the Silts Tower. The dream repeats: keep fighting instead of looking for the way out."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-blood-of-dawnwalker/the-blood-of-dawnwalker-home-sweet-home-unlocking-the-together-forever-secret-ending/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/the-blood-of-dawnwalker-all-endings-good-ending-bad-ending-secret-early-endings/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/all-quest-list-blood-of-dawnwalker/"}
       ]
     },
     {

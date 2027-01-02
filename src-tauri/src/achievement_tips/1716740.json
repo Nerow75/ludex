@@ -1,7 +1,7 @@
 {
   "appid": 1716740,
   "game": "Starfield",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -10,6 +10,24 @@
       "sources": [
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-main-quest-list-all-main-missions/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/510938/article/how-to-start-the-starfield-shattered-space-dlc/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Mission de l'histoire principale, peu après le début : elle suit les premières recherches d'artéfacts.", "en": "A main story mission, soon after the start: it follows the first artifact hunts."},
+      "spoiler": {"fr": "Va parler à Vladimir dans la station orbitale de Constellation, puis suis ses pistes.", "en": "Go and talk to Vladimir on Constellation's space station, then follow his leads."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/into-the-unknown-starfield/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476093/article/starfield-how-to-complete-into-the-unknown-quest-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Mission de l'histoire principale. Pour la lancer, parle à Walter Stroud à la Loge, puis suis-le à Neon.", "en": "A main story mission. To start it, talk to Walter Stroud at the Lodge, then follow him to Neon."},
+      "spoiler": {"fr": "Au club, la sécurité coûte 4 000 crédits, mais tu peux négocier. Une serrure de niveau novice t'attend en plus : garde un Digipick.", "en": "At the club, security costs 4,000 credits, but you can haggle. There is also a novice lock: keep a Digipick."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/all-that-money-can-buy-starfield/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/476291/article/starfield-how-to-complete-all-that-money-can-buy-quest-walkthrough/"}
       ]
     },
     {
@@ -79,6 +97,23 @@
       ]
     },
     {
+      "achievement": "21",
+      "tip": {"fr": "Mission de la Flotte écarlate, à peu près au milieu de sa série. Il faut t'infiltrer dans un vaisseau et y voler un appareil.", "en": "A Crimson Fleet mission, about halfway through its questline. You have to sneak onto a ship and steal a device."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-best-there-is-starfield/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-crimson-fleet-questline-all-missions-rewards/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "C'est la dernière mission de la Flotte écarlate. Elle se termine quel que soit le camp que tu as choisi.", "en": "This is the last Crimson Fleet mission. You can finish it whichever side you picked."},
+      "spoiler": {"fr": "Le choix se fait à la mission d'avant : donner le trésor de Kryx à la Flotte ou à l'UC SysDef.", "en": "The choice comes in the mission before: give Kryx's treasure to the Fleet or to UC SysDef."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/legacys-end-starfield/"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/starfield-crimson-fleet-questline-all-missions-rewards/"}
+      ]
+    },
+    {
       "achievement": "23",
       "tip": {"fr": "Ouvre le scanner sur une planète riche en ressources, puis pose la balise d'avant-poste sur un terrain plat.", "en": "Open the scanner on a planet rich in resources, then place the outpost beacon on flat ground."},
       "sources": [
@@ -121,12 +156,30 @@
       ]
     },
     {
+      "achievement": "40",
+      "tip": {"fr": "Elle ne se ramasse pas dans le décor : certains ennemis puissants de l'histoire la laissent en mourant. Le compteur est dans le menu des pouvoirs.", "en": "You won't find it lying around: some powerful enemies from the story drop it when they die. The counter is in the powers menu."},
+      "spoiler": {"fr": "Ce sont les Starborn. Ils apparaissent aussi en dehors des missions de l'histoire : affronte-les à chaque fois.", "en": "They are the Starborn. They also show up outside the story missions: fight them every time."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/war-of-angels-starfield/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/quantum-essence-starfield/"}
+      ]
+    },
+    {
       "achievement": "41",
       "tip": {"fr": "Tu n'es pas obligé de les acheter : détruis les moteurs d'un vaisseau ennemi, aborde-le, élimine l'équipage et assieds-toi aux commandes.", "en": "You don't have to buy them: destroy an enemy ship's engines, board it, take out the crew and sit in the pilot's seat."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/473988/article/starfield-how-to-steal-ships-piracy-guide/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-steal-ships-in-starfield/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/steal-ships-starfield/"}
+      ]
+    },
+    {
+      "achievement": "42",
+      "tip": {"fr": "Le premier t'attend dès le début, à la Loge, sur la table autour des artéfacts. Chacun donne aussi un bonus permanent.", "en": "The first one is waiting early on, at the Lodge, on the table around the artifacts. Each one also gives a permanent bonus."},
+      "spoiler": {"fr": "Un autre est à New Atlantis, dans la boutique Apex Electronics.", "en": "Another is in New Atlantis, in the Apex Electronics store."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/thirst-for-knowledge-starfield/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/473984/article/starfield-how-to-get-permanent-upgrades/"}
       ]
     },
     {

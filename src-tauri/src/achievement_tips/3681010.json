@@ -1,7 +1,7 @@
 {
   "appid": 3681010,
   "game": "Nioh 3",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_004": {"fr": "Voyage dans le temps", "en": "Wanderer in Time"},
     "ACH_005": {"fr": "Miroir guide", "en": "Guiding Mirror"},
@@ -255,6 +255,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-nioh-3-trophy-and-achievement-full-list-with-unlock-conditions/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/nioh-3-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_048",
+      "tip": {"fr": "Cette quête ne s'ouvre pas tout de suite : il faut d'abord terminer d'autres quêtes annexes.", "en": "This quest doesn't open right away: you first have to finish other side quests."},
+      "spoiler": {"fr": "Le fantôme t'attend à Kiyomizu, à l'époque Bakumatsu. Parle-lui, puis suis ses demandes jusqu'au tableau.", "en": "The ghost is waiting in Kiyomizu, in the Bakumatsu era. Talk to it, then follow its requests all the way to the painting."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/nioh-3/nioh-3-seeking-rare-yokai-unlocking-the-like-minded-friends-trophy/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/nioh-3-like-minded-friends-trophy-guide"}
       ]
     },
     {

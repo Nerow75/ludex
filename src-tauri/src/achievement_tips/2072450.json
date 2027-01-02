@@ -1,7 +1,7 @@
 {
   "appid": 2072450,
   "game": "Like a Dragon: Infinite Wealth",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "MAIN_STORY_1": {"fr": "De retour en action", "en": "Back in Action"},
     "MAIN_STORY_2": {"fr": "Poisson hors de l'eau", "en": "Fish Out of Water"},
@@ -28,6 +28,30 @@
     "RAINBOW": {"fr": "Au-delà de l'arc-en-ciel", "en": "Somewhere Over the Rainbow"}
   },
   "tips": [
+    {
+      "achievement": "SUBSTORY_A",
+      "tip": {"fr": "Plusieurs se font toutes seules avec l'histoire. Complète avec celles que tu croises entre deux chapitres.", "en": "Several of them happen on their own with the story. Make up the rest with the ones you come across between chapters."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/living-your-best-life-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
+    {
+      "achievement": "SUBSTORY_B",
+      "tip": {"fr": "Plusieurs se font toutes seules avec l'histoire. Complète avec celles que tu croises entre deux chapitres.", "en": "Several of them happen on their own with the story. Make up the rest with the ones you come across between chapters."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/living-your-best-life-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
+    {
+      "achievement": "SUBSTORY_C",
+      "tip": {"fr": "Il y en a 52 en tout, tu peux donc en laisser quelques-unes. Plusieurs se font toutes seules avec l'histoire.", "en": "There are 52 in all, so you can skip a few. Several of them happen on their own with the story."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/living-your-best-life-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
     {
       "achievement": "KASUGA_LEVEL_C",
       "tip": {"fr": "Refais les donjons : choisis le secteur dont le niveau conseillé est proche du tien.", "en": "Run the dungeons again: pick the sector whose recommended level is close to yours."},
@@ -91,6 +115,30 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-infinite-wealth-guide-how-to-unlock-all-poundmates"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-walkthroughs-for-every-substory"}
+      ]
+    },
+    {
+      "achievement": "BUKI_ROMAN_SEISAKUJO",
+      "tip": {"fr": "L'atelier s'ouvre tôt dans l'histoire. Mets de l'argent de côté pour payer ses améliorations : tout investir compte aussi pour une intrigue secondaire.", "en": "The workshop opens early in the story. Put money aside to pay for its upgrades: investing all the way also counts towards a substory."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/investing-in-the-future-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
+    {
+      "achievement": "SUJIMON_A",
+      "tip": {"fr": "Le Sujidex s'ouvre au chapitre 2, sans rien faire de spécial. Commence dès ce moment, il en faut beaucoup.", "en": "The Sujidex opens in chapter 2, with nothing special to do. Start right then, you need a lot of them."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sujimon-sensei-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
+      ]
+    },
+    {
+      "achievement": "SUJIMON_B",
+      "tip": {"fr": "Le Sujidex s'ouvre au chapitre 2, sans rien faire de spécial. Commence dès ce moment, il en faut beaucoup.", "en": "The Sujidex opens in chapter 2, with nothing special to do. Start right then, you need a lot of them."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sujimon-sensei-like-a-dragon-infinite-wealth/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15392-like-a-dragon-infinite-wealth-substories-guide-how-to-start-complete-all-substories"}
       ]
     },
     {

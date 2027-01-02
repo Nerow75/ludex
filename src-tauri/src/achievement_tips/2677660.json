@@ -1,7 +1,7 @@
 {
   "appid": 2677660,
   "game": "Indiana Jones and the Great Circle",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_0": {"fr": "L'Idole dorée", "en": "The Golden Idol"},
     "NEW_ACHIEVEMENT_1_1": {"fr": "Le cambriolage", "en": "The Break-In"},
@@ -84,6 +84,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Il y en a dix. L'histoire t'en fait photographier quatre, les six autres sont à chercher toi-même.", "en": "There are ten. The story has you photograph four, the other six are yours to find."},
+      "spoiler": {"fr": "Il te faut l'appareil photo. Deux exemples : sur la fontaine de la cour du Belvédère, et sur le balcon en haut de l'échafaudage au sud de cette cour. Certaines quêtes, comme Le prêtre fou, ouvrent les zones où se cachent les dernières.", "en": "You need the camera. Two examples: on the fountain in the Belvedere Courtyard, and on the balcony at the top of the scaffolding south of that courtyard. Some quests, such as The Mad Priest, open the areas where the last ones hide."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/indiana-jones-and-the-great-circle/indiana-jones-and-the-great-circle-secret-of-giants-how-to-unlock-the-path-of-junia-trophy/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521945/article/indiana-jones-and-the-great-circle-the-secret-of-giants-fieldwork-walkthrough-all-strange-inscription-locations/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_15",
       "tip": {"fr": "Un des mystères n'apparaît qu'à la fin d'une quête annexe : termine-les toutes avant de chercher ce qui manque.", "en": "One of the mysteries only shows up at the end of a side quest: finish them all before hunting for what is missing."},
       "spoiler": {"fr": "Avec la clé de Giuliana, redescends d'un étage dans la tour Borgia et sors sur le balcon. Le coffre s'ouvre avec 5873.", "en": "With Giuliana's Key, go down one floor in the Borgia Tower and step out on the balcony. The safe opens with 5873."},
@@ -154,6 +163,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_2_0",
+      "tip": {"fr": "Cette quête s'ouvre très tôt dans la première grande zone. Fouille les tentes militaires et lis ce que tu y trouves.", "en": "This quest opens very early in the first large area. Search the military tents and read what you find."},
+      "spoiler": {"fr": "Lis le rapport de vol dans la tente juste devant la bibliothèque apostolique. Parle ensuite au professeur Savage, puis libère Sidney dans la caserne.", "en": "Read the theft report in the tent right outside the Apostolic Library. Then talk to Professor Savage and free Sidney from the barracks."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/indiana-jones-and-the-great-circle/indiana-jones-and-the-great-circle-a-savage-discovery-side-quest-and-trophy/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/521063/article/indiana-jones-and-the-great-circle-a-savage-discovery-fieldwork-walkthrough/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_1",
       "tip": {"fr": "Une alliée te donne rendez-vous pour lancer cette quête. Elle demande ensuite de traverser un musée surveillé.", "en": "An ally asks you to meet them to start this quest. It then takes you through a guarded museum."},
       "spoiler": {"fr": "Retrouve Gina à la chapelle Sixtine, puis passe par l'aile du musée jusqu'à la tour Borgia.", "en": "Meet Gina at the Sistine Chapel, then go through the Museum Wing to the Borgia Tower."},
@@ -187,6 +205,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/527015/article/indiana-jones-and-the-great-circle-the-kid-who-vanished-fieldwork-walkthrough/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/khmer-pipeworks-puzzle-solution-indiana-jones-and-the-great-circle/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_6",
+      "tip": {"fr": "C'est une quête facultative. Elle s'ouvre en parlant à une personne dans un village, une fois l'histoire assez avancée.", "en": "This is an optional quest. It opens by talking to someone in a village, once the story is far enough along."},
+      "spoiler": {"fr": "Parle à Pailin au village de Khaimuk Saksit, puis suis les explosions. Sur les socles tournants, aligne les symboles avec les clés qu'on te donne.", "en": "Talk to Pailin in Khaimuk Saksit Village, then follow the explosions. On the rotating pedestals, line up the symbols with the keys you are given."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/indiana-jones-and-the-great-circle/indiana-jones-and-the-great-circle-a-study-in-fear-side-quest-and-trophy/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/527028/article/indiana-jones-and-the-great-circle-a-study-in-fear-fieldwork-walkthrough/"}
       ]
     },
     {

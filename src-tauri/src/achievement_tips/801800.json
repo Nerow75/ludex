@@ -1,7 +1,7 @@
 {
   "appid": 801800,
   "game": "Atomfall",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "01": {"fr": "Porte dérobée", "en": "Back Door"},
     "02": {"fr": "Extraction d'urgence", "en": "Emergency Extraction"},
@@ -91,6 +91,51 @@
       ]
     },
     {
+      "achievement": "07",
+      "tip": {"fr": "Cela vient avec l'histoire : c'est le premier grand lieu que le jeu te demande de trouver.", "en": "This comes with the story: it is the first big place the game asks you to find."},
+      "spoiler": {"fr": "Il y a plusieurs entrées. Celle de Slatten Dale est dans les hauteurs, au nord-est de la carte.", "en": "There are several entrances. The Slatten Dale one is up on the hill, in the north-east of the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/atomfall-trophy-list-how-to-unlock-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "08",
+      "tip": {"fr": "Il te faut une source d'énergie assez rare. Des marchands en échangent, et les gros robots en portent une.", "en": "You need a rather rare power source. Some traders barter for it, and the big robots carry one."},
+      "spoiler": {"fr": "C'est une batterie atomique, à insérer dans le générateur. Chaque entrée de l'échangeur mène à des banques différentes.", "en": "It is an atomic battery, to slot into the generator. Each Interchange entrance leads to different Data Stores."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/best-ways-to-find-atomic-battery-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "09",
+      "tip": {"fr": "Il te faut une source d'énergie assez rare. Des marchands en échangent, et les gros robots en portent une.", "en": "You need a rather rare power source. Some traders barter for it, and the big robots carry one."},
+      "spoiler": {"fr": "C'est une batterie atomique, à insérer dans le générateur. Chaque entrée de l'échangeur mène à des banques différentes.", "en": "It is an atomic battery, to slot into the generator. Each Interchange entrance leads to different Data Stores."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/best-ways-to-find-atomic-battery-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "Il te faut une source d'énergie assez rare. Des marchands en échangent, et les gros robots en portent une.", "en": "You need a rather rare power source. Some traders barter for it, and the big robots carry one."},
+      "spoiler": {"fr": "C'est une batterie atomique, à insérer dans le générateur. Chaque entrée de l'échangeur mène à des banques différentes.", "en": "It is an atomic battery, to slot into the generator. Each Interchange entrance leads to different Data Stores."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/best-ways-to-find-atomic-battery-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Il te faut une source d'énergie assez rare. Des marchands en échangent, et les gros robots en portent une.", "en": "You need a rather rare power source. Some traders barter for it, and the big robots carry one."},
+      "spoiler": {"fr": "C'est une batterie atomique, à insérer dans le générateur. Chaque entrée de l'échangeur mène à des banques différentes.", "en": "It is an atomic battery, to slot into the generator. Each Interchange entrance leads to different Data Stores."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/best-ways-to-find-atomic-battery-in-atomfall/"}
+      ]
+    },
+    {
       "achievement": "12",
       "tip": {"fr": "Cet outil ouvre des portes et coupe des machines partout dans le monde : va le chercher tôt, mais bien équipé.", "en": "This tool opens doors and shuts down machines all over the world: get it early, but go well equipped."},
       "spoiler": {"fr": "Dans Skethermoor, prends la carte « Windfall » sur le corps au fond du « Protocol Workshop », en rampant par l'ouverture. Elle ouvre la caisse du « Protocol Field Station ».", "en": "In Skethermoor, take the Windfall Keycard from the body at the back of the Protocol Workshop, crawling through the gap. It opens the crate in the Protocol Field Station."},
@@ -109,6 +154,36 @@
       ]
     },
     {
+      "achievement": "15",
+      "tip": {"fr": "Il te faut le détecteur de métaux, et tu peux l'avoir dès les premières minutes, à Slatten Dale.", "en": "You need the metal detector, and you can have it within the first minutes, in Slatten Dale."},
+      "spoiler": {"fr": "Va aux Slate Mine Caves, à l'ouest : Reg Stansfield l'échange contre quelques objets. Un autre se ramasse sur un corps, dans l'eau, juste à côté.", "en": "Go to the Slate Mine Caves, in the west: Reg Stansfield trades it for a few items. Another one is on a body, in the water, close by."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-how-to-get-the-metal-detector-early"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533090/article/atomfall-where-to-find-the-flashlight-metal-detector-tools/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/how-to-get-the-metal-detector-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "16",
+      "tip": {"fr": "Il te faut le détecteur de métaux, et tu peux l'avoir dès les premières minutes, à Slatten Dale.", "en": "You need the metal detector, and you can have it within the first minutes, in Slatten Dale."},
+      "spoiler": {"fr": "Va aux Slate Mine Caves, à l'ouest : Reg Stansfield l'échange contre quelques objets. Un autre se ramasse sur un corps, dans l'eau, juste à côté.", "en": "Go to the Slate Mine Caves, in the west: Reg Stansfield trades it for a few items. Another one is on a body, in the water, close by."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-how-to-get-the-metal-detector-early"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533090/article/atomfall-where-to-find-the-flashlight-metal-detector-tools/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/how-to-get-the-metal-detector-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Chaque région a les siens. Parle à tout le monde : certains sont cachés dans des grottes ou des mines.", "en": "Each region has its own. Talk to everyone: some are hidden in caves or mines."},
+      "spoiler": {"fr": "Par exemple Reg Stansfield dans les Slate Mine Caves à Slatten Dale, et Mother Jago à la vieille mine de Casterfell Woods.", "en": "For example Reg Stansfield in the Slate Mine Caves in Slatten Dale, and Mother Jago at the Old Mine in Casterfell Woods."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/all-trader-locations-in-atomfall/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-how-to-get-the-metal-detector-early"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-endings-how-to-get-all-endings"}
+      ]
+    },
+    {
       "achievement": "21",
       "tip": {"fr": "Il faut des stimulants d'entraînement pour payer les compétences, et des manuels pour en débloquer de nouvelles. Fouille bien les bunkers et les pièces fermées.", "en": "You need Training Stimulants to pay for skills, and manuals to unlock new ones. Search bunkers and locked rooms carefully."},
       "spoiler": {"fr": "Un manuel facile : celui des consommables, dans la chambre fermée de la boulangerie de Wyndham. La clé est au garage du village.", "en": "An easy manual: Consumables, in the locked bedroom of the Wyndham bakery. The key is in the village garage."},
@@ -118,11 +193,36 @@
       ]
     },
     {
+      "achievement": "24",
+      "tip": {"fr": "Il y en a quinze, tous à Wyndham Village. Casse-les au corps à corps : un petit cri confirme que c'est compté.", "en": "There are fifteen, all in Wyndham Village. Smash them with a melee weapon: a little squeal confirms it counts."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/atomfall-all-15-gnome-locations-the-orna-mental-trophy/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/atomfall-all-garden-gnomes-locations"}
+      ]
+    },
+    {
       "achievement": "26",
       "tip": {"fr": "Apprends la compétence d'armurier grâce au manuel d'artisanat. Chaque amélioration fusionne deux armes de même état : de rouillée à standard, puis de standard à impeccable. Garde donc tes doubles.", "en": "Learn the Gunsmith skill from the crafting manual. Each upgrade merges two guns in the same condition: rusty to stock, then stock to pristine. So keep your duplicates."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/533328/article/atomfall-how-to-upgrade-guns-stock-pristine-weapons/"},
         {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-upgrade-weapons-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Vise le point faible pour l'arrêter un moment, puis cours dans son dos et appuie pour lui retirer sa source d'énergie.", "en": "Hit the weak spot to stop it for a moment, then run behind it and pull out its power source."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533561/article/atomfall-how-to-complete-the-game-normal-ending-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/how-to-kill-bard-robots-in-atomfall/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Il te faut d'abord cet outil, caché dans la région de Skethermoor. Ensuite, sers-t'en sur chaque boîtier que tu croises.", "en": "You need that tool first, hidden in the Skethermoor region. Then use it on every junction box you come across."},
+      "spoiler": {"fr": "Prends la carte Windfall sur un corps au Protocol Workshop, puis ouvre la caisse du Protocol Field Station.", "en": "Take the Windfall keycard from a body in the Protocol Workshop, then open the crate in the Protocol Field Station."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/533324/article/atomfall-where-to-find-the-signal-redirector-tool/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/atomfall/atomfall-where-to-find-a-signal-redirector-reverse-the-polarity/"}
       ]
     }
   ]

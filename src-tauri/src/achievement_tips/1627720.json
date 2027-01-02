@@ -1,7 +1,7 @@
 {
   "appid": 1627720,
   "game": "Lies of P",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "LOP_102": {"fr": "Real boy : They all lived happily ever after", "en": "Real boy : They all lived happily ever after"},
     "LOP_103": {"fr": "Free from the puppet string", "en": "Free from the puppet string"},
@@ -98,6 +98,16 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lies-of-p-all-record-locations-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-records"}
+      ]
+    },
+    {
+      "achievement": "LOP_115",
+      "missable": true,
+      "tip": {"fr": "Il y en a 17, dont deux connus dès le départ. Reparle aux habitants de l'hôtel après chaque boss, et va au bout des quêtes annexes.", "en": "There are 17, two of them known from the start. Talk to the people at the hotel again after each boss, and see the side quests through."},
+      "spoiler": {"fr": "Le plus facile à rater vient de Julian : à la fin de sa quête, dis-lui que le message parlait d'amour. Antonia en donne plusieurs à l'hôtel, dont un après le boss du chapitre 8.", "en": "The easiest to miss comes from Julian: at the end of his quest, tell him the message spoke of love. Antonia gives several at the hotel, including one after the chapter 8 boss."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/learning-about-emotions-lies-of-p/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lies-of-p-all-gestures"}
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "appid": 1196590,
   "game": "Resident Evil Village",
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "hidden": {
     "1": {"fr": "Bienvenue en enfer", "en": "Not Lycan This..."},
     "2": {"fr": "Noblesse oblige", "en": "Four Lords"},
@@ -275,6 +275,16 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-village-challenge-achievement-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-trophies-and-how-to-unlock-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "36",
+      "tip": {"fr": "Il y en a vingt dans toute l'histoire. Un coup de couteau suffit quand elles sont à portée, garde tes balles pour les autres.", "en": "There are twenty across the whole story. A knife swing is enough when they are within reach, save your bullets for the others."},
+      "spoiler": {"fr": "La dernière est tout près de la fin : juste après une scène où tu joues quelqu'un d'autre, regarde tout de suite à droite, derrière des pointes.", "en": "The last one is very near the end: right after a scene where you play as someone else, look right straight away, behind some spikes."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/resident-evil-village-all-goats-of-warding-locations-list-heretic-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-village-all-goats-of-warding-locations"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/resident-evil-8-village-goats-of-warding-locations/"}
       ]
     },
     {
