@@ -1,0 +1,222 @@
+{
+  "appid": 1564790,
+  "game": "Submachine: Legacy",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "monolith_01",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 5, puis reprends le chapitre 1.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 5, then continue chapter 1."},
+      "spoiler": {"fr": "Après la pièce de la radio, à droite, insère un micro-stabilisateur et prends le portail. Descends, puis va à droite.", "en": "Past the radio room, to the right, insert a micro stabiliser and take the portal. Go down, then right."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_02",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 4, puis reprends le chapitre 2.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 4, then continue chapter 2."},
+      "spoiler": {"fr": "Va au bout du tunnel du chantier de fouilles et prends le portail. Descends, à gauche, monte, insère tes micro-stabilisateurs. Portail suivant : à gauche, insères-en encore, puis le dernier portail.", "en": "Go to the end of the dig tunnel and take the portal. Down, left, up, insert your micro stabilisers. Next portal: left, insert more, then the last portal."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_03",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 2, puis reprends le chapitre 3.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 2, then continue chapter 3."},
+      "spoiler": {"fr": "Il n'y a pas de chemin fixe : marche au hasard jusqu'à voir un portail, prends-le, puis continue au hasard.", "en": "There is no set path: wander at random until you see a portal, take it, then wander again."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_04",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 3, puis reprends le chapitre 4.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 3, then continue chapter 4."},
+      "spoiler": {"fr": "Secteur 529 : portail à gauche, appuie sur le bouton. Puis 001, le Lab : à droite, ouvre la porte et la trappe, et pose cinq micro-stabilisateurs.", "en": "Section 529: portal on the left, press the button. Then 001, the Lab: go right, open the door and the hatch, and use five micro stabilisers."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_05",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 6, puis reprends le chapitre 4.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 6, then continue chapter 4."},
+      "spoiler": {"fr": "Dans l'Ancient Section, descends, puis va à droite. Cinq micro-stabilisateurs ouvrent le portail.", "en": "In the Ancient Section, go down, then right. Five micro stabilisers open the portal."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_06",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 7, puis reprends le chapitre 5.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 7, then continue chapter 5."},
+      "spoiler": {"fr": "À droite, prends la clé de secours dans l'armoire. Va ensuite tout à gauche, ouvre la porte et pose cinq micro-stabilisateurs.", "en": "On the right, take the emergency key from the cabinet. Then go all the way left, open the door and use five micro stabilisers."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_07",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 5, puis reprends le chapitre 5.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 5, then continue chapter 5."},
+      "spoiler": {"fr": "Tourne le petit cadran de la Charger Room (01), puis va à l'Ancient Section Digout (21) : un passage fermé s'est ouvert, le portail est au bout.", "en": "Turn the small dial in the Charger Room (01), then go to the Ancient Section Digout (21): a closed passage is now open, with the portal at the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_08",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 2, puis reprends le chapitre 6.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 2, then continue chapter 6."},
+      "spoiler": {"fr": "À gauche du point de départ, l'image de Thot te téléporte. Le portail est juste là.", "en": "To the left of where you start, the image of Thoth teleports you. The portal is right there."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_10",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 3, puis reprends le chapitre 7.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 3, then continue chapter 7."},
+      "spoiler": {"fr": "Retourne aux docks, en bas du laboratoire de Liz. Prends deux portails de suite, puis monte.", "en": "Go back to the docks, below Liz's lab. Take two portals in a row, then go up."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_11",
+      "tip": {"fr": "Après la fin du jeu : au chapitre 9, mets le Navigator sur la couche 5, puis reprends le chapitre 8.", "en": "After finishing the game: in chapter 9, set the Navigator to Layer 5, then continue chapter 8."},
+      "spoiler": {"fr": "Juste à gauche de l'arche de départ : pose cinq micro-stabilisateurs, prends le portail, puis va à gauche.", "en": "Just left of the starting archway: use five micro stabilisers, take the portal, then go left."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_13",
+      "tip": {"fr": "Au chapitre 10, garde les cinq micro-stabilisateurs et la pile AAA. Il est dans la zone The Cliffs.", "en": "In chapter 10, keep the five micro stabilisers and the AAA battery. It is in the area called The Cliffs."},
+      "spoiler": {"fr": "Mets la pile dans son emplacement aux North Garden Docks : la porte S3C des Cliffs s'ouvre. Pose tes cinq micro-stabilisateurs dans le couloir, prends le portail au bout.", "en": "Put the battery in its slot at the North Garden Docks: the S3C door in The Cliffs opens. Use your five micro stabilisers along the hallway, take the portal at the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_14",
+      "tip": {"fr": "Au chapitre 10, il te faut le stabilisateur de karma et tous les cubes de pierre.", "en": "In chapter 10, you need the karma stabiliser and every stone cube."},
+      "spoiler": {"fr": "Au sous-sol, devant la machine aux anneaux, utilise le stabilisateur. Prends le portail, pose les cubes dans les trous des grilles, puis prends le nouveau portail.", "en": "In the basement, at the machine with the hoops, use the stabiliser. Take the portal, put the cubes into the gaps in the grids, then take the new portal."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_15",
+      "tip": {"fr": "Il est dans la tombe facultative The Future, avec le Navigator sur la couche 2.", "en": "It is in the optional tomb The Future, with the Navigator set to Layer 2."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_16",
+      "tip": {"fr": "Il est dans la tombe facultative The Ruin. Garde un briquet et trouve trois clés en forme de joyau.", "en": "It is in the optional tomb The Ruin. Keep a lighter and find three jewel keys."},
+      "spoiler": {"fr": "Pose les trois clés sur les pierres, descends, prends le portail et monte.", "en": "Put the three keys on the stones, go down, take the portal and go up."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "monolith_17",
+      "tip": {"fr": "Il est dans la tombe facultative The Sand. Ramasse chaque jadéite, topaze et plaque de Bacab.", "en": "It is in the optional tomb The Sand. Pick up every jadeite, topaz and Bacab plate."},
+      "spoiler": {"fr": "Sur la table ronde, pose d'abord les jadéites, puis les topazes, puis les plaques de Bacab. Prends le portail, monte, puis va à gauche.", "en": "On the round base, place the jadeites first, then the topazes, then the Bacab plates. Take the portal, go up, then left."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    },
+    {
+      "achievement": "chapter_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/submachine-legacy-100-full-walkthrough-guide-chapters-1-10.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/submachinelegacy.aspx"}
+      ]
+    }
+  ]
+}

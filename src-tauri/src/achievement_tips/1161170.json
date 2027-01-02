@@ -1,0 +1,184 @@
+{
+  "appid": 1161170,
+  "game": "The Rewinder",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_DEATH": {"fr": "Because I could not stop for Death", "en": "Because I could not stop for Death"},
+    "ACH_YING_FLASHBACK": {"fr": "The things which I have seen", "en": "The things which I have seen"},
+    "ACH_ZHIYIN": {"fr": "The One that Understands my Sound", "en": "The One that Understands my Sound"},
+    "ACH_SCHOLAR": {"fr": "The Scholar", "en": "The Scholar"},
+    "ACH_PRANKSTER": {"fr": "The Prankster", "en": "The Prankster"},
+    "ACH_MISTY_MOUNTAIN": {"fr": "To Stories and Beyond", "en": "To Stories and Beyond"},
+    "ACH_VICTORY": {"fr": "From Prey to Predator", "en": "From Prey to Predator"},
+    "ACH_BOSS_TALK": {"fr": "Love and War", "en": "Love and War"},
+    "ACH_SHRINE_ANSWER": {"fr": "Family Man", "en": "Family Man"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_START_GAME",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_LEVEL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SECOND_LEVEL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_THIRD_LEVEL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ZHUXI_MOUNTAIN",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIFTH_LEVEL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEATH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_YING_FLASHBACK",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_HOMETOWN",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_END",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ZHIYIN",
+      "missable": true,
+      "tip": {"fr": "Il se joue au chapitre 3, dans un souvenir, et se voit plus tard. Raté ? La fin du jeu te laisse rejouer chaque chapitre.", "en": "It is decided in chapter 3, inside a memory, and shows up later. Missed it? Once the game is done, you can replay any chapter."},
+      "spoiler": {"fr": "Dans le rêve de Willow, fais en sorte que Faith arrive à temps pour voir le spectacle. Retrouve-la ensuite à l'entrée du village de Bamboo Brook.", "en": "In Willow's dream, make sure Faith arrives in time to see the show. Then meet her near the entrance of Bamboo Brook Village."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLOWERS",
+      "tip": {"fr": "Douze fleurs, à suivre dans la galerie. Deux s'excluent au chapitre 2 : il faut rejouer le souvenir du charpentier avec l'autre issue.", "en": "Twelve flowers, tracked in the gallery. Two rule each other out in chapter 2: replay the carpenter's memory with the other outcome."},
+      "spoiler": {"fr": "Les plus faciles à oublier : Cavernshine, tout à gauche après le premier autel ; Camillia, tout à droite du lac gelé ; Monotropa, derrière le fantôme sans tête, une fois son crâne rendu ; Morning Glory, donnée par l'érudit du marché.", "en": "The easiest to miss: Cavernshine, far left after the first shrine; Camillia, far right of the frozen lake; Monotropa, behind the headless ghost once you return the skull; Morning Glory, given by the scholar in the market."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SIXTH_LEVEL",
+      "tip": {"fr": "Il faut d'abord les douze fleurs. Parle ensuite au Tree Sage, puis termine le souvenir qu'il te confie.", "en": "You need all twelve flowers first. Then talk to the Tree Sage and finish the memory you receive."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_FAST_FORWARD",
+      "tip": {"fr": "Dans n'importe quel souvenir, appuie sur la touche d'avance rapide (F par défaut).", "en": "In any memory level, press the fast forward key (F by default)."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_PERFECT_PITCH",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SCHOLAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRANKSTER",
+      "tip": {"fr": "Au chapitre 1, ne prends pas la première boisson venue : regarde ce qu'il y a dehors, près du salon de thé.", "en": "In chapter 1, do not settle for the first drink you find: look at what stands outside, near the tea shop."},
+      "spoiler": {"fr": "Remplis ta jarre à la réserve d'eau devant le salon de thé, puis offre ce vin coupé d'eau au temple.", "en": "Top up your jar at the water tank outside the tea shop, then offer that watered-down liquor at the temple."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SAVIOR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOG",
+      "tip": {"fr": "Au chapitre 1, caresse le chien qui dort près du salon de thé.", "en": "In chapter 1, pet the dog sleeping near the tea shop."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_VICTORY",
+      "missable": true,
+      "tip": {"fr": "L'ordre des objets posés de gauche à droite décide de tout. La suite exacte est dans le spoiler.", "en": "The order of the items placed from left to right decides everything. The exact sequence is in the spoiler."},
+      "spoiler": {"fr": "Gel, explosion, gel, explosion, parchemin, jade, gel.", "en": "Freeze, explosion, freeze, explosion, scroll, jade, freeze."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12720-the-rewinder.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/rewinder.aspx"}
+      ]
+    }
+  ]
+}

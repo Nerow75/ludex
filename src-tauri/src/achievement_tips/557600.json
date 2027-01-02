@@ -1,0 +1,62 @@
+{
+  "appid": 557600,
+  "game": "Gorogoa",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_CLOCK_0": {"fr": "Vrai Faux", "en": "Right Wrong"},
+    "ACHIEVEMENT_ROCK_0": {"fr": "Premier essai", "en": "First Try"},
+    "ACHIEVEMENT_CLICKS_0": {"fr": "Dextérité", "en": "Dexterity"},
+    "ACHIEVEMENT_SPEED_0": {"fr": "Mais pourquoi ?", "en": "But Why?"},
+    "ACHIEVEMENT_DEMO": {"fr": "L'ancien c'est nouveau", "en": "Old is New"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_FRUIT_0",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133341/article/gorogoa-walkthrough-chapter-1-bowl-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_FRUIT_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133341/article/gorogoa-walkthrough-chapter-1-bowl-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_FRUIT_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133341/article/gorogoa-walkthrough-chapter-1-bowl-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_FRUIT_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133341/article/gorogoa-walkthrough-chapter-1-bowl-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_FRUIT_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133341/article/gorogoa-walkthrough-chapter-1-bowl-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_GAME_0",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/133601/article/gorogoa-walkthrough-chapter-6-purple-complete-puzzle-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gorogoa.aspx"}
+      ]
+    }
+  ]
+}
