@@ -1,7 +1,7 @@
 {
   "appid": 892970,
   "game": "Valheim",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Arrived": {"fr": "Me voilà !", "en": "I Have Arrived!"},
     "FirstDeath": {"fr": "La première, mais pas la dernière", "en": "The First of Many"},
@@ -55,6 +55,22 @@
       ]
     },
     {
+      "achievement": "AllMiniBosses",
+      "tip": {"fr": "Il y a cinq miniboss en tout. Plusieurs se cachent dans des donjons : ceux de la marchande Hildir se marquent sur ta carte quand tu la trouves dans les prairies.", "en": "There are five minibosses in all. Several hide in dungeons: those of the merchant Hildir get marked on your map once you find her in the meadows."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "FirstDeath",
+      "tip": {"fr": "Il viendra tout seul, tôt ou tard : il suffit de mourir une fois.", "en": "It will come by itself, sooner or later: you just need to die once."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
       "achievement": "Boss1Eikthyr",
       "tip": {"fr": "Le premier boss, donc le bon pour commencer. Il n'apparaît que si tu déposes la bonne offrande sur son autel.", "en": "The first boss, so a good one to start with. It only appears if you place the right offering on its altar."},
       "spoiler": {"fr": "Dépose deux trophées de cerf sur l'autel des prairies.", "en": "Place two deer trophies on the altar in the Meadows."},
@@ -62,6 +78,16 @@
         {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-beat-eikthyr-valheim/"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/valheim/how-to-summon-and-beat-eikthyr/"}
+      ]
+    },
+    {
+      "achievement": "Boss2Elder",
+      "tip": {"fr": "C'est un boss de l'histoire, dans la deuxième région. Viens avec un arc et beaucoup de flèches de feu.", "en": "This is a story boss, in the second region. Bring a bow and plenty of fire arrows."},
+      "spoiler": {"fr": "Il s'appelle avec trois graines anciennes, dans la Forêt noire. Le feu lui fait très mal, et les piliers de l'autel te cachent pendant que tu tires.", "en": "You summon it with three Ancient Seeds, in the Black Forest. Fire hurts it a lot, and the altar's pillars hide you while you shoot."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-beat-the-elder/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/valheim-how-to-beat-the-elder-boss/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/valheim/fighting-the-elder-in-valheim"}
       ]
     },
     {
@@ -74,12 +100,69 @@
       ]
     },
     {
+      "achievement": "Boss4Moder",
+      "tip": {"fr": "C'est un boss de la montagne. Prépare de quoi résister au froid, et pas mal d'allers-retours à pied.", "en": "This is a mountain boss. Get something to resist the cold, and expect several trips on foot."},
+      "spoiler": {"fr": "Il faut poser trois œufs de dragon sur l'autel. Ils sont très lourds et ne passent pas les portails : range-les dans un coffre près de l'autel, puis appelle le boss.", "en": "You place three dragon eggs on the altar. They are very heavy and can't go through portals: store them in a chest near the altar, then summon the boss."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217394/article/valheim-how-to-summon-all-the-bosses-in-the-game-so-far-key-items-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-summon-moder-valheim/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-beat-moder-valheim/"}
+      ]
+    },
+    {
       "achievement": "Boss5Yagluth",
       "tip": {"fr": "Son autel se trouve dans les plaines, et les créatures du coin portent ce qu'il faut offrir.", "en": "Its altar is in the Plains, and the local creatures carry what you need to offer."},
       "spoiler": {"fr": "Il faut cinq totems de gobelin des plaines.", "en": "It takes five Fuling Totems."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-summon-yagluth-valheim/"}
+      ]
+    },
+    {
+      "achievement": "Boss6Queen",
+      "tip": {"fr": "C'est le boss des terres brumeuses. Sa porte est scellée : la clé se fabrique avec neuf morceaux.", "en": "This is the boss of the misty lands. Its door is sealed: the key is crafted from nine pieces."},
+      "spoiler": {"fr": "Les neuf fragments sont dans les mines infestées. Explores-en plusieurs, puis assemble la clé à une table de galdr.", "en": "The nine fragments are in the Infested Mines. Explore several of them, then put the key together at a Galdr Table."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/433202/article/valheim-how-to-summon-fight-the-queen-mistlands-boss-location/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/valheim/the-queen-in-valheim"}
+      ]
+    },
+    {
+      "achievement": "Boss7Fader",
+      "tip": {"fr": "C'est le boss des terres de cendres. Il n'a pas de point faible : viens avec ton meilleur équipement.", "en": "This is the boss of the ashen lands. It has no weakness: bring your best gear."},
+      "spoiler": {"fr": "Pour l'appeler, il faut trois cloches, à poser autour de son autel puis à faire sonner.", "en": "To summon it, you need three bells, placed around its altar and then rung."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-fader-boss-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-recipes-and-materials-version-1-0-20-ores-food-altar-offerings-and-more/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/valheim/what-is-the-ashlands-biome-in-valheim"}
+      ]
+    },
+    {
+      "achievement": "Boss8FrozenKing",
+      "tip": {"fr": "C'est le dernier boss du jeu. Il demande trois offrandes, et chacune est longue à gagner.", "en": "This is the last boss of the game. It asks for three offerings, and each one takes a while to earn."},
+      "spoiler": {"fr": "Il faut trois sangs maléfiques (en anglais : Malicious Blood), à poser sur le bol étrange du Grand Nord.", "en": "You need three Malicious Blood, placed in the Strange Bowl of the Deep North."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-open-the-aesir-passage-and-summon-kall-fimbulbringer/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-recipes-and-materials-version-1-0-20-ores-food-altar-offerings-and-more/"}
+      ]
+    },
+    {
+      "achievement": "DeathByObliterator",
+      "tip": {"fr": "Il faut mourir à cause d'une machine que l'on construit soi-même. Mets ton équipement dans un coffre avant.", "en": "You need to die because of a machine you build yourself. Put your gear in a chest first."},
+      "spoiler": {"fr": "C'est l'incinérateur qui détruit les objets. Il se fabrique avec une pierre de foudre, vendue par Haldor. Mets-le en marche et reste collé à lui.", "en": "It is the Obliterator, which destroys items. You craft it with a Thunder Stone, sold by Haldor. Turn it on and stay right next to it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-thunderstone/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/valheim-thunder-stone/"}
+      ]
+    },
+    {
+      "achievement": "DeathByTree",
+      "tip": {"fr": "Coupe un arbre et laisse le tronc te tomber dessus. Fais-le en début de partie, quand tu as peu de vie et rien à perdre.", "en": "Cut down a tree and let the trunk fall on you. Do it early on, when you have little health and nothing to lose."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
       ]
     },
     {
@@ -179,6 +262,53 @@
       ]
     },
     {
+      "achievement": "GrindComfort",
+      "tip": {"fr": "Un seul meuble compte par famille : inutile d'empiler les tapis. Pose le meilleur lit, siège, tapis, table, bannière et foyer, tous près de toi, dans un abri.", "en": "Only one piece counts per family: no use stacking rugs. Place the best bed, seat, rug, table, banner and hearth, all close to you, in a shelter."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-comfort-items/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/valheim/valheim-comfort-explained"},
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "SailEdge",
+      "tip": {"fr": "Prends un bateau dont tu n'as plus besoin, vide tes poches, et navigue tout droit jusqu'au bout de la carte.", "en": "Take a boat you no longer need, empty your pockets, and sail straight to the edge of the map."},
+      "spoiler": {"fr": "Tu tombes dans le vide et tu meurs : c'est normal, c'est ce qui valide le succès.", "en": "You fall off and die: that's expected, it is what unlocks the achievement."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-how-to-get-every-hidden-achievement/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindTreasure",
+      "tip": {"fr": "Cherche les pierres qui dépassent du sol dans les prairies et creuse autour. Un objet laissé par un boss rend la recherche bien plus rapide.", "en": "Look for stones sticking out of the ground in the meadows and dig around them. An item dropped by a boss makes the search much faster."},
+      "spoiler": {"fr": "C'est l'os à vœux du boss des marais : il brille et sonne quand un trésor est proche.", "en": "It is the Wishbone from the swamp boss: it sparkles and beeps when a treasure is close."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/valheim-guide-how-to-find-buried-treasure-and-build-the-artisan-table"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/217394/article/valheim-how-to-summon-all-the-bosses-in-the-game-so-far-key-items-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindLeviathan",
+      "tip": {"fr": "Loin en mer, cherche une petite île un peu étrange et mine ce qui pousse dessus. Remonte vite sur ton bateau.", "en": "Far out at sea, look for a small, slightly odd island and mine what grows on it. Get back on your boat quickly."},
+      "spoiler": {"fr": "C'est un Léviathan. Le miner le réveille, et il plonge peu après.", "en": "It is a Leviathan. Mining it wakes it up, and it dives shortly after."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-leviathan/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/abyssal-barnacle-and-craft-abyssal-harpoon-valheim/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
+      "achievement": "GrindFish",
+      "tip": {"fr": "Il y a douze espèces à pêcher. La canne et les appâts s'achètent chez le marchand Haldor, dans la Forêt noire.", "en": "There are twelve kinds to catch. The rod and bait are sold by the merchant Haldor, in the Black Forest."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-fishing/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/valheim/how-to-fish-in-valheim"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
       "achievement": "ExploreNSEW",
       "tip": {"fr": "Il faut aller jusqu'aux bords du monde, au nord, au sud, à l'est et à l'ouest. Coche chaque bord atteint.", "en": "You have to reach the edges of the world, north, south, east and west. Tick off each edge."},
       "sources": [
@@ -195,6 +325,14 @@
       ]
     },
     {
+      "achievement": "AllItemCraft",
+      "tip": {"fr": "Ta progression ne compte que depuis la version 1.0. Évite les commandes de triche : elles peuvent bloquer les succès du personnage.", "en": "Your progress only counts since version 1.0. Stay away from cheat commands: they can block the character's achievements."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"}
+      ]
+    },
+    {
       "achievement": "KingsQueens",
       "tip": {"fr": "Rien de nouveau à faire : il se débloque quand tu as tous les succès nommés dans le texte.", "en": "Nothing new to do: it unlocks once you have every achievement named in its text."},
       "sources": [
@@ -208,6 +346,15 @@
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/all-valheim-1-0-achievements-and-how-to-get-them/"},
         {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"}
+      ]
+    },
+    {
+      "achievement": "SoloBoss",
+      "tip": {"fr": "Fais-le avec le premier boss du jeu, le plus facile : deux trophées de cerf suffisent pour l'appeler.", "en": "Do it with the first boss of the game, the easiest one: two deer trophies are enough to summon it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/valheim-1-0-achievements-and-how-to-get-all-53-of-them/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-summon-first-boss-valheim/"},
+        {"name": "VGKami", "url": "https://vgkami.com/all-valheim-bosses-and-their-locations-in-the-1-0-update/"}
       ]
     },
     {

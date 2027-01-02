@@ -1,7 +1,7 @@
 {
   "appid": 2358720,
   "game": "Black Myth: Wukong",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "hidden": {
     "81003": {"fr": "En guerre contre les loups", "en": "Warring with Wolves"},
     "81004": {"fr": "Absorber et s'élever", "en": "Absorb and Cultivate"},
@@ -68,6 +68,59 @@
   },
   "tips": [
     {
+      "achievement": "81002",
+      "tip": {"fr": "Fabrique un premier objet à un autel. Ça vient tout seul dès que tu as de quoi faire une arme ou une armure.", "en": "Craft a first item at a shrine. It comes naturally as soon as you can afford a weapon or a piece of armor."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-how-to-craft-armor"}
+      ]
+    },
+    {
+      "achievement": "81003",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 1 : impossible à rater.", "en": "Automatic during the story, in chapter 1: it can't be missed."},
+      "spoiler": {"fr": "C'est le chef des loups. Le sort qui fige l'ennemi est ta meilleure arme contre les loups du chapitre : lance-le juste après la fin d'un enchaînement, jamais pendant qu'il saute.", "en": "This is the leader of the wolves. The spell that freezes an enemy is your best weapon against the wolves of this chapter: cast it right after a combo ends, never while it is in the air."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-guangzhi-guide-how-to-find-and-defeat-the-boss/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-guangzhi-boss"}
+      ]
+    },
+    {
+      "achievement": "81004",
+      "tip": {"fr": "Ça se fait au chapitre 1 : un vieil homme améliore ta gourde, puis tu absorbes l'esprit d'un ennemi battu.", "en": "It happens in chapter 1: an old man upgrades your gourd, then you absorb the spirit of a beaten enemy."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/black-myth-wukong-how-to-capture-spirits-blessed-gourd-location"}
+      ]
+    },
+    {
+      "achievement": "81005",
+      "tip": {"fr": "Au chapitre 1, trouve le marchand de la bambouseraie et sers-toi de ses services pour mettre une infusion dans ta gourde.", "en": "In chapter 1, find the merchant of the bamboo grove and use his services to add a soak to your gourd."},
+      "spoiler": {"fr": "C'est le Singe Shen. Un ennemi serpent garde le chemin : bats-le et il apparaît.", "en": "He is Shen Monkey. A snake enemy guards the path: beat it and he shows up."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-upgrade-gourd-in-black-myth-wukong/"}
+      ]
+    },
+    {
+      "achievement": "81006",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 1 : impossible à rater.", "en": "Automatic during the story, in chapter 1: it can't be missed."},
+      "spoiler": {"fr": "C'est le Noble Blancherobe. Le combat a deux phases : il finit en grand serpent.", "en": "This is the Whiteclad Noble. The fight has two phases: he ends up as a large snake."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-whiteclad-noble-boss"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-whiteclad-noble/"}
+      ]
+    },
+    {
+      "achievement": "81007",
+      "tip": {"fr": "Améliore ton bâton à un autel, au chapitre 1. Ouvre le menu des autels dès que tu as battu un boss : beaucoup laissent de quoi le faire.", "en": "Upgrade your staff at a shrine, in chapter 1. Open the shrine menu whenever you beat a boss: many drop what you need."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-weapon-locations/"}
+      ]
+    },
+    {
       "achievement": "81008",
       "tip": {"fr": "Les trois cloches se trouvent toutes dans le chapitre 1, chacune dans l'arène d'un boss ou juste à côté. Ne quitte pas l'arène sans en faire le tour.", "en": "All three bells are in chapter 1, each in a boss arena or right next to it. Look around the arena before you leave."},
       "spoiler": {"fr": "Première : arène de Guangzhi, dans la Forêt des loups. Deuxième : derrière l'arène de Guangmou, dans la bambouseraie. Troisième : dans le passage à gauche après le Noble Blancherobe. La dernière te téléporte vers un boss.", "en": "First: Guangzhi's arena, in the Forest of Wolves. Second: behind Guangmou's arena, in the Bamboo Grove. Third: in the passage to the left after the Whiteclad Noble. The last one teleports you to a boss."},
@@ -85,6 +138,35 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/506472/article/black-myth-wukong-how-to-unlock-all-secret-areas/"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-secrets-and-easter-eggs-in-chapter-1"}
+      ]
+    },
+    {
+      "achievement": "81010",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 1 : impossible à rater.", "en": "Automatic during the story, in chapter 1: it can't be missed."},
+      "spoiler": {"fr": "C'est l'Ours noir Guaï, le boss final du chapitre. Il se couvre de feu en seconde phase : la zone secrète des trois cloches donne avant lui un objet qui protège des flammes.", "en": "This is the Black Bear Guai, the chapter's final boss. He covers himself in fire in phase two: the secret area of the three bells gives you, before him, an item that protects from flames."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-black-bear-guai-boss"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-black-bear-guai/"}
+      ]
+    },
+    {
+      "achievement": "81011",
+      "tip": {"fr": "Au début du chapitre 2, bats la grenouille géante, puis va parler à celui qui te l'a demandé : il t'apprend à préparer des remèdes.", "en": "Early in chapter 2, beat the giant frog, then talk to the one who asked for it: he teaches you to craft medicines."},
+      "spoiler": {"fr": "C'est Chien Xu, l'alchimiste. Contre la grenouille, esquive sur le côté quand elle sort sa langue.", "en": "He is Xu Dog, the alchemist. Against the frog, dodge to the side when its tongue comes out."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-langliguhhbaw-boss"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506476/article/black-myth-wukong-how-to-increase-health-defense-more/"}
+      ]
+    },
+    {
+      "achievement": "81012",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 2. Mais choisis bien ta première cible : l'ordre change ce que tu gagnes.", "en": "Automatic during the story, in chapter 2. But pick your first target with care: the order changes what you get."},
+      "spoiler": {"fr": "Deux adversaires, un roi et un prince plus grand. Bats le roi en premier : si le prince tombe avant, le roi s'enfuit, et l'esprit du prince est perdu pour la partie.", "en": "Two opponents, a king and a larger prince. Beat the king first: if the prince falls before him, the king runs away and the prince's spirit is lost for this run."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/black-myth-wukong-how-to-unlock-the-secret-boss-behind-a-waterfall"}
       ]
     },
     {
@@ -113,6 +195,15 @@
       "sources": [
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/black-myth-wukong-15-things-you-likely-missed"}
+      ]
+    },
+    {
+      "achievement": "81016",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 2 : impossible à rater.", "en": "Automatic during the story, in chapter 2: it can't be missed."},
+      "spoiler": {"fr": "C'est l'Avant-garde de pierre, au bout de la falaise. Garde l'objet qu'elle laisse : il sert à ouvrir une porte scellée de la région.", "en": "This is the Stone Vanguard, at the end of the cliff. Keep the item it drops: it helps open a sealed door of the region."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-sterness-of-stone-and-keeness-of-tiger-location/"}
       ]
     },
     {
@@ -165,6 +256,44 @@
       ]
     },
     {
+      "achievement": "81022",
+      "tip": {"fr": "Au chapitre 2, retrouve l'alchimiste dans une cave cachée et parle-lui plusieurs fois.", "en": "In chapter 2, find the alchemist again in a hidden cellar and talk to him several times."},
+      "spoiler": {"fr": "Il est sous le Temple du tigre tapi, à l'Autel de la Cave. Il y reste ensuite comme marchand.", "en": "He is under the Crouching Tiger Temple, at the Cellar shrine. He then stays there as a merchant."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506476/article/black-myth-wukong-how-to-increase-health-defense-more/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-upgrade-armor/"}
+      ]
+    },
+    {
+      "achievement": "81023",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du chapitre 2. Termine avant lui la zone secrète du chapitre : elle t'aide.", "en": "Automatic during the story, at the end of chapter 2. Finish the chapter's secret area before it: it helps you."},
+      "spoiler": {"fr": "C'est le Roi du vent jaune. Le trésor gagné dans la zone secrète te protège de son vent et l'étourdit quelques secondes.", "en": "This is the Yellow Wind Sage. The vessel won in the secret area protects you from his wind and stuns him for a few seconds."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-yellow-wind-sage-boss"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506211/article/black-myth-wukong-how-to-get-all-4-secret-vessels/"}
+      ]
+    },
+    {
+      "achievement": "81025",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 3. Avant ce combat, tue les neuf ennemis à lanterne de la prison : ils disparaissent après.", "en": "Automatic during the story, in chapter 3. Before this fight, kill the nine lantern enemies of the prison: they vanish afterwards."},
+      "spoiler": {"fr": "C'est le Capitaine Voix sage. Sa mort enlève aussi la malédiction qui réduit ta vie dans la prison.", "en": "This is Captain Wise-Voice. His death also lifts the curse that cuts your health in the prison."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pagoda-realm-curse-health-debuff-black-myth-wukong/"}
+      ]
+    },
+    {
+      "achievement": "81026",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 3 : impossible à rater.", "en": "Automatic during the story, in chapter 3: it can't be missed."},
+      "spoiler": {"fr": "Le combat commence tout de suite après celui du Chef Macaque : garde des soins.", "en": "The fight starts right after the one against the Macaque Chief: keep some healing."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-weapon-locations/"}
+      ]
+    },
+    {
       "achievement": "81027",
       "tip": {"fr": "Reviens à la statue de l'île de la Tortue avec l'objet qui ouvrait les cascades.", "en": "Go back to Turtle Island with the item that opened the waterfalls."},
       "spoiler": {"fr": "Au chapitre 3, à l'arrière de l'île de la Tortue, les Écailles de Loong font apparaître le Loong cyan.", "en": "In chapter 3, at the back of Turtle Island, the Loong Scales make the Cyan Loong appear."},
@@ -194,6 +323,16 @@
       ]
     },
     {
+      "achievement": "81030",
+      "tip": {"fr": "Va voir le forgeron du village secret et améliore une pièce d'armure.", "en": "Visit the blacksmith of the secret village and upgrade one piece of armor."},
+      "spoiler": {"fr": "C'est le Tigre Yin, au Village du Zodiaque. Le village s'ouvre au chapitre 3, avec la quête de Chen Loong.", "en": "He is Yin Tiger, in Zodiac Village. The village opens in chapter 3, through Chen Loong's quest."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/507028/article/black-myth-wukong-how-to-unlock-zodiac-village/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/black-myth-wukong-craft-armor/"}
+      ]
+    },
+    {
       "achievement": "81031",
       "tip": {"fr": "Un marchand accepte de se battre. Attends d'être mieux équipé, il peut patienter.", "en": "A merchant is willing to fight. Wait until you are better equipped, he can wait."},
       "spoiler": {"fr": "Au Village du Zodiaque, choisis « Défier » en parlant au Tigre Yin, le forgeron. Le battre donne aussi une transformation.", "en": "In Zodiac Village, pick \"Challenge\" when you talk to Yin Tiger, the blacksmith. Beating him also gives you a transformation."},
@@ -201,6 +340,15 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/black-myth-wukong-15-things-you-likely-missed"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-3-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81032",
+      "tip": {"fr": "Donne des graines au jardinier du village secret, repars jouer un moment, puis reviens récolter.", "en": "Give seeds to the gardener of the secret village, go and play for a while, then come back to harvest."},
+      "spoiler": {"fr": "C'est Chen Loong, au Village du Zodiaque.", "en": "He is Chen Loong, in Zodiac Village."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/507028/article/black-myth-wukong-how-to-unlock-zodiac-village/"}
       ]
     },
     {
@@ -242,6 +390,53 @@
       ]
     },
     {
+      "achievement": "81037",
+      "tip": {"fr": "Automatique pendant l'histoire : tu recroises le même adversaire. Impossible à rater.", "en": "Automatic during the story: you meet the same opponent again. It can't be missed."},
+      "spoiler": {"fr": "C'est le Chef Macaque. Un des combats a lieu au chapitre 3, juste avant Kang-Jin.", "en": "This is the Macaque Chief. One of the fights happens in chapter 3, right before Kang-Jin."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-weapon-locations/"}
+      ]
+    },
+    {
+      "achievement": "81038",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du chapitre 3 : impossible à rater.", "en": "Automatic during the story, at the end of chapter 3: it can't be missed."},
+      "spoiler": {"fr": "C'est Sourcils-jaune. La victoire te donne aussi une transformation.", "en": "This is Yellowbrow. Winning also gives you a transformation."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/506670/article/black-myth-wukong-best-transformations-locations-guide/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-best-transformations"}
+      ]
+    },
+    {
+      "achievement": "81039",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 4 : impossible à rater.", "en": "Automatic during the story, in chapter 4: it can't be missed."},
+      "spoiler": {"fr": "C'est la Main droite de Bouddha.", "en": "This is Buddha's Right Hand."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-buddhas-right-hand/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-4-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81040",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 4 : impossible à rater.", "en": "Automatic during the story, in chapter 4: it can't be missed."},
+      "spoiler": {"fr": "C'est Zhu Bajie. Ses coups de râteau sont faciles à lire : esquive la série, puis frappe.", "en": "This is Zhu Bajie. His rake swings are easy to read: dodge the series, then strike."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-4-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81041",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 4 : impossible à rater.", "en": "Automatic during the story, in chapter 4: it can't be missed."},
+      "spoiler": {"fr": "C'est l'Araignée pourpre, un des rois yaogouaïs du chapitre.", "en": "This is the Violet Spider, one of the chapter's Yaoguai Kings."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-violet-spider/"}
+      ]
+    },
+    {
       "achievement": "81042",
       "tip": {"fr": "C'est la fin d'une longue quête : il faut avoir battu trois autres créatures du même genre.", "en": "This ends a long quest: you must have beaten three other creatures of the same kind."},
       "spoiler": {"fr": "Après les Loong rouge, noir et cyan, va au chapitre 4, au Relief du Loong déchu, dans la Caverne aux toiles : le Loong jaune y attend. Il donne une transformation.", "en": "After the Red, Black and Cyan Loong, go to chapter 4, to the Relief of the Fallen Loong in the Webbed Hollow: the Yellow Loong is there. He gives a transformation."},
@@ -273,6 +468,16 @@
       ]
     },
     {
+      "achievement": "81045",
+      "missable": true,
+      "tip": {"fr": "Cherche toute une famille d'ennemis au chapitre 4. Un de ses membres est dans la zone secrète : bats-le avant le boss final de cette zone.", "en": "Hunt a whole family of enemies in chapter 4. One of them is in the secret area: beat it before that area's final boss."},
+      "spoiler": {"fr": "Ce sont les scorpions. Le Seigneur scorpion, dans la Montagne du nuage violet, n'est plus affrontable si tu bats d'abord le Voile du crépuscule.", "en": "They are the scorpions. The Scorpionlord, in Purple Cloud Mountain, can't be fought anymore if you beat Duskveil first."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-duskveil/"}
+      ]
+    },
+    {
       "achievement": "81046",
       "tip": {"fr": "Fais tout le reste de la zone secrète du chapitre 4 avant ce combat.", "en": "Do everything else in chapter 4's secret area before this fight."},
       "spoiler": {"fr": "C'est le Voile du crépuscule, au sommet de la Montagne du nuage violet. Il est nécessaire pour la fin secrète, contrairement au Seigneur scorpion.", "en": "This is the Duskveil, at the top of Purple Cloud Mountain. You need it for the secret ending, unlike the Scorpionlord."},
@@ -294,6 +499,16 @@
       ]
     },
     {
+      "achievement": "81048",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du chapitre 4. Finis la quête des talismans avant.", "en": "Automatic during the story, at the end of chapter 4. Finish the talisman quest first."},
+      "spoiler": {"fr": "C'est le Maître daoïste aux cent yeux. La quête des talismans se ferme après lui.", "en": "This is the Hundred-Eyed Daoist Master. The talisman quest closes after him."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-hundred-eyed-daoist-master/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-celestial-pill-locations/"}
+      ]
+    },
+    {
       "achievement": "81049",
       "tip": {"fr": "Améliore ta première gourde au maximum et parle au vieil homme à chaque rencontre.", "en": "Upgrade your first gourd to the maximum and talk to the old man whenever you meet him."},
       "spoiler": {"fr": "Au chapitre 5, rejoins-le au Palais de Rakshasa avec la gourde au niveau maximum, écoute-le jusqu'au bout, puis approche le foyer de la salle. Tu repars avec la Gourde suprême.", "en": "In chapter 5, find him at Rakshasa Palace with the gourd at its maximum level, hear him out, then approach the fire in the room. You leave with the Supreme Gourd."},
@@ -301,6 +516,15 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/black-myth-wukong-guide-all-side-quests-and-how-to-complete-them"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-supreme-gourd-black-myth-wukong/"}
+      ]
+    },
+    {
+      "achievement": "81050",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 5 : impossible à rater.", "en": "Automatic during the story, in chapter 5: it can't be missed."},
+      "spoiler": {"fr": "C'est le Gardien des Montagnes brûlantes, en haut d'un escalier de la vallée.", "en": "This is the Keeper of Flaming Mountains, at the top of a staircase in the valley."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-5-bosses-locations"}
       ]
     },
     {
@@ -364,6 +588,18 @@
       ]
     },
     {
+      "achievement": "81057",
+      "missable": true,
+      "tip": {"fr": "Certains esprits se perdent si tu avances trop vite. Ceux que tu as oublié d'absorber se récupèrent aux autels, si l'ennemi est bien battu.", "en": "Some spirits are lost if you move on too fast. Those you forgot to absorb can be retrieved at shrines, as long as the enemy is beaten."},
+      "spoiler": {"fr": "Chapitre 1 : bats le Spectre errant avant de sonner la troisième cloche. Chapitre 2 : contre le roi et le prince du sable, bats le roi en premier.", "en": "Chapter 1: beat the Wandering Wight before ringing the third bell. Chapter 2: against the king and the prince of the sands, beat the king first."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/black-myth-wukong-beat-wandering-wight/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/black-myth-wukong-how-to-unlock-the-secret-boss-behind-a-waterfall"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/black-myth-wukong/black-myth-wukong-how-to-upgrade-spirits"}
+      ]
+    },
+    {
       "achievement": "81058",
       "tip": {"fr": "C'est le boss de la zone secrète du chapitre 5.", "en": "This is the boss of chapter 5's secret area."},
       "spoiler": {"fr": "Termine la quête de Hache pâle robuste pour ouvrir la grotte de Bishui, puis bats la Bête aux yeux d'or Bishui. Tu en as besoin pour la fin secrète.", "en": "Finish the Pale-Axe Stalwart's quest to open Bishui Cave, then beat the Bishui Golden-Eyed Beast. You need it for the secret ending."},
@@ -371,6 +607,16 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/506472/article/black-myth-wukong-how-to-unlock-all-secret-areas/"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-5-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81059",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du chapitre 5 : impossible à rater.", "en": "Automatic during the story, at the end of chapter 5: it can't be missed."},
+      "spoiler": {"fr": "C'est le Garçon rouge, puis le Roi Yaksha. Si tu prends feu, roule pour éteindre les flammes.", "en": "This is Red Boy, then the Yaksha King. If you catch fire, roll to put the flames out."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-red-boy-yaksha-king/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/black-myth-wukong-status-effects-cure-banes/"}
       ]
     },
     {
@@ -414,12 +660,32 @@
       ]
     },
     {
+      "achievement": "81065",
+      "tip": {"fr": "Automatique avec l'histoire, au début du chapitre 6 : impossible à rater.", "en": "Automatic with the story, at the start of chapter 6: it can't be missed."},
+      "spoiler": {"fr": "C'est le nuage volant. Il sert à survoler toute la grande zone du chapitre.", "en": "This is the flying cloud. You use it to fly over the chapter's whole open area."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-sun-wukong-true-armour-set-in-black-myth-wukong/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-6-bosses-locations"}
+      ]
+    },
+    {
       "achievement": "81066",
       "tip": {"fr": "Une grenouille par chapitre, six en tout, souvent près d'un point d'eau.", "en": "One frog per chapter, six in all, often near water."},
       "spoiler": {"fr": "1 : la rivière sous le Sentier des Serpents. 2 : la fosse à l'entrée du Village de Portesable. 3 : un lac gelé à la Forêt de la Félicité. 4 : une faille au point le plus bas de la Caverne aux toiles. 5 : grotte de Bishui. 6 : sous le plateau du rhinocéros.", "en": "1: the river below Snake Trail. 2: the pit by the entrance of Sandgate Village. 3: near the Forest of Felicity. 4: a gap in the wall at the Lower Hollow. 5: Bishui Cave. 6: below the rhino's plateau."},
       "sources": [
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-frog-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81067",
+      "missable": true,
+      "tip": {"fr": "Un bibelot se perd au chapitre 3 : tue les neuf ennemis à lanterne de la prison avant le boss du sommet. Sinon, il faut une Nouvelle partie +.", "en": "One curio can be lost in chapter 3: kill the nine lantern enemies of the prison before the boss at the top. Otherwise you need New Game Plus."},
+      "spoiler": {"fr": "Ces ennemis ne se voient que pendant la malédiction, quand l'écran change. Ils disparaissent tous à la mort du Capitaine Voix sage.", "en": "Those enemies only show during the curse, when the screen changes. They all vanish when Captain Wise-Voice dies."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pagoda-realm-curse-health-debuff-black-myth-wukong/"}
       ]
     },
     {
@@ -433,6 +699,17 @@
       ]
     },
     {
+      "achievement": "81069",
+      "missable": true,
+      "tip": {"fr": "Il faut cinq pilules de vie, cinq de mana et cinq d'endurance, plus celle des cinq Skandhas. Au chapitre 4, finis la quête des talismans avant le boss final.", "en": "You need five health pills, five mana pills and five stamina pills, plus the Five Skandhas pill. In chapter 4, finish the talisman quest before the final boss."},
+      "spoiler": {"fr": "La pilule des Skandhas vient au chapitre 6 : bats le Shigandang géant, qui n'apparaît qu'avec les quatre Skandhas, puis parle à Chien Xu.", "en": "The Skandhas pill comes in chapter 6: beat Giant Shigandang, who only shows up with the four Skandhas, then talk to Xu Dog."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-celestial-pill-locations/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-giant-shigandang-how-to-unlock-the-secret-chapter-6-boss/"}
+      ]
+    },
+    {
       "achievement": "81070",
       "tip": {"fr": "Tu dois battre tous les boss de la grande zone ouverte du chapitre 6. Survole-la avec le nuage : plusieurs ne se montrent que si tu te poses.", "en": "Beat every boss in chapter 6's big open zone. Fly over it on the cloud: several only show up once you land."},
       "spoiler": {"fr": "Pense au dragon caché sous l'eau, au Chef poison à battre quatre fois, à la dernière grenouille et à Shigandang géant, qui demande les quatre premiers Skandhas.", "en": "Remember the dragon hidden underwater, the Poison Chief to beat four times, the last frog and the giant Shigandang, who requires the first four Skandhas."},
@@ -440,6 +717,34 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/506454/article/black-myth-wukong-all-skandhas-form-locations-huge-upgrade-guide/"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-6-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81071",
+      "tip": {"fr": "Automatique pendant l'histoire, au chapitre 6 : impossible à rater.", "en": "Automatic during the story, in chapter 6: it can't be missed."},
+      "spoiler": {"fr": "Quatre boss gardent chacun une pièce de l'armure du Roi singe. Le Général Queue-de-Feng en fait partie.", "en": "Four bosses each guard a piece of the Monkey King's armor. The Feng-Tail General is one of them."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-sun-wukong-true-armour-set-in-black-myth-wukong/"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-6-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81072",
+      "tip": {"fr": "Automatique à la fin du jeu : impossible à rater.", "en": "Automatic at the end of the game: it can't be missed."},
+      "spoiler": {"fr": "C'est la Coquille brisée du Grand Sage. Elle arrive juste après un premier combat contre le Singe de pierre : garde tes soins pour elle.", "en": "This is the Great Sage's Broken Shell. It comes right after a first fight against the Stone Monkey: save your healing for it."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-chapter-6-bosses-locations"}
+      ]
+    },
+    {
+      "achievement": "81074",
+      "tip": {"fr": "Ça se termine dans une Nouvelle partie + : prépare d'abord tout ce qu'il faut pour la fin secrète.", "en": "It ends in New Game Plus: first get everything ready for the secret ending."},
+      "spoiler": {"fr": "Il faut la sixième relique, gagnée en battant Erlang, puis lancer une Nouvelle partie +.", "en": "You need the sixth relic, won by beating Erlang, then you start New Game Plus."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/black-myth-wukong-how-to-get-the-true-ending"}
       ]
     },
     {
@@ -467,6 +772,35 @@
         {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
         {"name": "GameLeap", "url": "https://www.gameleap.com/articles/black-myth-wukong-all-medicine-formulas-locations"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-formula-locations-tattered-pages/"}
+      ]
+    },
+    {
+      "achievement": "81078",
+      "missable": true,
+      "tip": {"fr": "Une infusion se perd au chapitre 3 : ramasse-la autour du lac avant de finir le chapitre.", "en": "One soak can be lost in chapter 3: pick it up around the lake before you finish the chapter."},
+      "spoiler": {"fr": "C'est la larme de tortue (en anglais : Turtle Tear).", "en": "It is the Turtle Tear."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-mana-back-in-black-myth-wukong/"}
+      ]
+    },
+    {
+      "achievement": "81079",
+      "missable": true,
+      "tip": {"fr": "Il faut une Nouvelle partie +, certaines armures ne se complètent pas avant. Au chapitre 4, fais toute la zone secrète avant son boss final.", "en": "You need New Game Plus, as some armor sets can't be completed before. In chapter 4, clear the whole secret area before its final boss."},
+      "spoiler": {"fr": "Le Seigneur scorpion doit tomber avant le Voile du crépuscule : après, il n'est plus affrontable.", "en": "The Scorpionlord must fall before Duskveil: after that, he can't be fought."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/black-myth-wukong/black-myth-wukong-how-to-defeat-duskveil/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-best-armor-tier-list/"}
+      ]
+    },
+    {
+      "achievement": "81080",
+      "tip": {"fr": "Fabrique et améliore toutes les armes. Les dernières formes ne viennent qu'en Nouvelle partie +. Garde ta Volonté et tes matériaux rares.", "en": "Craft and upgrade every weapon. The last forms only come in New Game Plus. Save your Will and rare materials."},
+      "sources": [
+        {"name": "Millenium", "url": "https://www.millenium.org/guide/417014.html"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/black-myth-wukong-all-weapon-locations/"}
       ]
     }
   ]
