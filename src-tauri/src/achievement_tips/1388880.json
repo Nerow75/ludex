@@ -1,0 +1,54 @@
+{
+  "appid": 1388880,
+  "game": "Doki Doki Literature Club Plus!",
+  "checked": "2027-01-01",
+  "hidden": {
+    "final_message": {"fr": "Thank you", "en": "Thank you"},
+    "dan_message": {"fr": "Dan says hi", "en": "Dan says hi"},
+    "speed_poetry": {"fr": "Any% WR attempts", "en": "Any% WR attempts"},
+    "monika_topics_15": {"fr": "She will never be real", "en": "She will never be real"},
+    "poetry_slam": {"fr": "Doki Doki Poetry Slam", "en": "Doki Doki Poetry Slam"},
+    "draw_boxes": {"fr": "Good feature", "en": "Good feature"},
+    "change_wallpaper": {"fr": "Error", "en": "Error"},
+    "killed_everyone": {"fr": "Ruin everything", "en": "Ruin everything"},
+    "dont_quit": {"fr": "No", "en": "No"},
+    "mixtape": {"fr": "Buy my mixtape", "en": "Buy my mixtape"},
+    "project_plan_open": {"fr": "Stonks", "en": "Stonks"},
+    "second_delete": {"fr": "2-Stocked", "en": "2-Stocked"}
+  },
+  "tips": [
+    {
+      "achievement": "perfect_poem_sayori",
+      "tip": {"fr": "Ne choisis que ses mots : elle aime les émotions simples. Par exemple Joy, Laugh, Sunny, Rainbow, Friends, Adventure, Holiday ou Vacation.", "en": "Pick only her words: she likes simple emotions. For example Joy, Laugh, Sunny, Rainbow, Friends, Adventure, Holiday or Vacation."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/doki-doki-literature-club-plus-unlock-every-trophy"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1349-doki-doki-literature-club.html"}
+      ]
+    },
+    {
+      "achievement": "perfect_poem_natsuki",
+      "tip": {"fr": "Ne choisis que ses mots : elle aime tout ce qui est mignon ou sucré. Par exemple Cute, Candy, Fluffy, Puppy, Chocolate, Strawberry ou Marshmallow.", "en": "Pick only her words: she likes everything cute or sweet. For example Cute, Candy, Fluffy, Puppy, Chocolate, Strawberry or Marshmallow."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/doki-doki-literature-club-plus-unlock-every-trophy"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1349-doki-doki-literature-club.html"}
+      ]
+    },
+    {
+      "achievement": "perfect_poem_yuri",
+      "tip": {"fr": "Ne choisis que ses mots : elle aime les mots rares et sombres. Par exemple Crimson, Philosophy, Melancholy, Eternity, Portrait, Starscape ou Vibrant.", "en": "Pick only her words: she likes rare and dark words. For example Crimson, Philosophy, Melancholy, Eternity, Portrait, Starscape or Vibrant."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/doki-doki-literature-club-plus-unlock-every-trophy"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/1349-doki-doki-literature-club.html"}
+      ]
+    },
+    {
+      "achievement": "project_plan_open",
+      "tip": {"fr": "Il ne se joue pas dans l'histoire, mais sur le faux bureau du jeu. Un fichier refuse de s'ouvrir à n'importe quelle heure.", "en": "It does not happen in the story, but on the game's fake desktop. One file refuses to open at just any time."},
+      "spoiler": {"fr": "Mets l'horloge de ton PC sur 14 h 40, puis ouvre le fichier Project plan dans les dossiers 2, 2, 1.", "en": "Set your computer's clock to 2:40 PM, then open the Project plan file in folders 2, 2, 1."},
+      "sources": [
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/doki-doki-literature-club-plus-unlock-every-trophy"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/11566-doki-doki-literature-club-plus.html"}
+      ]
+    }
+  ]
+}

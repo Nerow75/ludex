@@ -1,7 +1,7 @@
 {
   "appid": 1895880,
-  "game": "Ratchet & Clank Rift Apart",
-  "checked": "2026-12-27",
+  "game": "Ratchet & Clank: Rift Apart",
+  "checked": "2027-01-01",
   "hidden": {
     "Rift_Apart": {"fr": "Loin des yeux", "en": "Rift Apart"},
     "Sarg_Seekerpede": {"fr": "Le soulèvement des machines", "en": "Hide 'N Seekerpede"},
@@ -21,11 +21,166 @@
   },
   "tips": [
     {
+      "achievement": "Rift_Apart",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Sarg_Seekerpede",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Arena_Gold",
+      "tip": {"fr": "Les coupes de l'arène s'ouvrent au fil de l'histoire. Repasse y jeter un œil après chaque grande étape.", "en": "The arena cups open as the story moves on. Check back after each major step."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Jukebox_Three",
+      "tip": {"fr": "Il se joue dans un lieu de détente, avec un objet que personne ne t'oblige à toucher. Rien n'est ratable.", "en": "It happens in a place to relax, with an object nobody asks you to touch. Nothing is missable."},
+      "spoiler": {"fr": "Dans le bar de Zurkie, le juke-box est près du comptoir, à l'étage. Change trois fois de morceau. S'il t'en manque, ramasse d'autres boulons d'or.", "en": "In Zurkie's bar, the jukebox stands near the counter, upstairs. Change the song three times. If you lack songs, pick up more gold bolts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Blizar",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Reach_Archives",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Cord",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Mol",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Ard",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Sarg_Return",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Sav_Return",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Zord",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Complete_Fin",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "First_Pocket",
+      "tip": {"fr": "Explore les à-côtés des niveaux et entre dans tout ce qui semble ouvert sur ailleurs.", "en": "Explore off the main path and step into anything that looks open to somewhere else."},
+      "spoiler": {"fr": "Repère sur la carte une petite faille qui mène à un parcours d'obstacles, et entre dedans. Une pièce d'armure attend au bout.", "en": "Look on the map for a small rift leading to an obstacle course, and go in. A piece of armor waits at the end."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Acquire_First_Vanity_Item",
+      "tip": {"fr": "Entre dans une dimension de poche et termine son parcours : la récompense est une pièce d'armure.", "en": "Enter a pocket dimension and finish its course: the reward is a piece of armor."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Equip_Vanity_In_All_Slots",
+      "tip": {"fr": "Les trois pièces peuvent venir d'armures différentes. Aucun risque à les porter : les bonus comptent même sans les équiper.", "en": "The three pieces can come from different sets. Wearing them costs nothing: bonuses count even when a piece is not equipped."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Collect_First_Gold_Bolt",
+      "tip": {"fr": "Il y en a 25 dans le jeu, répartis sur toutes les planètes. Tu peux revenir les chercher après l'histoire.", "en": "There are 25 in the game, spread over all the planets. You can come back for them after the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-how-to-find-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "Collect_5_Gold_Bolts",
+      "tip": {"fr": "Il y en a 25 dans le jeu, répartis sur toutes les planètes. Tu peux revenir les chercher après l'histoire.", "en": "There are 25 in the game, spread over all the planets. You can come back for them after the story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-how-to-find-all-collectibles"}
+      ]
+    },
+    {
       "achievement": "Weapon_to_Level_5",
       "tip": {"fr": "Une arme progresse quand tu t'en sers : garde la même pendant l'histoire.", "en": "A weapon levels up as you use it: stick with the same one during the story."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Player Assist", "url": "https://playerassist.com/ratchet-and-clank-rift-apart-all-weapons-list/"}
+      ]
+    },
+    {
+      "achievement": "Fully_Upgrade_Weapon",
+      "tip": {"fr": "Garde la même arme : elle monte de niveau en servant, jusqu'au niveau 5. Achète ensuite toutes ses améliorations avec du raritanium.", "en": "Stick with one weapon: it levels up with use, up to level 5. Then buy all its upgrades with raritanium."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
       ]
     },
     {
@@ -38,11 +193,45 @@
       ]
     },
     {
+      "achievement": "Complete_HAX",
+      "tip": {"fr": "La plupart arrivent avec l'histoire, mais quelques-uns sont facultatifs. Regarde bien autour de toi avant de quitter une zone.", "en": "Most come with the story, but a few are optional. Look around carefully before leaving an area."},
+      "spoiler": {"fr": "Les bornes infectées brillent en violet. Cherche les facultatives dans la salle de la deuxième épreuve des pirates et sous terre sur Savali, près de la crypte.", "en": "Infected terminals glow purple. Look for the optional ones in the room of the second pirate trial and underground on Savali, near the crypt."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
       "achievement": "All_Blizon",
       "tip": {"fr": "Sois attentif pendant la glissade sur les rails de Blizar : c'est là qu'on en rate le plus facilement.", "en": "Pay attention during the grind rail section on Blizar: that is where they are easiest to miss."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/earn-shifty-trophy-ratchet-and-clank-rift-apart/"}
+      ]
+    },
+    {
+      "achievement": "Rivet_TV",
+      "tip": {"fr": "Il se joue dans un lieu calme, avec un objet du décor. Rien ne presse.", "en": "It happens in a quiet place, with an object of the scenery. There is no rush."},
+      "spoiler": {"fr": "Sur Sargasso, entre dans la cachette de Rivet et allume la télévision au milieu de la pièce.", "en": "On Sargasso, enter Rivet's hideout and turn on the television in the middle of the room."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Melee_Frozen_Enemies",
+      "tip": {"fr": "Gèle-les avec l'arme Cold Snap, puis finis-les à la clé. Cinq suffisent, en plusieurs combats s'il le faut.", "en": "Freeze them with the Cold Snap weapon, then finish them with the wrench. Five are enough, over several fights if needed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-all-weapons-and-their-locations"}
+      ]
+    },
+    {
+      "achievement": "Ricochet_Multikill",
+      "tip": {"fr": "Vise un groupe d'ennemis faibles et rappuie à chaque rebond : la balle passe d'une cible à l'autre.", "en": "Aim at a group of weak enemies and press again on each bounce: the ball moves from one target to the next."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-all-weapons-and-their-locations"}
       ]
     },
     {
@@ -59,6 +248,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/ratchet-and-clank-rift-apart-all-weapon-unlock/"}
+      ]
+    },
+    {
+      "achievement": "Kill_Topiaried_Enemies",
+      "tip": {"fr": "L'arroseur topiaire les fige sur place. Pose-le au milieu d'un groupe, puis frappe avec ton arme la plus puissante.", "en": "The Topiary Sprinkler freezes them in place. Drop it in the middle of a group, then hit with your strongest weapon."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-all-weapons-and-their-locations"}
       ]
     },
     {
@@ -81,12 +278,28 @@
       ]
     },
     {
+      "achievement": "Collect_First_RYNO_Plan",
+      "tip": {"fr": "Un seul suffit ici, mais continue : il y en a dix, et les réunir tous donne une arme spéciale.", "en": "One is enough here, but keep going: there are ten, and gathering them all gives a special weapon."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-how-to-find-all-collectibles"}
+      ]
+    },
+    {
       "achievement": "Acquire_RYNO",
       "tip": {"fr": "Trouve les dix robots-espions, puis achète-le chez le marchand d'armes.", "en": "Find all ten spybots, then buy it from the weapon vendor."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-spybot-location-ratchet-and-clank-rift-apart/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/233590/article/ratchet-clank-rift-apart-how-to-unlock-the-ryno-spybot-locations/"}
+      ]
+    },
+    {
+      "achievement": "Sav_Lorbs",
+      "tip": {"fr": "Il y en a 12 sur Savali, et trois suffisent. Inutile de tous les chercher pour ce succès.", "en": "There are 12 on Savali, and three are enough. No need to find them all for this one."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-how-to-find-all-collectibles"}
       ]
     }
   ]

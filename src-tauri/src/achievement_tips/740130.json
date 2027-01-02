@@ -1,7 +1,7 @@
 {
   "appid": 740130,
   "game": "Tales of Arise",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "TROPHY_ID_SCENARIO_01": {"fr": "Émissaire de la libération", "en": "Emissary of Liberation"},
     "TROPHY_ID_SCENARIO_02": {"fr": "Vainqueur des ténèbres", "en": "Vanquishers of Darkness"},
@@ -34,6 +34,60 @@
     "TROPHY_ID_SPNL_DIVE": {"fr": "Héros des hauteurs", "en": "Hero of the Summit"}
   },
   "tips": [
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_ALL",
+      "tip": {"fr": "Il se construit pendant toute la partie, à chaque pause. N'attends pas la fin pour t'y mettre.", "en": "It builds up over the whole game, at every break. Do not wait for the end to start."},
+      "spoiler": {"fr": "Au feu de camp, parle au compagnon qui a une bulle à côté de son nom. Un visage souriant apparaît quand son lien est au maximum. Il faut les cinq.", "en": "At the campfire, talk to the companion with a bubble next to their name. A smiley face appears when their bond is maxed. You need all five."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_SIO",
+      "tip": {"fr": "Arrête-toi souvent et prends le temps de discuter : il avance un peu à chaque pause.", "en": "Stop often and take the time to talk: it moves forward a little at every break."},
+      "spoiler": {"fr": "Au feu de camp, choisis ce compagnon dès qu'une bulle apparaît à côté de son nom. Un visage souriant signale un lien au maximum.", "en": "At the campfire, pick this companion whenever a bubble appears next to their name. A smiley face means the bond is maxed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_NNA",
+      "tip": {"fr": "Arrête-toi souvent et prends le temps de discuter : il avance un peu à chaque pause.", "en": "Stop often and take the time to talk: it moves forward a little at every break."},
+      "spoiler": {"fr": "Au feu de camp, choisis ce compagnon dès qu'une bulle apparaît à côté de son nom. Un visage souriant signale un lien au maximum.", "en": "At the campfire, pick this companion whenever a bubble appears next to their name. A smiley face means the bond is maxed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_ZGU",
+      "tip": {"fr": "Arrête-toi souvent et prends le temps de discuter : il avance un peu à chaque pause.", "en": "Stop often and take the time to talk: it moves forward a little at every break."},
+      "spoiler": {"fr": "Au feu de camp, choisis ce compagnon dès qu'une bulle apparaît à côté de son nom. Un visage souriant signale un lien au maximum.", "en": "At the campfire, pick this companion whenever a bubble appears next to their name. A smiley face means the bond is maxed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_MNK",
+      "tip": {"fr": "Arrête-toi souvent et prends le temps de discuter : il avance un peu à chaque pause.", "en": "Stop often and take the time to talk: it moves forward a little at every break."},
+      "spoiler": {"fr": "Au feu de camp, choisis ce compagnon dès qu'une bulle apparaît à côté de son nom. Un visage souriant signale un lien au maximum.", "en": "At the campfire, pick this companion whenever a bubble appears next to their name. A smiley face means the bond is maxed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_SUB_QUEST_YRA",
+      "tip": {"fr": "Arrête-toi souvent et prends le temps de discuter : il avance un peu à chaque pause.", "en": "Stop often and take the time to talk: it moves forward a little at every break."},
+      "spoiler": {"fr": "Au feu de camp, choisis ce compagnon dès qu'une bulle apparaît à côté de son nom. Un visage souriant signale un lien au maximum.", "en": "At the campfire, pick this companion whenever a bubble appears next to their name. A smiley face means the bond is maxed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-wall-smasher-trophy-guide"}
+      ]
+    },
     {
       "achievement": "TROPHY_ID_SUB_QUEST_OWL",
       "missable": true,
@@ -84,6 +138,14 @@
       ]
     },
     {
+      "achievement": "TROPHY_ID_FLASH_RAID_MANY",
+      "tip": {"fr": "Chaque personnage a des compétences qui élargissent le moment de l'esquive parfaite. Prends-les tôt, et les contres viennent tout seuls.", "en": "Each character has skills that widen the perfect dodge window. Get them early, and the counters come naturally."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-diligent-counterattacker-trophy"}
+      ]
+    },
+    {
       "achievement": "TROPHY_ID_PAID_GALD_MANY",
       "tip": {"fr": "Ramasse tout ce qui brille en chemin et revends ce qui ne te sert pas : c'est ta meilleure source d'argent.", "en": "Pick up everything you can along the way and sell what you do not need: it is your best source of money."},
       "sources": [
@@ -98,6 +160,46 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/258550/article/tales-of-arise-how-to-farm-xp-best-xp-farming-locations/"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_DEFEAT_KERYNEIA",
+      "tip": {"fr": "C'est un combat facultatif de fin de partie. Vise un niveau au-dessus de 50.", "en": "It is an optional late-game fight. Aim for a level above 50."},
+      "spoiler": {"fr": "Après le cinquième seigneur, entre dans la bibliothèque de Viscint : la quête annexe de la fleur spectrale se lance. Le combat a lieu dans les plaines enneigées de Nevira.", "en": "After the fifth lord, enter the library in Viscint: the phantom flower sub-quest starts. The fight takes place in the Nevira Snowplains."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-night-blossom-trophy"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_DEFEAT_TITAN",
+      "tip": {"fr": "C'est un combat facultatif de fin de partie. Le boss est autour du niveau 60.", "en": "It is an optional late-game fight. The boss is around level 60."},
+      "spoiler": {"fr": "Sur la route de Traslida, parle à l'homme inquiet près du chariot. Sa quête mène à un temple dans les plaines de Tietal.", "en": "On Traslida Highway, talk to the anxious man near the cart. His quest leads to a temple in the Tietal Plains."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-quaking-continent-trophy"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_DEFEAT_GARUDA",
+      "tip": {"fr": "C'est un combat facultatif qui n'apparaît que juste avant la toute fin. Pense à revenir en arrière.", "en": "It is an optional fight that only shows up right before the very end. Remember to go back."},
+      "spoiler": {"fr": "Après ton arrivée sur Rena, retourne à Niez et parle à Baephon. Sa quête t'envoie au mont Dhiara.", "en": "After reaching Rena, go back to Niez and talk to Baephon. His quest sends you to Mount Dhiara."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-billowing-cyclone-trophy"}
+      ]
+    },
+    {
+      "achievement": "TROPHY_ID_DEFEAT_UNDINE",
+      "tip": {"fr": "C'est un combat facultatif de fin de partie. Le boss est autour du niveau 60, et la pêche peut aider à le débloquer.", "en": "It is an optional late-game fight. The boss is around level 60, and fishing may help unlock it."},
+      "spoiler": {"fr": "À Thistlym, parle au vieil amateur de pêche. S'il ne propose rien, attrape d'autres espèces. Sa quête ouvre une grotte remplie d'ennemis de niveau 54.", "en": "In Thistlym, talk to the old fishing fan. If he offers nothing, catch more species. His quest opens a cavern full of level 54 enemies."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11727-tales-of-arise-trophy-list-completion-guide"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11707-tales-of-arise-side-quests-guide-how-to-complete-every-quest"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/tales-of-arise-raging-current-trophy"}
       ]
     },
     {

@@ -1,0 +1,91 @@
+{
+  "appid": 1194630,
+  "game": "The Dark Pictures Anthology: Little Hope",
+  "checked": "2027-01-01",
+  "hidden": {
+    "TAYLOR_DEMONS": {"fr": "Nos propres démons", "en": "Our Own Demons"},
+    "SAVE_MARY": {"fr": "Le pardon", "en": "Forgiveness"},
+    "DANIEL_REDEEMED": {"fr": "Indomptable", "en": "Unbroken"},
+    "TAYLOR_REDEEMED": {"fr": "Esprit libre", "en": "Free Spirit"},
+    "ANGELA_REDEEMED": {"fr": "Nous sommes d'eau", "en": "We Are of Water"},
+    "ANDREW_REDEEMED": {"fr": "Force intérieure", "en": "Strength From Within"},
+    "JOHN_REDEEMED": {"fr": "Lourd fardeau", "en": "Heavy Burden"},
+    "DOOMED_ALL": {"fr": "Nul n'échappe à son destin", "en": "No Escaping Fate"},
+    "REDEEM_ALL": {"fr": "Délivrance", "en": "Salvation"},
+    "RELATIONSHIP_ANGELA_JOHN": {"fr": "Drôle de couple", "en": "The Odd Couple"},
+    "RELATIONSHIP_DANIEL_TAYLOR": {"fr": "Solides comme un roc", "en": "Solid As a Rock"},
+    "RELATIONSHIP_ANDREW_ALL": {"fr": "Tous main dans la main", "en": "All Together Now"}
+  },
+  "tips": [
+    {
+      "achievement": "SAVE_MARY",
+      "missable": true,
+      "tip": {"fr": "Il se joue dans les dernières scènes : réfléchis bien à qui mérite ta confiance.", "en": "It happens in the last scenes: think carefully about who deserves your trust."},
+      "spoiler": {"fr": "Au dernier procès, n'accuse pas Mary : c'est Carver qui doit être condamné.", "en": "In the last trial, do not accuse Mary: Carver is the one who must be convicted."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dream-is-your-enemy-get-everyone-killed-the-dark-pictures-anthology-little-hope"}
+      ]
+    },
+    {
+      "achievement": "DANIEL_REDEEMED",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un choix de caractère à un moment précis : reste solide, même quand tout pousse à flancher.", "en": "It all depends on a personality choice at a precise moment: stay strong, even when everything pushes you to give in."},
+      "spoiler": {"fr": "Ce personnage doit affronter son démon seul. Quand il l'attaque, choisis la réponse courageuse ou rassurante, sans demander d'aide.", "en": "This character must face their demon alone. When it attacks, pick the brave or reassuring answer, without asking for help."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "TAYLOR_REDEEMED",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un choix de caractère à un moment précis : reste solide, même quand tout pousse à flancher.", "en": "It all depends on a personality choice at a precise moment: stay strong, even when everything pushes you to give in."},
+      "spoiler": {"fr": "Ce personnage doit affronter son démon seul. Quand il l'attaque, choisis la réponse courageuse ou rassurante, sans demander d'aide.", "en": "This character must face their demon alone. When it attacks, pick the brave or reassuring answer, without asking for help."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "ANGELA_REDEEMED",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un choix de caractère à un moment précis : reste solide, même quand tout pousse à flancher.", "en": "It all depends on a personality choice at a precise moment: stay strong, even when everything pushes you to give in."},
+      "spoiler": {"fr": "Ce personnage doit affronter son démon seul. Quand il l'attaque, choisis la réponse courageuse ou rassurante, sans demander d'aide.", "en": "This character must face their demon alone. When it attacks, pick the brave or reassuring answer, without asking for help."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "JOHN_REDEEMED",
+      "missable": true,
+      "tip": {"fr": "Tout dépend d'un choix de caractère à un moment précis : reste solide, même quand tout pousse à flancher.", "en": "It all depends on a personality choice at a precise moment: stay strong, even when everything pushes you to give in."},
+      "spoiler": {"fr": "Ce personnage doit affronter son démon seul. Quand il l'attaque, choisis la réponse courageuse ou rassurante, sans demander d'aide.", "en": "This character must face their demon alone. When it attacks, pick the brave or reassuring answer, without asking for help."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "REDEEM_ALL",
+      "missable": true,
+      "tip": {"fr": "Soigne chaque choix et réussis toutes les touches à l'écran jusqu'au bout. Une seule erreur peut suffire à le perdre.", "en": "Be careful with every choice and hit every on-screen prompt to the end. A single mistake can be enough to lose it."},
+      "spoiler": {"fr": "Garde tout le monde en vie, puis laisse chaque personnage affronter son démon seul. Au dernier procès, ne laisse pas condamner Mary.", "en": "Keep everyone alive, then let each character face their demon alone. In the last trial, do not let Mary be condemned."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dark-pictures-anthology-little-hope-how-to-save-everyone"}
+      ]
+    },
+    {
+      "achievement": "KILLED_ALL",
+      "missable": true,
+      "tip": {"fr": "Un seul choix, tout à la fin, peut suffire. Mais un objet trouvé plus tôt dans l'histoire compte aussi.", "en": "A single choice at the very end can be enough. But an object found earlier in the story matters too."},
+      "spoiler": {"fr": "Avec Andrew, prends l'arme cachée dans la vieille cabane et garde ses balles. Dans la dernière scène, laisse condamner Mary.", "en": "As Andrew, take the gun hidden in the old shack and keep its bullets. In the last scene, let Mary be condemned."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/211935/article/dark-pictures-little-hope-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-dream-is-your-enemy-get-everyone-killed-the-dark-pictures-anthology-little-hope"}
+      ]
+    }
+  ]
+}
