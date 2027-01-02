@@ -1,7 +1,7 @@
 {
   "appid": 2101960,
   "game": "Cronos: The New Dawn",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "AFlickerOfHope": {"fr": "Une lueur d'espoir", "en": "A Flicker Of Hope"},
     "DownWithTheSickness": {"fr": "Face au fléau", "en": "Down With The Sickness"},
@@ -59,6 +59,24 @@
       "sources": [
         {"name": "GamingBolt", "url": "https://gamingbolt.com/cronos-the-new-dawn-guide-how-to-unlock-all-three-endings"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/cronos-the-new-dawn-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThePreserver",
+      "tip": {"fr": "Il y en a cinq, presque tous à l'écart du chemin. Fouille les maisons, les caves et les étages avant de quitter un lieu.", "en": "There are five, nearly all off the main path. Search houses, basements and upper floors before leaving a place."},
+      "spoiler": {"fr": "Dans l'ordre : près du tramway, dans la cave d'une maison, dans le magasin de jouets, en haut de l'abbaye, puis dans les cellules du poste de police.", "en": "In order: near the tram, in the basement of a house, in the toy store, at the top of the abbey, then in the cells of the police station."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-fallen-travelers-location-in-cronos-the-new-dawn/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/cronos-the-new-dawn/cronos-the-new-dawn-the-preserver-all-fallen-travelers-locations/"}
+      ]
+    },
+    {
+      "achievement": "ToBringThemBack",
+      "tip": {"fr": "Le premier est sur ta route, tôt dans le jeu. Prends son essence avant d'avancer.", "en": "The first one is on your way, early in the game. Take the essence before moving on."},
+      "spoiler": {"fr": "C'est Lidia, dans le tramway que tu viens de remettre en marche.", "en": "It is Lidia, in the tram you have just powered up."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-fallen-travelers-location-in-cronos-the-new-dawn/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/cronos-the-new-dawn/cronos-the-new-dawn-the-preserver-all-fallen-travelers-locations/"}
       ]
     },
     {

@@ -1,0 +1,236 @@
+{
+  "appid": 2453160,
+  "game": "Sword of the Sea",
+  "checked": "2027-01-02",
+  "hidden": {
+    "Achievement007": {"fr": "Mer voilée restaurée", "en": "Cleanse the Veiled Sea"},
+    "Achievement008": {"fr": "Grotte perdue restaurée", "en": "Cleanse the Lost Grotto"},
+    "Achievement009": {"fr": "Vallée interdite restaurée", "en": "Cleanse the Forbidden Valley"},
+    "Achievement010": {"fr": "Toundra obscure restaurée", "en": "Cleanse the Shadow Tundra"},
+    "Achievement011": {"fr": "Buttes gelées restaurées", "en": "Cleanse the Frozen Drifts"},
+    "Achievement012": {"fr": "Fleuve sacré restauré", "en": "Cleanse the Sacred River"},
+    "Achievement016": {"fr": "Nage à l'orque", "en": "Orca Rider"},
+    "Achievement017": {"fr": "Nage à l'archélon", "en": "Archelon Rider"},
+    "Achievement018": {"fr": "Nage à la baleine à bosse", "en": "Humpback Rider"},
+    "Achievement019": {"fr": "Nage au cachalot", "en": "Sperm Whale Rider"},
+    "Achievement020": {"fr": "Nage au requin-baleine", "en": "Whale Shark Rider"},
+    "Achievement021": {"fr": "Nage à la baleine bleue", "en": "Blue Whale Rider"},
+    "Achievement022": {"fr": "Nage à l'élasmosaure", "en": "Elasmosaur Rider"},
+    "Achievement024": {"fr": "Collection de la Mer voilée", "en": "Veiled Sea Shell Collector"},
+    "Achievement025": {"fr": "Collection de la Grotte perdue", "en": "Lost Grotto Shell Collector"},
+    "Achievement026": {"fr": "Collection de la Vallée interdite", "en": "Forbidden Valley Shell Collector"},
+    "Achievement027": {"fr": "Collection de la Toundra obscure", "en": "Shadow Tundra Shell Collector"},
+    "Achievement028": {"fr": "Collection des Buttes gelées", "en": "Frozen Drifts Shell Collector"},
+    "Achievement029": {"fr": "Collection du Fleuve sacré", "en": "Sacred River Shell Collector"},
+    "Achievement030": {"fr": "Collection de la Caverne bouillonnante", "en": "Boiling Cavern Shell Collector"},
+    "Achievement031": {"fr": "Grenouille des pluies du désert", "en": "Desert Rain Frog"},
+    "Achievement032": {"fr": "Ouaouaron", "en": "Bullfrog"},
+    "Achievement033": {"fr": "Ceratophrys", "en": "Horned Frog"},
+    "Achievement034": {"fr": "Dendrobate", "en": "Poison Dart Frog"},
+    "Achievement035": {"fr": "Squelette de grenouille", "en": "Frog Skeleton"},
+    "Achievement036": {"fr": "Tricks tournoyants", "en": "Spin Tricks"},
+    "Achievement037": {"fr": "Chute", "en": "Drop"},
+    "Achievement038": {"fr": "Super saut", "en": "Super Jump"},
+    "Achievement039": {"fr": "Fidélité récompensée", "en": "Loyal Customer"},
+    "Achievement041": {"fr": "Intouchable", "en": "Untouchable"},
+    "Achievement046": {"fr": "Un petit truc en plus", "en": "New Game Plus Completed"},
+    "Achievement047": {"fr": "On entend la mer", "en": "Water Whisperer"}
+  },
+  "tips": [
+    {
+      "achievement": "Achievement003",
+      "tip": {"fr": "Il faut un seul très grand saut en descente, lancé à pleine vitesse. Choisis un endroit haut avec beaucoup de vide devant toi.", "en": "It takes one very long downhill jump, started at full speed. Pick a high spot with a lot of empty space ahead."},
+      "spoiler": {"fr": "Le plus simple est dans la Toundra obscure : monte la haute colline en passant près des piliers qui donnent de la vitesse, puis saute du sommet vers le bas sans toucher les plateformes.", "en": "The easiest spot is in the Shadow Tundra: climb the tall hill past the pillars that give you speed, then jump from the top all the way down without touching the platforms."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-unlocking-the-long-distance-jumper-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/long-distance-jumper-trophy-achievement-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement013",
+      "tip": {"fr": "Il y en a quatre dans tout le jeu, chacune dans un chapitre différent et un peu à l'écart du chemin.", "en": "There are four in the whole game, each in a different chapter and slightly off the main path."},
+      "spoiler": {"fr": "Elles sont dans la Mer voilée, la Grotte perdue, la Toundra obscure et le Fleuve sacré. Pour la dernière, suis les lanternes volantes près de l'île flottante.", "en": "They are in the Veiled Sea, the Lost Grotto, the Shadow Tundra and the Sacred River. For the last one, follow the flying lanterns near the floating island."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/where-to-find-all-trick-attack-areas-in-sword-of-the-sea/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-1-veiled-sea-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-2-lost-grotto-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-4-shadow-tundra-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievement016",
+      "tip": {"fr": "Une fois l'eau revenue, guette les grandes ombres qui nagent autour de toi et saute directement sur leur dos.", "en": "Once the water is back, watch for the big shapes swimming around you and jump straight onto their back."},
+      "spoiler": {"fr": "Dans la Mer voilée, les orques passent près du bâtiment à la grande statue. Attends sur le toit que l'une d'elles s'approche.", "en": "In the Veiled Sea, orcas swim past the building with the large statue. Wait on the roof until one comes close."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-1-veiled-sea-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement017",
+      "tip": {"fr": "L'animal n'apparaît qu'après le retour de l'eau dans sa zone. Saute ensuite sur son dos.", "en": "The animal only appears once the water is back in its area. Then jump onto its back."},
+      "spoiler": {"fr": "C'est vers la fin de la Grotte perdue, après avoir activé le grand point d'eau, celui qui fait pousser les algues géantes.", "en": "It is near the end of the Lost Grotto, after you turn on the main water point, the one that makes the giant kelp grow."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-2-lost-grotto-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-frog-locations-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement019",
+      "tip": {"fr": "L'animal apparaît juste après un point d'eau de sa zone. Reste dessus : il mène aussi plus haut.", "en": "The animal appears right after a water point in its area. Stay on it: it also takes you higher."},
+      "spoiler": {"fr": "C'est dans le Fleuve sacré, dans la grande salle ronde. Depuis son dos, tu peux sauter sur une corniche qui cache un coquillage.", "en": "It is in the Sacred River, in the big round room. From its back you can jump onto a ledge that hides a shell."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement021",
+      "tip": {"fr": "L'animal arrive tard dans sa zone, après le dernier point d'eau. Saute sur son dos depuis une hauteur.", "en": "The animal comes late in its area, after the last water point. Jump onto its back from a high spot."},
+      "spoiler": {"fr": "C'est dans le Fleuve sacré, tout en haut, autour de l'île flottante.", "en": "It is in the Sacred River, at the very top, around the floating island."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement024",
+      "tip": {"fr": "Il y en a dix. Cherche dans les petites grottes, derrière les chutes d'eau et en contrebas des falaises.", "en": "There are ten. Look in small caves, behind waterfalls and below the cliffs."},
+      "spoiler": {"fr": "L'un d'eux est au sommet d'une grande statue : il faut sauter dessus depuis le dos d'une orque. Un autre est au bout du chemin de falaise, sous la grenouille.", "en": "One of them sits on top of a large statue: you have to jump there from an orca's back. Another is at the end of the cliff path, below the frog."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-1-veiled-sea-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement025",
+      "tip": {"fr": "Il y en a onze, la plupart sur les toits, dans des bâtiments ouverts ou tout en bas.", "en": "There are eleven, most of them on rooftops, in open buildings or on the lowest level."},
+      "spoiler": {"fr": "L'un est en haut de la statue de requin. Le dernier est près de la sortie : au lieu d'entrer, suis les corniches à droite jusqu'à une petite grotte.", "en": "One is at the top of the shark statue. The last one is near the exit: instead of going in, follow the ledges on the right to a small cave."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-2-lost-grotto-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement026",
+      "tip": {"fr": "Il n'y en a qu'un. Avant de suivre la route, regarde ce que tu peux allumer en hauteur.", "en": "There is only one. Before following the road, look at what you can light up higher on."},
+      "spoiler": {"fr": "Dans la zone aux cristaux, grimpe à droite et passe dans les lanternes placées entre les cristaux. Une méduse apparaît et t'envoie sur le pilier du coquillage.", "en": "In the area with the crystals, climb on the right and ride through the lanterns between the crystals. A jellyfish appears and sends you to the pillar with the shell."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-3-forbidden-valley-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement027",
+      "tip": {"fr": "Il y en a dix. Pense à monter sur les statues géantes et à fouiller les couloirs de glace.", "en": "There are ten. Remember to climb the giant statues and to search the ice corridors."},
+      "spoiler": {"fr": "Deux sont à la pointe d'une épée de statue, un dans un crâne au-dessus du point d'eau, un derrière la statue de requin. Le dernier est au fond d'un couloir de glace, à droite de la sortie.", "en": "Two are at the tip of a statue's sword, one in a skull above the water point, one behind the shark statue. The last is at the back of an ice corridor, right of the exit."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-4-shadow-tundra-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement028",
+      "tip": {"fr": "Il n'y en a qu'un, tout à la fin de la zone. Ne pars pas dès que la route s'ouvre.", "en": "There is only one, at the very end of the area. Do not leave as soon as the way opens."},
+      "spoiler": {"fr": "Les dernières lanternes à allumer ouvrent une zone sur le côté : le coquillage est là.", "en": "The last lanterns you light open a side area: the shell is there."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-5-frozen-drifts-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement029",
+      "tip": {"fr": "Il y en a onze. Fouille les statues, les bateaux perchés et les petites ouvertures dans les murs.", "en": "There are eleven. Search the statues, the perched boats and the small openings in the walls."},
+      "spoiler": {"fr": "L'un s'atteint depuis le dos d'un cachalot. Le dernier est sur un bateau perché, à droite du pont qui mène vers la sortie.", "en": "One is reached from a sperm whale's back. The last is on a perched boat, to the right of the bridge that leads to the exit."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement030",
+      "tip": {"fr": "Il y en a six, et le dernier ne se trouve pas : il s'achète. Garde de quoi payer.", "en": "There are six, and the last one is not found: it is bought. Keep enough to pay for it."},
+      "spoiler": {"fr": "Le marchand de cette zone le vend 5 000 unités de la monnaie du jeu. Les cinq autres sont sur les corniches et dans les petites grottes autour de la lave.", "en": "The vendor in this area sells it for 5,000 of the game's currency. The other five are on the ledges and in the small caves around the lava."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-7-boiling-cavern-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement031",
+      "tip": {"fr": "Elle est immobile, posée sur des rochers en contrebas. Descends les falaises au lieu de rester en haut.", "en": "It does not move and sits on rocks below you. Go down the cliffs instead of staying at the top."},
+      "spoiler": {"fr": "Elle est dans la Mer voilée : derrière le grand bâtiment, suis le chemin de falaise qui descend jusqu'à la plateforme la plus basse.", "en": "It is in the Veiled Sea: behind the large building, follow the cliff path down to the lowest platform."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-1-veiled-sea-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement032",
+      "tip": {"fr": "Cherche un passage très étroit, vers la fin de sa zone.", "en": "Look for a very narrow path, near the end of its area."},
+      "spoiler": {"fr": "Elle est dans la Grotte perdue. Après le dernier point d'eau, passe derrière la statue et suis le passage étroit qui monte.", "en": "It is in the Lost Grotto. After the last water point, go behind the statue and follow the narrow path upwards."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-2-lost-grotto-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-frog-locations-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement033",
+      "tip": {"fr": "Elle est sur une plateforme en hauteur. Prends de la vitesse et sers-toi d'une rampe.", "en": "It is on a raised platform. Build up speed and use a ramp."},
+      "spoiler": {"fr": "Elle est dans la Toundra obscure, près du grand bâtiment du milieu. Saute depuis la rampe vers les plateformes en face.", "en": "It is in the Shadow Tundra, near the large building in the middle. Jump from the ramp to the platforms ahead."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-4-shadow-tundra-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-frog-locations-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement034",
+      "tip": {"fr": "Regarde les vieux bateaux : elle est posée sur l'un d'eux.", "en": "Look at the old boats: it is sitting on one of them."},
+      "spoiler": {"fr": "Elle est dans le Fleuve sacré. Quand le grand navire est sorti de l'eau, suis la chaîne et regarde à droite : des bateaux sont posés sur la falaise, elle est sur le plus bas.", "en": "It is in the Sacred River. Once the big ship has risen from the water, follow the chain and look right: boats rest on the cliff, and it is on the lowest one."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-frog-locations-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement035",
+      "tip": {"fr": "Il faut sauter de rocher en rocher, à l'écart de la route principale.", "en": "You have to jump from rock to rock, away from the main road."},
+      "spoiler": {"fr": "Il est dans la Caverne bouillonnante : depuis la salle à la bulle d'eau, rejoins le bateau par les petites plateformes.", "en": "It is in the Boiling Cavern: from the room with the water bubble, reach the boat through the small platforms."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-7-boiling-cavern-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-frog-locations-in-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement039",
+      "tip": {"fr": "Garde ta monnaie pour le dernier marchand : sa dernière récompense est la plus chère.", "en": "Save your currency for the last vendor: the final reward is the most expensive."},
+      "spoiler": {"fr": "C'est le dernier coquillage de la Caverne bouillonnante, vendu 5 000.", "en": "It is the last shell of the Boiling Cavern, sold for 5,000."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-7-boiling-cavern-collectibles-and-trophy-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"}
+      ]
+    },
+    {
+      "achievement": "Achievement041",
+      "tip": {"fr": "Reste toujours en mouvement et suis les marques au sol avant chaque impact. Esquiver passe avant attaquer.", "en": "Keep moving at all times and follow the ground markers before each impact. Dodging comes before attacking."},
+      "spoiler": {"fr": "Dans le conduit, saute au-dessus du bord quand le mur de feu arrive, et va d'un côté à l'autre contre le souffle. Dans le tourbillon final, tourne sans t'arrêter.", "en": "In the pipe, jump above the edge when the fire wall comes, and go from side to side against the breath. In the final whirlpool, keep circling without stopping."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-unlocking-the-untouchable-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/tornamun-no-hit-boss-guide-sword-of-the-sea/"}
+      ]
+    },
+    {
+      "achievement": "Achievement047",
+      "tip": {"fr": "Il y en a 50 en tout, répartis dans sept zones. Deux zones n'en ont qu'un seul, et le tout dernier s'achète chez le marchand.", "en": "There are 50 in all, spread over seven areas. Two areas only have one, and the very last is bought from the vendor."},
+      "spoiler": {"fr": "Le compte par zone : dix, onze, un, dix, un, onze et six, de la Mer voilée à la Caverne bouillonnante.", "en": "The count per area: ten, eleven, one, ten, one, eleven and six, from the Veiled Sea to the Boiling Cavern."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/sword-of-the-sea-all-secret-shell-locations/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-7-boiling-cavern-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-6-sacred-river-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-4-shadow-tundra-collectibles-and-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/sword-of-the-sea/sword-of-the-sea-chapter-2-lost-grotto-collectibles-and-trophy-guide/"}
+      ]
+    }
+  ]
+}

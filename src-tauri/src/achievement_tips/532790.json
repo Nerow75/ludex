@@ -1,7 +1,7 @@
 {
   "appid": 532790,
   "game": "Vampire: The Masquerade - Bloodlines 2",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "FinishGame1": {"fr": "Une ville en flammes", "en": "A City in Flames"},
     "FinishGame2": {"fr": "Une ville anarchiste", "en": "A City of Anarchy"},
@@ -61,6 +61,46 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/bloodlines-2-every-cross-of-saint-james-location-in-seattle/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-cross-of-saint-james-locations-vampire-the-masquerade-bloodlines-2/"}
+      ]
+    },
+    {
+      "achievement": "CompleteBH",
+      "tip": {"fr": "Le clan se choisit au début et ne change plus : il faut une partie complète par clan. Profite de chacune pour viser une fin différente.", "en": "The clan is chosen at the start and cannot change: you need one full playthrough per clan. Use each one to aim for a different ending."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-how-to-get-100-completion/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "CompleteBrujah",
+      "tip": {"fr": "Le clan se choisit au début et ne change plus : il faut une partie complète par clan. Profite de chacune pour viser une fin différente.", "en": "The clan is chosen at the start and cannot change: you need one full playthrough per clan. Use each one to aim for a different ending."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-how-to-get-100-completion/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "CompleteTremere",
+      "tip": {"fr": "Le clan se choisit au début et ne change plus : il faut une partie complète par clan. Profite de chacune pour viser une fin différente.", "en": "The clan is chosen at the start and cannot change: you need one full playthrough per clan. Use each one to aim for a different ending."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-how-to-get-100-completion/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "CompleteVentrue",
+      "tip": {"fr": "Le clan se choisit au début et ne change plus : il faut une partie complète par clan. Profite de chacune pour viser une fin différente.", "en": "The clan is chosen at the start and cannot change: you need one full playthrough per clan. Use each one to aim for a different ending."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-how-to-get-100-completion/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"}
+      ]
+    },
+    {
+      "achievement": "BuyAnothersSkills",
+      "tip": {"fr": "Les contacts de clan apparaissent un peu après le début de l'histoire. Chacun vend les pouvoirs de son clan.", "en": "Clan contacts show up a little after the start of the story. Each one sells the powers of their own clan."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/vampire-masquerade-bloodlines-2-beginners-guide"}
       ]
     },
     {
@@ -182,6 +222,15 @@
       ]
     },
     {
+      "achievement": "ThatsTheSpirit",
+      "missable": true,
+      "tip": {"fr": "Pendant les scènes d'enquête, touche tout ce qui peut parler avant d'avancer. Une conversation oubliée oblige à recommencer une partie.", "en": "During the investigation scenes, touch everything that can talk before moving on. One forgotten conversation means starting a new playthrough."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-thats-the-spirit-spirits-touch-missable-conversations/"}
+      ]
+    },
+    {
       "achievement": "OndasSecret",
       "missable": true,
       "tip": {"fr": "Pendant l'enquête, ne pars pas après le premier indice : il y en a un deuxième, bien caché, tout près.", "en": "During the investigation, do not leave after the first clue: there is a second one, well hidden, close by."},
@@ -211,6 +260,14 @@
         {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-ysabella-a-diva-defeated-missable/"},
         {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
         {"name": "AllThings.How", "url": "https://allthings.how/ysabella-moore-in-bloodlines-2-seattles-primogen-and-nightclub-trial/"}
+      ]
+    },
+    {
+      "achievement": "PersuadeYsabella",
+      "tip": {"fr": "La fin de cette rencontre se décide dans le dialogue. Une seule issue par partie : l'autre attendra la suivante.", "en": "The end of this meeting is decided in the dialogue. One outcome per playthrough: the other waits for the next one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/vampire-the-masquerade-bloodlines-2-trophy-roadmap/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/vtmb2-vampire-the-masquerade-bloodlines-2/vampire-the-masquerade-bloodlines-2-ysabella-a-diva-defeated-missable/"}
       ]
     }
   ]

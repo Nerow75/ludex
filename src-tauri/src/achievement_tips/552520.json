@@ -1,9 +1,18 @@
 {
   "appid": 552520,
   "game": "Far Cry 5",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "FC5_Ach_11",
+      "tip": {"fr": "Il faut finir toute sa suite de quêtes, pas seulement la première. Une arme étrange t'attend au bout.", "en": "You have to finish the whole chain of quests, not just the first one. A strange weapon waits at the end."},
+      "spoiler": {"fr": "Larry est enfermé dans un laboratoire à l'ouest de Fall's End, dans la région de John. Coupe les générateurs pour faire tomber la barrière électrique.", "en": "Larry is trapped in a laboratory west of Fall's End, in John's region. Cut the generators to take down the electric fence."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144414/article/far-cry-5-find-alien-objects-in-weird-side-missions-science-fact-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-how-to-obtain-the-alien-gun"}
+      ]
+    },
     {
       "achievement": "FC5_Ach_12",
       "tip": {"fr": "Roule sur les routes et libère les otages que tu croises : les gens sauvés ont souvent une mission ou un renseignement pour toi.", "en": "Drive along the roads and free the hostages you come across: rescued people often have a mission or a lead for you."},
@@ -29,11 +38,28 @@
       ]
     },
     {
+      "achievement": "FC5_Ach_18",
+      "tip": {"fr": "Chaque type d'objet a sa quête secondaire, qui t'en donne un premier. Parle aux habitants et lance ces quêtes plutôt que de chercher au hasard.", "en": "Each type of item has its own side quest, which gives you a first one. Talk to people and start those quests instead of searching at random."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144412/article/far-cry-5-how-to-find-every-collectible-type-pack-rat-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
       "achievement": "FC5_Ach_20",
       "tip": {"fr": "Survole chaque région : les constructions rouge vif se voient de loin. Des explosifs ou un lance-roquettes les font tomber, et chaque destruction fait aussi avancer la Résistance.", "en": "Fly over each region: the bright red structures can be seen from far away. Explosives or a rocket launcher bring them down, and each one also raises the Resistance meter."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_22",
+      "tip": {"fr": "C'est la quête d'un futur équipier à quatre pattes. Jette la nourriture un peu devant la bête, encore et encore, jusqu'à son enclos.", "en": "This is the quest of a future four-legged companion. Throw the food a little ahead of the animal, again and again, until you reach its pen."},
+      "spoiler": {"fr": "La quête est dans la région de Faith, marquée par une icône de puma sur la carte.", "en": "The quest is in Faith's region, marked by a mountain lion icon on the map."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-how-to-unlock-the-mountain-lion"}
       ]
     },
     {
@@ -62,11 +88,36 @@
       ]
     },
     {
+      "achievement": "FC5_Ach_35",
+      "tip": {"fr": "Pour gagner vite de l'argent, vends des peaux d'animaux et vide les planques de survivalistes : elles cachent des liasses et des magazines d'atouts.", "en": "To earn money quickly, sell animal skins and empty the prepper stashes: they hide cash and perk magazines."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144721/article/far-cry-5-heres-how-to-get-money-faster-quick-cash-farming-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_39",
+      "tip": {"fr": "Les tracteurs sont garés près des champs cultivés. Attire des ennemis à pied vers toi, puis roule-leur dessus.", "en": "Tractors are parked near farmed fields. Draw enemies on foot towards you, then run them over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-fertilizing-the-land-achievement-guide"}
+      ]
+    },
+    {
       "achievement": "FC5_Ach_40",
       "tip": {"fr": "Inutile de voler. Gare quatre véhicules contre un avion équipé de bombes, monte dedans et lâche une bombe au sol. Tu meurs, mais le succès compte.", "en": "No need to fly. Park four vehicles against a plane that carries bombs, get in and drop a bomb on the ground. You die, but it still counts."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-death-from-above-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_43",
+      "tip": {"fr": "Une première canne se gagne avec une courte mission. Pêche ensuite vingt poissons et vends-les dans une boutique.", "en": "A first rod is earned through a short mission. Then catch twenty fish and sell them in a shop."},
+      "spoiler": {"fr": "La canne vient de Skylar, à la boutique de pêche de Dylan, près des Whitetail Mountains.", "en": "The rod comes from Skylar, at Dylan's fishing shop, near the Whitetail Mountains."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144413/article/far-cry-5-how-to-unlock-every-fishing-rod-master-angler-guide/"}
       ]
     },
     {
@@ -83,6 +134,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/far-cry-5-ignoble-beast-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "FC5_Ach_47",
+      "tip": {"fr": "La wingsuit est un atout à deux points, juste après le parachute. Saute ensuite d'un avion ou d'un hélicoptère, le plus haut possible.", "en": "The wingsuit is a two-point perk, right after the parachute. Then jump from a plane or helicopter, as high as you can."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/far-cry-5-complete-guide-cheats-perk-points-skill-guide-crafting-collectibles-and-more"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/144752/article/far-cry-5-how-to-unlock-every-achievement-trophy-100-completion-guide/"}
       ]
     },
     {

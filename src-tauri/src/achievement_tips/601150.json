@@ -1,7 +1,7 @@
 {
   "appid": 601150,
   "game": "Devil May Cry 5",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -50,6 +50,24 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/devil-may-cry-5/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/171492/article/devil-may-cry-5-everything-that-unlocks-after-you-beat-the-game-bonuses-extra-modes-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_10",
+      "tip": {"fr": "Invoque Nightmare juste devant un mur différent des autres : lui seul peut le casser.", "en": "Summon Nightmare right in front of a wall that looks different from the others: only it can break it."},
+      "spoiler": {"fr": "C'est un grand mur couvert de graffitis, sur ta route pendant la mission.", "en": "It is a large wall covered in graffiti, on your way during the mission."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/dmc5-devil-may-cry-5-backroad-trophy-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/devil-may-cry-5-secret-mission-guide/"}
+      ]
+    },
+    {
+      "achievement": "Achievements_15",
+      "tip": {"fr": "Même idée que dans la mission 04 : invoque Nightmare devant le mur fragile.", "en": "Same idea as in Mission 04: summon Nightmare in front of the weak wall."},
+      "spoiler": {"fr": "Après un combat contre des lézards, cherche un mur couvert d'affiches. Une orbe dorée brille derrière.", "en": "After a fight against lizards, look for a wall covered in posters. A gold orb glows behind it."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/dmc5-devil-may-cry-5-eagle-eyed-trophy-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/devil-may-cry-5-gold-orb-location/"}
       ]
     },
     {

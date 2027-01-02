@@ -1,7 +1,7 @@
 {
   "appid": 582010,
   "game": "Monster Hunter: World",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement1": {"fr": "Bienvenue dans le Nouveau Monde !", "en": "Welcome to the New World"},
     "Achievement2": {"fr": "Rien n'arrête la Commission", "en": "Nothing Stops This Commission"},
@@ -46,6 +46,32 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/136245/article/monster-hunter-world-how-to-fish-angling-for-a-bite-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/monster-hunter-world-complete-guide-weapon-skills-farming-money-armor-crafting-recipes-monster-weakness-and-more"}
+      ]
+    },
+    {
+      "achievement": "Achievement20",
+      "tip": {"fr": "Regarde le dos des grands herbivores paisibles et approche sans te faire voir. Rien ce jour-là ? Quitte la zone et reviens.", "en": "Look at the back of large peaceful herbivores and approach unseen. Nothing that day? Leave the area and come back."},
+      "spoiler": {"fr": "C'est un oiseau blanc tout rond, dans la première forêt du jeu. Le manteau de camouflage aide à l'approcher, puis lance le filet.", "en": "It is a round white bird, in the first forest of the game. The Ghillie Mantle helps you get close, then throw the net."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/137125/article/monster-hunter-world-how-to-get-the-last-rare-bird-snuggles-for-all-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"}
+      ]
+    },
+    {
+      "achievement": "Achievement21",
+      "tip": {"fr": "Cherche une petite bête portée par un animal couvert de mousse, et attrape-la au filet avant qu'elle s'envole.", "en": "Look for a small creature carried by a moss-covered animal, and net it before it flies away."},
+      "spoiler": {"fr": "Elle est tout en bas du val putride, dans la zone 15, sur le dos d'un Mosswine.", "en": "It is at the bottom of the Rotten Vale, in area 15, on the back of a Mosswine."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136626/article/monster-hunter-world-how-to-catch-the-rarest-bird-bristles-for-all-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"}
+      ]
+    },
+    {
+      "achievement": "Achievement22",
+      "tip": {"fr": "Elle ne sort qu'à l'aube ou au crépuscule. Attends cette heure dans une expédition libre avant de chercher.", "en": "It only comes out at dawn or dusk. Wait for that time in a free expedition before you start looking."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/136414/article/monster-hunter-world-how-to-capture-rare-bugs-rainbow-bright-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/6648-monster-hunter-world-capture-guide-how-to-capture-monsters-and-get-pets-and-should-you-capture-or-kill"}
       ]
     },
     {
