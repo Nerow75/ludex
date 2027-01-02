@@ -144,6 +144,14 @@
       ]
     },
     {
+      "achievement": "POP_TLC_26",
+      "tip": {"fr": "Guette l'éclat jaune chez l'ennemi et pare à ce moment précis : c'est ce contre qui compte.", "en": "Watch for the yellow glow on the enemy and parry right then: that counter is the one that counts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/prince-of-persia-the-lost-crown/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/prince-of-persia-the-lost-crown-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "POP_TLC_27",
       "tip": {"fr": "C'est la première étape d'une quête annexe : parle au soldat mourant de la Basse-Citadelle, au début du jeu.", "en": "It is the first step of a side quest: talk to the dying soldier in the Lower City, early in the game."},
       "sources": [

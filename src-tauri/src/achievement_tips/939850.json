@@ -1,0 +1,96 @@
+{
+  "appid": 939850,
+  "game": "The Dark Pictures Anthology: Man of Medan",
+  "checked": "2027-01-01",
+  "hidden": {
+    "RELATIONSHIP_ALEX_JULIA": {"fr": "Tourtereaux", "en": "Lovebirds"},
+    "RELATIONSHIP_CONRAD_FLISS": {"fr": "C'était intense, non ?", "en": "You got a better way?"},
+    "RELATIONSHIP_BRAD_ALEX": {"fr": "Frangin médium", "en": "Medium bro"},
+    "UNLOCKED_BOLD": {"fr": "Place au mâle musclé", "en": "Big man on campus"},
+    "UNLOCKED_ARROGANT": {"fr": "Oui cap'taine !", "en": "Aye, aye captain"},
+    "UNLOCKED_ENVIOUS": {"fr": "Entre frères", "en": "Brother thing, you know"},
+    "UNLOCKED_SPOILT": {"fr": "Faut pas oublier qui signe les chèques", "en": "Remember who's signing the checks"},
+    "UNLOCKED_HUMOROUS": {"fr": "Toujours partant", "en": "If you're selling, I'm buying"},
+    "JULIA_ACCEPTS": {"fr": "Je veux t'épouser, grand fou !", "en": "Yes! Yes, I’ll marry you!"},
+    "BAD_CALL": {"fr": "Le nom du navire", "en": "The name of this vessel"},
+    "CALMED_JUNIOR": {"fr": "Tout s'est transformé", "en": "It's all gone changing on me"},
+    "CONRAD_FLIRTS": {"fr": "Ce délicieux liquide ambré", "en": "A pint of frosty amber liquid"},
+    "CONRAD_ESCAPES": {"fr": "Pas avec cette vieillerie", "en": "Can't catch him with this old junker"}
+  },
+  "tips": [
+    {
+      "achievement": "FOUND_PICTURES_BLACK",
+      "tip": {"fr": "Il y en a six. L'un d'eux ne se prend qu'à deux, en Histoire partagée, ou dans le « Curator's Cut ».", "en": "There are six. One of them can only be taken in Shared Story, with someone, or in the Curator's Cut."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179972/article/man-of-medan-all-framed-pictures-collectible-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILLED_ALL",
+      "tip": {"fr": "Un seul mauvais choix vers la fin peut condamner tout le monde d'un coup.", "en": "A single bad choice near the end can doom everyone at once."},
+      "spoiler": {"fr": "Au chapitre de la radio, appelle les militaires et donne le nom du navire : ils tueront les survivants.", "en": "In the radio chapter, call the military and give the ship's name: they will kill the survivors."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/man-of-medan-guide-how-to-get-all-life-bearings-and-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "SAVED_ALL",
+      "tip": {"fr": "Ne ramasse aucune arme : elle pourrait se retourner contre tes amis. Réussis aussi chaque action rapide.", "en": "Pick up no weapon: it could be turned against your friends. Pass every quick time event too."},
+      "spoiler": {"fr": "Julia ne doit pas remonter trop vite de la plongée. À la radio, ne donne pas le nom du navire.", "en": "Julia must not surface too fast from the dive. On the radio, do not give the ship's name."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/man-of-medan-guide-how-to-get-all-life-bearings-and-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "UNLOCKED_ARROGANT",
+      "tip": {"fr": "Deux personnages doivent se retrouver sans être victimes d'hallucinations.", "en": "Two characters must meet without suffering from hallucinations."},
+      "spoiler": {"fr": "Brad doit rester caché pendant l'abordage puis trouver le masque à gaz. Fliss doit sortir prendre l'air derrière la salle de bal. Ils se reconnaissent alors, et le trait vient dans leur chapitre.", "en": "Brad must stay hidden during the boarding, then find the gas mask. Fliss must go out for fresh air behind the ballroom. They then recognise each other, and the trait comes in their chapter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/man-of-medan-guide-how-to-get-all-life-bearings-and-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "JULIA_ACCEPTS",
+      "tip": {"fr": "Un conseil donné au début du jeu prépare cette scène.", "en": "A piece of advice given at the start of the game sets this scene up."},
+      "spoiler": {"fr": "Avec Brad, encourage Alex à faire sa demande. Plus tard, avec Julia, dis oui.", "en": "As Brad, encourage Alex to propose. Later, as Julia, say yes."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/man-of-medan-guide-how-to-get-all-life-bearings-and-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "CALMED_JUNIOR",
+      "tip": {"fr": "Il te faut un objet trouvé un peu avant, et ne pas le perdre en route.", "en": "You need an item found a little earlier, and you must not lose it on the way."},
+      "spoiler": {"fr": "Prends le recycleur dans la salle des machines. Réussis les actions rapides face à Olson, sinon tu le perds, puis va voir Junior.", "en": "Take the rebreather in the engine room. Pass the quick time events against Olson or you lose it, then go to Junior."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/man-of-medan-guide-how-to-get-all-life-bearings-and-the-best-ending"}
+      ]
+    },
+    {
+      "achievement": "CONRAD_ESCAPES",
+      "tip": {"fr": "Cela se joue pendant l'abordage, avec une suite d'actions rapides. Le chapitre peut se rejouer.", "en": "It happens while the ship is being boarded, with a series of quick time events. The chapter can be replayed."},
+      "spoiler": {"fr": "Casse la fenêtre au bon moment du compte à rebours, sors sans te faire voir, puis choisis de fuir en hors-bord.", "en": "Break the window at the right moment of the countdown, get out unseen, then choose to flee on the speedboat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"}
+      ]
+    },
+    {
+      "achievement": "EIGHT_MILES",
+      "tip": {"fr": "Suis le compte à rebours du personnage et appuie pile au moment du tonnerre. Raté, le chapitre se rejoue.", "en": "Follow the character's countdown and press right on the thunder. If you miss, the chapter can be replayed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-man-of-medan/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179755/article/man-of-medan-how-to-save-or-kill-everyone-best-worst-endings-guide/"}
+      ]
+    }
+  ]
+}

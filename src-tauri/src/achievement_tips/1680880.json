@@ -35,6 +35,94 @@
   },
   "tips": [
     {
+      "achievement": "CHAPTER_01_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_02_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_03_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_04_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_05_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_06_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_07_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_08_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_09_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_10_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHAPTER_12_CLEAR",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "SUBQUEST_CIPAL",
       "tip": {"fr": "La quête qu'il faut ne s'ouvre qu'une fois l'histoire terminée. Reviens alors en ville et scanne pour trouver ce que les habitants demandent.", "en": "The quest you need only opens once the story is over. Go back to the city then, and scan to find what people ask for."},
       "sources": [
@@ -60,6 +148,14 @@
       ]
     },
     {
+      "achievement": "SUBCON_PRAY",
+      "tip": {"fr": "Attends la fin de l'histoire. De retour en ville, cherche le point d'interrogation sur la carte, puis rends les quatre hommages.", "en": "Wait for the end of the story. Back in the city, look for the question mark on the map, then say all four prayers."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-remembrance-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "SUBCON_TRADE",
       "tip": {"fr": "Neuf figurines, toujours données par les chats que tu suis dans Cipal. Les deux dernières n'arrivent qu'à la toute fin du jeu : garde ce succès pour après l'histoire.", "en": "Nine poppets, always from the cats you follow in Cipal. The last two only show up at the very end of the game: keep this one for after the story."},
       "sources": [
@@ -68,11 +164,84 @@
       ]
     },
     {
+      "achievement": "MONUMENT_FIRST",
+      "tip": {"fr": "Ouvre la carte dès que le monde s'ouvre : les monuments à visiter y sont marqués.", "en": "Open the map as soon as the world opens up: the monuments to visit are marked on it."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/clear-monuments-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "MONUMENT_TWENTY",
+      "tip": {"fr": "Il y en a 54 en tout et 50 suffisent : tu peux en laisser quatre. Ils renforcent aussi ton personnage.", "en": "There are 54 in all and 50 are enough: you can leave four. They also make your character stronger."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-monument-locations"}
+      ]
+    },
+    {
+      "achievement": "MONUMENT_ALL",
+      "tip": {"fr": "Il y en a 54 en tout et 50 suffisent : tu peux en laisser quatre. Ils renforcent aussi ton personnage.", "en": "There are 54 in all and 50 are enough: you can leave four. They also make your character stronger."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-monument-locations"}
+      ]
+    },
+    {
+      "achievement": "LOCATION_TEN",
+      "tip": {"fr": "Ouvre la carte : les lieux à visiter y sont marqués. Les beffrois en révèlent d'autres autour d'eux.", "en": "Open the map: the places to visit are marked on it. Belfries reveal more of them around them."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/combat-tips-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "SKILLTREE_FIRST",
+      "tip": {"fr": "Traverse les lueurs bleues du décor pour ramasser du mana, puis dépense-le dans le menu de magie.", "en": "Run through the blue glows in the world to pick up mana, then spend it in the magic menu."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forspoken/get-more-mana-forspoken/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/combat-tips-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "SKILLTREE_ALL",
+      "tip": {"fr": "Il faut finir les quatre branches de magie, et l'histoire ne les ouvre que peu à peu. Ramasse tout le mana que tu croises.", "en": "You must complete all four magic branches, and the story only opens them little by little. Pick up all the mana you come across."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-tipps-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forspoken/get-more-mana-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "SPRING_FIRST",
+      "tip": {"fr": "Les sources ont leur propre icône sur la carte. Va voir la plus proche dès que le monde s'ouvre.", "en": "Founts have their own icon on the map. Go to the nearest one as soon as the world opens up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "SPRING_ALL",
       "tip": {"fr": "Il y a 12 sources. Chacune donne un sort, souvent de déplacement : prends-les dès que tu passes à côté.", "en": "There are 12 founts. Each one gives a spell, often for movement: grab them as soon as you pass by."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-spell-location"}
+      ]
+    },
+    {
+      "achievement": "MAGIC_ALL",
+      "tip": {"fr": "Les sorts achetés avec du mana ne suffisent pas : il faut aussi ceux des 12 sources du monde ouvert.", "en": "Spells bought with mana are not enough: you also need those from the 12 founts in the open world."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-spell-location"}
+      ]
+    },
+    {
+      "achievement": "CRAFT_FIRST",
+      "tip": {"fr": "Cela se fait à l'établi d'un refuge.", "en": "This is done at the workbench of a refuge."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
       ]
     },
     {
@@ -85,6 +254,14 @@
       ]
     },
     {
+      "achievement": "EQUIPMENT_ALL",
+      "tip": {"fr": "Il y a 70 pièces en tout : 30 styles d'ongles, 25 capes et 15 colliers. Celles des quêtes secondaires ne comptent pas.", "en": "There are 70 pieces in all: 30 nail designs, 25 cloaks and 15 necklaces. Those from side quests do not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-equipment-locations"}
+      ]
+    },
+    {
       "achievement": "FAIRYSTEP",
       "tip": {"fr": "Il te faut d'abord le sort de la source du Mûrier, dans la Citadelle de Praenost. Puis, sur un terrain plat, rappuie sur le saut juste au moment où tu touches le sol.", "en": "You first need the spell from the Mulberry Fount, in Praenost's Citadel. Then, on flat ground, press jump again right as you land."},
       "sources": [
@@ -94,12 +271,79 @@
       ]
     },
     {
+      "achievement": "PARKOUR_DISTANCE",
+      "tip": {"fr": "Le total se garde d'une partie de jeu à l'autre. Voyage en parkour magique plutôt qu'à pied et il viendra tout seul.", "en": "The total carries over between sessions. Travel with magic parkour rather than on foot and it will come on its own."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "STAYING_AIR",
       "tip": {"fr": "Juste après l'avoir appris, le sort ne tient pas assez longtemps. Améliore-le, puis saute d'un endroit très haut.", "en": "Right after you learn it, the spell doesn't last long enough. Upgrade it, then jump from somewhere very high."},
       "spoiler": {"fr": "La source qui l'apprend est au sud de Visoria intérieure, accessible au chapitre 11.", "en": "The fount that teaches it is in the south of Inner Visoria, reached in chapter 11."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-i-can-fly-trophy-guide"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/432098/article/forspoken-how-to-unlock-gliding-spell-location-guide/"}
+      ]
+    },
+    {
+      "achievement": "JUSTCOUNTER",
+      "tip": {"fr": "Appuie une seule fois, juste avant que le coup te touche. Trop tôt, ce n'est qu'une contre-attaque simple.", "en": "Press only once, just before the hit lands. Too early and it is only a plain counter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-counter-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "MAGIC_BREAK",
+      "tip": {"fr": "La jauge de magie d'afflux se remplit en combattant. Lâche-la ensuite au milieu d'un grand groupe de zombies.", "en": "The surge magic gauge fills as you fight. Then release it in the middle of a large group of zombies."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-tipps-guide/"}
+      ]
+    },
+    {
+      "achievement": "MAGIC_IVY",
+      "tip": {"fr": "Il faut d'abord la magie de Sila, que l'histoire finit par te donner. Attache ensuite un ennemi, puis achève-le avec elle.", "en": "You first need Sila's magic, which the story gives you in time. Then bind an enemy and finish it off with that magic."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forspoken-guide-all-magical-spells-types-and-how-to-unlock-all-of-them"}
+      ]
+    },
+    {
+      "achievement": "MAGIC_ELECTRIC_SHOCK",
+      "tip": {"fr": "Il faut une magie que tu n'as pas au début : l'histoire te la donnera.", "en": "You need a magic you do not have at the start: the story will give it to you."},
+      "spoiler": {"fr": "C'est la magie verte, obtenue après la défaite de Tannta Ola.", "en": "It is the green magic, obtained after Tanta Ola is defeated."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forspoken-guide-all-magical-spells-types-and-how-to-unlock-all-of-them"}
+      ]
+    },
+    {
+      "achievement": "MAGIC_TANTA",
+      "tip": {"fr": "Les quatre magies viennent avec l'histoire. Une fois que tu les as toutes, change de magie en plein combat.", "en": "The four kinds of magic come with the story. Once you have them all, switch between them in the middle of a fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forspoken-guide-all-magical-spells-types-and-how-to-unlock-all-of-them"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_FIRST",
+      "tip": {"fr": "Il y en a 20 dans le monde ouvert. Il faut battre les ennemis ou atteindre le repère avant la fin du temps.", "en": "There are 20 in the open world. You must beat the enemies or reach the marker before time runs out."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-flashback-locations"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forspoken/get-more-mana-forspoken/"}
+      ]
+    },
+    {
+      "achievement": "CHALLENGE_TEN",
+      "tip": {"fr": "Il y en a 20 dans le monde ouvert. Il faut battre les ennemis ou atteindre le repère avant la fin du temps.", "en": "There are 20 in the open world. You must beat the enemies or reach the marker before time runs out."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-flashback-locations"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/forspoken/get-more-mana-forspoken/"}
       ]
     },
     {
@@ -127,12 +371,38 @@
       ]
     },
     {
+      "achievement": "MAGICBOOST_ALL",
+      "tip": {"fr": "Chaque sort s'améliore avec un petit défi, et trois défis peuvent être actifs à la fois. Change-les au fil du jeu.", "en": "Each spell is upgraded through a small challenge, and three can be active at once. Swap them as you play."},
+      "spoiler": {"fr": "Le canyon au sud-ouest du refuge de Dianthus Wood est rempli de zombies qui reviennent.", "en": "The canyon southwest of the Dianthus Wood refuge is full of zombies that respawn."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/forspoken-guide-best-locations-to-farm-spellcraft-challenges-xp-mana-and-resources"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/432096/article/forspoken-how-to-level-up-skills-faster-enemy-farming-location-guide/"}
+      ]
+    },
+    {
       "achievement": "ABOMINATIONS",
       "tip": {"fr": "Il y en a une par région. Attends d'avoir bien avancé l'histoire ; si une te bloque, tu peux baisser la difficulté.", "en": "There is one in each region. Wait until you are far into the story; if one blocks you, you can lower the difficulty."},
       "sources": [
         {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/437431/article/forspoken-how-to-fight-all-secret-bosses-abominations-locations-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-all-abomination-locations-abominizer-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "ARCHIVE",
+      "tip": {"fr": "Il faut 464 entrées sur 580. L'histoire en donne une bonne partie, et explorer la carte donne le reste.", "en": "You need 464 entries out of 580. The story gives a good part of them, and exploring the map gives the rest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/forspoken-trophaeen-guide/"}
+      ]
+    },
+    {
+      "achievement": "STEALTH",
+      "tip": {"fr": "Il faut le sort d'une source atteinte tard. Ne laisse qu'un seul ennemi en vie, lance ce sort et ne bouge plus.", "en": "You need the spell from a fount reached late. Leave only one enemy alive, cast that spell and stand still."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/forspoken/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/forspoken-barely-there-trophy-guide"}
       ]
     }
   ]

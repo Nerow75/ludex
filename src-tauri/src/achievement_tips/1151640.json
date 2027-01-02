@@ -63,6 +63,14 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_3_2",
+      "tip": {"fr": "Apprends d'abord cette compétence, puis place-toi en hauteur, juste au-dessus d'une cible, pour la déclencher.", "en": "Learn this skill first, then stand high up, right above a target, to trigger it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_3_3",
       "tip": {"fr": "Ton focus montre les pièces qui se détachent. Vise toujours la même jusqu'à ce qu'elle tombe.", "en": "Your Focus shows the parts that come off. Keep aiming at the same one until it drops."},
       "sources": [
@@ -175,6 +183,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_3_20",
+      "tip": {"fr": "Vise la tête : ces adversaires tombent vite.", "en": "Aim for the head: these enemies go down fast."},
+      "spoiler": {"fr": "Vide chaque camp de bandits en tuant tous ses occupants, à l'arc et à la tête.", "en": "Clear each bandit camp by killing everyone in it, with headshots from your bow."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_3_21",
       "tip": {"fr": "Un creuset est un donjon aux ennemis coriaces, avec des énigmes : fais le plein de soins et de munitions avant d'entrer.", "en": "A Cauldron is a dungeon with tough enemies and puzzles: stock up on healing and ammo before going in."},
       "sources": [
@@ -196,6 +213,15 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/94718/article/horizon-zero-dawn-how-climb-tallnecks-clear-fog-locations-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-guide-all-quests-collectibles-and-tips-and-tricks"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_3_26",
+      "tip": {"fr": "Vise la tête : ces adversaires tombent vite.", "en": "Aim for the head: these enemies go down fast."},
+      "spoiler": {"fr": "Vide chaque camp de bandits en tuant tous ses occupants, à l'arc et à la tête.", "en": "Clear each bandit camp by killing everyone in it, with headshots from your bow."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"}
       ]
     },
     {
@@ -296,12 +322,120 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_4_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_16",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_17",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_4_18",
       "tip": {"fr": "Finis les quêtes annexes avant de lancer la dernière ligne droite de l'histoire.", "en": "Finish the side quests before you start the last stretch of the story."},
       "spoiler": {"fr": "Onze quêtes annexes comptent, à finir avant la quête « The Looming Shadow » (nom anglais) : dont toutes celles du pavillon des chasseurs, jusqu'à Redmaw.", "en": "Eleven side quests count, to finish before the quest \"The Looming Shadow\": among them, all those of the Hunters Lodge, up to Redmaw."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-zero-dawn-how-to-get-all-possible-optional-allies-to-join-aloy"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/94786/article/horizon-zero-dawn-how-to-recruit-all-optional-allies-defense-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_19",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_20",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_4_21",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/horizon-zero-dawn/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/5348-horizon-zero-dawn-guide-how-to-get-every-trophy"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/95718/article/horizon-zero-dawn-main-quest-guide-full-story-walkthrough/"}
       ]
     },
     {

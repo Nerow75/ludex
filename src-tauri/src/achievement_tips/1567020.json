@@ -1,0 +1,89 @@
+{
+  "appid": 1567020,
+  "game": "The Dark Pictures Anthology: The Devil in Me",
+  "checked": "2027-01-01",
+  "hidden": {
+    "HAPPIERENDING": {"fr": "Meilleure fin", "en": "Happier Ending"},
+    "PHOENIX": {"fr": "Phénix", "en": "Phoenix"},
+    "SHATTERINGEXPECTATIONS": {"fr": "Briser la glace", "en": "Shattering Expectations"},
+    "HARK": {"fr": "Oyez !", "en": "Hark!"},
+    "GUILTY": {"fr": "Coupable", "en": "Guilty"},
+    "AWARDWORTHY": {"fr": "Grand comédien", "en": "Award Worthy"},
+    "THECYCLECONTINUES": {"fr": "Spirale infernale", "en": "The Cycle Continues"},
+    "0451": {"fr": "0451", "en": "0451"},
+    "LENDMEAHAND": {"fr": "Un petit coup de main ?", "en": "Lend Me A Hand?"},
+    "SPARKS": {"fr": "Étincelles", "en": "Sparks"},
+    "CANYOUPETTHEDOG": {"fr": "Peut-on caresser le chien ?", "en": "Can You Pet The Dog?"},
+    "REKINDLED": {"fr": "Nouvelle flamme", "en": "Rekindled"},
+    "EXTINGUISHED": {"fr": "Extinction", "en": "Extinguished"},
+    "IGNITED": {"fr": "Embrasement", "en": "Ignited"},
+    "UNTILDEATHDOUSPART2": {"fr": "Jusqu'à ce que la mort nous rassemble", "en": "Until Death Do Us Part 2"},
+    "TOASTY": {"fr": "Santé", "en": "Toasty"},
+    "CRIMESCENEPHOTOGRAPHER": {"fr": "Photographe de scène de crime", "en": "Crime Scene Photographer"},
+    "SAYCHEESE": {"fr": "Souriez !", "en": "Say Cheese!"}
+  },
+  "tips": [
+    {
+      "achievement": "UNHAPPYENDING",
+      "tip": {"fr": "Laisse mourir chaque personnage, en ratant les actions rapides ou en faisant les mauvais choix. La dernière scène suffit encore pour tous les perdre.", "en": "Let every character die, by failing the quick time events or making the wrong choices. The last scene is still enough to lose them all."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "HAPPYENDING",
+      "tip": {"fr": "Deux choses comptent : réussir les actions rapides et faire les bons choix. Une scène ratée se rejoue depuis le menu.", "en": "Two things matter: passing the quick time events and making the right choices. A failed scene can be replayed from the menu."},
+      "spoiler": {"fr": "Avec Erin, prends l'inhalateur. Avec Charlie, soulève la grille, deux fois. Quand il faut choisir entre Kate et Erin, sacrifie Kate : elle s'en sort quand même. Plus tard, ne fais pas accuser Charlie.", "en": "As Erin, take the inhaler. As Charlie, lift the grate, twice. When you must choose between Kate and Erin, sacrifice Kate: she survives anyway. Later, do not have Charlie accused."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "PHOENIX",
+      "tip": {"fr": "Une seule des deux actions proposées mène à la sortie, et il faut la choisir deux fois.", "en": "Only one of the two actions offered leads to the exit, and you must pick it twice."},
+      "spoiler": {"fr": "Choisis de soulever la grille, pas de forcer la porte. Recommence quand le choix revient.", "en": "Choose to lift the grate, not to force the door. Do it again when the choice comes back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "SHATTERINGEXPECTATIONS",
+      "tip": {"fr": "Tout dépend d'un objet donné dans une conversation, une scène plus tôt.", "en": "It all depends on an item given during a conversation, one scene earlier."},
+      "spoiler": {"fr": "Dans la suite du directeur, laisse le tournevis à Jamie. Devant le mur de verre, n'appuie pas sur le bouton.", "en": "In the director's suite, let Jamie keep the screwdriver. At the glass wall, do not press the button."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "GUILTY",
+      "tip": {"fr": "Ce personnage doit atteindre la fin du jeu, et les deux autres présents avec lui aussi.", "en": "This character must reach the end of the game, and so must the two others present."},
+      "spoiler": {"fr": "Mark, Erin et Charlie doivent être en vie au phare. Choisis alors d'attacher Charlie.", "en": "Mark, Erin and Charlie must be alive at the lighthouse. Then choose to tie Charlie up."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "EXTINGUISHED",
+      "tip": {"fr": "Tout dépend d'un objet gardé lors d'une conversation, une scène plus tôt.", "en": "It all depends on an item kept during a conversation, one scene earlier."},
+      "spoiler": {"fr": "Dans la suite du directeur, Kate doit garder le tournevis. Devant le mur de verre, n'appuie pas sur le bouton.", "en": "In the director's suite, Kate must keep the screwdriver. At the glass wall, do not press the button."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    },
+    {
+      "achievement": "IGNITED",
+      "tip": {"fr": "Un seul choix décide de tout, et le bon n'est pas aussi cruel qu'il en a l'air.", "en": "A single choice decides it all, and the right one is not as cruel as it looks."},
+      "spoiler": {"fr": "Choisis Erin. Kate survit quand même : Mark brise la vitre.", "en": "Choose Erin. Kate survives anyway: Mark breaks the window."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/the-dark-pictures-anthology-the-devil-in-me/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/the-devil-in-me-choices-consequences-how-to-keep-everyone-alive/"}
+      ]
+    }
+  ]
+}

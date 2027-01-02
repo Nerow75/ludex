@@ -21,6 +21,14 @@
       ]
     },
     {
+      "achievement": "MeetTheMoles",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tails-of-iron/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/tails-of-iron-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "GetTHWeapon",
       "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
       "sources": [

@@ -30,6 +30,14 @@
   },
   "tips": [
     {
+      "achievement": "OnboardingComplete",
+      "tip": {"fr": "Automatique tout au début, quand tu trouves la lame.", "en": "Automatic right at the start, when you find the blade."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/returnal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "AF_Mastery",
       "tip": {"fr": "Il faut trouver tout ce qui se ramasse dans ce biome. Les salles sont tirées au hasard, donc reviens-y sur plusieurs parties sans te presser.", "en": "You have to find everything collectible in this biome. Rooms are random, so come back over several runs without rushing."},
       "sources": [
@@ -127,6 +135,22 @@
       ]
     },
     {
+      "achievement": "Act1Complete",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/returnal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Act2Complete",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/returnal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Act3Complete",
       "tip": {"fr": "Le générique n'est pas la fin. Repars dans chaque biome et fouille toutes les salles, même celles sur les côtés.", "en": "The credits are not the end. Go back to every biome and search all the rooms, side rooms included."},
       "spoiler": {"fr": "Ramasse les six fragments Sunface (un par biome), retourne dans la maison pour obtenir la clé de la voiture, puis bats Ophion une nouvelle fois.", "en": "Collect the six Sunface Fragments (one per biome), return to the house to get the car key, then beat Ophion again."},
@@ -145,6 +169,14 @@
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/astronaut-figurine-in-returnal/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/returnal-childs-watch/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/returnal-guide-how-to-manage-adrenaline-get-a-second-life-use-reconstructors-and-fast-travel"}
+      ]
+    },
+    {
+      "achievement": "FoundXenoglyph",
+      "tip": {"fr": "Cherche les tablettes de pierre aux signes rouges : la première suffit.", "en": "Look for stone tablets with red signs: the first one is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/returnal/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {

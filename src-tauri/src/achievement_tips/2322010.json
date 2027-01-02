@@ -1,7 +1,7 @@
 {
   "appid": 2322010,
   "game": "God of War Ragnarök",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Le fleuriste", "en": "The Florist"},
     "NEW_ACHIEVEMENT_1_9": {"fr": "De mauvais poil", "en": "A Grizzly Encounter"},
@@ -99,6 +99,70 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_17",
       "tip": {"fr": "Il n'y en a que cinq, et tu n'as pas besoin de les améliorer ni d'avoir leurs accessoires.", "en": "There are only five, and you don't need to upgrade them or own their attachments."},
       "sources": [
@@ -184,6 +248,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Contenu facultatif : une série de combats dans une même région.", "en": "Optional content: a series of fights in a single region."},
+      "spoiler": {"fr": "Le Cratère de Vanaheim compte neuf chasses, liées aux services de la région : bats les neuf.", "en": "The Crater in Vanaheim holds nine hunts, tied to the favors of the region: beat all nine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_28",
       "tip": {"fr": "Termine la quête secondaire de Midgard qui les concerne : elles se laissent ensuite caresser.", "en": "Finish the Midgard side quest about them: they will then let you pet them."},
       "sources": [
@@ -222,6 +295,23 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum"},
         {"name": "VGKami", "url": "https://vgkami.com/god-of-war-ragnarok-platinum-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Un combat facultatif très dur : viens avec ton meilleur équipement.", "en": "A very hard optional fight: come with your best gear."},
+      "spoiler": {"fr": "Le roi Hrólf n'apparaît qu'une fois battus tous les berserkers des pierres tombales.", "en": "King Hrólf only shows up once every berserker of the gravestones is beaten."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/god-of-war-ragnarok/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/god-of-war-ragnarok-trophy-guide/"}
       ]
     },
     {
