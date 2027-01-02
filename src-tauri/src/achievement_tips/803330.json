@@ -13,6 +13,62 @@
       ]
     },
     {
+      "achievement": "ACH_INVADE_ROCKWELL",
+      "tip": {"fr": "Automatique à ta première arrivée sur ce lieu, pendant l'histoire : impossible à rater.", "en": "Automatic the first time you land there, during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_INVADE_SANTAMODESTA",
+      "tip": {"fr": "Automatique à ta première arrivée sur ce lieu, pendant l'histoire : impossible à rater.", "en": "Automatic the first time you land there, during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_INVADE_AREA42",
+      "tip": {"fr": "Automatique à ta première arrivée sur ce lieu, pendant l'histoire : impossible à rater.", "en": "Automatic the first time you land there, during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_INVADE_UNIONTOWN",
+      "tip": {"fr": "Automatique à ta première arrivée sur ce lieu, pendant l'histoire : impossible à rater.", "en": "Automatic the first time you land there, during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_INVADE_CAPITOL",
+      "tip": {"fr": "Automatique à ta première arrivée sur ce lieu, pendant l'histoire : impossible à rater.", "en": "Automatic the first time you land there, during the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_UPGRADE_CRYPTO",
+      "tip": {"fr": "Une seule amélioration suffit, n'importe laquelle, dans l'onglet du personnage.", "en": "A single upgrade is enough, whichever you like, in the character tab."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_UPGRADE_SAUCER",
+      "tip": {"fr": "Une seule amélioration suffit, n'importe laquelle, dans l'onglet de la soucoupe.", "en": "A single upgrade is enough, whichever you like, in the saucer tab."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_ANY",
       "tip": {"fr": "Les défis s'ouvrent une fois les missions d'une carte finies. Depuis l'écran des missions, retourne sur cette carte et fais-en un seul.", "en": "Challenges open once a map's missions are done. From the mission screen, go back to that map and do a single one."},
       "sources": [
@@ -25,6 +81,15 @@
       "tip": {"fr": "Dans le vaisseau mère, ouvre les archives, puis le choix des apparences. Il faut d'abord en avoir débloqué une.", "en": "In the mothership, open the archives, then the skin selection. You need to have unlocked one first."},
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_REVISIT_MISSION",
+      "tip": {"fr": "Dans le vaisseau, ouvre les archives et relance une mission déjà terminée.", "en": "In the mothership, open the archives and start a mission you have already finished."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
       ]
     },
@@ -170,6 +235,22 @@
       "sources": [
         {"name": "Stevivor", "url": "https://stevivor.com/guides/destroy-all-humans-achievement-guide-and-roadmap/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/news/2020/07/destroy_all_humans_all_trophies_and_how_to_get_the_platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMY_KILLARMQUIST",
+      "tip": {"fr": "C'est un boss de la 18e mission de l'histoire : impossible à rater. Améliore tes armes avant.", "en": "This is a boss in the 18th story mission: you cannot miss it. Upgrade your weapons first."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMY_KILLROBOPREZ",
+      "tip": {"fr": "C'est un boss de la 22e et dernière mission de l'histoire : impossible à rater.", "en": "This is a boss in the 22nd and last story mission: you cannot miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/destroy-all-humans-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/destroy-all-humans-2020-trophy-guide/"}
       ]
     },
     {

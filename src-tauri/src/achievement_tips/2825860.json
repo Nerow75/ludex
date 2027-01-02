@@ -1,7 +1,7 @@
 {
   "appid": 2825860,
   "game": "The Sinking City 2",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "FIRST_CHUNK": {"fr": "Bienvenue à Arkham !", "en": "Welcome To Arkham!"},
     "STR_DUNG": {"fr": "Âmes sœurs", "en": "Soulmates"},
@@ -16,6 +16,38 @@
     "NGP_LORE": {"fr": "Néant sur blanc", "en": "From Oblivion"}
   },
   "tips": [
+    {
+      "achievement": "FIRST_CHUNK",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "STR_DUNG",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "HOSPITAL",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "FISH_MARKET",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"}
+      ]
+    },
     {
       "achievement": "END_GAME",
       "tip": {"fr": "Vient avec la fin de l'histoire : rien à préparer.", "en": "Comes with the end of the story: nothing to prepare."},
@@ -40,6 +72,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "RIFLE",
+      "tip": {"fr": "Fouille bien avant de passer au chapitre suivant.", "en": "Search well before you move on to the next chapter."},
+      "spoiler": {"fr": "Chapitre 3, juste au sud de l'atelier des prothèses. La porte s'ouvre avec le masque du vieil homme.", "en": "Chapter 3, just south of the Prosthetics Workshop. The door opens with the Old Man's Face."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-all-weapon-locations-every-chapter/"}
       ]
     },
     {
@@ -85,6 +126,24 @@
       ]
     },
     {
+      "achievement": "OI_6",
+      "tip": {"fr": "L'énigme se résout sur place : fais-la avant de quitter le chapitre.", "en": "The puzzle is solved on the spot: do it before you leave the chapter."},
+      "spoiler": {"fr": "La machine est à l'hôpital, au chapitre 3.", "en": "The machine is in the hospital, in chapter 3."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "OI_7",
+      "tip": {"fr": "C'est un cadenas à quatre chiffres. Tu peux entrer le code sans avoir trouvé les indices.", "en": "It is a four-digit padlock. You can enter the code without having found the clues."},
+      "spoiler": {"fr": "La réserve est au sous-sol de l'hôpital, au chapitre 3. Le code est 1308.", "en": "The storage room is in the hospital basement, in chapter 3. The code is 1308."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-storage-room-code-akeley-memorial-hospital-basement/"}
+      ]
+    },
+    {
       "achievement": "RADIO_COL",
       "tip": {"fr": "Il y a dix radios. Fouille chaque zone avant de faire avancer l'histoire.", "en": "There are ten radios. Search each area before moving the story forward."},
       "sources": [
@@ -108,6 +167,22 @@
         {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-how-to-get-all-23-achievements-and-trophies/"},
         {"name": "AllThings.How", "url": "https://allthings.how/the-sinking-city-2-all-13-e-r-c-activator-pen-and-crate-locations-behind-every-crate-man-trophy/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"}
+      ]
+    },
+    {
+      "achievement": "PERK_ALL",
+      "tip": {"fr": "Une seule partie ne donne pas assez de points. Ramasse tout ce qui sert à les acheter, puis enchaîne en Nouvelle Partie +.", "en": "A single playthrough does not give enough points. Pick up everything that buys them, then carry on in New Game Plus."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-collectible-location-in-the-sinking-city-2-100-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "PLTN",
+      "tip": {"fr": "Prévois plus d'une partie : des écrits n'existent qu'en Nouvelle Partie +, et une seule partie ne paie pas tous les talents.", "en": "Plan for more than one playthrough: some writings only exist in New Game Plus, and a single run does not pay for every Talent."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-sinking-city-2"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-collectible-location-in-the-sinking-city-2-100-walkthrough/"}
       ]
     }
   ]

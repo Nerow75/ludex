@@ -20,12 +20,84 @@
   },
   "tips": [
     {
+      "achievement": "Trophy_003",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
       "achievement": "Trophy_009",
       "tip": {"fr": "Il y en a 22. La clé vient des quiz de Grand Line : trois niveaux dans chacun des quatre mondes de souvenirs. Fais-les d'abord.", "en": "There are 22 of them. The key comes from the Grand Line quizzes: three levels in each of the four memory worlds. Do those first."},
       "sources": [
         {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-locked-chest-locations-treasure-hunter-trophy-guide"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/grand-line-quiz-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_012",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_013",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_014",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_015",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_016",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_017",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_018",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_019",
+      "tip": {"fr": "Automatique en suivant l'histoire : impossible à rater.", "en": "Automatic as you follow the story: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
       ]
     },
     {

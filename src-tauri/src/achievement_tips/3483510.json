@@ -1,7 +1,7 @@
 {
   "appid": 3483510,
   "game": "The Adventures of Elliot: The Millennium Tales",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_ENDING_3": {"fr": "À la fin d'un périple millénaire", "en": "At the Thousand-Year Journey’s End"},
     "ACH_ENDING_2": {"fr": "La sérénité et la princesse", "en": "The Peace in Which We Walk"},
@@ -29,6 +29,15 @@
   },
   "tips": [
     {
+      "achievement": "ACH_ENDING_3",
+      "tip": {"fr": "Celle-ci ne se rate pas, mais elle peut te fermer les deux autres : vois-les d'abord.", "en": "You cannot miss this one, but it can close the other two: see them first."},
+      "spoiler": {"fr": "Après la deuxième fin, retourne dans les trois époques passées. Il faut avoir recueilli beaucoup de chats, porter l'Amber Pendant, puis réussir trois parades parfaites contre le boss de la tour au lieu de le tuer.", "en": "After the second ending, go back to the three past ages. You need to have taken in many cats, wear the Amber Pendant, then land three perfect guards on the tower boss instead of killing it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20694-the-adventures-of-elliot-the-millennium-tales-endings-how-to-access-each-ending-in-the-game"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
       "achievement": "ACH_ENDING_2",
       "missable": true,
       "tip": {"fr": "Les trois fins se suivent dans une même partie. Prends-les dans l'ordre, sans sauter celle-ci.", "en": "The three endings follow each other in one playthrough. Take them in order, and do not skip this one."},
@@ -47,6 +56,142 @@
       ]
     },
     {
+      "achievement": "ACH_EVENT_SCENE_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SCENE_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SCENE_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SCENE_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SCENE_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EVENT_SCENE_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you cannot miss it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_QUEST_CLEARED_1",
+      "tip": {"fr": "Les deux premières quêtes annexes arrivent très tôt : commence par elles.", "en": "The first two side quests come very early: start with those."},
+      "spoiler": {"fr": "L'une se prend au château, l'autre à l'orphelinat. Elles donnent une lance et un arc.", "en": "One is picked up at the castle, the other at the orphanage. They give you a spear and a bow."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-how-to-unlock-every-weapon-type/"}
+      ]
+    },
+    {
+      "achievement": "ACH_QUEST_CLEARED_15",
+      "tip": {"fr": "Fais chaque quête annexe dès qu'elle apparaît : certaines ne restent pas.", "en": "Do each side quest as soon as it appears: some of them do not stay."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_QUEST_CLEARED_ALL",
+      "missable": true,
+      "tip": {"fr": "Certaines quêtes disparaissent si tu les laisses traîner. Fais-les dès qu'elles apparaissent, avant d'avancer dans l'histoire.", "en": "Some quests disappear if you leave them too long. Do them as soon as they appear, before you move on in the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_WEAPONS_ONCE",
+      "tip": {"fr": "Il y a sept types, et aucun n'est ratable.", "en": "There are seven types, and none can be missed."},
+      "spoiler": {"fr": "La lance, l'arc et les bombes viennent de quêtes annexes. Le marteau est gardé par le Rathomobile, dans les Southern Caves. La faucille à chaîne est derrière la porte bleue du Rainbow Lotus.", "en": "The spear, the bow and the bombs come from side quests. The hammer is guarded by the Rathomobile, in the Southern Caves. The chain and sickle is behind the blue door of the Rainbow Lotus."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-how-to-unlock-every-weapon-type/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_WEAPONS",
+      "tip": {"fr": "Aucune n'est ratable : tu peux finir la collection après l'histoire.", "en": "None can be missed: you can finish the collection after the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_ACCESSORIES",
+      "missable": true,
+      "tip": {"fr": "Beaucoup sont des récompenses de quêtes annexes, et certaines quêtes disparaissent. Ne laisse pas traîner une quête.", "en": "Many are rewards from side quests, and some quests disappear. Do not leave a quest waiting."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_FAIRY_ABILITIES",
+      "tip": {"fr": "Rien à rater : tu peux finir après l'histoire.", "en": "Nothing to miss: you can finish after the story."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_FAIRY_ABILITIES_1",
+      "tip": {"fr": "C'est facultatif, et ça se fait aussi après l'histoire.", "en": "It is optional, and it can also be done after the story."},
+      "spoiler": {"fr": "Les versions renforcées s'obtiennent dans des sanctuaires facultatifs, visibles sur la carte. Il faut déjà avoir l'aptitude de base.", "en": "The enhanced versions come from optional shrines, which show on the map. You need the basic power first."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MAX_MAGIC_STONE_RANK",
+      "tip": {"fr": "Ce sera sans doute l'un des derniers : ne cherche pas à le faire tôt.", "en": "This will likely be one of your last ones: do not try to do it early."},
+      "spoiler": {"fr": "Chaque rang coûte beaucoup de fragments. Refais les défis du Temple of Trials pour en gagner.", "en": "Each rank costs a lot of shards. Replay the challenges of the Temple of Trials to earn some."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RARE_5_MAGIC_STONE",
+      "tip": {"fr": "C'est de la chance, mais elle tourne en ta faveur avec le temps.", "en": "It is down to luck, but it turns in your favour with time."},
+      "spoiler": {"fr": "Il faut une magilithe à cinq étoiles. Plus ton rang de création monte, plus elle a de chances de sortir.", "en": "You need a five-star magicite. The higher your form rank, the more likely it is to come out."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
       "achievement": "ACH_HP_MAXED_1",
       "tip": {"fr": "Il faut quatre éclats de vie pour la première augmentation.", "en": "You need four Shards of Life for the first increase."},
       "sources": [
@@ -55,11 +200,120 @@
       ]
     },
     {
+      "achievement": "ACH_HP_MAXED_ALL",
+      "tip": {"fr": "Quatre éclats de vie donnent un niveau. Il y en a soixante dans le jeu, aucun n'est ratable, et vingt suffisent.", "en": "Four Shards of Life give one level. There are sixty in the game, none can be missed, and twenty are enough."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20691-the-adventures-of-elliot-the-millennium-tales-shards-of-life-locations-and-where-to-find-them"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOTAL_MONEY",
+      "tip": {"fr": "Vient tout seul en jouant : presque tous les ennemis laissent des tuls.", "en": "Comes by itself as you play: almost every enemy drops tul."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_NOTES_COLLECTED",
+      "tip": {"fr": "Aucun n'est ratable. Fouille aussi les maisons.", "en": "None can be missed. Search the houses too."},
+      "spoiler": {"fr": "Il y en a 31. Trois n'apparaissent que dans l'épilogue, après le boss de la vraie fin.", "en": "There are 31. Three only appear in the epilogue, after the boss of the true ending."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20693-the-adventures-of-elliot-the-millennium-tales-all-manuscripts-and-where-to-find-them"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_CATS_RESCUED",
+      "tip": {"fr": "Aucun n'est ratable : tu peux finir après l'histoire.", "en": "None can be missed: you can finish after the story."},
+      "spoiler": {"fr": "Il y en a cinquante. Trois ne se trouvent que tout près de la fin.", "en": "There are fifty. Three can only be found very close to the end."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20692-the-adventures-of-elliot-the-millennium-tales-cat-locations-and-where-to-find-them"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_CAT_ADOPTED",
+      "tip": {"fr": "Il faut de la patience : ça demande plusieurs visites.", "en": "Patience is needed: it takes several visits."},
+      "spoiler": {"fr": "Un chat recueilli rejoint la ville. Donne-lui la nourriture qu'il préfère, reviens plus tard, et recommence jusqu'à ce qu'il s'installe.", "en": "A cat you take in moves to the city. Give it the food it likes best, come back later, and repeat until it settles in."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20497-the-adventures-of-elliot-the-millennium-tales-walkthrough-100-shards-of-life-cats-manuscripts-endings-step-by-step-guide"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
       "achievement": "ACH_HERO_TRIAL_CLEARED",
       "tip": {"fr": "Garde-le pour la fin du jeu, et viens bien équipé.", "en": "Keep it for the end of the game, and come well equipped."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_FAIRY_TRAINING",
+      "tip": {"fr": "Tu peux le faire quand tu veux, depuis le menu.", "en": "You can do it whenever you like, from the menu."},
+      "spoiler": {"fr": "Chaque aptitude apprise ouvre un petit exercice dans le menu de Faie. Il faut finir ceux de toutes les aptitudes.", "en": "Each power you learn opens a small exercise in Faie's menu. You need to finish those of every power."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_SWORD",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_SPEAR",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_HAMMER",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_KUSARI",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_BOW",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_BOOMERANG",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENEMIES_KILLED_BOMB",
+      "tip": {"fr": "Garde cette arme en main jusqu'au succès, puis change. Réparties sur toute l'aventure, ces victoires ne demandent pas de séance à part.", "en": "Keep this weapon in hand until the achievement, then switch. Spread over the whole adventure, these kills need no separate session."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
       ]
     },
     {
@@ -79,11 +333,44 @@
       ]
     },
     {
+      "achievement": "ACH_CHAIN_ACHIEVED",
+      "tip": {"fr": "Bats des ennemis à la suite sans prendre de coup : un coup reçu casse la série.", "en": "Beat enemies in a row without getting hit: taking a hit breaks the chain."},
+      "spoiler": {"fr": "L'accessoire Lotus Chain pardonne des coups. Il vient d'une quête de l'âge du Renouveau.", "en": "The Lotus Chain accessory forgives some hits. It comes from a quest in the Age of Reconstruction."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/the-adventures-of-elliot-the-millennium-tales-all-44-achievements-and-trophies/"}
+      ]
+    },
+    {
       "achievement": "ACH_REVIVAL_REQUESTED",
       "tip": {"fr": "Il suffit d'accepter une seule fois, après une défaite.", "en": "Accepting just once after a defeat is enough."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"}
+      ]
+    },
+    {
+      "achievement": "ACH_BARRELS_BROKEN",
+      "tip": {"fr": "Vient tout seul en jouant : regarde seulement ton compte à la fin.", "en": "Comes by itself as you play: just check your count at the end."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GRASS_CUT",
+      "tip": {"fr": "Vient tout seul en jouant : regarde seulement ton compte à la fin.", "en": "Comes by itself as you play: just check your count at the end."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
+      ]
+    },
+    {
+      "achievement": "ACH_POTIONS_DRUNK",
+      "tip": {"fr": "Vient tout seul en jouant : regarde seulement ton compte à la fin.", "en": "Comes by itself as you play: just check your count at the end."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/the-adventures-of-elliot"},
+        {"name": "AllThings.How", "url": "https://allthings.how/every-achievement-in-the-adventures-of-elliot-the-millennium-tales-and-how-to-unlock-them/"}
       ]
     }
   ]
