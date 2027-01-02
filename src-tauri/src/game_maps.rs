@@ -153,10 +153,13 @@ struct Category {
     key: String,
     #[serde(default)]
     achievement: Option<String>,
-    /// Montrée à l'ouverture, sur une carte sans succès lié.
+    /// Montrée à l'ouverture. Sans aucune marque : les sortes liées à un succès, sinon toutes.
     #[serde(default)]
     start: bool,
     name: Text,
+    /// Combien le jeu en demande, quand ce n'est pas tout.
+    #[serde(default)]
+    goal: Option<Text>,
 }
 
 /// Autre succès lié à une sorte d'objets, en plus de celui écrit dans `Category`. `zone` absente : partout.
@@ -199,6 +202,9 @@ struct Point {
     x: f64,
     y: f64,
     name: Text,
+    /// Où chercher exactement, ou le code d'un coffre.
+    #[serde(default)]
+    hint: Option<Text>,
 }
 
 #[derive(Deserialize)]
@@ -220,6 +226,7 @@ pub struct CategoryView {
     key: String,
     name: String,
     start: bool,
+    goal: Option<String>,
 }
 
 /// `zone` et `point` absents : le succès demande tous les objets de la sorte.
@@ -259,6 +266,7 @@ pub struct PointView {
     x: f64,
     y: f64,
     name: String,
+    hint: Option<String>,
 }
 
 #[derive(Debug, PartialEq, Serialize)]
@@ -309,13 +317,13 @@ fn view(appid: u32, file: File, found: &Found) -> MapView {
         credit: file.credit,
         note: file.note.map(Text::read),
         plans: file.plans.into_iter().map(|p| PlanView { image: crate::map_images::url(map, &p.key).unwrap_or_default(), key: p.key, name: p.name.read(), width: p.width, height: p.height }).collect(),
-        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), start: c.start }).collect(),
+        categories: file.categories.into_iter().map(|c| CategoryView { key: c.key, name: c.name.read(), start: c.start, goal: c.goal.map(Text::read) }).collect(),
         links,
         zones: file.zones.into_iter().map(|(key, z)| ZoneView { plan: plan_of(&key), key, name: z.name.read(), at: z.at }).collect(),
         points: file
             .points
             .into_iter()
-            .map(|p| PointView { id: p.id, category: p.category, plan: plan_of(&p.zone), zone: p.zone, x: p.x, y: p.y, name: p.name.read() })
+            .map(|p| PointView { id: p.id, category: p.category, plan: plan_of(&p.zone), zone: p.zone, x: p.x, y: p.y, name: p.name.read(), hint: p.hint.map(Text::read) })
             .collect(),
         found,
     }
@@ -449,15 +457,17 @@ mod tests {
             assert!(file.checked.len() == 10 && file.credit.contains('©') && !file.plans.is_empty(), "{appid}");
             assert!(file.note.as_ref().is_none_or(|n| !n.fr.is_empty() && !n.en.is_empty()), "{appid}");
             let inside = |v: f64| (0.0..=1.0).contains(&v);
-            let text = |t: &Text, at: &str| {
+            let fits = |t: &Text, at: &str, max: usize| {
                 for s in [&t.fr, &t.en] {
-                    assert!(!s.trim().is_empty() && s.chars().count() <= 80 && !s.contains('\u{2014}'), "{appid} {at} : {s}");
+                    assert!(!s.trim().is_empty() && s.chars().count() <= max && !s.contains('\u{2014}'), "{appid} {at} : {s}");
                 }
             };
+            let text = |t: &Text, at: &str| fits(t, at, 80);
             let categories: HashSet<&str> = file.categories.iter().map(|c| c.key.as_str()).collect();
             assert_eq!(categories.len(), file.categories.len(), "{appid} : catégorie en double");
             for c in &file.categories {
                 text(&c.name, &c.key);
+                c.goal.iter().for_each(|g| text(g, &c.key));
                 assert!(file.points.iter().any(|p| p.category == c.key), "{appid} {} : catégorie vide", c.key);
                 assert!(c.achievement.as_deref().is_none_or(crate::achievement_guides::api_name_ok), "{appid} {}", c.key);
             }
@@ -483,6 +493,7 @@ mod tests {
             let mut seen = HashSet::new();
             for p in &file.points {
                 text(&p.name, &p.id);
+                p.hint.iter().for_each(|h| fits(h, &p.id, 300));
                 assert!(point_ok(&p.id) && seen.insert(p.id.as_str()), "{appid} {} : id en double ou mal écrit", p.id);
                 assert!(categories.contains(p.category.as_str()) && file.zones.contains_key(&p.zone), "{appid} {}", p.id);
                 assert!(inside(p.x) && inside(p.y), "{appid} {} : hors de la carte", p.id);
@@ -503,7 +514,7 @@ mod tests {
     #[test]
     fn gta_vi_a_sa_carte_sans_appid_steam() {
         let v = view(crate::achievement_lists::GTA_VI, file_of(crate::achievement_lists::GTA_VI).unwrap(), &Found::new());
-        assert!(v.links.is_empty() && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
+        assert!(v.links.iter().any(|l| l.achievement == "GTAVI_31") && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
     }
 
     #[test]

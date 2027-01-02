@@ -640,8 +640,8 @@ export interface GameMap {
   note: string | null;
   /** Une seule image, ou une par niveau. */
   plans: { key: string; name: string; width: number; height: number; image: string }[];
-  /** `start` : montrée à l'ouverture quand aucun succès n'est lié. */
-  categories: { key: string; name: string; start?: boolean }[];
+  /** `start` : montrée à l'ouverture, avant celles liées à un succès. `goal` : combien le jeu en demande. */
+  categories: { key: string; name: string; start?: boolean; goal?: string | null }[];
   /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
   links: MapLink[];
   zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
@@ -663,6 +663,8 @@ export interface MapPoint {
   x: number;
   y: number;
   name: string;
+  /** Où chercher exactement. */
+  hint?: string | null;
 }
 export const gameMap = (id: string) => invoke<GameMap | null>("game_map", { id });
 export const setMapFound = (id: string, points: string[], value: boolean) => invoke<void>("set_map_found", { id, points, value });
