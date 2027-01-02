@@ -1,9 +1,18 @@
 {
   "appid": 2239550,
   "game": "Watch Dogs: Legion",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "WDLegion_Ach_7",
+      "tip": {"fr": "Il faut retrouver neuf endroits de Londres à partir d'images brouillées, puis les prendre en photo.", "en": "You have to find nine places in London from scrambled pictures, then photograph them."},
+      "spoiler": {"fr": "Trois pour commencer : la National Gallery à Trafalgar Square, la grande roue à Lambeth et World of Tomorrow à Islington & Hackney.", "en": "Three to start with: the National Gallery at Trafalgar Square, the big wheel in Lambeth and World of Tomorrow in Islington & Hackney."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/watch-dogs-legion-all-9-bagley-photograph-locations-the-one-that-got-away-trophy-achievement-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/watch-dogs-legion-finding-bagley-all-memory-fragment-photograph-locations/"}
+      ]
+    },
     {
       "achievement": "WDLegion_Ach_13",
       "tip": {"fr": "S'il n'aime pas DedSec, prends l'amélioration Deep Profiler (nom anglais) pour 25 points : elle montre comment le convaincre, avec une mission de plus.", "en": "If they dislike DedSec, buy the Deep Profiler upgrade for 25 points: it shows how to win them over, with one more mission."},
@@ -31,6 +40,14 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/211835/article/watch-dogs-legion-the-best-operatives-you-can-grab-right-at-the-start-of-the-game/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/watch-dogs-legion-hitman-location/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/watch-dogs-legion-guide-how-to-earn-eto-fast-and-recruit-operatives"}
+      ]
+    },
+    {
+      "achievement": "WDLegion_Ach_19",
+      "tip": {"fr": "Ce métier est rare. Cherche surtout dans le quartier de Southwark, en scannant les passants.", "en": "This job is rare. Search mostly around Southwark, scanning the people who walk by."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/watch-dogs-legion-how-to-recruit-video-game-designer-meta-gaming-trophy-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/video-game-developers-location-watch-dogs-legion/"}
       ]
     },
     {

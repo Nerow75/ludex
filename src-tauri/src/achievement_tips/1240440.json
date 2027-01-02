@@ -1,7 +1,7 @@
 {
   "appid": 1240440,
   "game": "Halo Infinite",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_0": {"fr": "Premier contact", "en": "First Contact"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "Retrouvailles ?", "en": "Together. Again?"},
@@ -40,6 +40,38 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_2_5",
+      "tip": {"fr": "Ce sont de petits boss du monde ouvert. Chacun te laisse une version améliorée d'une arme : commence par ceux qui donnent une arme que tu aimes.", "en": "These are small bosses in the open world. Each one gives you an improved version of a weapon: start with those that drop a weapon you like."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-targets-map-locations-halo-infinite/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282092/article/halo-infinite-how-to-unlock-all-gun-variants-hvts-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_6",
+      "tip": {"fr": "Ce sont de petits boss du monde ouvert. Chacun te laisse une version améliorée d'une arme : commence par ceux qui donnent une arme que tu aimes.", "en": "These are small bosses in the open world. Each one gives you an improved version of a weapon: start with those that drop a weapon you like."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-targets-map-locations-halo-infinite/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282092/article/halo-infinite-how-to-unlock-all-gun-variants-hvts-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_13",
+      "tip": {"fr": "Cherche les caisses vertes : il y en a pendant les missions et partout dans le monde ouvert.", "en": "Look for the green crates: there are some during the missions and all over the open world."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/spartan-cores-halo-infinite/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/halo-infinite-all-spartan-core-suit-upgrades-mjolnir-master-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_14",
+      "tip": {"fr": "Cherche les caisses vertes : il y en a pendant les missions et partout dans le monde ouvert.", "en": "Look for the green crates: there are some during the missions and all over the open world."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/spartan-cores-halo-infinite/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/halo-infinite-all-spartan-core-suit-upgrades-mjolnir-master-locations-guide/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_15",
       "tip": {"fr": "Mets-y tes premiers modules de Spartan : c'est l'amélioration la plus utile au début.", "en": "Put your first Spartan Cores here: it is the most useful upgrade early on."},
       "sources": [
@@ -53,6 +85,22 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/mjolnir-armor-locker-locations-halo-infinite/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-tips-and-tricks-that-the-campaign-doesnt-tell-you"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_19",
+      "tip": {"fr": "Ils sont tous dans le monde ouvert, aucun dans les missions. Garde-les pour quand tu te promènes librement.", "en": "They are all in the open world, none in the missions. Keep them for when you roam freely."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282292/article/halo-infinite-all-forerunner-artifact-locations-how-to-unlock-haruspis-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-all-skulls-spartan-cores-and-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_20",
+      "tip": {"fr": "Ils sont tous dans le monde ouvert, aucun dans les missions. Garde-les pour quand tu te promènes librement.", "en": "They are all in the open world, none in the missions. Keep them for when you roam freely."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/282292/article/halo-infinite-all-forerunner-artifact-locations-how-to-unlock-haruspis-achievement/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/halo-infinite-guide-all-skulls-spartan-cores-and-collectible-locations"}
       ]
     },
     {

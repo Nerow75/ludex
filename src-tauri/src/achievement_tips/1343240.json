@@ -1,7 +1,7 @@
 {
   "appid": 1343240,
   "game": "Thymesia",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_DEFEAT_VARG": {"fr": "Varg", "en": "Varg"},
     "ACH_DEFEAT_MAGICIAN": {"fr": "Odur", "en": "Odur"},
@@ -155,11 +155,36 @@
       ]
     },
     {
+      "achievement": "ACH_COLLECT_ALL_FORMULAS",
+      "tip": {"fr": "Il y a huit recettes, de trois ingrédients chacune. Mélange-les à une balise ou à ton atelier. Par exemple : basilic, ail et poivre noir.", "en": "There are eight recipes, three ingredients each. Mix them at a beacon or at your workbench. For example: basil, garlic and black pepper."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-how-to-get-all-recipies"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/thymesia-crafting-recipes-list-plague-doctor-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_COLLECT_ALL_WEAPONS",
       "tip": {"fr": "Fais toutes les missions secondaires et bats au moins un ennemi de chaque type. Certaines viennent des boss.", "en": "Do every sub mission and beat at least one enemy of each type. Some come from bosses."},
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/thymesia/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/thymesia-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ALL_LORES",
+      "tip": {"fr": "Il faut onze objets, gagnés sur des boss ou trouvés dans les niveaux. Montre-les ensuite à deux personnes différentes.", "en": "You need eleven items, won from bosses or found in the levels. Then show them to two different people."},
+      "spoiler": {"fr": "Les deux personnes sont Aisemy, à Philosopher's Hill, et Emerald. Repasse à Philosopher's Hill après un des boss de l'histoire : un rapport t'y attend.", "en": "The two people are Aisemy, at Philosopher's Hill, and Emerald. Go back to Philosopher's Hill after one of the story bosses: a report is waiting there."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-all-lore-collectible-locations"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/thymesia-all-11-lore-collectibles-good-listener-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_ALL_STORIES",
+      "tip": {"fr": "Ce sont des papiers et des carnets à lire, éparpillés dès le prologue et jusque dans les quêtes secondaires. Fouille aussi la colline entre deux niveaux.", "en": "These are papers and notebooks to read, scattered from the prologue on and even in the sub quests. Search the hill between levels too."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/thymesia-all-story-bit-locations"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/thymesia-list-of-all-story-bits-memory-weaver-guide/"}
       ]
     },
     {

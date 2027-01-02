@@ -1,7 +1,7 @@
 {
   "appid": 3017860,
   "game": "DOOM: The Dark Ages",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_0": {"fr": "Un sombre commencement", "en": "A Dark Beginning"},
     "NEW_ACHIEVEMENT_1_1": {"fr": "Bagarre à grande échelle", "en": "Supersized Brawl"},
@@ -144,6 +144,14 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-toys-locations"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-secret-areas-toys-in-chapter-11-hellbreaker-doom-the-dark-ages/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_27",
+      "tip": {"fr": "Il y en a 26, et presque chaque chapitre en cache une ou deux. Marche dessus pour la ramasser.", "en": "There are 26, and nearly every chapter hides one or two. Walk over a page to pick it up."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/doom-the-dark-ages/doom-the-dark-ages-all-26-codex-entries-the-lore-nerd-trophy/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/doom-the-dark-ages-all-codex-entries-locations"}
       ]
     },
     {

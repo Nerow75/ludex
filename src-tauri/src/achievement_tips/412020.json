@@ -1,7 +1,7 @@
 {
   "appid": 412020,
   "game": "Metro Exodus",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "coachman": {"fr": "Garde-frein", "en": "Brakeman"},
     "d1": {"fr": "Duke", "en": "Duke"},
@@ -86,11 +86,45 @@
       ]
     },
     {
+      "achievement": "librarian",
+      "tip": {"fr": "Tous les chapitres en ont au moins une. Plus de la moitié se trouvent dans trois d'entre eux : Volga, Caspienne et surtout Taïga.", "en": "Every chapter has at least one. More than half are in three of them: Volga, Caspian and above all Taiga."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metro-exodus-librarian-trophy-achievement-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170710/article/metro-exodus-all-collectibles-locations-guide-chapter-10-dead-city/"}
+      ]
+    },
+    {
+      "achievement": "old_world_pictures",
+      "tip": {"fr": "Il n'y en a aucune dans les chapitres courts. Cherche à Moscou (2), sur la Volga (5), à Iamantaou (2), en Caspienne (5), dans la Taïga (5) et dans la Ville morte (2).", "en": "There are none in the short chapters. Search Moscow (2), the Volga (5), Yamantau (2), the Caspian (5), the Taiga (5) and the Dead City (2)."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metro-exodus-odd-world-pictures-trophy-achievement-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/170710/article/metro-exodus-all-collectibles-locations-guide-chapter-10-dead-city/"}
+      ]
+    },
+    {
+      "achievement": "dlc_01_the_whole_picture",
+      "tip": {"fr": "Fouille chaque pièce avant d'avancer : les pages sont sur des tables, des étagères ou au sol, près de ton chemin.", "en": "Search each room before moving on: the pages are on tables, shelves or the floor, close to your path."},
+      "spoiler": {"fr": "L'une est derrière le bar. Une autre est sur la table en face de chez Petrovitch, et la dernière juste avant le conduit d'aération, après le gros mutant.", "en": "One is behind the bar. Another is on the table across from Petrovich's place, and the last one right before the vent, after the big mutant."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/179352/article/metro-exodus-two-colonels-dlc-all-collectibles-locations-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metro-exodus-the-two-colonels-dlc-all-diary-page-locations-the-whole-picture-guide/"}
+      ]
+    },
+    {
       "achievement": "dlc_02_trapper",
       "tip": {"fr": "Prépare cinq cocktails Molotov à l'établi avant de commencer. Les pièges sont dans les pièces proches des portes rouges.", "en": "Make five Molotov cocktails at the crafting bench before you start. The traps are in rooms close to the red doors."},
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-captains-trap-location-metro-exodus-sams-story-dlc/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/192400/article/metro-exodus-sams-story-dlc-how-to-get-the-best-ending-a-man-of-principle-guide/"}
+      ]
+    },
+    {
+      "achievement": "dlc_02_great_owl",
+      "tip": {"fr": "Il y en a huit. Une tête de mort blanche peinte au mur signale chaque cachette.", "en": "There are eight. A white skull painted on the wall marks each hideout."},
+      "spoiler": {"fr": "Certaines entrées sont cachées : derrière des rideaux, sous une table, ou derrière des bocaux à casser. Une autre s'ouvre avec trois interrupteurs : droite, gauche, milieu.", "en": "Some entrances are hidden: behind curtains, under a table, or behind jars to smash. Another opens with three switches: right, left, middle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/192427/article/metro-exodus-sams-story-dlc-all-hunter-stash-locations-great-owl-trophy-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/metro-exodus-sams-story-dlc-great-owl-night-hunter-secret-stashes-guide/"}
       ]
     }
   ]
