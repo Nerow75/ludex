@@ -1,0 +1,279 @@
+{
+  "appid": 1547000,
+  "game": "Grand Theft Auto: San Andreas - The Definitive Edition",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH10": {"fr": "Je sais où je vais", "en": "Who Needs Directions?"},
+    "ACH15": {"fr": "Rien ne nous arrête", "en": "They Can’t Stop All of Us"},
+    "ACH29": {"fr": "Une belle journée", "en": "Today Was a Good Day"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH01",
+      "tip": {"fr": "C'est l'une des toutes premières missions de l'histoire : impossible de la rater.", "en": "This is one of the very first story missions, so you cannot miss it."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-all-missions"}
+      ]
+    },
+    {
+      "achievement": "ACH02",
+      "tip": {"fr": "Faisable dès le début du jeu, car il y a des restaurants Cluckin' Bell près de chez toi. Ne mange pas douze repas d'affilée : CJ tomberait malade.", "en": "You can do it right from the start, because there are Cluckin' Bell restaurants near your home. Do not eat twelve meals in a row: CJ would get sick."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/With_Extra_Dip"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"}
+      ]
+    },
+    {
+      "achievement": "ACH03",
+      "tip": {"fr": "C'est la dernière mission de l'histoire. Pour l'ouvrir, ton gang doit tenir au moins 35 % des territoires de Los Santos, soit environ 19 quartiers.", "en": "This is the last story mission. To open it, your gang must hold at least 35% of the Los Santos territories, around 19 of them."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/end-of-the-line/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Gang_Warfare_in_GTA_San_Andreas"}
+      ]
+    },
+    {
+      "achievement": "ACH04",
+      "tip": {"fr": "Ramasse le ballon sur un terrain, puis lance le mode défi avec la même touche. Place-toi sur le repère et lâche le tir quand les pieds de CJ quittent le sol. Les ballons apparaissent après la mission « Tagging Up Turf ».", "en": "Pick up the ball on a court, then start challenge mode with the same button. Stand on the marker and release the shot when CJ's feet leave the ground. Balls appear after the mission \"Tagging Up Turf\"."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-san-andreas-definitive-edition-hoopin-it-up-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Basketball_in_GTA_San_Andreas"}
+      ]
+    },
+    {
+      "achievement": "ACH05",
+      "tip": {"fr": "Les trois listes de dix véhicules s'ouvrent aux docks d'Easter Basin après la mission « Customs Fast Track ». Une grue les dépose sur le bateau. Conduis doucement : chaque bosse fait baisser la prime.", "en": "The three lists of ten vehicles open at the Easter Basin docks after the mission \"Customs Fast Track\". A crane drops them on the ship. Drive gently: every dent lowers the pay."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/import-export/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Exports_and_Imports"}
+      ]
+    },
+    {
+      "achievement": "ACH06",
+      "tip": {"fr": "Prends les plus gros menus dans un fast-food, encore et encore. Étale les repas : douze en peu de temps rendent CJ malade et annulent la prise de poids. Évite de courir et de pédaler, car ça fait maigrir.", "en": "Buy the largest meals in a fast food place, again and again. Spread them out: twelve in a short time make CJ sick and cancel the weight gain. Avoid running and cycling, which burn fat."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/I'll_Have_Two_Number_9s"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280230/article/grand-theft-auto-san-andreas-definitive-edition-10-tips-tricks-you-need-to-know-before-replaying-gta-trilogy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH07",
+      "tip": {"fr": "Les moins chères de Los Santos coûtent 10 000 $, par exemple à Willowfield ou à Jefferson. Marche sur l'icône de maison verte devant la porte.", "en": "The cheapest ones in Los Santos cost $10,000, for example in Willowfield or Jefferson. Walk onto the green house icon by the door."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-purchasable-properties-and-hotel-suites"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/The_American_Dream"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/properties/"}
+      ]
+    },
+    {
+      "achievement": "ACH08",
+      "tip": {"fr": "Il peut tomber tout seul pendant la mission « Drive-By », au début de l'histoire. Sinon, prends une étoile et entre en voiture dans un garage Pay 'n' Spray.", "en": "It can come by itself during the mission \"Drive-By\", early in the story. Otherwise, get one star and drive a car into a Pay 'n' Spray garage."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/drive-by/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Pay_'n'_Spray_(achievement)"}
+      ]
+    },
+    {
+      "achievement": "ACH09",
+      "tip": {"fr": "Le BMX t'attend au skatepark de Glen Park. Il y a 19 repères à prendre, et chacun ajoute 10 secondes. Monte ton habileté à vélo avant : certains repères demandent de grands sauts.", "en": "The BMX waits at the Glen Park skate park. There are 19 markers to grab, and each adds 10 seconds. Raise your cycling skill first: some markers need very high hops."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/vehicle-challenges/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/BMX_Challenge"}
+      ]
+    },
+    {
+      "achievement": "ACH10",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de l'histoire, à San Fierro. Fais une sauvegarde à part avant chaque mission de cette ville.", "en": "It depends on a single story mission in San Fierro. Make a separate save before each mission in that city."},
+      "spoiler": {"fr": "La mission s'appelle « Mike Toreno ». Ignore le chantier de Doherty et les docks d'Easter Basin, et roule tout droit vers l'aéroport d'Easter Bay.", "en": "The mission is \"Mike Toreno\". Ignore the Doherty construction site and the Easter Basin docks, and drive straight to Easter Bay Airport."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-san-andreas-definitive-edition-who-needs-directions-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Who_Needs_Directions%3F"}
+      ]
+    },
+    {
+      "achievement": "ACH11",
+      "tip": {"fr": "Elle arrive tard, à Las Venturas. Il faut piloter un avion : réussis l'école de pilotage avant, puis viens avec toute ta santé et une arme bien chargée.", "en": "It comes late, in Las Venturas. You have to fly a plane: pass the pilot school first, then come with full health and a loaded weapon."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-all-missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/saint-marks-bistro/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Saint_Mark's_Bistro"}
+      ]
+    },
+    {
+      "achievement": "ACH12",
+      "tip": {"fr": "Pas besoin de viser des gens : les balles tirées sur des voitures comptent aussi. Gare des voitures dans ton garage et vide tes chargeurs dessus. Chaque groupe d'armes a sa propre jauge.", "en": "No need to shoot people: shots fired at cars count too. Park cars in your garage and empty your magazines into them. Each weapon group has its own gauge."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280230/article/grand-theft-auto-san-andreas-definitive-edition-10-tips-tricks-you-need-to-know-before-replaying-gta-trilogy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH13",
+      "tip": {"fr": "Il y en a quatre : auto, moto, bateau et avion. Le bronze à chaque leçon suffit pour finir une école, et l'école de pilotage fait partie de l'histoire.", "en": "There are four: car, bike, boat and plane. Bronze in every lesson is enough to finish a school, and pilot school is part of the story."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/driving-school/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Schools_in_GTA_San_Andreas"}
+      ]
+    },
+    {
+      "achievement": "ACH14",
+      "tip": {"fr": "Nage jusqu'à l'eau profonde, plonge et reste au fond jusqu'à manquer d'air. Plus ta capacité pulmonaire est haute, plus c'est long.", "en": "Swim to deep water, dive and stay down until you run out of air. The higher your lung capacity, the longer it takes."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Horror_of_the_Santa_Maria"}
+      ]
+    },
+    {
+      "achievement": "ACH15",
+      "missable": true,
+      "tip": {"fr": "Il dépend d'une seule mission de l'histoire, dans le désert. Fais une vraie sauvegarde avant chaque mission là-bas : recharger un point de passage peut faire planter le jeu.", "en": "It depends on a single story mission, in the desert. Make a real save before each mission there: reloading a checkpoint can crash the game."},
+      "spoiler": {"fr": "La mission s'appelle « Black Project ». Les soldats peuvent te voir, mais pas les projecteurs : n'y reste jamais et n'en détruis pas plus de deux. Va à la tour de contrôle ouvrir les portes, puis entre.", "en": "The mission is \"Black Project\". Soldiers may see you, but the searchlights must not: never stay in one and do not shoot out more than two. Go to the control tower to open the doors, then get in."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-san-andreas-definitive-edition-they-cant-stop-all-of-us-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Black_Project"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/black-project/"}
+      ]
+    },
+    {
+      "achievement": "ACH16",
+      "tip": {"fr": "Pendant la mission « Life's a Beach » (nom anglais), le DJ de la plage te propose de danser : c'est l'occasion d'essayer. Appuie sur chaque flèche pile quand elle passe dans le cercle.", "en": "During the mission \"Life's a Beach\", the beach DJ invites you to dance: it is a chance to try. Press each arrow exactly when it passes through the circle."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/lifes-a-beach/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Rhythm-based_Minigames"}
+      ]
+    },
+    {
+      "achievement": "ACH17",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite : un échec te ramène au premier. Prends un véhicule de police rapide et maniable. En récompense, ton armure maximale augmente.", "en": "All 12 levels must be done in one go: a failure sends you back to the first. Take a fast, nimble police vehicle. As a reward, your maximum armour goes up."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/vigilante/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Vigilante_in_GTA_San_Andreas"}
+      ]
+    },
+    {
+      "achievement": "ACH18",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite, avec un patient de plus à chaque fois. Joue dans une petite ville : Angel Pine garde l'hôpital et les patients tout proches. En récompense, ta santé maximale augmente.", "en": "All 12 levels must be done in one go, with one more patient each time. Play in a small town: Angel Pine keeps the hospital and the patients close. As a reward, your maximum health goes up."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/paramedic/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Paramedic_in_GTA_San_Andreas"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-the-trilogy-the-definitive-edition-guide-best-tips-and-tricks-to-keep-in-mind"}
+      ]
+    },
+    {
+      "achievement": "ACH19",
+      "tip": {"fr": "Les 12 niveaux se font d'une traite. Prends le camion à canon à eau, pas celui à échelle, et lance la mission près de Grove Street : les feux apparaissent tout près. Ensuite, CJ ne craint plus le feu.", "en": "All 12 levels must be done in one go. Take the truck with the water cannon, not the ladder one, and start near Grove Street: the fires appear close by. Afterwards fire no longer hurts CJ."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280230/article/grand-theft-auto-san-andreas-definitive-edition-10-tips-tricks-you-need-to-know-before-replaying-gta-trilogy-guide/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/firefighter/"}
+      ]
+    },
+    {
+      "achievement": "ACH20",
+      "tip": {"fr": "Les courses s'additionnent : tu peux t'arrêter et reprendre quand tu veux. À 50, tous les taxis gagnent la nitro.", "en": "Fares add up: you can stop and come back whenever you like. At 50, every taxi gets nitrous."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/taxi-driver/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Taxi_Driver_in_GTA_San_Andreas"}
+      ]
+    },
+    {
+      "achievement": "ACH22",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. Elle clôt la partie à San Fierro et ouvre Las Venturas.", "en": "Automatic during the story, and you cannot miss it. It closes the San Fierro part and opens Las Venturas."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-all-missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/yay-ka-boom-boom/"}
+      ]
+    },
+    {
+      "achievement": "ACH23",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater. C'est la dernière mission de la première partie à Los Santos.", "en": "Automatic during the story, and you cannot miss it. It is the last mission of the first Los Santos part."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-all-missions"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/the-green-sabre/"}
+      ]
+    },
+    {
+      "achievement": "ACH24",
+      "tip": {"fr": "Il y en a six. Deux viennent de l'histoire, les quatre autres s'abordent en ville. Une seule sortie avec chacune suffit, mais certaines refusent selon ton poids, tes muscles ou ton style.", "en": "There are six. Two come from the story and the other four are met around the map. One date with each is enough, but some refuse depending on your weight, muscles or style."},
+      "spoiler": {"fr": "Denise et Millie viennent de l'histoire. Helena est à Blueberry, Katie et Michelle à San Fierro, Barbara à El Quebrados. Ne tue pas Millie pour sa carte : tu perdrais ce succès.", "en": "Denise and Millie come from the story. Helena is in Blueberry, Katie and Michelle in San Fierro, Barbara in El Quebrados. Do not kill Millie for her keycard: you would lose this achievement."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280920/article/gta-san-andreas-definitive-edition-how-to-earn-special-girlfriend-rewards-all-6-dates-guide/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/girlfriends/"}
+      ]
+    },
+    {
+      "achievement": "ACH25",
+      "tip": {"fr": "Les bornes de paris Inside Track se trouvent au centre de Los Santos et à Montgomery. Sauvegarde, parie sur un cheval, et recharge si tu perds.", "en": "Inside Track betting machines are in downtown Los Santos and in Montgomery. Save, bet on a horse, and reload if you lose."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280230/article/grand-theft-auto-san-andreas-definitive-edition-10-tips-tricks-you-need-to-know-before-replaying-gta-trilogy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/What_are_the_Odds"}
+      ]
+    },
+    {
+      "achievement": "ACH26",
+      "tip": {"fr": "À la roulette d'un casino de Las Venturas, sauvegarde, mets le maximum sur rouge ou noir, et recharge si tu perds. C'est presque une chance sur deux.", "en": "At the roulette in a Las Venturas casino, save, put the maximum on red or black, and reload if you lose. It is close to a one in two chance."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/280230/article/grand-theft-auto-san-andreas-definitive-edition-10-tips-tricks-you-need-to-know-before-replaying-gta-trilogy-guide/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Double_or_Nothin'"}
+      ]
+    },
+    {
+      "achievement": "ACH27",
+      "missable": true,
+      "tip": {"fr": "Cette mission ne se joue qu'une fois : sauvegarde avant de la lancer. N'utilise aucune arme à feu dans la maison. Accroupis-toi derrière chaque garde avec un couteau, et reste dans l'ombre pour ne pas être vu.", "en": "This mission is only played once: save before you start it. Use no firearm in the house. Crouch behind each guard with a knife, and stay in the shadows so nobody sees you."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/missions/madd-doggs-rhymes/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/grand-theft-auto-san-andreas-definitive-edition-assassin-trophy-achievement-guide"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Madd_Dogg's_Rhymes"}
+      ]
+    },
+    {
+      "achievement": "ACH28",
+      "tip": {"fr": "Il monte avec les missions, les tags recouverts, les membres de gang ennemis éliminés et les territoires pris. Porte du vert dans ton quartier : c'est un vrai bonus.", "en": "It rises with missions, tags sprayed over, rival gang members killed and territories taken. Wear green in your neighbourhood: it is a real bonus."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-how-to-achieve-maximum-respect-muscle-and-sex-appeal"}
+      ]
+    },
+    {
+      "achievement": "ACH31",
+      "tip": {"fr": "Ce qui compte : des vêtements chers, la coiffure, les tatouages et la voiture. Une voiture de sport en parfait état, garée tout près de toi, donne le plus gros bonus.", "en": "What counts: expensive clothes, haircut, tattoos and your car. A sports car in perfect condition, parked right next to you, gives the biggest bonus."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/stats/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-how-to-achieve-maximum-respect-muscle-and-sex-appeal"}
+      ]
+    },
+    {
+      "achievement": "ACH32",
+      "tip": {"fr": "Il y a 53 territoires. Pour lancer une guerre, élimine trois membres du gang à pied, puis tiens trois vagues. Il faut aussi acheter toutes les planques et garder 1 000 000 $ après les achats.", "en": "There are 53 territories. To start a war, kill three gang members on foot, then hold out for three waves. You must also buy every safehouse and still have $1,000,000 left."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Gang_Warfare_in_GTA_San_Andreas"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/gang-warfare/"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/properties/"}
+      ]
+    },
+    {
+      "achievement": "ACH33",
+      "tip": {"fr": "Le bronze suffit dans les écoles. Il faut aussi les 100 tags, 50 photos, 50 fers à cheval et 50 huîtres, les courses, les métiers, l'export et les propriétés. Les territoires de gang et les petites amies ne comptent pas.", "en": "Bronze is enough in the schools. You also need the 100 tags, 50 photos, 50 horseshoes and 50 oysters, the races, the odd jobs, the exports and the properties. Gang territories and girlfriends do not count."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/100-percent-checklist/"},
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/100-percent"}
+      ]
+    },
+    {
+      "achievement": "ACH35",
+      "tip": {"fr": "N'utilise aucun code de triche sur cette partie : ils bloquent les succès dans cette version. Garde une sauvegarde à part si tu veux t'amuser avec.", "en": "Use no cheat codes on this save: they block achievements in this version. Keep a separate save if you want to play with them."},
+      "sources": [
+        {"name": "GTA Top", "url": "https://gta-top.com/en/gta-san-andreas/achievements"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-how-to-achieve-maximum-respect-muscle-and-sex-appeal"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/grand-theft-auto-the-trilogy-the-definitive-edition-guide-best-tips-and-tricks-to-keep-in-mind"}
+      ]
+    }
+  ]
+}
