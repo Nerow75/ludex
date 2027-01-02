@@ -1,0 +1,207 @@
+{
+  "appid": 897450,
+  "game": "The Survivalists",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ElementalWeapons": {"fr": "Élémentaire, mon cher Watson !", "en": "It's Elementary!"},
+    "GalleonWheelFound": {"fr": "Pour les gouverner tous !", "en": "Wheely Lucky!"},
+    "GalleonFigureheadFound": {"fr": "Art figuratif !", "en": "Heading Home!"},
+    "GalleonStormMapFound": {"fr": "Enfin !", "en": "At last!"},
+    "GalleonCompassFound": {"fr": "Précision cardinale !", "en": "On Point!"}
+  },
+  "tips": [
+    {
+      "achievement": "IslandDiscovered",
+      "tip": {"fr": "Dès que tu as un radeau avec sa voile, prends la mer et rejoins une autre île.", "en": "As soon as you have a raft with its sail, set off and reach another island."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "127HoursSurvived",
+      "tip": {"fr": "Cela vient tout seul. Pour aller plus vite, dors plusieurs fois de suite dans un lit, avec de quoi manger sous la main.", "en": "This comes on its own. To speed it up, sleep several times in a row in a bed, with food at hand."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "100DoubloonsSpent",
+      "tip": {"fr": "Les doublons se dépensent chez l'étranger mystérieux, qui s'installe de temps en temps sur une île avec sa montgolfière.", "en": "Doubloons are spent at the Mysterious Stranger's shop, which sets up on an island from time to time with its hot-air balloon."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HandRecipesUnlocked",
+      "tip": {"fr": "Chaque objet fabriqué en débloque d'autres. Fabrique au moins une fois tout ce qui est proposé, et la liste se complète.", "en": "Each item you make unlocks more. Make everything on offer at least once, and the list fills up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CraftBenchRecipesUnlocked",
+      "tip": {"fr": "Chaque objet fabriqué en débloque d'autres. Fabrique au moins une fois tout ce qui est proposé, et la liste se complète.", "en": "Each item you make unlocks more. Make everything on offer at least once, and the list fills up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CampfireRecipesUnlocked",
+      "tip": {"fr": "Cuisine chaque plat au moins une fois : de nouvelles recettes se débloquent. La marmite vient après le feu de camp.", "en": "Cook each dish at least once: new recipes unlock. The cooking pot comes after the campfire."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CookingPotRecipesUnlocked",
+      "tip": {"fr": "Cuisine chaque plat au moins une fois : de nouvelles recettes se débloquent. La marmite vient après le feu de camp.", "en": "Cook each dish at least once: new recipes unlock. The cooking pot comes after the campfire."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "StructureRecipesUnlocked",
+      "tip": {"fr": "Chaque objet fabriqué en débloque d'autres. Fabrique au moins une fois tout ce qui est proposé, et la liste se complète.", "en": "Each item you make unlocks more. Make everything on offer at least once, and the list fills up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RaftUsed",
+      "tip": {"fr": "Construis un radeau depuis les plans, au bord de l'eau, puis fabrique une voile à l'établi et pose-la dessus.", "en": "Build a raft from the blueprints, at the water's edge, then craft a sail at the crafting bench and put it on."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat20Enemies",
+      "tip": {"fr": "Apprends à tes singes à se battre et donne-leur une arme : ce qu'ils tuent compte aussi. Les labyrinthes sont l'endroit idéal.", "en": "Teach your monkeys to fight and give them a weapon: what they kill counts too. Labyrinths are the perfect place."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat60Enemies",
+      "tip": {"fr": "Apprends à tes singes à se battre et donne-leur une arme : ce qu'ils tuent compte aussi. Les labyrinthes sont l'endroit idéal.", "en": "Teach your monkeys to fight and give them a weapon: what they kill counts too. Labyrinths are the perfect place."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Defeat300Enemies",
+      "tip": {"fr": "Apprends à tes singes à se battre et donne-leur une arme : ce qu'ils tuent compte aussi. Les labyrinthes sont l'endroit idéal.", "en": "Teach your monkeys to fight and give them a weapon: what they kill counts too. Labyrinths are the perfect place."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FoundLore30",
+      "tip": {"fr": "Fouille les épaves de voitures et de bateaux et les squelettes que tu croises : ils cachent parfois une page de journal. L'emplacement change d'une partie à l'autre.", "en": "Search the wrecked cars and boats and the skeletons you come across: some hold a diary page. The locations change from one game to the next."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FoundLoreAll",
+      "tip": {"fr": "Fouille les épaves de voitures et de bateaux et les squelettes que tu croises : ils cachent parfois une page de journal. L'emplacement change d'une partie à l'autre.", "en": "Search the wrecked cars and boats and the skeletons you come across: some hold a diary page. The locations change from one game to the next."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FoundLore1",
+      "tip": {"fr": "Fouille les épaves de voitures et de bateaux et les squelettes que tu croises : ils cachent parfois une page de journal. L'emplacement change d'une partie à l'autre.", "en": "Search the wrecked cars and boats and the skeletons you come across: some hold a diary page. The locations change from one game to the next."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MonkeyTaught",
+      "tip": {"fr": "Passe un singe en mode entraînement, puis fais l'action devant lui avant la fin du temps : ramasser, construire, fabriquer, combattre…", "en": "Put a monkey in training mode, then do the action in front of it before the time runs out: gathering, building, crafting, fighting…"},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EscapedWithGalleon",
+      "tip": {"fr": "L'épave est marquée sur la carte. Les réparations se font en onze étapes : beaucoup de bois et de clous d'abord, de la corde, puis des pièces à trouver.", "en": "The wreck is marked on the map. Repairs take eleven steps: a lot of wood and nails first, then rope, then parts you have to find."},
+      "spoiler": {"fr": "Étapes 1 à 3 : 120 lattes de bois, 35 clous de métal, 2 charnières et 15 clous d'or. Étapes 4 à 6 : 21 bâtons, 15 clous de métal et 11 voiles. Étape 7 : 45 cordes. Les quatre dernières pièces viennent des labyrinthes.", "en": "Steps 1 to 3: 120 wooden slats, 35 metal nails, 2 hinges and 15 gold nails. Steps 4 to 6: 21 rods, 15 metal nails and 11 sails. Step 7: 45 ropes. The last four parts come from the labyrinths."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "QuestsCompleted1",
+      "tip": {"fr": "Ramasse les bouteilles sur les plages et achète des cartes à l'étranger mystérieux. Suis l'indice du journal, puis casse le coffre.", "en": "Pick up the bottles on the beaches and buy maps from the Mysterious Stranger. Follow the clue in your journal, then smash the chest."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "QuestsCompleted30",
+      "tip": {"fr": "Ramasse les bouteilles sur les plages et achète des cartes à l'étranger mystérieux. Suis l'indice du journal, puis casse le coffre.", "en": "Pick up the bottles on the beaches and buy maps from the Mysterious Stranger. Follow the clue in your journal, then smash the chest."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EmotedOnSwitch",
+      "tip": {"fr": "Dans les labyrinthes, certaines dalles montrent un émoji. Monte dessus et joue celui de l'image.", "en": "In labyrinths, some floor switches show an emote. Stand on them and use the one in the picture."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TotemPleased",
+      "tip": {"fr": "Des totems sont dispersés sur les îles. Apporte-leur l'objet qu'ils demandent.", "en": "Totems are scattered around the islands. Bring them the item they ask for."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FishSpeared",
+      "tip": {"fr": "Fabrique une lance à l'établi et vise un poisson près du bord. Ne la lance pas vers le large : tu risques de ne pas la récupérer.", "en": "Craft a spear at the crafting bench and aim at a fish close to shore. Don't throw it out to sea: you might not get it back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SharkDefeated",
+      "tip": {"fr": "Les requins rôdent le long des plages. Attaque-les depuis l'eau peu profonde, avec une bonne arme.", "en": "Sharks prowl along the beaches. Attack them from the shallow water, with a good weapon."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "5MonkeyStructures",
+      "tip": {"fr": "Commence à bâtir un plan devant un singe en entraînement, puis donne-lui l'outil de construction : il finit le travail. Recommence pour cinq plans.", "en": "Start building a blueprint in front of a monkey in training, then hand it the building tool: it finishes the job. Repeat for five blueprints."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "appid": 618950,
+  "game": "Agatha Knife",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AK_ACHIEVEMENT_01": {"fr": "Fromage de la rédemption", "en": "Redeeming Cheese"},
+    "AK_ACHIEVEMENT_02": {"fr": "Activités périscolaires", "en": "Extracurricular Activities"},
+    "AK_ACHIEVEMENT_03": {"fr": "Poricide", "en": "Pigacide"},
+    "AK_ACHIEVEMENT_04": {"fr": "Imaginaire dormant", "en": "Dormant Imaginarium"},
+    "AK_ACHIEVEMENT_05": {"fr": "BFF", "en": "BFF"},
+    "AK_ACHIEVEMENT_06": {"fr": "Jour de paie", "en": "Payday"},
+    "AK_ACHIEVEMENT_07": {"fr": "DJ Insomnia", "en": "DJ Insomnia"},
+    "AK_ACHIEVEMENT_08": {"fr": "Flambeuse", "en": "Burning Money"},
+    "AK_ACHIEVEMENT_09": {"fr": "Objets trouvés", "en": "Lost and Found"},
+    "AK_ACHIEVEMENT_10": {"fr": "Bon Samaritain", "en": "Good Samaritan"},
+    "AK_ACHIEVEMENT_11": {"fr": "Stan Lee", "en": "Stan Lee"},
+    "AK_ACHIEVEMENT_12": {"fr": "QG Génial", "en": "Awesome HQ"},
+    "AK_ACHIEVEMENT_13": {"fr": "Psychographie", "en": "Psychography"},
+    "AK_ACHIEVEMENT_14": {"fr": "Assassin's Greed", "en": "Assassin's Greed"},
+    "AK_ACHIEVEMENT_15": {"fr": "KHM 027", "en": "KHM 027"},
+    "AK_ACHIEVEMENT_16": {"fr": "112358", "en": "112358"},
+    "AK_ACHIEVEMENT_17": {"fr": "Happy Meal", "en": "Happy Meal"},
+    "AK_ACHIEVEMENT_18": {"fr": "Petite entrepreneuse", "en": "Little Entrepreneur"},
+    "AK_ACHIEVEMENT_19": {"fr": "La foi déplace les montagnes", "en": "Faith Moves Mountains"},
+    "AK_ACHIEVEMENT_20": {"fr": "Fête privée", "en": "Private Party"},
+    "AK_ACHIEVEMENT_21": {"fr": "Opération bikini", "en": "Beach Body"},
+    "AK_ACHIEVEMENT_22": {"fr": "Le Livre des Livres", "en": "The Book of Books"},
+    "AK_ACHIEVEMENT_23": {"fr": "Droit de lecture", "en": "Licence to Read"},
+    "AK_ACHIEVEMENT_24": {"fr": "Nouveau look", "en": "New Look"},
+    "AK_ACHIEVEMENT_25": {"fr": "L'habit fait le moine", "en": "The Habit Makes the Monk"},
+    "AK_ACHIEVEMENT_26": {"fr": "Trust me, I'm an engineer", "en": "Trust Me, I'm an Engineer"},
+    "AK_ACHIEVEMENT_27": {"fr": "Lien mystique", "en": "Mystical Link"},
+    "AK_ACHIEVEMENT_28": {"fr": "La prophète du Carnivorisme", "en": "The Prophetess of Carnivorism"},
+    "AK_ACHIEVEMENT_29": {"fr": "Sceptique", "en": "Skeptic"},
+    "AK_ACHIEVEMENT_30": {"fr": "La fille la plus riche du cimetière", "en": "The Richest Girl in the Cemetery"}
+  },
+  "tips": [
+    {
+      "achievement": "AK_ACHIEVEMENT_01",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_02",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_03",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_04",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_05",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_06",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde et fouille chaque pièce.", "en": "It comes as you follow the story: talk to everyone and search every room."},
+      "spoiler": {"fr": "Demande à Nika le marteau qui traîne dans sa chambre, rentre chez toi et casse la tirelire. Ramasse bien l'argent ensuite.", "en": "Ask Nika for the hammer lying in her room, go home and break the piggy bank. Make sure to pick up the money afterwards."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_07",
+      "tip": {"fr": "Touche à tout dans les lieux que tu visites, même quand l'histoire ne le demande pas.", "en": "Touch everything in the places you visit, even when the story doesn't ask for it."},
+      "spoiler": {"fr": "Dans le restaurant américain, sers-toi du juke-box.", "en": "In the American diner, use the jukebox."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_08",
+      "tip": {"fr": "Parle à tout le monde dans la rue, même quand l'histoire ne le demande pas.", "en": "Talk to everyone in the street, even when the story doesn't ask for it."},
+      "spoiler": {"fr": "Va voir l'homme coincé dans sa petite cabine, sur la gauche, et achète-lui un billet.", "en": "Go to the man stuck in his little booth, to the left, and buy a ticket from him."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_09",
+      "tip": {"fr": "Il demande une petite recherche dans un lieu que l'histoire te fait visiter.", "en": "It takes a little research in a place the story has you visit."},
+      "spoiler": {"fr": "Monte à l'étage de la bibliothèque et cherche les livres les moins lus sur l'ordinateur. La carte est cachée dans l'un d'eux, au rayon géographie, étagère 2A.", "en": "Go upstairs in the library and search the computer for unpopular books. The card is hidden in one of them, in the geography aisle, on shelf 2A."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_10",
+      "tip": {"fr": "Quand tu trouves un objet perdu, cherche à qui il manque.", "en": "When you find a lost item, look for whoever is missing it."},
+      "spoiler": {"fr": "Redescends au rez-de-chaussée de la bibliothèque et donne la carte à la personne près de la photocopieuse.", "en": "Go back down to the library's ground floor and give the card to the person by the photocopier."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_11",
+      "tip": {"fr": "Fouille bien chaque étage et chaque rayon des lieux que tu visites.", "en": "Explore every floor and every aisle of the places you visit."},
+      "spoiler": {"fr": "À l'étage de la bibliothèque, dans le dernier rayon, celui de l'art, une personne est assise par terre. Épuise toute la discussion.", "en": "Upstairs in the library, in the last aisle, the art one, someone is sitting on the floor. Go through the whole conversation."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_12",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_13",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_14",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_15",
+      "tip": {"fr": "Il y a une question de culture à réussir. La réponse n'est pas dans le jeu.", "en": "There is a trivia question to answer. The answer isn't in the game."},
+      "spoiler": {"fr": "Devant la bibliothèque, parle à la personne déguisée en ours polaire. Les musiciens de Brême sont un âne, un chien, un chat et un coq.", "en": "In front of the library, talk to the person dressed as a polar bear. The Bremen musicians are a donkey, a dog, a cat and a rooster."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_17",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_18",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_19",
+      "tip": {"fr": "Il tombe en suivant l'histoire, après une petite énigme.", "en": "It comes as you follow the story, after a small riddle."},
+      "spoiler": {"fr": "La ferme s'ouvre depuis le cirque : passe entre les deux drapeaux de clown.", "en": "The farm is reached from the circus: go between the two clown signs."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_20",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_21",
+      "tip": {"fr": "Ramasse tout ce que tu peux, même ce qui semble inutile.", "en": "Pick up everything you can, even what seems useless."},
+      "spoiler": {"fr": "Remplis ton sac de livres et de fournitures à la bibliothèque, jusqu'à 16 objets, puis prends l'ascenseur.", "en": "Fill your bag with books and supplies from the library, up to 16 items, then take the lift."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_22",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_24",
+      "tip": {"fr": "Il tombe en suivant l'histoire, avec l'aide de quelqu'un que tu connais.", "en": "It comes as you follow the story, with help from someone you know."},
+      "spoiler": {"fr": "Va chez Nika lui emprunter sa carte de bibliothèque, puis donne-la à la bibliothécaire.", "en": "Go to Nika's to borrow her library card, then give it to the librarian."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_25",
+      "tip": {"fr": "Il tombe en suivant l'histoire : parle à tout le monde jusqu'au bout des dialogues.", "en": "It comes as you follow the story: talk to everyone until they have nothing left to say."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_28",
+      "tip": {"fr": "Il tombe à la fin de l'histoire : impossible à rater.", "en": "It comes at the end of the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_29",
+      "tip": {"fr": "Il se joue sur toute la partie : débrouille-toi sans aide.", "en": "It spans the whole game: manage without help."},
+      "spoiler": {"fr": "Ne demande jamais à Sandro de te lire les cartes : c'est le système d'indices. Le succès tombe à la fin.", "en": "Never ask Sandro to read the cards: that is the hint system. The achievement comes at the end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AK_ACHIEVEMENT_30",
+      "tip": {"fr": "Il se joue sur toute la partie, dès les premières minutes. Garde-le en tête avant chaque choix.", "en": "It spans the whole game, from the very first minutes. Keep it in mind before every choice."},
+      "spoiler": {"fr": "Il y a toujours une solution gratuite. Attention dès le début : ne dépense même pas l'argent donné pour la bougie.", "en": "There is always a free solution. Be careful from the start: don't even spend the money you are given for the candle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agatha-knife-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/agatha-knife-trophy-guide/"}
+      ]
+    }
+  ]
+}

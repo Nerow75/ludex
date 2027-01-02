@@ -1,7 +1,7 @@
 {
   "appid": 1182900,
   "game": "A Plague Tale: Requiem",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_01": {"fr": "Sous un Nouveau Soleil", "en": "Under a New Sun"},
     "ACH_02": {"fr": "Nouveaux Arrivants", "en": "Newcomers"},
@@ -28,6 +28,142 @@
     "ACH_35": {"fr": "Clémence", "en": "Mercy"}
   },
   "tips": [
+    {
+      "achievement": "ACH_01",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_02",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_03",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_05",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_08",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_09",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
     {
       "achievement": "ACH_18",
       "tip": {"fr": "Il y en a cinq dans tout le jeu, à partir du chapitre 2. Ton codex les garde : s'il en manque une, relance seulement son chapitre.", "en": "There are five in the whole game, starting in Chapter 2. Your codex keeps track: if one is missing, just replay its chapter."},
@@ -102,6 +238,22 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/a-plague-tale-requiem-upgrade-all-equipment-upgrades-and-the-best-choices"}
+      ]
+    },
+    {
+      "achievement": "ACH_27",
+      "tip": {"fr": "Il viendra sans doute tout seul : éteins les torches et les braseros chaque fois que tu en as l'occasion.", "en": "It will probably come on its own: put out torches and fire pits whenever you get the chance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Toutes les munitions comptent, quel que soit le type. Fabrique-en dès que tu as de quoi faire, sans attendre d'en manquer.", "en": "All ammunition counts, whatever the type. Craft some whenever you have the materials, rather than waiting to run out."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/a-plague-tale-requiem-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-plague-tale-requiem-trophy-guide/"}
       ]
     },
     {

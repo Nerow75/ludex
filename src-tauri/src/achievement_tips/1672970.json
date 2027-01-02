@@ -1,0 +1,183 @@
+{
+  "appid": 1672970,
+  "game": "Minecraft Dungeons",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GLOWSQUID_ICEWAND": {"fr": "La revanche du cryologiste", "en": "Iceologer's Revenge"},
+    "LOST_CONDUIT": {"fr": "Perte de puissance", "en": "Lost Power"},
+    "RELAX_BUBBLE_COLUMN": {"fr": "Bain de bulles", "en": "Feeling Bubbly"},
+    "DEFEAT_BROKEN_HEART_OF_ENDER": {"fr": "Brise-cœur", "en": "Heartbreaker"},
+    "SQUID_COAST_EASTER_EGG": {"fr": "La fameuse pieuvre", "en": "The Eponymous Squid"},
+    "STORAGE_ROOM": {"fr": "Réservé au personnel (secret)", "en": "Staff Only (secret)"}
+  },
+  "tips": [
+    {
+      "achievement": "REVIVE_20",
+      "tip": {"fr": "Il faut un deuxième joueur ; en local, une seconde manette suffit. Laisse-le tomber, relève-le, et recommence.", "en": "You need a second player; locally, a second controller is enough. Let them go down, pick them up, and repeat."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILL_50_MOBS",
+      "tip": {"fr": "Il vient tout seul en jouant. En coopération, seul le coup final compte.", "en": "It comes on its own as you play. In co-op, only the final hit counts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILL_2500_MOBS",
+      "tip": {"fr": "Il vient tout seul en jouant. En coopération, seul le coup final compte.", "en": "It comes on its own as you play. In co-op, only the final hit counts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILL_50_PASSIVE",
+      "tip": {"fr": "Ce sont les animaux, comme les vaches et les moutons. Frappe tous ceux que tu croises ; le Bois des creepers en est plein.", "en": "These are the animals, such as cows and sheep. Hit every one you meet; Creeper Woods is full of them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILL_50_ENCHANTED",
+      "tip": {"fr": "Elles brillent en violet, et un enchanteur se cache souvent à côté. Tue-les avant lui, sinon elles redeviennent normales.", "en": "They glow purple, and an enchanter often hides nearby. Kill them before him, or they turn back to normal."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LVL_10",
+      "tip": {"fr": "Finis tous les niveaux dans les trois difficultés : tu arriveras autour du niveau 50 sans rien répéter de plus.", "en": "Finish every level on all three difficulties: you will get to around level 50 without extra grinding."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LVL_25",
+      "tip": {"fr": "Finis tous les niveaux dans les trois difficultés : tu arriveras autour du niveau 50 sans rien répéter de plus.", "en": "Finish every level on all three difficulties: you will get to around level 50 without extra grinding."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LVL_50",
+      "tip": {"fr": "Finis tous les niveaux dans les trois difficultés : tu arriveras autour du niveau 50 sans rien répéter de plus.", "en": "Finish every level on all three difficulties: you will get to around level 50 without extra grinding."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FANCY_CHEST",
+      "tip": {"fr": "Ces coffres dorés sont dans tous les niveaux. Ouvre-le toi-même : en groupe, il ne compte que pour la personne qui l'ouvre.", "en": "These golden chests are in every level. Open it yourself: in a group, it only counts for whoever opens it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHEST_100",
+      "tip": {"fr": "Un niveau secret, caché dans le Bois des creepers, est plein de coffres : refais-le en difficulté standard. Ouvre-les toi-même.", "en": "Replay Creepy Crypt on default difficulty: this secret level, hidden in Creeper Woods, is full of chests. Open them yourself."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EMERALD_1000",
+      "tip": {"fr": "Casse les pots, ouvre les coffres et vends l'équipement inutile. Le total vient bien avant la fin du jeu.", "en": "Break pots, open chests and sell the gear you don't need. You will reach the total well before the end of the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EMERALD_5000",
+      "tip": {"fr": "Casse les pots, ouvre les coffres et vends l'équipement inutile. Le total vient bien avant la fin du jeu.", "en": "Break pots, open chests and sell the gear you don't need. You will reach the total well before the end of the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EAT_200_FOOD",
+      "tip": {"fr": "Un enchantement d'armure fait tomber trois aliments à chaque potion au niveau 3. Avec lui, bois une potion dès que possible dans un niveau facile.", "en": "One armour enchantment drops three food items with every potion at tier 3. With it, drink a potion as often as you can in an easy level."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_SQUID_COAST",
+      "tip": {"fr": "C'est le niveau d'apprentissage : il tombe dès que tu l'as fini.", "en": "This is the tutorial level: it unlocks as soon as you finish it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_CREEPER_WOODS",
+      "tip": {"fr": "Automatique pendant l'aventure, en difficulté standard : impossible à rater.", "en": "Automatic during the adventure, on default difficulty: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_LEVEL_GROUP1",
+      "tip": {"fr": "Automatique pendant l'aventure, en difficulté standard : impossible à rater.", "en": "Automatic during the adventure, on default difficulty: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_LEVEL_GROUP2",
+      "tip": {"fr": "Automatique pendant l'aventure, en difficulté standard : impossible à rater.", "en": "Automatic during the adventure, on default difficulty: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_LEVEL_GROUP3",
+      "tip": {"fr": "Automatique pendant l'aventure, en difficulté standard : impossible à rater.", "en": "Automatic during the adventure, on default difficulty: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TNT_KILL_10",
+      "tip": {"fr": "Ramasse une TNT dans les Champs de citrouilles et garde-la. Quand un grand groupe te suit, lance-la au milieu.", "en": "Pick up some TNT in Pumpkin Pastures and hold on to it. When a big group is chasing you, throw it in the middle."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FULL_ENCHANTED_GEAR_SET",
+      "tip": {"fr": "Il faut trois enchantements de niveau 3 sur l'arme, l'armure et l'arc. Choisis des enchantements communs, moins chers : le niveau 55 suffit alors.", "en": "You need three level 3 enchantments on your weapon, armour and bow. Pick common enchantments, which cost less: level 55 is then enough."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FULLY_UPGRADE_ENCHANTMENT",
+      "tip": {"fr": "Mets tous tes points sur un seul enchantement commun : six points suffisent, un, puis deux, puis trois.", "en": "Put all your points into a single common enchantment: six points are enough, one, then two, then three."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/minecraft-dungeons-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/minecraft-dungeons-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -36,6 +36,23 @@
       ]
     },
     {
+      "achievement": "anewhome",
+      "tip": {"fr": "Presque tout est indiqué sur la carte : vide les quartiers un par un. Les dernières activités n'arrivent qu'une fois l'histoire finie.", "en": "Almost everything is shown on the map: clear the districts one by one. The last activities only show up once the story is over."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "memorylane",
+      "tip": {"fr": "Une collection de huit objets, disponible seulement après l'histoire.", "en": "A set of eight items, only available after the story."},
+      "spoiler": {"fr": "Rentre chez toi après la fin : une chasse au trésor commence, d'un quartier à l'autre. La première carte est au musée d'histoire naturelle, dans l'Upper West Side.", "en": "Go back home after the ending: a treasure hunt starts, from one district to the next. The first postcard is at the Natural History Museum, in the Upper West Side."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"}
+      ]
+    },
+    {
       "achievement": "readyforanything",
       "tip": {"fr": "Une seule partie ne suffit pas : la dernière tenue demande de lancer une Nouvelle partie +.", "en": "One playthrough isn't enough: the last suit asks you to start a New Game+."},
       "sources": [
@@ -50,6 +67,54 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/346932/article/spider-man-miles-morales-how-to-get-the-come-at-the-king-trophy/"}
+      ]
+    },
+    {
+      "achievement": "neversawitcoming",
+      "tip": {"fr": "N'importe quelle base ennemie convient, et elles se rejouent. Reste caché, élimine les ennemis isolés un par un et recommence si tu te fais voir.", "en": "Any enemy base works, and they can be replayed. Stay hidden, take out isolated enemies one by one and start over if you are spotted."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "100xcombo!!!",
+      "tip": {"fr": "Attaque et esquive sans te faire toucher, sans te presser. Si ça ne vient pas tout seul, les bases ennemies se rejouent autant que tu veux.", "en": "Attack and dodge without getting hit, and take your time. If it doesn't come naturally, enemy bases can be replayed as often as you like."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "launch,swinganddive",
+      "tip": {"fr": "Ces défis arrivent tôt dans l'histoire. Il y en a neuf, et le deuxième rang sur trois suffit : inutile de viser le meilleur score.", "en": "These challenges show up early in the story. There are nine, and the second of the three ranks is enough: no need for the top score."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "punchingpixels",
+      "tip": {"fr": "Ces défis arrivent tôt dans l'histoire. Il y en a neuf, et le deuxième rang sur trois suffit : inutile de viser le meilleur score.", "en": "These challenges show up early in the story. There are nine, and the second of the three ranks is enough: no need for the top score."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "dodginglight",
+      "tip": {"fr": "Ces défis arrivent tôt dans l'histoire. Il y en a neuf, et le deuxième rang sur trois suffit : inutile de viser le meilleur score.", "en": "These challenges show up early in the story. There are nine, and the second of the three ranks is enough: no need for the top score."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "spidertraining:complete",
+      "tip": {"fr": "Ces défis arrivent tôt dans l'histoire. Il y en a neuf, et le deuxième rang sur trois suffit : inutile de viser le meilleur score.", "en": "These challenges show up early in the story. There are nine, and the second of the three ranks is enough: no need for the top score."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     },
     {
@@ -71,12 +136,148 @@
       ]
     },
     {
+      "achievement": "rhinorodeo",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "deepcuts",
       "tip": {"fr": "Une collection complète à réunir, avec de bonnes oreilles.", "en": "A full collection to gather, with good ears."},
       "spoiler": {"fr": "Il faut tous les échantillons sonores. Le premier fait partie d'une mission. Ensuite, place-toi à la bonne distance de la source avant d'enregistrer. À Central Park, approche les pigeons en étant invisible.", "en": "You need every sound sample. The first one is part of a mission. Then stand at the right distance from the source before recording. In Central Park, get near the pigeons while invisible."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/spider-man-miles-morales-all-sound-samples"}
+      ]
+    },
+    {
+      "achievement": "hangingbyathread",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "thecoreoftheproblem",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "truedeception",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "theharlemexpress",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "velociskates",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "sharedhistory",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "explodingbulldozer",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "familydrama",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ultimatesacrifice",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "fromtherafters",
+      "tip": {"fr": "Accroche-toi au plafond juste au-dessus d'un ennemi seul, puis élimine-le. À faire dans les bases ennemies.", "en": "Stick to the ceiling right above a lone enemy, then take them down. Enemy bases are a good place for it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "climbingthewalls",
+      "tip": {"fr": "Accroche-toi à un mur avant d'éliminer l'ennemi en silence. Pense à varier avec le plafond, qui a son propre succès.", "en": "Stick to a wall before you silently take the enemy down. Mix it up with the ceiling, which has its own achievement."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "invisiblespider",
+      "tip": {"fr": "Le camouflage s'obtient dans l'histoire. Active-le dès qu'il est chargé et élimine les ennemis pendant qu'il dure.", "en": "Camouflage is unlocked in the story. Use it as soon as it is charged and take out enemies while it lasts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "overcharge",
+      "tip": {"fr": "Cela vient en jouant : utilise la bioélectricité dès que la jauge est pleine, surtout contre les ennemis qui se protègent.", "en": "This comes as you play: use your venom power as soon as the meter is full, especially on enemies who block."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "upandover",
+      "tip": {"fr": "Garde deux barres de bioélectricité. Fais décoller l'ennemi avec le saut, puis enchaîne le sprint sur lui pendant qu'il est en l'air.", "en": "Save two bars of venom power. Launch the enemy with the jump, then follow up with the dash on them while they are in the air."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "fromdowntown",
+      "tip": {"fr": "Attends d'avoir un ennemi devant toi et trois autres serrés derrière lui, puis lance le sprint bioélectrique.", "en": "Wait until you have one enemy in front of you and three more close together behind them, then use the Venom Dash."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "likearhinoinachinashop",
+      "tip": {"fr": "Pendant la toute première mission, fonce dans tout ce qui casse au lieu de l'éviter. Raté ? La mission se rejoue.", "en": "During the very first mission, plough into everything breakable instead of avoiding it. Missed it? The mission can be replayed."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     },
     {
@@ -98,11 +299,27 @@
       ]
     },
     {
+      "achievement": "jjjwouldbeproud",
+      "tip": {"fr": "Ouvre le mode Photo depuis la pause, change l'éclairage, puis ajoute un autocollant. Il tombe aussitôt.", "en": "Open Photo Mode from the pause menu, change the lighting, then add a sticker. It unlocks right away."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "trapped",
       "tip": {"fr": "Colle la mine sur un boîtier électrique et attends un groupe : elle assomme plusieurs ennemis d'un coup.", "en": "Stick the mine on a power panel and wait for a group: it knocks out several enemies at once."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-miles-morales-guide-all-gadget-upgrades-suit-mods-and-visor-mods"}
+      ]
+    },
+    {
+      "achievement": "fivestarreview",
+      "tip": {"fr": "Ouvre l'application dans le jeu pour afficher les demandes sur la carte. Il faut de toute façon les faire pour finir les quartiers.", "en": "Open the in-game app to show the requests on the map. You need them anyway to complete the districts."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     },
     {
@@ -112,6 +329,30 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-how-to-pay-respects-at-jefferson-davis-grave-in-harlem"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/212890/article/spider-man-miles-morales-where-to-find-the-stan-lee-statue-daviss-grave-trophy-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "agiftfrompete",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "crimemaster",
+      "tip": {"fr": "Lis les deux objectifs bonus avant d'intervenir : ils changent selon le type de crime. L'application permet de choisir le crime.", "en": "Read the two bonus objectives before you step in: they change with the type of crime. The app lets you pick the crime."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "nowheretohide",
+      "tip": {"fr": "Toutes les éliminations silencieuses comptent : perchoir, mur, plafond. Attaque les bases en restant caché et tu y seras vite.", "en": "Every stealth takedown counts: perch, wall, ceiling. Clear bases while staying hidden and you will get there quickly."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     },
     {
@@ -128,6 +369,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/346500/article/spider-man-miles-morales-how-to-get-the-socially-acceptable-trophy/"}
+      ]
+    },
+    {
+      "achievement": "plusplus",
+      "tip": {"fr": "La difficulté ne compte pas et tu gardes tes compétences. Va droit à l'histoire : rien d'autre n'est à refaire.", "en": "Difficulty doesn't matter and you keep your skills. Go straight for the story: nothing else has to be redone."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-miles-morales-guide-all-trophies-collectibles-tips-and-tricks"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-miles-morales-trophy-guide/"}
       ]
     }
   ]

@@ -116,6 +116,16 @@
       ]
     },
     {
+      "achievement": "Trophy_Title_36",
+      "missable": true,
+      "tip": {"fr": "Plusieurs pièces viennent d'activités facultatives : fais-les avant d'avancer dans l'histoire.", "en": "Several parts come from optional activities: do them before you move on with the story."},
+      "spoiler": {"fr": "Chapitre 7, trois chariots. Le premier se fait avec l'histoire. Les pièces des autres viennent des accroupissements de la salle d'entraînement, des six espions, et des séries de missions M1-2, M2-1 et M7-1 : retourne voir la personne qui te les a données.", "en": "Chapter 7, three wagons. The first one comes with the story. The parts for the others come from the squats in the training room, the six spies, and the M1-2, M2-1 and M7-1 mission chains: go back to the person who gave you each chain."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422778/article/crisis-core-final-fantasy-vii-reunion-all-missables-for-chapters-6-7-trophy-achievement-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/flower-wagon-parts-crisis-core-ff-vii-reunion/"}
+      ]
+    },
+    {
       "achievement": "Trophy_Title_37",
       "missable": true,
       "tip": {"fr": "Chapitre 8 : parle au garçon du village dès ton arrivée, et retourne le voir après chaque mystère.", "en": "Chapter 8: talk to the boy in the village as soon as you arrive, and go back to him after each mystery."},
@@ -171,6 +181,15 @@
       ]
     },
     {
+      "achievement": "Trophy_Title_44",
+      "missable": true,
+      "tip": {"fr": "Chapitre 5 : sauvegarde juste avant la base. Avance accroupi, de cachette en cachette, pendant que les gardes tournent le dos, et recharge si tu es vu.", "en": "Chapter 5: save right before the base. Move crouched from hiding spot to hiding spot while the guards look away, and reload if you're seen."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/422876/article/crisis-core-final-fantasy-vii-reunion-all-missables-for-chapter-5-trophy-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-master-infiltrator-trophy"}
+      ]
+    },
+    {
       "achievement": "Trophy_Title_45",
       "missable": true,
       "tip": {"fr": "Chapitre 6. Aucun ennemi ne doit passer la porte : va à leur rencontre, avec une matéria de foudre bien montée.", "en": "Chapter 6. No enemy may get through the door: go and meet them, with a strong Thunder materia."},
@@ -196,6 +215,23 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/422816/article/crisis-core-final-fantasy-vii-reunion-aeriths-affection-tips-good-match-for-her-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crisis-core-final-fantasy-7-reunion-good-match-for-aerith-trophy"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_49",
+      "tip": {"fr": "Un combat facultatif, et très difficile. Prépare-toi avec le meilleur équipement avant d'y aller.", "en": "An optional fight, and a very hard one. Get the best gear before you go."},
+      "spoiler": {"fr": "Minerva attend au bout des missions. Réunis d'abord tout l'équipement Genji : deux guides le conseillent contre elle.", "en": "Minerva waits at the end of the missions. Collect the whole Genji set first: two guides recommend it against her."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/423470/article/crisis-core-final-fantasy-vii-reunion-where-to-find-the-genji-equipment/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/minerva-crisis-core-final-fantasy-vii-reunion/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_50",
+      "tip": {"fr": "Finis d'abord le jeu en normal, puis prends le mode difficile en Nouvelle Partie + : ton niveau, tes matérias, tes gils et tes objets te suivent.", "en": "Finish the game on Normal first, then pick Hard in New Game Plus: your level, materia, gil and items carry over."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/425832/article/crisis-core-final-fantasy-vii-reunion-what-carries-over-in-new-game/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/crisis-core-ff-vii-reunion-new-game-plus-mode/"}
       ]
     }
   ]

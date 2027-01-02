@@ -1,0 +1,72 @@
+{
+  "appid": 914710,
+  "game": "Cat Quest II",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "com.thegentlebros.catquest2.level",
+      "tip": {"fr": "Inutile de répéter les combats : l'histoire et toutes les quêtes secondaires t'y amènent.", "en": "No need to grind: the story and all the side quests get you there."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.dungeons",
+      "tip": {"fr": "Un donjon compte quand tous ses coffres sont ouverts. Regarde la carte : un petit losange signale ceux où il en manque un.", "en": "A dungeon counts once all its chests are open. Check the map: a small diamond marks the ones where you missed one."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.sidequests",
+      "tip": {"fr": "Elles sont marquées d'un point d'exclamation dans une bulle bleue. Beaucoup n'apparaissent qu'en avançant dans l'histoire : termine-la, puis refais le tour de la carte.", "en": "They are marked with an exclamation mark in a blue bubble. Many only show up as the story moves on: finish it, then go round the map again."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.mainquests",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.spells",
+      "tip": {"fr": "Les sorts s'apprennent devant de grandes pierres gravées. Il y en a dans les donjons et sur la carte : explore les deux.", "en": "Spells are learned at large engraved stones. Some are in dungeons, others out on the map: explore both."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.continent",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.firstmainquest",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "com.thegentlebros.catquest2.royalarts",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: you can't miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/cat-quest-ii-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/cat-quest-ii-trophy-guide/"}
+      ]
+    }
+  ]
+}

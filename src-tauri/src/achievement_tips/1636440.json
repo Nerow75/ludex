@@ -113,6 +113,24 @@
       ]
     },
     {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Garde ce succès pour une Nouvelle Partie + : tu connais déjà la route et les énigmes, et ce que tu as débloqué te fait aller bien plus vite.", "en": "Save this one for a New Game Plus run: you already know the route and the puzzles, and what you unlocked makes you much faster."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-fleeting-visit-speedrun-walkthrough-under-4-hours/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/how-long-is-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_17",
+      "missable": true,
+      "tip": {"fr": "Appelle chaque numéro dès que tu le trouves. Les trois premiers sont sur l'affiche de la cabine de la place, et les autres sur des documents : carte de la ville, hôtel, maisons.", "en": "Call every number as soon as you find it. The first three are on the notice in the town square phone booth, and the others are on documents: town map, hotel, houses."},
+      "spoiler": {"fr": "Deux numéros à ne pas oublier : celui du conseil du district, en bas de l'avis sur l'eau chez Zoe, et le 5353, que le docteur Glenn te donne au centre médical.", "en": "Two numbers not to forget: the District Council one, at the bottom of the water notice at Zoe's house, and 5353, which Dr. Glenn gives you at the Medical Centre."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-all-13-phone-numbers-for-the-cold-calling-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
       "achievement": "ACH_19",
       "tip": {"fr": "Le jeu n'a pas de choix de chapitre et tu ne peux pas revenir en arrière : fouille chaque partie, remises et arrière-cours comprises, avant de la quitter.", "en": "The game has no chapter select and you can't go back: search each part, sheds and backyards included, before you leave it."},
       "sources": [
@@ -182,6 +200,49 @@
       ]
     },
     {
+      "achievement": "ACH_28",
+      "tip": {"fr": "Ne te force pas au début : une partie précise du jeu t'en envoie en grand nombre, avec l'arme qu'il faut.", "en": "Don't push for it early: one specific part of the game sends plenty of them your way, with the right weapon."},
+      "spoiler": {"fr": "C'est la partie 5, celle de Richard : tu y reçois le fusil à pompe, et les Veuves y sont nombreuses.", "en": "It's Part 5, Richard's: you get the Shotgun there, and Widows are everywhere."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/silent-hill-townfall-abandoned-ending"}
+      ]
+    },
+    {
+      "achievement": "ACH_29",
+      "tip": {"fr": "Il te faut le pistolet et une bouteille. Sauvegarde juste avant, lance la bouteille droit vers le ciel, tire, et recharge si tu rates.", "en": "You need the pistol and a bottle. Save right before, throw the bottle straight up, shoot, and reload if you miss."},
+      "spoiler": {"fr": "Une bouteille se trouve près de la pharmacie, et le téléphone de la pharmacie permet de sauvegarder.", "en": "There is a bottle near the Pharmacy, and the Pharmacy's phone lets you save."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-the-pull-trophy-in-chapter-6/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_31",
+      "tip": {"fr": "Il en faut 10 en tout, pas d'affilée. Le plus simple : une maison avec deux radios, que tu allumes tour à tour pour balader le même ennemi.", "en": "You need 10 in total, not in a row. The easiest way is a house with two radios: switch them on in turn to send the same enemy back and forth."},
+      "spoiler": {"fr": "La maison de M. Stewart, avec Zoe, a deux radios.", "en": "Mr. Stewart's house, as Zoe, has two radios."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-the-static-distractions-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_32",
+      "tip": {"fr": "Le compte se garde d'une partie à l'autre. Ramasse chaque bouteille et lance-la près d'un ennemi.", "en": "The count carries over between playthroughs. Pick up every bottle and throw it near an enemy."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_33",
+      "tip": {"fr": "Repère une voiture garée près d'un ennemi et touche-la avec une bouteille ou une brique : son alarme l'attire.", "en": "Find a car parked near an enemy and hit it with a bottle or a brick: the alarm draws them in."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/save-it-for-the-patients-trophy-in-silent-hill-townfall-full-chapters-5-and-6-route/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
       "achievement": "ACH_34",
       "tip": {"fr": "Les sauvegardes automatiques sont permises, pas celles du téléphone. Combine ce défi avec la fin la plus facile, où mourir n'a pas d'importance.", "en": "Autosaves are allowed, phone saves are not. Pair this challenge with the easiest ending, where dying does not matter."},
       "sources": [
@@ -195,6 +256,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-collectibles-in-silent-hill-townfall/"}
+      ]
+    },
+    {
+      "achievement": "ACH_36",
+      "missable": true,
+      "tip": {"fr": "N'utilise aucun objet de soin dans ces deux missions, même en cas de coup dur. Évite plutôt les combats : cache-toi et détourne les ennemis par le bruit.", "en": "Don't use a single healing item in these two missions, even in a tight spot. The best way is not to fight: stay hidden and lure enemies away with noise."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/save-it-for-the-patients-trophy-in-silent-hill-townfall-full-chapters-5-and-6-route/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silent-hill-townfall-the-patient-puzzle-guide/"}
       ]
     }
   ]
