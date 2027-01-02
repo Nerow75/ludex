@@ -1,7 +1,7 @@
 {
   "appid": 775500,
   "game": "SCARLET NEXUS",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Trophy_Title_00": {"fr": "Trame de Fils rouges", "en": "Woven Red Threads"},
     "Trophy_Title_01": {"fr": "Gardien écarlate", "en": "Scarlet Guardian"},
@@ -179,6 +179,14 @@
       "sources": [
         {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/scarlet-nexus-perfect-dodge/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_Title_26",
+      "tip": {"fr": "Le champ cérébral a une durée limitée. Sauvegarde, lance-le et laisse la jauge se vider : le succès tombe avec ta défaite.", "en": "The brain field has a time limit. Save, start it and let the gauge run out: the achievement comes with your defeat."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/scarlet-nexus/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/scarlet-nexus-how-to-beat-the-game-on-hard-difficulty/"}
       ]
     },
     {

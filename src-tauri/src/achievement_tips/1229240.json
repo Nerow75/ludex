@@ -1,7 +1,7 @@
 {
   "appid": 1229240,
   "game": "Chained Echoes",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -29,6 +29,54 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/428172/article/chained-echoes-how-to-unlock-all-12-ultimate-weapons-best-weapons-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-end-game-tips.html"}
+      ]
+    },
+    {
+      "achievement": "DEALS",
+      "tip": {"fr": "Une offre s'ouvre quand tu vends les bons objets au marchand. Les dernières demandent du butin de fin de jeu, à voler ou à prendre sur les monstres uniques.", "en": "A deal opens when you sell the right items to the dealer. The last ones need end-game loot, stolen or dropped by unique monsters."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/12/chained-echoes-walkthrough-part-8-last.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-end-game-tips.html"}
+      ]
+    },
+    {
+      "achievement": "CHAIN1",
+      "tip": {"fr": "Une chaîne, ce sont des défis voisins terminés à la suite sur le tableau. Vise les longues : elles donnent des eaux sacrées, qui servent à gagner les emblèmes de classe.", "en": "A chain is a row of neighbouring challenges completed on the board. Go for long ones: they give Sacred Waters, used to win class emblems."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/12/chained-echoes-walkthrough-part-8-last.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "CHAIN2",
+      "tip": {"fr": "Une chaîne, ce sont des défis voisins terminés à la suite sur le tableau. Vise les longues : elles donnent des eaux sacrées, qui servent à gagner les emblèmes de classe.", "en": "A chain is a row of neighbouring challenges completed on the board. Go for long ones: they give Sacred Waters, used to win class emblems."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/12/chained-echoes-walkthrough-part-8-last.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "CHAIN3",
+      "tip": {"fr": "Une chaîne, ce sont des défis voisins terminés à la suite sur le tableau. Vise les longues : elles donnent des eaux sacrées, qui servent à gagner les emblèmes de classe.", "en": "A chain is a row of neighbouring challenges completed on the board. Go for long ones: they give Sacred Waters, used to win class emblems."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/12/chained-echoes-walkthrough-part-8-last.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "CHAIN4",
+      "tip": {"fr": "Continue à relier les défis terminés entre eux plutôt que d'en faire au hasard. À 96 cases, la chaîne donne aussi une arme rouillée à transformer en arme ultime.", "en": "Keep linking completed challenges together rather than doing them at random. At 96 spaces, the chain also gives a rusty weapon to turn into an ultimate one."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/428172/article/chained-echoes-how-to-unlock-all-12-ultimate-weapons-best-weapons-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/chained-echoes-walkthrough-rusty-weapon.html"}
+      ]
+    },
+    {
+      "achievement": "CHAIN5",
+      "tip": {"fr": "Continue à relier les défis terminés entre eux plutôt que d'en faire au hasard. À 96 cases, la chaîne donne aussi une arme rouillée à transformer en arme ultime.", "en": "Keep linking completed challenges together rather than doing them at random. At 96 spaces, the chain also gives a rusty weapon to turn into an ultimate one."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/428172/article/chained-echoes-how-to-unlock-all-12-ultimate-weapons-best-weapons-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/chained-echoes-walkthrough-rusty-weapon.html"}
       ]
     },
     {
@@ -62,6 +110,14 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/427430/article/chained-echoes-how-to-unlock-all-classes-class-emblem-locations-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-all-class-emblems-guide-where-to-fing.html"}
+      ]
+    },
+    {
+      "achievement": "TOMKE",
+      "tip": {"fr": "Il apprend ses compétences en mettant des monstres en boîte : affaiblis la cible, utilise sa compétence de départ, puis dépense un éclat de grimoire. Le bestiaire marque les monstres qui conviennent.", "en": "He learns skills by canning monsters: weaken the target, use his starting skill, then spend a Grimoire Shard. The bestiary marks the monsters that fit."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/chained-echoes-guide-to-tomke-can-skills.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/12/chained-echoes-walkthrough-side-quests.html"}
       ]
     }
   ]

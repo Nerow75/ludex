@@ -1,7 +1,7 @@
 {
   "appid": 1244090,
   "game": "Sea of Stars",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "SOS_ACHIEVEMENT_1": {"fr": "Gastéro-boss", "en": "Boss Slugged"},
     "SOS_ACHIEVEMENT_2": {"fr": "Non, attends !", "en": "No, wait!"},
@@ -43,12 +43,224 @@
   },
   "tips": [
     {
+      "achievement": "SOS_ACHIEVEMENT_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_12",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_13",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_14",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_15",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_16",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_17",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_18",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_20",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_21",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/sea-of-stars-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "SOS_ACHIEVEMENT_24",
       "tip": {"fr": "Boss facultatif de la fin du jeu. Il faut trouver le bon chemin dans un désert où chaque direction compte.", "en": "Optional boss near the end of the game. You have to find the right path in a desert where each direction matters."},
       "spoiler": {"fr": "Dans le désert (nom anglais : Cerulean Expanse), va au nord-est, au sud-est, au nord-est, puis à l'est.", "en": "In the Cerulean Expanse, go northeast, southeast, northeast, then east."},
       "sources": [
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sea-of-stars-gun-goddess-secret-boss-location-better-off-dead-trophy-guide"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-defeat-gun-goddess/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_25",
+      "tip": {"fr": "Juste avant le dernier donjon, monte le camp et parle à chacun de tes compagnons : chaque dernière requête mène à une quête annexe.", "en": "Just before the last dungeon, set up camp and talk to each of your companions: every last request leads to a side quest."},
+      "spoiler": {"fr": "C'est la requête de Resh'an : trois ruines Docarri englouties, et le boss attend dans celle du nord-est.", "en": "It is Resh'an's request: three Sunken Docarri Ruins, and the boss waits in the north-eastern one."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-defeat-sea-slug/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_26",
+      "tip": {"fr": "Il faut d'abord résoudre toutes les énigmes des sanctuaires du monde. Garde-le pour la fin du jeu.", "en": "First solve every shrine puzzle in the world. Keep it for the end of the game."},
+      "spoiler": {"fr": "Une fois tous les sanctuaires du Solstice finis, retourne voir l'Ancien sur le sentier de montagne du début.", "en": "Once all the Solstice Shrines are done, go back to the Elder on the mountain trail from the start."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-all-solstice-shrine-locations/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_27",
+      "tip": {"fr": "Juste avant le dernier donjon, une arène ouvre ses portes. Gagne tous les rangs pour affronter le champion.", "en": "Just before the last dungeon, an arena opens its doors. Win every rank to face the champion."},
+      "spoiler": {"fr": "Elle est à Brisk. Le champion appelle deux coffres qui lancent des sorts et le soignent : ne les oublie pas.", "en": "It is in Brisk. The champion calls two chests that cast spells and heal it: do not forget them."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-defeat-croustalion/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_28",
+      "tip": {"fr": "C'est une quête de fin de jeu, accessible quand tu peux voler.", "en": "It is an end-game quest, open once you can fly."},
+      "spoiler": {"fr": "Entre dans le passage secret de Romaya, au nord de l'île du spectre, avec les runes vues dans une grotte du cimetière inondé. Donne son journal au duc, puis suis la piste.", "en": "Enter Romaya's Secret Passage, north of Wraith Island, using the runes seen in a cave of the Flooded Graveyard. Give her journal to the duke, then follow the trail."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-freeing-duke.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-free-duke-aventrys-soul/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_29",
+      "tip": {"fr": "Les plans s'échangent contre des conques arc-en-ciel au village Docarri : il en faut 39 pour les avoir tous. Il faut ensuite trouver un habitant pour chaque bâtiment.", "en": "The plans are traded for Rainbow Conches in Docarri Village: you need 39 to have them all. Then find a settler for each building."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/08/sea-of-stars-walkthrough-mirth-plans.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rainbow-conch-sea-of-stars/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_30",
+      "tip": {"fr": "Il y en a 60. Dès 27, tu reçois un perroquet qui te dit ce qu'il reste à trouver sur chaque île.", "en": "There are 60. At 27 you get a parrot that tells you what is left to find on each island."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rainbow-conch-sea-of-stars/"}
       ]
     },
     {
@@ -67,6 +279,31 @@
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sea-of-stars-all-quiz-answers"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/sea-of-stars-question-packs-answers-and-locations/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-all-question-pack-locations-answer/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_37",
+      "tip": {"fr": "La relique se trouve tard. Elle t'enlève 95 % de ta vie, mais tes coups au bon moment font le double de dégâts : vise des boss faciles et pare chaque attaque.", "en": "The relic comes late. It takes away 95% of your health, but your timed hits deal double damage: pick easy bosses and block every attack."},
+      "spoiler": {"fr": "Elle est dans un coffre, juste avant la Déesse des armes, dans la Cerulean Expanse (nom anglais).", "en": "It is in a chest, just before the Gun Goddess, in the Cerulean Expanse."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-queen-that-was.html"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-stars-how-to-get-artful-gambit-relic/"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_40",
+      "tip": {"fr": "Chaque histoire demande un objet caché dans le monde. Donne-le à Teaks dans un camp ou une auberge.", "en": "Each story needs an item hidden in the world. Give it to Teaks at a camp or an inn."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/sea-of-stars-all-campfire-story-locations-well-read-to-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "SOS_ACHIEVEMENT_41",
+      "tip": {"fr": "Garde-le pour la fin. Le perroquet reçu contre 27 conques arc-en-ciel indique les îles où il reste un coffre.", "en": "Keep it for the end. The parrot you get for 27 Rainbow Conches shows the islands where a chest is left."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/09/sea-of-stars-walkthrough-feats.html"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rainbow-conch-sea-of-stars/"}
       ]
     }
   ]

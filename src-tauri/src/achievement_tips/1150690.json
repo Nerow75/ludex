@@ -1,0 +1,209 @@
+{
+  "appid": 1150690,
+  "game": "OMORI",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ALT_F4": {"fr": "Alt+F4", "en": "Alt+F4"},
+    "SEE_YOU_SPACE_BOYFRIEND": {"fr": "See you, Space Boyfriend...", "en": "See you, Space Boyfriend..."},
+    "OHOHOHOHO": {"fr": "OHOHOHOHO!!", "en": "OHOHOHOHO!!"},
+    "BUY_HIGH_SELL_LOW": {"fr": "Buy high, sell low.", "en": "Buy high, sell low."},
+    "WHEN_I_FLEX_I_FEEL_MY_BEST": {"fr": "When I flex, I feel my best!", "en": "When I flex, I feel my best!"},
+    "SLIME_TIME_IS_OVER": {"fr": "Slime Time is Over!", "en": "Slime Time is Over!"},
+    "WHALE_DONE": {"fr": "Whale done.", "en": "Whale done."},
+    "GOOD_BOY": {"fr": "Good Boy", "en": "Good Boy"},
+    "ONE_MORE_DAY": {"fr": "One more day...", "en": "One more day..."},
+    "CLOSE_YOUR_EYES": {"fr": "Close your eyes...", "en": "Close your eyes..."},
+    "THERE_IS_SOMETHING_BEHIND_YOU": {"fr": "There's something behind you...", "en": "There's something behind you..."},
+    "GREEN_THUMB": {"fr": "Green Thumb", "en": "Green Thumb"},
+    "SO_MAJESTIC_SO_BEAUTIFUL": {"fr": "So majestic... so beautiful...", "en": "So majestic... so beautiful..."},
+    "RECYCLING_IS_A_CONCEPT": {"fr": "Recycling is a concept.", "en": "Recycling is a concept."},
+    "WHAT_IS_THE_BIG_IDEA": {"fr": "WHAT'S THE BIG IDEA!?!?", "en": "WHAT'S THE BIG IDEA!?!?"},
+    "XD": {"fr": "xD", "en": "xD"},
+    "CHRISTMAS_CRUSHER": {"fr": "Christmas Crusher", "en": "Christmas Crusher"},
+    "SPRING_SYMPATHIZER": {"fr": "Spring Sympathizer", "en": "Spring Sympathizer"},
+    "SUMMER_SYMPATHIZER": {"fr": "Summer Sympathizer", "en": "Summer Sympathizer"},
+    "FALL_SYMPATHIZER": {"fr": "Fall Sympathizer", "en": "Fall Sympathizer"},
+    "WINTER_SYMPATHIZER": {"fr": "Winter Sympathizer", "en": "Winter Sympathizer"},
+    "SOUS_CHEF": {"fr": "AWEKJRLKJFLKASNFAWIJGAWEFJAWEKFJAKFAASJFKA!", "en": "AWEKJRLKJFLKASNFAWIJGAWEFJAWEKFJAKFAASJFKA!"},
+    "EVERYONE_IS_A_CRITIC": {"fr": "Everyone's a critic.", "en": "Everyone's a critic."},
+    "AS_EXPECTED_FROM_PROFESSIONALS": {"fr": "As expected from professionals!", "en": "As expected from professionals!"},
+    "HOPE_AND_VIGOR": {"fr": "Hope and Vigor!", "en": "Hope and Vigor!"},
+    "THE_CHOSEN_ONE": {"fr": "The Chosen One", "en": "The Chosen One"},
+    "AINT_NOBODY_HERE_BUT_US_CHICKENS": {"fr": "Ain't nobody here but us chickens.", "en": "Ain't nobody here but us chickens."},
+    "THE_CURRENCY_OF_THE_FUTURE": {"fr": "The currency of the future...", "en": "The currency of the future..."},
+    "GHOST_PARTY": {"fr": "Ghost Party!", "en": "Ghost Party!"},
+    "GOOD_DOG_2": {"fr": "Good Dog?", "en": "Good Dog?"},
+    "SWEETHEART_I_MEAN_TOFU": {"fr": "Mmm... SWEETHEART, I mean, TOFU.", "en": "Mmm... SWEETHEART, I mean, TOFU."},
+    "BUNNY_EXTERMINATOR": {"fr": "Bunny Exterminator", "en": "Bunny Exterminator"},
+    "SQUIZZARD_EXTERMINATOR": {"fr": "Squizzard Exterminator", "en": "Squizzard Exterminator"},
+    "THANK_YOU": {"fr": "THANK YOU! THANK YOU! THANK YOU!", "en": "THANK YOU! THANK YOU! THANK YOU!"},
+    "PATRON_OF_THE_ARTS": {"fr": "Patron of the Arts", "en": "Patron of the Arts"},
+    "A_BIT_LESS_LONELY": {"fr": "A Bit Less Lonely", "en": "A Bit Less Lonely"},
+    "TAKE_ME_TO_THE_RIVER": {"fr": "Take Me to The River!", "en": "Take Me to The River!"},
+    "WELCOME_HOME": {"fr": "Welcome Home", "en": "Welcome Home"},
+    "I_LL_CHERISH_YOU_ALL_FOREVER": {"fr": "I'll cherish you all forever.", "en": "I'll cherish you all forever."},
+    "ANYTIME_IS_A_GOOD_TIME_FOR_A_PICNIC": {"fr": "Anytime is a good time for a picnic!", "en": "Anytime is a good time for a picnic!"},
+    "WE_LL_ALWAYS_BE_THERE_FOR_YOU_OMORI": {"fr": "We'll always be there for you, OMORI.", "en": "We'll always be there for you, OMORI."},
+    "THE_VIEW_IS_PRETTY_NICE": {"fr": "The view is pretty nice...", "en": "The view is pretty nice..."},
+    "POWER_OF_FRIENDSHIP": {"fr": "Power of Friendship!", "en": "Power of Friendship!"},
+    "ONE_FOR_THE_ROAD": {"fr": "One for the Road", "en": "One for the Road"},
+    "PERFECT_WEATHER_CONDITIONS": {"fr": "Perfect Weather Conditions", "en": "Perfect Weather Conditions"},
+    "GWAHAHAHA": {"fr": "GWAHAHAHA!!", "en": "GWAHAHAHA!!"},
+    "GOODBYE_WORLD": {"fr": "Goodbye, World!", "en": "Goodbye, World!"},
+    "UNBREAD_TWINS": {"fr": "Ohoooooooooo...", "en": "Ohoooooooooo..."},
+    "SEE_YOU_SPACE_HUSBAND": {"fr": "See you, Space Husband...", "en": "See you, Space Husband..."},
+    "THE_BRIGHTEST_STARS": {"fr": "The Brightest Stars", "en": "The Brightest Stars"},
+    "THE_FIRST_LAW": {"fr": "The First Law", "en": "The First Law"},
+    "INHUMAN": {"fr": "Inhuman", "en": "Inhuman"},
+    "MINOR_IMPERFECTION": {"fr": "Minor Imperfection", "en": "Minor Imperfection"},
+    "SERIOUSLY_YOU_RE_THE_COOLEST": {"fr": "Seriously, you're the coolest!", "en": "Seriously, you're the coolest!"},
+    "REPRESSED": {"fr": "Repressed", "en": "Repressed"},
+    "UP_HIGH": {"fr": "Up high...", "en": "Up high..."},
+    "DOWN_LOW": {"fr": "Down low...", "en": "Down low..."},
+    "TOO_SLOW": {"fr": "Too slow!", "en": "Too slow!"},
+    "MINTY_FRESH": {"fr": "Minty Fresh", "en": "Minty Fresh"},
+    "I_LL_JUST_TAKE_THAT": {"fr": "I'll just take that...", "en": "I'll just take that..."},
+    "IT_IS_HONEST_WORK": {"fr": "It's honest work.", "en": "It's honest work."},
+    "AGAINST_ALL_ODDS": {"fr": "Against all odds...", "en": "Against all odds..."},
+    "THAT_CANT_BE_GOOD_FOR_BUSINESS": {"fr": "That can't be good for business.", "en": "That can't be good for business."},
+    "GOOD_COMPANY": {"fr": "Good Company", "en": "Good Company"},
+    "MATH_WHIZ": {"fr": "Math Whiz", "en": "Math Whiz"},
+    "GRAMMAR_WHIZ": {"fr": "Grammar Whiz", "en": "Grammar Whiz"},
+    "GOOD_DOG": {"fr": "Good Dog", "en": "Good Dog"},
+    "TUMMY_FULL_OF_FISH": {"fr": "Tummy Full of Fish", "en": "Tummy Full of Fish"},
+    "NERD": {"fr": "NEEERRRDDDDD!!!", "en": "NEEERRRDDDDD!!!"},
+    "THE_ART_OF_SELF_DEFENSE": {"fr": "The Art of Self-defense", "en": "The Art of Self-defense"},
+    "BEES": {"fr": "Bees?", "en": "Bees?"},
+    "MUSIC_CONNOISSEUR_OF_SORTS": {"fr": "Music Connoisseur Of Sorts", "en": "Music Connoisseur Of Sorts"},
+    "THE_VERY_BEST": {"fr": "The Very Best", "en": "The Very Best"},
+    "REDUCE_REUSE_AND_RECYCLE": {"fr": "Reduce, reuse, and recycle!", "en": "Reduce, reuse, and recycle!"},
+    "LITTERING_IS_BAD_RECYCLING_IS_BETTER": {"fr": "Littering is bad, recycling is better.", "en": "Littering is bad, recycling is better."},
+    "UNIVERSALLY_LOVED": {"fr": "Universally Loved", "en": "Universally Loved"},
+    "RIP": {"fr": "R.I.P.", "en": "R.I.P."},
+    "YOU_THINK_YOU_RE_CLEVER_HUH": {"fr": "You think you're clever, huh...", "en": "You think you're clever, huh..."},
+    "IT_IS_ALL_A_DREAM": {"fr": "It's all a dream...", "en": "It's all a dream..."},
+    "WHEN_SHE_WAS_HERE": {"fr": "When she was here...", "en": "When she was here..."},
+    "FOES_FILED": {"fr": "Foes Filed!", "en": "Foes Filed!"},
+    "THEY_CALL_ME_SCARETHROW": {"fr": "They call me SCARETHROW.", "en": "They call me SCARETHROW."}
+  },
+  "tips": [
+    {
+      "achievement": "AINT_NOBODY_HERE_BUT_US_CHICKENS",
+      "missable": true,
+      "tip": {"fr": "Une seule tentative : sauvegarde juste avant.", "en": "Only one try: save right before."},
+      "spoiler": {"fr": "Il est seul au quatrième niveau de Dino's Dig et ne revient jamais, même s'il s'enfuit. Frappe en premier, avec Lucky Slice d'Omori ou un Kel assez rapide.", "en": "It stands alone on the fourth level of Dino's Dig and never comes back, even if it runs away. Strike first, with Omori's Lucky Slice or a fast enough Kel."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9416-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-orange-oasis-dinos-dig.html"}
+      ]
+    },
+    {
+      "achievement": "GHOST_PARTY",
+      "tip": {"fr": "Une quête facultative, avec six invités à retrouver.", "en": "An optional side quest, with six guests to find."},
+      "spoiler": {"fr": "Entre dans la piscine hantée à droite du Last Resort : on t'y confie six cartes, à remettre aux fantômes à chapeau. Celui à moustache est au Last Resort même, celui à couronne dans la galerie du château.", "en": "Enter the haunted pool to the right of the Last Resort: you get six maps to hand to the ghosts wearing hats. The one with a mustache is in the Last Resort itself, the one with a crown in the castle gallery."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9327-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-two-days-left-part-3.html"}
+      ]
+    },
+    {
+      "achievement": "UNBREAD_TWINS",
+      "tip": {"fr": "Un boss caché, au bout d'une zone secrète.", "en": "A hidden boss, at the end of a secret area."},
+      "spoiler": {"fr": "Au cimetière de tartines d'Orange Oasis, touche les quatre tartines en bas à droite, de gauche à droite. Le boss est tout au bout de Breaven.", "en": "At the toast graveyard in Orange Oasis, touch the four slices at the bottom right, from left to right. The boss is at the very end of Breaven."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9416-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-orange-oasis-breaven.html"}
+      ]
+    },
+    {
+      "achievement": "SEE_YOU_SPACE_HUSBAND",
+      "tip": {"fr": "Il dépend du choix fait au début de la partie en ville.", "en": "It depends on a choice made early in town."},
+      "spoiler": {"fr": "Il faut la route où Sunny reste chez lui. Le boss attend tout en haut de Snowglobe Mountain.", "en": "You need the route where Sunny stays home. The boss waits at the very top of Snowglobe Mountain."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9416-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/07/omori-walkthrough-omori-route-part-3.html"}
+      ]
+    },
+    {
+      "achievement": "THE_FIRST_LAW",
+      "tip": {"fr": "Un combat facultatif d'une route précise.", "en": "An optional fight on one specific route."},
+      "spoiler": {"fr": "Il faut la route où Sunny reste chez lui. Dans Humphrey, va au bout du labyrinthe rouge de Molly.", "en": "You need the route where Sunny stays home. Inside Humphrey, reach the end of Molly's red maze."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9416-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/07/omori-walkthrough-omori-route-part-6.html"}
+      ]
+    },
+    {
+      "achievement": "INHUMAN",
+      "tip": {"fr": "Un combat facultatif d'une route précise.", "en": "An optional fight on one specific route."},
+      "spoiler": {"fr": "Il faut la route où Sunny reste chez lui. Elle est dans le laboratoire de Marina, tout en bas de Humphrey.", "en": "You need the route where Sunny stays home. It is in Marina's lab, at the very bottom of Humphrey."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9416-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/07/omori-walkthrough-omori-route-part-6.html"}
+      ]
+    },
+    {
+      "achievement": "UP_HIGH",
+      "tip": {"fr": "Il se joue le premier jour en ville.", "en": "It happens on the first day in town."},
+      "spoiler": {"fr": "Kel te le propose juste après que vous avez récupéré l'album photo : accepte.", "en": "Kel offers it right after you get the photo album back: accept."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-three-days-left-part_23.html"}
+      ]
+    },
+    {
+      "achievement": "MINTY_FRESH",
+      "tip": {"fr": "Un petit geste du quotidien, à répéter chaque jour.", "en": "A small daily gesture, to repeat every day."},
+      "spoiler": {"fr": "Chaque matin en ville, va lire les mots collés au miroir de la salle de bains avant de quitter la maison.", "en": "Each morning in town, read the notes stuck on the bathroom mirror before you leave the house."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-three-days-left-part.html"}
+      ]
+    },
+    {
+      "achievement": "AGAINST_ALL_ODDS",
+      "tip": {"fr": "Un petit boulot à faire sans aucune erreur.", "en": "A small job to do without a single mistake."},
+      "spoiler": {"fr": "Livre les pizzas de Gino. Lis bien les indications de chaque client : il faut viser juste à toutes les maisons.", "en": "Deliver the pizzas for Gino. Read each customer's directions carefully: you need the right house every time."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-three-days-left-part.html"}
+      ]
+    },
+    {
+      "achievement": "THAT_CANT_BE_GOOD_FOR_BUSINESS",
+      "tip": {"fr": "Un succès qui demande de ne pas finir ce que tu as commencé.", "en": "An achievement that asks you not to finish what you started."},
+      "spoiler": {"fr": "Prends le travail de livreur chez Gino, puis abandonne-le en route.", "en": "Take the delivery job at Gino's, then give up along the way."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-three-days-left-part.html"}
+      ]
+    },
+    {
+      "achievement": "GOOD_COMPANY",
+      "tip": {"fr": "Aide les mêmes habitants chaque jour, du premier au dernier.", "en": "Help the same residents every day, from the first to the last."},
+      "spoiler": {"fr": "Passe voir le couple qui s'installe à chaque étape. Le dernier jour, aide-les à cuisiner dans la maison aux ballons, puis reviens le soir pour la fête.", "en": "See the couple who are moving in at every step. On the last day, help them cook in the house with balloons, then come back in the evening for the party."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/07/omori-walkthrough-one-day-left-part-2.html"}
+      ]
+    },
+    {
+      "achievement": "THE_VERY_BEST",
+      "tip": {"fr": "Il faut d'abord acheter un petit jouet en ville.", "en": "You first need to buy a small toy in town."},
+      "spoiler": {"fr": "Achète le Pet Rock chez Hobbeez. La championne tient le rayon poisson d'Othermart.", "en": "Buy the Pet Rock at Hobbeez. The champion runs the fish counter at Othermart."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/omori-walkthrough-three-days-left-part_23.html"}
+      ]
+    },
+    {
+      "achievement": "REDUCE_REUSE_AND_RECYCLE",
+      "tip": {"fr": "Un combat facultatif du dernier jour en ville.", "en": "An optional fight on the last day in town."},
+      "spoiler": {"fr": "Fais monter l'attaque de Sunny avec Focus et Encourage de Kel, puis frappe le chef sans t'occuper des autres.", "en": "Raise Sunny's attack with Focus and Kel's Encourage, then hit the boss and ignore the others."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10125-omori.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/07/omori-walkthrough-one-day-left-part-1.html"}
+      ]
+    }
+  ]
+}

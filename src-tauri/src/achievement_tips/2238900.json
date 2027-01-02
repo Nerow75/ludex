@@ -1,7 +1,7 @@
 {
   "appid": 2238900,
   "game": "STAR OCEAN THE SECOND STORY R",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Achievement_03": {"fr": "La pierre maléfique", "en": "The Evil Stone"},
     "Achievement_04": {"fr": "Libérés, délivrés", "en": "Kidnapped No More"},
@@ -22,6 +22,179 @@
     "Achievement_50": {"fr": "Les sages n'avaient aucune chance", "en": "The Wise Are No Match for the Grind"}
   },
   "tips": [
+    {
+      "achievement": "Achievement_01",
+      "tip": {"fr": "Choisis Claude au début. Pour l'autre héroïne, il faudra une deuxième partie.", "en": "Choose Claude at the start. The other lead needs a second playthrough."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_2.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15068-star-ocean-the-second-story-r-claude-or-rena-which-protagonist-should-you-choose"}
+      ]
+    },
+    {
+      "achievement": "Achievement_02",
+      "tip": {"fr": "Choisis Rena au début. Pour l'autre héros, il faudra une deuxième partie.", "en": "Choose Rena at the start. The other lead needs a second playthrough."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_2.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15068-star-ocean-the-second-story-r-claude-or-rena-which-protagonist-should-you-choose"}
+      ]
+    },
+    {
+      "achievement": "Achievement_07",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_6.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_14",
+      "tip": {"fr": "Il dépend du personnage choisi au départ : il faut finir une partie commencée avec Claude.", "en": "It depends on the character picked at the start: you must finish a game started with Claude."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_50.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15068-star-ocean-the-second-story-r-claude-or-rena-which-protagonist-should-you-choose"}
+      ]
+    },
+    {
+      "achievement": "Achievement_15",
+      "tip": {"fr": "Il dépend du personnage choisi au départ : il faut finir une partie commencée avec Rena.", "en": "It depends on the character picked at the start: you must finish a game started with Rena."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_50.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15068-star-ocean-the-second-story-r-claude-or-rena-which-protagonist-should-you-choose"}
+      ]
+    },
+    {
+      "achievement": "Achievement_18",
+      "missable": true,
+      "tip": {"fr": "C'est le défi le plus dur du jeu, et il se prépare dès les premières heures : ne quitte pas les premières villes sans avoir vu toutes les scènes privées signalées.", "en": "It is the hardest challenge in the game, and it is set up in the first hours: do not leave the early towns without seeing every private scene marked there."},
+      "spoiler": {"fr": "À Kurik, déclenche la scène privée avec Philia avant que la ville ne disparaisse. Revois-la à Centropolis après la fin du jeu, puis affronte Gabriel à nouveau.", "en": "In Kurik, trigger the private scene with Philia before the town disappears. See her again in Centropolis after finishing the game, then fight Gabriel once more."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_32.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/15013-star-ocean-the-second-story-r-missable-elements"}
+      ]
+    },
+    {
+      "achievement": "Achievement_19",
+      "missable": true,
+      "tip": {"fr": "Dis oui quand elle propose de rester : si tu refuses, elle ne reviendra pas.", "en": "Say yes when she offers to stay: if you refuse, she will not come back."},
+      "spoiler": {"fr": "La question arrive à la sortie de la grotte de Krosse.", "en": "The question comes as you leave Krosse Cave."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_20",
+      "missable": true,
+      "tip": {"fr": "Ne recrute pas Opera avant : ces deux personnages s'excluent, et il te ferme aussi la voie d'Ernest.", "en": "Do not recruit Opera first: these two characters exclude each other, and he closes the way to Ernest too."},
+      "spoiler": {"fr": "Parle aux gens à l'entrée de Harley, après Marze, puis retourne dans les mines de Salva.", "en": "Talk to the people at the entrance of Harley, after Marze, then go back to the Salva Mines."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_21",
+      "missable": true,
+      "tip": {"fr": "Il te faut déjà quatre personnages. Lance une scène privée à Lacuer, après le tournoi.", "en": "You need four characters already. Start a private scene in Lacuer, after the tournament."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_22",
+      "missable": true,
+      "tip": {"fr": "La recruter empêche Bowman de te rejoindre : garde-le pour une autre partie.", "en": "Recruiting her keeps Bowman from joining you: leave him for another playthrough."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_23",
+      "missable": true,
+      "tip": {"fr": "Il ne vient que si Precis n'est pas dans ton groupe. Il se propose à la fin de l'épisode de Linga.", "en": "He only comes if Precis is not in your party. He offers to join at the end of the Linga episode."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_24",
+      "missable": true,
+      "tip": {"fr": "Il faut avoir laissé Ashton de côté : ces deux personnages s'excluent.", "en": "You must have left Ashton aside: these two characters exclude each other."},
+      "spoiler": {"fr": "Après le tournoi, parle-lui au bar de Hilton, puis au roi de Krosse, et retrouve-la dans le palais de la montagne (Mountain Palace).", "en": "After the tournament, talk to her in the Hilton bar, then to the king of Krosse, and find her again in the Mountain Palace."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_25",
+      "missable": true,
+      "tip": {"fr": "Opera doit être dans ton groupe, donc Ashton non. Si tu refuses Ernest au dernier moment, Opera part avec lui.", "en": "Opera must be in your party, so not Ashton. If you turn Ernest down at the last moment, Opera leaves with him."},
+      "spoiler": {"fr": "Avec Opera, retourne dans la forêt sacrée près d'Arlia, puis termine les ruines d'Hoffman.", "en": "With Opera, go back to the Sacred Forest near Arlia, then clear the Hoffman Ruins."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_26",
+      "missable": true,
+      "tip": {"fr": "Réservé à une partie commencée avec Rena.", "en": "Only for a game started with Rena."},
+      "spoiler": {"fr": "Parle-lui à la base du front de Lacuer.", "en": "Talk to him at the Lacuer Front Line Base."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_27",
+      "missable": true,
+      "tip": {"fr": "Réservé à une partie commencée avec Claude.", "en": "Only for a game started with Claude."},
+      "spoiler": {"fr": "Il se propose en arrivant sur le continent d'Ell.", "en": "He offers to join when you reach the Ell continent."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_28",
+      "missable": true,
+      "tip": {"fr": "Garde une place libre : il arrive tard, et un groupe de huit le laisse de côté.", "en": "Keep a free slot: he comes late, and a party of eight leaves him out."},
+      "spoiler": {"fr": "Il se propose après la grotte où l'on capture le Psynard.", "en": "He offers to join after the cave where you capture the Psynard."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_29",
+      "missable": true,
+      "tip": {"fr": "Garde une place libre : c'est la dernière recrue possible.", "en": "Keep a free slot: she is the last possible recruit."},
+      "spoiler": {"fr": "Ramasse la carte qu'elle perd dans la grotte des cristaux, puis rapporte-la-lui à Centropolis.", "en": "Pick up the card she drops in the crystal cave, then bring it back to her in Centropolis."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_53.html"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14999-star-ocean-the-second-story-r-character-recruitment-guide-and-best-party"}
+      ]
+    },
+    {
+      "achievement": "Achievement_37",
+      "tip": {"fr": "Il faut 15 espèces. Montre-les à Reel, à Harley : c'est Reel qui donne la canne.", "en": "You need 15 species. Show them to Reel, in Harley: Reel gives you the rod."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15067-star-ocean-the-second-story-r-fishing-guide-and-fish-locations"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_45.html"}
+      ]
+    },
+    {
+      "achievement": "Achievement_38",
+      "tip": {"fr": "Il faut la spécialité de vol et le gant de voleur, vendu 40 000 FOL à Harley. Voler abîme tes liens avec tes alliés : sauvegarde avant.", "en": "You need the Pickpocketing specialty and the Thief's Glove, sold for 40,000 FOL in Harley. Stealing hurts your bonds with your allies: save first."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/15042-star-ocean-the-second-story-r-beginners-pickpocket-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/11/star-ocean-second-story-r-walkthrough_97.html"}
+      ]
+    },
     {
       "achievement": "Achievement_43",
       "tip": {"fr": "Il y en a un dès le premier village. Chaque lieu unique rapporte aussi de l'expérience et des objets.", "en": "There is one in the very first village. Each unique spot also gives experience and items."},

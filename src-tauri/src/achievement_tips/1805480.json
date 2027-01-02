@@ -1,7 +1,7 @@
 {
   "appid": 1805480,
   "game": "Like a Dragon: Ishin!",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "FIRST_TOSA": {"fr": "À la maison", "en": "Home, Sweet Home"},
     "CLEAR_CHAPTER2": {"fr": "Perte d'un frère", "en": "Losing a Brother"},
@@ -16,11 +16,59 @@
   },
   "tips": [
     {
+      "achievement": "GET_TOKU_TOTAL_10000",
+      "tip": {"fr": "Les intrigues secondaires en donnent. Achète tôt au sanctuaire le bonus qui augmente tes gains de vertu.", "en": "Substories give some. Buy early at the shrine the bonus that raises the virtue you earn."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
+      ]
+    },
+    {
+      "achievement": "GET_TOKU_TOTAL_50000",
+      "tip": {"fr": "Les intrigues secondaires en donnent. Achète tôt au sanctuaire le bonus qui augmente tes gains de vertu.", "en": "Substories give some. Buy early at the shrine the bonus that raises the virtue you earn."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
+      ]
+    },
+    {
+      "achievement": "GET_TOKU_TOTAL_100000",
+      "tip": {"fr": "Les intrigues secondaires en donnent. Achète tôt au sanctuaire le bonus qui augmente tes gains de vertu.", "en": "Substories give some. Buy early at the shrine the bonus that raises the virtue you earn."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
+      ]
+    },
+    {
+      "achievement": "GET_TOKU_TOTAL_300000",
+      "tip": {"fr": "Les intrigues secondaires en donnent. Achète tôt au sanctuaire le bonus qui augmente tes gains de vertu.", "en": "Substories give some. Buy early at the shrine the bonus that raises the virtue you earn."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
+      ]
+    },
+    {
+      "achievement": "WIN_TOUGIJYO_10",
+      "tip": {"fr": "L'arène est à l'étage du quartier de Mukurogai, où l'on va en bateau à partir du chapitre 2.", "en": "The arena is on the upper floor of the Mukurogai district, reached by boat from Chapter 2."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443687/article/like-a-dragon-ishin-books-of-revelations-locations-revelation-reveler-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-the-man-named-saito-hajime-chapter-2/"}
+      ]
+    },
+    {
       "achievement": "ENTER_DUNGEON_3",
       "tip": {"fr": "Avance dans l'histoire : ces donjons ne s'ouvrent qu'au chapitre 5.", "en": "Move the story forward: these dungeons only open in Chapter 5."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/443689/article/like-a-dragon-ishin-battle-dungeons-explained/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-xp-and-unlock-skills-faster"}
+      ]
+    },
+    {
+      "achievement": "REFUSE_TENGU",
+      "tip": {"fr": "Va à l'étage du quartier de Mukurogai et bats les hommes aux masques de tengu : tu rencontres Omatsu et la liste des hommes recherchés s'ouvre.", "en": "Go to the upper floor of the Mukurogai district and beat the men in tengu masks: you meet Omatsu and the list of wanted men opens."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443687/article/like-a-dragon-ishin-books-of-revelations-locations-revelation-reveler-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-wanted-men-completion-list/"}
       ]
     },
     {
@@ -32,6 +80,22 @@
       ]
     },
     {
+      "achievement": "COOK_7",
+      "tip": {"fr": "Ta deuxième maison s'ouvre au chapitre 4, avec Haruka. Retournes-y ensuite en bateau depuis Fushimi.", "en": "Your second home opens in Chapter 4, with Haruka. Go back there afterwards by boat from Fushimi."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-joint-struggle-chapter-4/"}
+      ]
+    },
+    {
+      "achievement": "MARKET_10",
+      "tip": {"fr": "Ta deuxième maison s'ouvre au chapitre 4, avec Haruka. Retournes-y ensuite en bateau depuis Fushimi.", "en": "Your second home opens in Chapter 4, with Haruka. Go back there afterwards by boat from Fushimi."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-joint-struggle-chapter-4/"}
+      ]
+    },
+    {
       "achievement": "FISHING_10",
       "tip": {"fr": "Sers-toi d'appâts : tu prends plus de poissons, et de meilleurs. Le marchand d'appâts est à Rakunai.", "en": "Use bait: you catch more fish, and better ones. The bait seller is in Rakunai."},
       "sources": [
@@ -40,11 +104,35 @@
       ]
     },
     {
+      "achievement": "SEE_HARUKA_EVENT",
+      "tip": {"fr": "Ta deuxième maison s'ouvre au chapitre 4, avec Haruka. Retournes-y ensuite en bateau depuis Fushimi.", "en": "Your second home opens in Chapter 4, with Haruka. Go back there afterwards by boat from Fushimi."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-joint-struggle-chapter-4/"}
+      ]
+    },
+    {
       "achievement": "PAY_BACK_ALL",
       "tip": {"fr": "Tout passe par ta maison secondaire : cultive, cuisine, puis vends ou livre tes plats et tes légumes.", "en": "It all goes through your second home: grow, cook, then sell or deliver your dishes and vegetables."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/442437/article/like-a-dragon-ishin-how-to-earn-virtue/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"}
+      ]
+    },
+    {
+      "achievement": "CHANGE_ROOM_TOKU_SHOP_POINT",
+      "tip": {"fr": "Ta deuxième maison s'ouvre au chapitre 4, avec Haruka. Retournes-y ensuite en bateau depuis Fushimi.", "en": "Your second home opens in Chapter 4, with Haruka. Go back there afterwards by boat from Fushimi."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/like-a-dragon-ishin-guide-how-to-farm-money"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-joint-struggle-chapter-4/"}
+      ]
+    },
+    {
+      "achievement": "PLAY_ALL_NIHON_BUYOU",
+      "tip": {"fr": "L'école se trouve à Rakunai. En passant devant, aide la professeure Maijo face à un bandit : elle t'ouvre alors son cours.", "en": "The school is in Rakunai. As you pass by, help the teacher Maijo against a bandit: she then opens her class to you."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/442629/article/like-a-dragon-ishin-where-to-learn-to-dance-lord-of-dance-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/like-a-dragon-ishin-nichibuzas-newest-fan-substory-quest/"}
       ]
     }
   ]

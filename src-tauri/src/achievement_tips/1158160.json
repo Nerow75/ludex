@@ -1,0 +1,148 @@
+{
+  "appid": 1158160,
+  "game": "Coral Island",
+  "checked": "2027-01-02",
+  "hidden": {
+    "MONEY_1_1": {"fr": "C'est peu", "en": "It Ain’t Much"},
+    "MONEY_1_2": {"fr": "Travail honnête", "en": "But It’s Honest Work"},
+    "MONEY_1_3": {"fr": "Apprentissage du métier", "en": "Learning the Trade"},
+    "MONEY_1_4": {"fr": "Plus-value", "en": "Capital Gains"},
+    "MONEY_1_5": {"fr": "Entrepreneur", "en": "Entrepreneur"},
+    "MONEY_1_6": {"fr": "Millionnaire insulaire", "en": "Island Millionaire"},
+    "MONEY_1_7": {"fr": "Richissime", "en": "High Roller"},
+    "COLLECTION_2_8": {"fr": "Souvenir du passé", "en": "Memento of the Past"},
+    "COLLECTION_2_9": {"fr": "Gemmologue", "en": "Bejeweled"},
+    "COLLECTION_2_10": {"fr": "Paléontologue", "en": "Paleontologist"},
+    "COLLECTION_2_11": {"fr": "Amateur d'insectes", "en": "Bug Fancier"},
+    "COLLECTION_2_12": {"fr": "Fan de pêche", "en": "Fishing Mania"},
+    "COLLECTION_2_13": {"fr": "Fortune de mer", "en": "Marine Observer"},
+    "COLLECTION_2_14": {"fr": "Muséophile", "en": "Part-Time Curator"},
+    "CLEAR_3_15": {"fr": "Caverne sombre", "en": "Darkest Cavern"},
+    "CLEAR_3_16": {"fr": "Guérir l'océan", "en": "Healing the Ocean"},
+    "CLEAR_3_17": {"fr": "Guérir le monde", "en": "Healing the World"},
+    "ACCESS_4_18": {"fr": "Voyage de Gulliver", "en": "Gulliver’s Voyage"},
+    "ACCESS_4_19": {"fr": "Mystère sous-marin", "en": "Undersea Mystery"},
+    "HEARTS_5_21": {"fr": "Relation platonique", "en": "Let’s Be Platonic"},
+    "HEARTS_5_22": {"fr": "Bons amis", "en": "Good Friends"},
+    "HEARTS_5_23": {"fr": "Meilleur ami", "en": "The Best of Friends"},
+    "HEARTS_5_24": {"fr": "Populaire", "en": "Popular Newcomer"},
+    "HEARTS_5_25": {"fr": "Sociable", "en": "Social Butterfly"},
+    "HEARTS_5_26": {"fr": "Grand amour de Coral Island", "en": "Coral Island’s Sweetheart"},
+    "RELATIONSHIP_6_27": {"fr": "Charitable", "en": "Charitable Heart"},
+    "RELATIONSHIP_6_28": {"fr": "Don de soi", "en": "Multi-level Gifting"},
+    "RELATIONSHIP_6_29": {"fr": "Premier rendez-vous", "en": "It’s A Date!"},
+    "RELATIONSHIP_6_30": {"fr": "Nouveau chapitre", "en": "A New Chapter"},
+    "RELATIONSHIP_6_31": {"fr": "Maison animée", "en": "A Full House"},
+    "COOK_7_32": {"fr": "Cuisine maison", "en": "Home Cook"},
+    "COOK_7_33": {"fr": "Chef", "en": "Chef de Cuisine"},
+    "COOK_7_34": {"fr": "Habile de ses mains", "en": "Handy Farmer"},
+    "COOK_7_35": {"fr": "Spécialiste de DIY", "en": "DIY Expert"},
+    "CLOTHING_8_36": {"fr": "Tendance", "en": "Stylemaker"},
+    "CLOTHING_8_37": {"fr": "Fashionista", "en": "Fashionista"},
+    "CLOTHING_8_38": {"fr": "Gourou de la mode", "en": "Fashion Guru"},
+    "COMBAT_9_39": {"fr": "A toute épreuve", "en": "Ironclad Slayer"},
+    "COMBAT_9_40": {"fr": "Invulnérable", "en": "Untouchable"},
+    "COMBAT_9_41": {"fr": "Champion S.A.T.V.", "en": "B.O.S. Finest"},
+    "FARM_10_42": {"fr": "Une vie simple", "en": "Simple Life"},
+    "FARM_10_43": {"fr": "Diversification agricole", "en": "Variety Farmer"},
+    "FARM_10_44": {"fr": "Et tout le toutim", "en": "You Name It We Sell It"},
+    "FARM_10_45": {"fr": "Ranch bravo", "en": "New Rancher on the Block"},
+    "FARM_10_46": {"fr": "En direct de la ferme", "en": "Fresh from the Farm"},
+    "FARM_10_47": {"fr": "Opération Élevage en or", "en": "Operation Trophy Rancher"},
+    "FARM_10_48": {"fr": "Qualité supérieure", "en": "Grade A Only"},
+    "FARM_10_49": {"fr": "Légende agricole", "en": "Legendary Farmer"},
+    "FARM_10_50": {"fr": "Spécialisation agricole", "en": "Specialty Farmer"},
+    "FARM_10_51": {"fr": "Spécialisation d'élevage", "en": "Specialty Rancher"},
+    "FARM_10_52": {"fr": "C'est Coral Island", "en": "This Is Coral Island"}
+  },
+  "tips": [
+    {
+      "achievement": "COLLECTION_2_8",
+      "tip": {"fr": "Avant de vendre un artefact, regarde si tu l'as déjà donné : le premier de chaque sorte va au musée.", "en": "Before you sell an artifact, check whether you already donated it: the first of each kind goes to the museum."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-artifacts-guide.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-starter-tips.html"}
+      ]
+    },
+    {
+      "achievement": "COLLECTION_2_9",
+      "tip": {"fr": "Avant de vendre une gemme, regarde si tu l'as déjà donnée : la première de chaque sorte va au musée.", "en": "Before you sell a gem, check whether you already donated it: the first of each kind goes to the museum."},
+      "sources": [
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-gems-guide.html"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-starter-tips.html"}
+      ]
+    },
+    {
+      "achievement": "COLLECTION_2_11",
+      "tip": {"fr": "Le filet à insectes arrive par une lettre des premiers jours, qui t'invite à la cabane de plage.", "en": "The bug net comes from a letter in the first days that invites you to the Beach Shack."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/380044/article/coral-island-how-to-get-a-bug-net-and-catch-bugs/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-quests-museum.html"}
+      ]
+    },
+    {
+      "achievement": "COLLECTION_2_12",
+      "tip": {"fr": "La canne à pêche arrive par une lettre des premiers jours, qui t'invite à la cabane de plage.", "en": "The fishing pole comes from a letter in the first days that invites you to the Beach Shack."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/380012/article/coral-island-how-to-get-a-fishing-pole-and-catch-fish/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-quests-museum.html"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_3_16",
+      "tip": {"fr": "Sous l'eau, cherche les orbes solaires et active-les : chacun aide à faire disparaître la pollution et à ouvrir la zone suivante.", "en": "Underwater, look for the solar orbs and activate them: each one helps to remove the pollution and open the next area."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/find-sunflower-sea-star-coral-island/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-diving-guide.html"}
+      ]
+    },
+    {
+      "achievement": "CLEAR_3_17",
+      "tip": {"fr": "Le temple du lac se restaure avec des offrandes posées sur ses autels. Commence par celles qui demandent des cultures de saison.", "en": "The Lake Temple is restored with offerings placed on its altars. Start with those that ask for seasonal crops."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383800/article/coral-island-how-to-unlock-fast-travel/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/10/coral-island-walkthrough-lake-temple.html"}
+      ]
+    },
+    {
+      "achievement": "HEARTS_5_24",
+      "tip": {"fr": "Fais pousser des grains de café sous la serre et passe-les au tonnelet : le café plaît à la plupart des habitants.", "en": "Grow coffee beans in the greenhouse and run them through a keg: most islanders like coffee."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-best-seeds-for-greenhouse.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/best-greenhouse-layout-coral-island/"}
+      ]
+    },
+    {
+      "achievement": "HEARTS_5_25",
+      "tip": {"fr": "Fais pousser des grains de café sous la serre et passe-les au tonnelet : le café plaît à la plupart des habitants.", "en": "Grow coffee beans in the greenhouse and run them through a keg: most islanders like coffee."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-best-seeds-for-greenhouse.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/best-greenhouse-layout-coral-island/"}
+      ]
+    },
+    {
+      "achievement": "HEARTS_5_26",
+      "tip": {"fr": "Fais pousser des grains de café sous la serre et passe-les au tonnelet : le café plaît à la plupart des habitants.", "en": "Grow coffee beans in the greenhouse and run them through a keg: most islanders like coffee."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-best-seeds-for-greenhouse.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/best-greenhouse-layout-coral-island/"}
+      ]
+    },
+    {
+      "achievement": "RELATIONSHIP_6_27",
+      "tip": {"fr": "Fais pousser des grains de café sous la serre et passe-les au tonnelet : le café plaît à la plupart des habitants.", "en": "Grow coffee beans in the greenhouse and run them through a keg: most islanders like coffee."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-best-seeds-for-greenhouse.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/best-greenhouse-layout-coral-island/"}
+      ]
+    },
+    {
+      "achievement": "RELATIONSHIP_6_28",
+      "tip": {"fr": "Fais pousser des grains de café sous la serre et passe-les au tonnelet : le café plaît à la plupart des habitants.", "en": "Grow coffee beans in the greenhouse and run them through a keg: most islanders like coffee."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/coral-island-best-seeds-for-greenhouse.html"},
+        {"name": "Player Assist", "url": "https://playerassist.com/best-greenhouse-layout-coral-island/"}
+      ]
+    }
+  ]
+}
