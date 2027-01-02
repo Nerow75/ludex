@@ -1,7 +1,7 @@
 {
   "appid": 881020,
   "game": "Granblue Fantasy: Relink",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "0001": {"fr": "Les ailes de la destruction", "en": "Wings of Destruction"},
     "0002": {"fr": "Ultime de chez ultime", "en": "The Ultimate"},
@@ -52,8 +52,24 @@
       ]
     },
     {
+      "achievement": "0052",
+      "tip": {"fr": "Il faut une carte d'équipier, à échanger à la boutique de Cielocarta. Plusieurs quêtes en donnent une quand tu les finis pour la première fois.", "en": "You need a crewmate card, to trade at Siero's shop. Several quests give one the first time you finish them."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15437-granblue-fantasy-relink-crewmate-card-how-to-recruit-new-characters-to-your-crew"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-granblue-fantasy-relink-crewmate-cards/"}
+      ]
+    },
+    {
       "achievement": "0069",
       "tip": {"fr": "L'amélioration suprême compte sept niveaux, et chacun demande des matériaux des quêtes les plus dures. Concentre-toi sur une seule arme, celle du personnage que tu joues le plus.", "en": "Transcendence has seven levels, and each one asks for materials from the hardest quests. Focus on a single weapon, that of the character you play most."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20850-granblue-fantasy-relink-endless-ragnarok-how-does-weapon-transcendence-work-and-all-swappable-traits"},
+        {"name": "AllThings.How", "url": "https://allthings.how/granblue-fantasy-relink-how-to-unlock-and-use-weapon-transcendence-endless-ragnarok/"}
+      ]
+    },
+    {
+      "achievement": "0089",
+      "tip": {"fr": "L'arme doit d'abord être au niveau 150 et avoir atteint le rang Fatebreaker.", "en": "The weapon must first be at level 150 and have reached the Fatebreaker grade."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/20850-granblue-fantasy-relink-endless-ragnarok-how-does-weapon-transcendence-work-and-all-swappable-traits"},
         {"name": "AllThings.How", "url": "https://allthings.how/granblue-fantasy-relink-how-to-unlock-and-use-weapon-transcendence-endless-ragnarok/"}

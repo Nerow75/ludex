@@ -1,0 +1,127 @@
+{
+  "appid": 2215390,
+  "game": "Five Nights at Freddy's: Secret of the Mimic",
+  "checked": "2027-01-02",
+  "hidden": {
+    "test_ending": {"fr": "Inachevé", "en": "Unfinished Business"},
+    "secret_ending": {"fr": "Heure du coucher", "en": "Story Time"},
+    "silly_ending": {"fr": "Fin de service", "en": "Clock Out"},
+    "olly_oxen": {"fr": "Caché ou pas, j’arrive !", "en": "Olly Olly Oxen Free"},
+    "tickets_plz": {"fr": "Vos billets, s’il vous plaît", "en": "Tickets Please"},
+    "repair": {"fr": "Prescription du médecin", "en": "Doctor's Orders"},
+    "eye_of_tiger": {"fr": "Loisir sans plaisir", "en": "Fundaphobia"},
+    "ride": {"fr": "Soyons optimistes !", "en": "Think Positive!"},
+    "pizza_pie": {"fr": "Beaux rêves", "en": "Pleasant Dreams"},
+    "jailbreak": {"fr": "Parachute", "en": "Parachute"},
+    "permission": {"fr": "L’aventure, c’est l’aventure !", "en": "Master Adventurer"},
+    "boop": {"fr": "J’ai volé ton nez !", "en": "Boop"},
+    "goodnight": {"fr": "Bonne nuit, dors bien.", "en": "Good Night, Sleep Tight"},
+    "archivist": {"fr": "Bon auditeur", "en": "Good Listener"},
+    "special_day": {"fr": "En retard pour l’anniversaire", "en": "Belated Birthday"},
+    "ahoy": {"fr": "À vos ordres, capitaine !", "en": "Aye Aye, Captain!"}
+  },
+  "tips": [
+    {
+      "achievement": "test_ending",
+      "tip": {"fr": "C'est une des fins : au moment du choix final, garde l'appareil avec toi.", "en": "This is one of the endings: at the final choice, keep the device with you."},
+      "spoiler": {"fr": "La fin vient au bout de la route de Parachute.exe. Garder le Data Diver conserve aussi tes objets de collection pour la partie suivante.", "en": "The ending comes at the end of the Parachute.exe route. Keeping the Data Diver also keeps your collectibles for the next run."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542777/article/five-nights-at-freddys-secret-of-the-mimic-how-to-unlock-the-true-ending/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-moon-ending-fnaf-secret-of-the-mimic-secret-ending/"}
+      ]
+    },
+    {
+      "achievement": "secret_ending",
+      "tip": {"fr": "C'est la vraie fin, et la plus longue. Elle demande tous les objets de collection, donc une deuxième partie.", "en": "This is the true ending, and the longest. It asks for every collectible, so a second run."},
+      "spoiler": {"fr": "Finis Moon.exe pour gagner le dernier niveau d'accès, puis ouvre les portes de la maison. Ramasse les bandes, assemble-les à l'étage, et entre dans le conduit avec la poupée du tigre blanc.", "en": "Finish Moon.exe to earn the last access level, then open the doors of the house. Collect the tapes, assemble them upstairs, and enter the vent carrying the white tiger doll."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542777/article/five-nights-at-freddys-secret-of-the-mimic-how-to-unlock-the-true-ending/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-audio-logs-locations-in-fnaf-secret-of-the-mimic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-moon-ending-fnaf-secret-of-the-mimic-secret-ending/"}
+      ]
+    },
+    {
+      "achievement": "silly_ending",
+      "tip": {"fr": "C'est la fin la plus directe : obéis jusqu'au bout et rends l'appareil.", "en": "This is the most direct ending: obey to the end and hand the device back."},
+      "spoiler": {"fr": "Quand le répartiteur réclame le Data Diver, donne-le au lieu de lancer Parachute.exe.", "en": "When the dispatcher asks for the Data Diver, give it instead of running Parachute.exe."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missable-secret-areas-in-fnaf-secret-of-the-mimic/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-parachute-ending-walkthrough/"}
+      ]
+    },
+    {
+      "achievement": "collect_all",
+      "tip": {"fr": "Il y en a 25, dans des boîtes cadeaux. Les ramasser ne suffit pas : dépose chacun dans une machine d'inventaire. Une seule partie ne permet pas de tous les avoir.", "en": "There are 25, in gift boxes. Picking them up is not enough: deposit each one in an inventory machine. One single run is not enough to get them all."},
+      "spoiler": {"fr": "Le dernier, la poupée du tigre blanc, n'apparaît dans le bureau de la sécurité que dans une nouvelle partie lancée après avoir fini le jeu.", "en": "The last one, the white tiger doll, only appears in the Security Office in a new game started after finishing the story."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542776/article/five-nights-at-freddys-secret-of-the-mimic-where-to-find-all-collectibles/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-presents-locations-how-to-unlock-the-memorabilia-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-moon-ending-fnaf-secret-of-the-mimic-secret-ending/"}
+      ]
+    },
+    {
+      "achievement": "repair",
+      "tip": {"fr": "Dans la dernière poursuite, chaque levier tiré ralentit ce qui te suit. Ne t'arrête pas avant le bouton du bout.", "en": "In the final chase, every lever you pull slows down whatever follows you. Do not stop before the button at the end."},
+      "spoiler": {"fr": "Jette les cubes dans les goulottes jusqu'au signal, descends à la maintenance, puis tire les leviers le long du tapis roulant : les déchets font trébucher Dollie.", "en": "Throw the cubes into the chutes until the signal, go down to maintenance, then pull the levers along the conveyor: the waste trips Dollie."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-doll-hospital-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/collect-and-dump-recycling-cubes-into-trash-chutes-fnaf-secret-of-the-mimic/"}
+      ]
+    },
+    {
+      "achievement": "ride",
+      "tip": {"fr": "Ce trajet n'existe que sur une des fins. Ne prends pas la sortie qu'on te propose en premier.", "en": "This ride only exists in one of the endings. Do not take the exit you are offered first."},
+      "spoiler": {"fr": "Lance Parachute.exe sur l'ordinateur principal : la suite mène au train de la maison.", "en": "Run Parachute.exe on the main computer: what follows leads to the train to the house."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542777/article/five-nights-at-freddys-secret-of-the-mimic-how-to-unlock-the-true-ending/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-all-22-audio-logs-good-listener-trophy/"}
+      ]
+    },
+    {
+      "achievement": "jailbreak",
+      "tip": {"fr": "Il faut d'abord le plus haut niveau d'accès. Ensuite, n'écoute pas ce qu'on te demande et va voir l'ordinateur principal.", "en": "You need the highest access level first. Then ignore what you are told and check the main computer."},
+      "spoiler": {"fr": "Dans le bureau de la sécurité, lance le programme sur le terminal au lieu de remettre le Data Diver.", "en": "In the Security Office, run the program on the terminal instead of handing over the Data Diver."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-parachute-ending-walkthrough/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542777/article/five-nights-at-freddys-secret-of-the-mimic-how-to-unlock-the-true-ending/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/find-a-way-out-of-the-facility-true-ending-fnaf-secret-of-the-mimic/"}
+      ]
+    },
+    {
+      "achievement": "exec",
+      "tip": {"fr": "Cet accès est le dernier niveau de ton appareil. Il vient avec l'histoire, au bout d'un petit puzzle où tous les bits doivent passer à 1.", "en": "This access is the last level of your device. It comes with the story, after a small puzzle where every bit must turn to 1."},
+      "spoiler": {"fr": "La machine est dans l'aile administrative.", "en": "The machine is in the Admin Wing."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-admin-wing-walkthrough/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-data-diver-security-upgrades-five-nights-at-freddys-secret-fnaf-secret-of-the-mimic/"}
+      ]
+    },
+    {
+      "achievement": "mail_time",
+      "tip": {"fr": "Il y a 42 boîtes aux lettres, et certaines contiennent plusieurs textes. La toute première est dehors, avant d'entrer.", "en": "There are 42 mailboxes, and some hold several texts. The very first one is outside, before you go in."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-all-42-text-logs-mail-call-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-text-logs-mailboxes-locations-in-fnaf-secret-of-the-mimic/"}
+      ]
+    },
+    {
+      "achievement": "goodnight",
+      "tip": {"fr": "L'entrée est cachée derrière un jeu de fête foraine. Reviens-y une fois le courant rétabli.", "en": "The entrance is hidden behind a carnival game. Come back once the power is on."},
+      "spoiler": {"fr": "Dans la salle Big Top, lance le jeu des balles et fais tomber assez de dents du clown pour ramper à travers, puis suis le couloir.", "en": "In the Big Top Showroom, start the ball toss and knock out enough of the clown's teeth to crawl through, then follow the corridor."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-presents-locations-how-to-unlock-the-memorabilia-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-missable-secret-areas-in-fnaf-secret-of-the-mimic/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/542776/article/five-nights-at-freddys-secret-of-the-mimic-where-to-find-all-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "archivist",
+      "tip": {"fr": "Il y en a 22, dans des lecteurs fixés aux murs, surtout dans les bureaux. Les derniers demandent de voir d'autres fins que la première.", "en": "There are 22, in players fixed to the walls, mostly in offices. The last ones ask you to see other endings than the first one."},
+      "spoiler": {"fr": "Plusieurs sont sur la route ouverte par Parachute.exe, et les tout derniers dans la maison, après Moon.exe.", "en": "Several are on the route opened by Parachute.exe, and the very last ones are in the house, after Moon.exe."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/fnaf-secret-of-the-mimic/fnaf-secret-of-the-mimic-all-22-audio-logs-good-listener-trophy/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-audio-logs-locations-in-fnaf-secret-of-the-mimic/"}
+      ]
+    }
+  ]
+}

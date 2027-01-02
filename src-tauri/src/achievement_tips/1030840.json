@@ -1,7 +1,7 @@
 {
   "appid": 1030840,
   "game": "Mafia: Definitive Edition",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "ACHIEVEMENT_41": {"fr": "Vulgaire", "en": "Not Classy"}
   },
@@ -32,6 +32,14 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/209771/article/mafia-definitive-edition-how-to-unlock-secret-super-cars-all-free-ride-activities-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/mafia-definitive-edition-guide-how-to-find-all-super-cars-and-the-crazy-horse"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/secret-cars-mafia-definitive-edition/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "tip": {"fr": "Il y a quatre séries de vingt. Les Dime Detective ne se trouvent que dans les missions de l'histoire, pas en balade libre : fouille les pièces avant de finir chaque objectif.", "en": "There are four series of twenty. The Dime Detective ones are only inside story missions, not in free ride: search the rooms before you finish each objective."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mafia-definitive-edition-all-20-dime-detective-magazine-locations-lending-library-guide/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/all-dime-detective-magazine-locations-mafia-definitive-edition/"}
       ]
     },
     {

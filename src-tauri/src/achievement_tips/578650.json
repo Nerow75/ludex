@@ -1,7 +1,7 @@
 {
   "appid": 578650,
   "game": "The Outer Worlds",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_31": {"fr": "Bienvenue à Halcyon !", "en": "Welcome to Halcyon!"},
     "NEW_ACHIEVEMENT_2_0": {"fr": "Voyage, voyage", "en": "Ticket to Anywhere"},
@@ -81,6 +81,15 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_28",
+      "tip": {"fr": "Le déguisement s'active seul dans une zone interdite si tu as la bonne carte d'identité. Il s'use en marchant, et un garde t'arrête quand il est vide : réussis ces trois échanges.", "en": "The disguise turns on by itself in a restricted area if you hold the right ID cartridge. It drains as you walk, and a guard stops you when it runs out: pass those three talks."},
+      "spoiler": {"fr": "Le voile holographique est dans la cabine du capitaine, sur ton vaisseau.", "en": "The Holographic Shroud is in the captain's quarters, on your ship."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-outer-worlds-impossible-mission-trophy-achievement-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/9141-the-outer-worlds-holographic-shroud-guide-how-it-works-and-the-easiest-way-to-find-all-the-id-cartridges"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_29",
       "tip": {"fr": "Il y a six compagnons, et chacun a sa propre histoire. Recrute-les dès que tu les croises : deux d'entre eux demandent d'abord une petite quête.", "en": "There are six companions, each with their own story. Recruit them as soon as you meet them: two of them ask for a short quest first."},
       "sources": [
@@ -107,6 +116,24 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_2_10",
+      "tip": {"fr": "C'est une quête secondaire de la première planète. Mène-la au bout, sans la laisser en route.", "en": "This is a side quest on the first planet. See it through to the end instead of leaving it halfway."},
+      "spoiler": {"fr": "À Roseway, sur Terra 2, parle à Anton Crane. Ses recherches sont entre les mains de Cassandra O'Malley.", "en": "In Roseway, on Terra 2, talk to Anton Crane. His research is in the hands of Cassandra O'Malley."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-outer-worlds-the-doom-that-came-to-roseway-dentastic-trophy-achievement-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/free-or-kill-cassandra-in-the-outer-worlds/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_16",
+      "tip": {"fr": "L'extension se lance depuis ton vaisseau, après avoir bien avancé dans l'histoire. Vise environ le niveau 25.", "en": "The expansion starts from your ship, once you are well into the story. Aim for about level 25."},
+      "spoiler": {"fr": "Un colis arrive dans la soute : ouvre-le, l'invitation est dedans.", "en": "A parcel arrives in the cargo hold: open it, the invitation is inside."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/the-outer-worlds-how-to-start-peril-on-gorgon-dlc/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/208763/article/outer-worlds-peril-on-gorgon-dlc-how-to-start-the-expansion-quest-reach-gorgon/"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_2_25",
       "tip": {"fr": "Ces trois armes sont dans l'extension Péril sur Gorgone. La Livraison spéciale se prend sur un ennemi unique, et le B.E.N. se gagne dans une cachette fermée par un questionnaire.", "en": "These three weapons are in the Peril on Gorgon expansion. Special Delivery is taken from a unique enemy, and the P.E.T. is won in a hideout locked by a quiz."},
       "spoiler": {"fr": "Livraison spéciale : Charles de la compta, « Charles From Accounting » en anglais, dans le repaire des maraudeurs. B.E.N. : la cachette de Gorgone, après la quête des bandes dessinées.", "en": "Special Delivery: Charles From Accounting, in the marauder stronghold. P.E.T.: the Secret Hideout on Gorgon, at the end of the comic book quest."},
@@ -114,6 +141,15 @@
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/208764/article/outer-worlds-peril-on-gorgon-dlc-all-new-science-weapon-locations-p-e-t-special-delivery/"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/special-delivery"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/the-outer-worlds-weapons/the-p-e-t"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_26",
+      "tip": {"fr": "L'extension se lance depuis ton vaisseau, quand l'histoire t'a ouvert la planète Monarch.", "en": "The expansion starts from your ship, once the story has opened the planet Monarch."},
+      "spoiler": {"fr": "Il faut avoir accès à Stellar Bay. Ensuite, ADA te propose de regarder un feuilleton : accepte.", "en": "You need access to Stellar Bay. ADA then offers to play a serial: accept."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/219187/article/outer-worlds-murder-on-eridanos-dlc-how-to-start-the-expansion-quest/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/outer-worlds-murder-on-eridanos-dlc-start-guide/"}
       ]
     },
     {

@@ -1,0 +1,113 @@
+{
+  "appid": 3014320,
+  "game": "OCTOPATH TRAVELER 0",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_ENDING_A": {"fr": "Champion of the Continent", "en": "Champion of the Continent"},
+    "ACH_ENDING_B": {"fr": "Traveler from Zero", "en": "Traveler from Zero"},
+    "ACH_MUSEUM_CONSTRUCTION": {"fr": "A Treasure Trove of Knowledge", "en": "A Treasure Trove of Knowledge"},
+    "ACH_ARENA_CONSTRUCTION": {"fr": "Overwhelming Zeal", "en": "Overwhelming Zeal"},
+    "ACH_ALL_TRAVELERS_RECRUITED": {"fr": "The Summoned", "en": "The Summoned"},
+    "ACH_OWN_SHIP": {"fr": "Setting Sail", "en": "Setting Sail"},
+    "ACH_REACHED_HELL": {"fr": "The Door to Hell", "en": "The Door to Hell"},
+    "ACH_ALL_LANDS_TRAVELED": {"fr": "Master of Orsterra", "en": "Master of Orsterra"},
+    "ACH_ALL_MUSIC_OBTAINED": {"fr": "Music Aficionado", "en": "Music Aficionado"},
+    "ACH_ALL_TREASURES_OBTAINED": {"fr": "Treasures of Legend", "en": "Treasures of Legend"},
+    "ACH_ALL_HISTORIC_EQUIP_OBTAINED": {"fr": "Battle-Tested Gear", "en": "Battle-Tested Gear"},
+    "ACH_DRAGON_DEFEATED": {"fr": "Dragonslayer", "en": "Dragonslayer"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_ENDING_A",
+      "tip": {"fr": "Il y a deux fins, et aucune ne bloque l'autre. Après la première, un piédestal bleu permet de revenir juste avant le choix.", "en": "There are two endings, and neither blocks the other. After the first one, a blue pedestal takes you back to just before the choice."},
+      "spoiler": {"fr": "Dans la maison isolée sous la neige, sors sans rien faire pour les trois personnages.", "en": "In the lone house in the snow, leave without doing anything for the three characters."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19066-octopath-traveler-0-endings-how-to-access-each-ending-in-the-game"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-true-ending-unlocking-the-traveler-from-zero-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDING_B",
+      "tip": {"fr": "C'est l'autre fin, qui demande une étape facultative avant le dernier choix. Le piédestal bleu de la sauvegarde finale permet de la faire après coup.", "en": "This is the other ending, which needs an optional step before the last choice. The blue pedestal of your clear save lets you do it afterwards."},
+      "spoiler": {"fr": "Retourne d'abord au sanctuaire du Flamebearer's Shrine, touche la flamme bleue et bats le boss. Puis, dans la maison sous la neige, utilise l'action « Illuminate » sur les trois personnages.", "en": "First go back to the sanctum of the Flamebearer's Shrine, touch the blue flame and beat the boss. Then, in the house in the snow, use the Illuminate action on the three characters."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19066-octopath-traveler-0-endings-how-to-access-each-ending-in-the-game"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-true-ending-unlocking-the-traveler-from-zero-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_TRAVELERS_RECRUITED",
+      "tip": {"fr": "Deux alliés ne viennent pas avec l'histoire : l'un demande cinq fragments de lettre, l'autre dépend de la fin que tu choisis.", "en": "Two allies do not come with the story: one needs five letter fragments, the other depends on the ending you choose."},
+      "spoiler": {"fr": "Les fragments mènent à l'île où attend Isla. Sazantos rejoint l'équipe sur la route de la seconde fin.", "en": "The fragments lead to the island where Isla waits. Sazantos joins on the route to the second ending."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19066-octopath-traveler-0-endings-how-to-access-each-ending-in-the-game"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19064-octopath-traveler-0-all-letter-fragment-locations-and-how-to-enter-the-isle-of-sages"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-recruiting-isla-location-of-all-letter-fragments/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-true-ending-unlocking-the-traveler-from-zero-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_BATTLE_JOBS_OBTAINED",
+      "tip": {"fr": "Seul ton personnage change de métier, dans le menu des compétences. Il peut en prendre huit : les autres restent réservés aux alliés.", "en": "Only your own character changes jobs, in the skills menu. Eight are open to them: the others stay reserved for allies."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-all-jobs-and-how-to-change-class/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-change-jobs-in-octopath-traveler-0/"}
+      ]
+    },
+    {
+      "achievement": "ACH_OWN_SHIP",
+      "tip": {"fr": "Tu peux payer 80 000 feuilles, ou l'avoir gratuitement en recrutant deux personnes.", "en": "You can pay 80,000 leaves, or get it for free by recruiting two people."},
+      "spoiler": {"fr": "Parle à Marjim sur les quais de Rippletide. Recrute le charpentier de marine à Emberglow, puis Chiara dans le haut de Cragspear, et reviens le voir.", "en": "Talk to Marjim on the docks of Rippletide. Recruit the shipwright in Emberglow, then Chiara in the upper part of Cragspear, and go back to him."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-ship-how-to-complete-the-queen-orsa-side-quest/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-ship-in-octopath-traveler-0/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_LANDS_TRAVELED",
+      "tip": {"fr": "Une île ne s'affiche pas sur la carte tant que tu n'as pas lu un certain journal. Si tout semble visité, c'est elle qui manque.", "en": "One island does not show on the map until you have read a certain journal. If everything looks visited, that is the one missing."},
+      "spoiler": {"fr": "Le journal de la prêtresse est au bout d'un chemin des Skies of Vanity, au nord-ouest du centre. Il lance « The Hidden Isle », qui mène en bateau jusqu'à Agapea.", "en": "The priestess's journal is at the end of a path in the Skies of Vanity, northwest of the centre. It starts The Hidden Isle, which leads by ship to Agapea."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19065-octopath-traveler-0-how-to-reach-the-hidden-island-of-agapea-and-complete-an-indestructible-flame"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-agapea-how-to-complete-the-hidden-isle-side-story/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-locate-agapea-in-octopath-traveler-0/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_MUSIC_OBTAINED",
+      "tip": {"fr": "Il y en a 40, et 30 suffisent. Regarde les points bleus sur les étagères des maisons, et passe à l'accueil du musée une fois construit.", "en": "There are 40, and 30 are enough. Look for the blue spots on bookshelves in houses, and visit the museum's front desk once it is built."},
+      "spoiler": {"fr": "Plusieurs n'apparaissent qu'après la fin d'un chapitre de l'histoire : repasse dans les villes liées aux arcs Wealth, Power et Fame.", "en": "Several only appear after you finish a story chapter: go back to the towns tied to the Wealth, Power and Fame arcs."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19060-octopath-traveler-0-all-music-score-locations-and-where-to-find-them"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-music-scores-all-music-score-locations-music-aficionado/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_TREASURES_OBTAINED",
+      "tip": {"fr": "Il y en a onze, à exposer au musée de rang 3. Deux se vendent à la boutique du village, avec un stock qui change après quelques combats.", "en": "There are eleven, to display in the rank 3 museum. Two are sold in the village shop, whose stock changes after a few battles."},
+      "spoiler": {"fr": "Le dernier, Floating Stone, est dans un coffre de la Cove of Clouds, après la fin du jeu. Pense aussi à capturer le requin pour l'arène des monstres.", "en": "The last one, the Floating Stone, is in a chest at the Cove of Clouds, after the end of the game. Also capture the shark for the monster arena."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19061-octopath-traveler-0-legendary-treasure-locations-and-where-to-find-them"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-treasure-of-legend-locations-of-all-legendary-treasures/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_HISTORIC_EQUIP_OBTAINED",
+      "tip": {"fr": "Huit armes se gagnent en défiant des habitants de niveau 60. Le bouclier, souvent oublié, s'achète à la boutique du village.", "en": "Eight weapons are won by challenging level 60 townspeople. The shield, often forgotten, is bought in the village shop."},
+      "spoiler": {"fr": "Il faut un habitant qui a le talent « Backdoor Trade » à la boutique, par exemple le marchand noir de Grandport. Le stock est aléatoire et change après quelques combats.", "en": "You need a resident with the Backdoor Trade skill in the shop, for example the black market merchant from Grandport. The stock is random and changes after a few battles."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19078-octopath-traveler-0-all-battle-tested-equipment-locations"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-battle-tested-equipment-unlocking-the-battle-tested-gear-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DRAGON_DEFEATED",
+      "tip": {"fr": "C'est l'épreuve d'après la fin. Il faut avoir vu les deux fins avant qu'elle s'ouvre.", "en": "This is the challenge after the story. You need to have seen both endings before it opens."},
+      "spoiler": {"fr": "Le combat est à la Cove of Clouds, dans les Skies of Vanity. Ramasse aussi le coffre juste avant.", "en": "The fight is at the Cove of Clouds, in the Skies of Vanity. Also take the chest right before it."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/19066-octopath-traveler-0-endings-how-to-access-each-ending-in-the-game"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/octopath-traveler-0/octopath-traveler-0-true-ending-unlocking-the-traveler-from-zero-trophy/"}
+      ]
+    }
+  ]
+}

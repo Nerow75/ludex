@@ -1,0 +1,65 @@
+{
+  "appid": 2416450,
+  "game": "MOUSE: P.I. For Hire",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACHIEVEMENT_002": {"fr": "Les ficelles du métier", "en": "Tricks of the Trade"}
+  },
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_013",
+      "tip": {"fr": "Chaque petit boulot est lié à une enquête principale. Passe au bureau après chaque étape de l'histoire et parle à tout le monde avant de partir.", "en": "Each side job is tied to a main case. Go back to the office after every story step and talk to everyone before leaving."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-all-14-side-jobs-and-real-deal-gumshoe-trophy/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-side-jobs-unlocking-the-real-deal-gumshoe-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_018",
+      "missable": true,
+      "tip": {"fr": "Il y en a 14, et aucun niveau ne se rejoue. Un petit boulot non fini avant la fin de son enquête est perdu pour cette partie.", "en": "There are 14, and no level can be replayed. A side job left unfinished when its case ends is lost for that playthrough."},
+      "spoiler": {"fr": "Deux ne se prennent pas au bureau : ils commencent sur le bateau, pendant « To Catch a Mockingmouse ». Tammy en donne quatre, et son portrait n'apparaît pas toujours sur la boussole.", "en": "Two are not taken at the office: they start on the boat, during To Catch a Mockingmouse. Tammy gives four, and her portrait does not always show on the compass."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-all-14-side-jobs-and-real-deal-gumshoe-trophy/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-side-jobs-unlocking-the-real-deal-gumshoe-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_019",
+      "tip": {"fr": "Les améliorations se paient en plans. Il y en a dans les coffres fermés et en récompense de petits boulots. Sauvegarde avant chaque coffre à minuteur : raté, il se bloque.", "en": "Upgrades are paid for with schematics. Some are in locked safes, others are side job rewards. Save before every timed safe: if you fail, it jams."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-weapons-all-tier-upgrades/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-tailpicking-how-the-lockpick-minigame-works/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-all-14-side-jobs-and-real-deal-gumshoe-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_024",
+      "tip": {"fr": "Les améliorations se paient en plans. Il y en a dans les coffres fermés et en récompense de petits boulots. Sauvegarde avant chaque coffre à minuteur : raté, il se bloque.", "en": "Upgrades are paid for with schematics. Some are in locked safes, others are side job rewards. Save before every timed safe: if you fail, it jams."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-weapons-all-tier-upgrades/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-tailpicking-how-the-lockpick-minigame-works/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-all-14-side-jobs-and-real-deal-gumshoe-trophy/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_032",
+      "tip": {"fr": "Achète quelques cartes avant ta première partie : le paquet de départ est faible.", "en": "Buy a few cards before your first match: the starting deck is weak."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-cards-all-41-baseball-card-locations/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/mouse-pi-for-hire-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_036",
+      "missable": true,
+      "tip": {"fr": "Il y en a 41. Deux ne viennent que de petits boulots, et tu ne peux plus les avoir si l'enquête liée se termine avant.", "en": "There are 41. Two only come from side jobs, and you can no longer get them if the linked case ends first."},
+      "spoiler": {"fr": "Ces deux boulots sont « Oh Yes… They Float » et « Friends in Deep Places ».", "en": "Those two jobs are Oh Yes… They Float and Friends in Deep Places."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-cards-all-41-baseball-card-locations/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/mouse-pi-for-hire/mouse-pi-for-hire-friends-in-deep-places-how-to-find-sleeps-with-the-fishes/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/mouse-p-i-for-hire-all-14-side-jobs-and-real-deal-gumshoe-trophy/"}
+      ]
+    }
+  ]
+}

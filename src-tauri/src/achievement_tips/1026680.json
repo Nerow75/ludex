@@ -1,7 +1,7 @@
 {
   "appid": 1026680,
   "game": "Final Fantasy VIII Remastered",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_23": {"fr": "Minotaure annihilé", "en": "Omega Destroyed"}
   },
@@ -29,6 +29,14 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Va chez un ferrailleur avec les bons objets. Le magazine qui décrit l'arme n'est pas obligatoire.", "en": "Go to a junk shop with the right items. The magazine that describes the weapon is not required."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8930-final-fantasy-viii-weapons-guide-weapons-monthly-magazine-locations-ultimate-weapons-and-upgrade-materials"},
+        {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-viii-complete-weapons-list/"}
       ]
     },
     {
@@ -172,6 +180,15 @@
       "sources": [
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8922-final-fantasy-viii-seed-rank-guide-written-test-answers-field-exam-choices-and-grading"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_2",
+      "tip": {"fr": "Attends d'avoir le vaisseau volant et garde cinq Élixirs. La quête commence par quatre apparitions sur la carte du monde.", "en": "Wait until you have the airship and keep five Elixirs. The quest starts with four sightings on the world map."},
+      "spoiler": {"fr": "Après les quatre apparitions et le combat contre la soucoupe, un petit être bleu apparaît. Ne l'attaque pas : donne-lui les cinq Élixirs.", "en": "After the four sightings and the fight with the saucer, a small blue creature appears. Do not attack it: give it the five Elixirs."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ff8-final-fantasy-viii-pupu-ufo-side-quest-guide/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Side-Quests/UFO-PuPu-Card.html"}
       ]
     }
   ]
