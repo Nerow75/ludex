@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "svar utan publishedfiledetails",
   "response {}": "svar {}",
   "This point isn't on this game's map.": "Den här punkten finns inte på spelets karta.",
-  "Ludex has no map for this game.": "Ludex har ingen karta för det här spelet."
+  "Ludex has no map for this game.": "Ludex har ingen karta för det här spelet.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Den här mappen innehåller filerna till GTA VI: lägg till mappen med PC-bygget i stället.",
+  "On PC, with {build}": "På PC, med {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Det här bygget startas av ett skript som inte tar några alternativ: ställ in dem i byggets egna filer.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 GB VRAM eller mindre)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 GB VRAM eller mer)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "Filer till GTA VI, startas av ett PC-bygge (Tequila, LarpCity…)"
 }

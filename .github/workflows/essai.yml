@@ -254,6 +254,13 @@ jobs:
           $compte | Export-Clixml (Join-Path $env:RUNNER_TEMP 'compte.xml')
           New-Item -ItemType Directory -Force C:\Users\essai\AppData\Local\Temp, C:\Users\essai\AppData\Roaming\com.ludex.app | Out-Null
           Copy-Item C:\Essai\donnees\* C:\Users\essai\AppData\Roaming\com.ludex.app
+          # Faux builds de GTA VI : notre petit programme, sous les noms que Ludex reconnaît.
+          $vodka = 'C:\Users\essai\AppData\Local\vodka'
+          $larp = 'C:\Users\essai\AppData\Local\CNF-Larp-Community'
+          New-Item -ItemType Directory -Force $vodka, "$larp\bin" | Out-Null
+          Copy-Item $env:RUNNER_TEMP\jeu.exe "$vodka\vodka-launcher.exe"
+          Copy-Item $env:RUNNER_TEMP\jeu.exe "$larp\bin\larp.exe"
+          foreach ($serie in 's', 'x') { Set-Content "$larp\series-$serie.cmd" "@echo off`r`nstart `"`" `"%~dp0bin\larp.exe`"" }
           Copy-Item installeur\*-setup.exe C:\Essai\installeur.exe
           Copy-Item scripts\essai-ecrans.mjs C:\Essai
           Copy-Item (Get-Command node).Source C:\Essai\node.exe

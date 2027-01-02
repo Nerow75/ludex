@@ -916,5 +916,11 @@
   "response without publishedfiledetails": "a válaszból hiányzik a publishedfiledetails",
   "response {}": "válasz: {}",
   "This point isn't on this game's map.": "Ez a pont nincs rajta a játék térképén.",
-  "Ludex has no map for this game.": "A Ludexnek nincs térképe ehhez a játékhoz."
+  "Ludex has no map for this game.": "A Ludexnek nincs térképe ehhez a játékhoz.",
+  "This folder holds the GTA VI files: add the PC build's folder instead.": "Ez a mappa a GTA VI fájljait tartalmazza: inkább a PC-s build mappáját add hozzá.",
+  "On PC, with {build}": "PC-n, ezzel: {build}",
+  "This build starts from a script, which takes no options: set them in its own files.": "Ez a build egy szkripttel indul, amely nem fogad kapcsolókat: a saját fájljaiban állítsd be őket.",
+  "{name}, Series S (12 GB of VRAM or less)": "{name}, Series S (12 GB VRAM vagy kevesebb)",
+  "{name}, Series X (16 GB of VRAM or more)": "{name}, Series X (16 GB VRAM vagy több)",
+  "GTA VI files, launched by a PC build (Tequila, LarpCity…)": "A GTA VI fájljai, PC-s build indítja őket (Tequila, LarpCity…)"
 }

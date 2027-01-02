@@ -393,6 +393,7 @@ export default {
     goalRemove: "Eliminar el objetivo",
     goalRemoveLabel: (name: string) => `Eliminar el objetivo «${name}»`,
     manualList: (launcher: string) => `${launcher} no comparte tus logros con Ludex. Estos son los de la versión de Steam del juego: marca los que hayas conseguido`,
+    manualConsole: "Este juego no está en Steam. Estos son los trofeos de su versión de consola: marca los que hayas conseguido",
     manualSteam: "Steam aún no tiene tu progreso en este PC. Marca lo que hayas conseguido o inicia el juego una vez: Steam tomará el relevo",
     manualNone: "No se conoce ninguna lista de logros para este juego. Añade tus propios objetivos y márcalos a medida que los cumplas",
     outlook: {

@@ -393,6 +393,7 @@ export default {
     goalRemove: "删除目标",
     goalRemoveLabel: (name: string) => `删除目标“${name}”`,
     manualList: (launcher: string) => `${launcher} 不向 Ludex 提供你的成就。以下成就来自此游戏的 Steam 版本：请勾选你已完成的`,
+    manualConsole: "此游戏不在 Steam 上。以下是其主机版的奖杯：请勾选你已完成的",
     manualSteam: "这台电脑上还没有你的 Steam 成就进度。请勾选你已完成的，或启动一次游戏：之后会以 Steam 的数据为准",
     manualNone: "没有找到此游戏的成就列表。你可以添加自己的目标，完成一个勾选一个",
     outlook: {

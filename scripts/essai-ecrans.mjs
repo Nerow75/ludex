@@ -9,6 +9,7 @@ const STEAM = process.env.LUDEX_STEAM === "1";
 const MANETTE = process.env.LUDEX_MANETTE;
 const OUTIL = process.env.LUDEX_OUTIL;
 const DONNEES = process.env.APPDATA && join(process.env.APPDATA, "com.ludex.app", "user-data.json");
+const GTA_VI = "other:gta-vi";
 const NOTE = "Devant la porte du nord, il manque la clé.";
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync(sortie, { recursive: true });
@@ -367,7 +368,7 @@ if (STEAM) {
     await photo("50-carte-voile");
     await souris(".sheet .gmap-veil__show");
     verifier(await jusqua(() => lire(`(document.querySelector(".sheet .gmap__img")?.naturalWidth ?? 0) > 0`), 20000), "l'image de la carte ne s'affiche pas");
-    verifier(await jusqua(async () => (await combien(".sheet .gmap.is-waiting")) === 0), "la carte reste en attente");
+    verifier(await jusqua(async () => (await combien(".sheet .gmap[data-waiting]")) === 0), "la carte reste en attente");
     const gardees = DONNEES && join(DONNEES, "..", "images", "maps");
     if (gardees) verifier(existsSync(gardees) && readdirSync(gardees).some((f) => f.startsWith("367520-")), "la carte téléchargée n'est pas gardée sur le disque");
     verifier(await jusqua(() => combien(points)), "aucun point sur la carte");
@@ -403,6 +404,47 @@ if (STEAM) {
     const sous = await combien(".sheet .gmap--mini .gmap__pt");
     await fermerFiche();
     return `${total} points, détail : ${detail} ; ${sous} points sous le succès`;
+  });
+
+  await etape("GTA VI : builds, carte et trophées", async () => {
+    const connu = (await appeler("quick_games")).find((g) => g.id === GTA_VI);
+    verifier(connu, "aucune fiche pour les builds de GTA VI");
+    const builds = (await appeler("game_builds", { id: GTA_VI })).list.map((b) => b.label);
+    verifier(builds.length === 3 && ["Vodka", "Series S", "Series X"].every((n) => builds.some((b) => b.includes(n))), `versions : ${builds.join(" / ")}`);
+    await ouvrirFiche(GTA_VI, "map");
+    await souris(".sheet .gmap-veil__show");
+    verifier(await jusqua(() => lire(`(document.querySelector(".sheet .gmap__img")?.naturalWidth ?? 0) > 0`), 30000), "l'image de la carte ne s'affiche pas");
+    verifier(await jusqua(async () => (await combien(".sheet .gmap[data-waiting]")) === 0), "la carte reste en attente");
+    await attendre(1000);
+    await photo("51-gta-vi-carte");
+    const carte = await appeler("game_map", { id: GTA_VI });
+    const aides = carte.points.filter((p) => p.hint).map((p) => p.id);
+    const rang = await lire(`(() => {
+      const aides = new Set(${JSON.stringify(aides)});
+      return [...document.querySelectorAll(".sheet .gmap__pt")].findIndex((e) => {
+        if (!aides.has(e.dataset.point) || e.matches("[data-off]")) return false;
+        const r = e.getBoundingClientRect();
+        return e.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+      });
+    })()`);
+    verifier(rang >= 0, "aucun lieu avec un indice à l'écran");
+    await souris(".sheet .gmap__pt", { rang });
+    verifier(await jusqua(() => combien(".sheet .gmap__card .gmap__hint")), "l'indice du lieu n'est pas montré");
+    await attendre(400);
+    await photo("51-gta-vi-indice");
+    const indice = await texte(".sheet .gmap__card");
+    await echap();
+    await souris('.sheet [id$="achievements-tab"]');
+    verifier(await jusqua(() => combien(".sheet .achs__list > li"), 20000), "aucun trophée");
+    const trophees = (await appeler("game_achievements", { id: GTA_VI })).length;
+    verifier(trophees === 55, `${trophees} trophées au lieu de 55`);
+    verifier(await jusqua(() => combien(".sheet .ach__tip")), "aucune astuce");
+    await attendre(600);
+    await photo("51-gta-vi-trophees");
+    const origine = await texte(".sheet .achs__origin");
+    const lignes = `${await combien(".sheet .achs__list > li")} lignes, ${await combien(".sheet .ach__tip")} astuces visibles`;
+    await fermerFiche();
+    return `${builds.join(" / ")} ; ${carte.points.length} lieux, dont ${aides.length} avec un indice ; ${indice} ; ${lignes} ; ${origine}`;
   });
 
   await etape("extrait vidéo derrière un jeu", async () => {
@@ -659,6 +701,23 @@ if (PARTIE) {
     const [partie] = await appeler("game_history", { id: process.env.LUDEX_JEU });
     verifier(partie.secs === 300, `durée gardée : ${partie.secs} s`);
     return `${avant} puis ${apres}`;
+  });
+}
+
+if (STEAM) {
+  await etape("GTA VI lancé par le script d'un build", async () => {
+    const { list } = await appeler("game_builds", { id: GTA_VI });
+    await appeler("choose_build", { id: GTA_VI, key: list.find((b) => b.label.includes("Series S")).key });
+    await ouvrirFiche(GTA_VI);
+    await souris(".sheet .btn-play");
+    verifier(await jusqua(() => combien(".sheet .live"), 60000), "la partie n'est pas vue");
+    const tourne = () => execSync('tasklist /FI "IMAGENAME eq larp.exe" /NH', { encoding: "utf8" }).includes("larp.exe");
+    verifier(tourne(), "le script n'a pas lancé le build");
+    await photo("82-gta-vi-en-jeu");
+    execSync("taskkill /F /IM larp.exe", { stdio: "ignore" });
+    verifier(await jusqua(async () => (await combien(".sheet .live")) === 0, 120000), "la fin de partie n'est pas vue");
+    await fermerFiche();
+    return "partie vue, puis finie";
   });
 }
 
