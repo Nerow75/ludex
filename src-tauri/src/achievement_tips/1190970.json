@@ -53,8 +53,24 @@
       ]
     },
     {
+      "achievement": "YouDidIt",
+      "tip": {"fr": "Il suffit de finir le mode histoire, réparti sur trois régions.", "en": "Just finish the story mode, spread over three regions."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
       "achievement": "BusinessIsBooming",
       "tip": {"fr": "Achète une maison, rénove-la et vends-la : la première suffit.", "en": "Buy a house, renovate it and sell it: the first one is enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "EverythingMatches",
+      "tip": {"fr": "L'outil de flipper sait copier un style : passe sur cette fonction, vise un objet, puis applique son style à un autre.", "en": "The Flipper tool can copy a style: switch to that function, aim at an item, then paste its style onto another one."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
@@ -107,6 +123,14 @@
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "CustomPCCooling",
+      "tip": {"fr": "Fais-le chez toi, au début du mode histoire : ton ordinateur portable et ton réfrigérateur y sont déjà.", "en": "Do it at home, at the start of story mode: your laptop and your fridge are already there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/house-flipper-2-achievement-guide/"}
       ]
     },
     {
@@ -176,6 +200,14 @@
     {
       "achievement": "Tinkerer",
       "tip": {"fr": "Il y en a 12 dans l'onglet de montage, débloqués au fil du jeu. Inutile de viser trois étoiles.", "en": "There are 12 in the Assembly tab, unlocked as you play. No need for three stars."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "Millionaire",
+      "tip": {"fr": "Il arrive tout seul avec les missions et quelques maisons revendues.", "en": "It comes on its own with jobs and a few flipped houses."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/house-flipper-2-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/house-flipper-2-100-full-achievement-guide.html"}

@@ -1,7 +1,7 @@
 {
   "appid": 2420110,
   "game": "Horizon Forbidden West",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "Trophy004": {"fr": "Couards atteints", "en": "Reached the Daunt"},
     "Trophy005": {"fr": "Passage vers l'Ambassade sécurisé", "en": "Secured Passage to the Embassy"},
@@ -341,6 +341,99 @@
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-platine-horizon-forbidden-west-477339/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Trophy063",
+      "tip": {"fr": "Automatique pendant l'histoire du DLC : impossible à rater.", "en": "Automatic during the DLC's story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy064",
+      "tip": {"fr": "Automatique pendant l'histoire du DLC : impossible à rater.", "en": "Automatic during the DLC's story: you can't miss it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy070",
+      "tip": {"fr": "Un seul objet suffit, bobine ou tissu. Tu en récupères en jouant normalement au DLC.", "en": "One item is enough, coil or weave. You pick some up by playing the DLC normally."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy071",
+      "tip": {"fr": "Une seule amélioration existe, et c'est une quête annexe qui la donne.", "en": "There is only one upgrade, and a side quest gives it."},
+      "spoiler": {"fr": "Une fois l'arme obtenue dans l'histoire, retourne à la Fin de la flotte : une nouvelle quête annexe t'y attend, et sa récompense est l'amélioration.", "en": "Once the story has given you the weapon, go back to Fleet's End: a new side quest is waiting there, and its reward is the upgrade."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy073",
+      "tip": {"fr": "Quatre nouvelles machines seulement. Scanne chaque nouvelle tête dès que tu la croises dans l'histoire du DLC.", "en": "Only four new machines. Scan every new face as soon as you meet it in the DLC's story."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy074",
+      "tip": {"fr": "Les réponses se trouvent en explorant le DLC, mais tu peux aussi les saisir directement si tu les connais.", "en": "The answers are found by exploring the DLC, but you can also enter them directly if you know them."},
+      "spoiler": {"fr": "Il y a cinq figurines, et chacune donne une réponse. Aux consoles du parc, de gauche à droite : 6837, 4331, 378, 785, 1051.", "en": "There are five figurines, and each one gives an answer. At the park's consoles, from left to right: 6837, 4331, 378, 785, 1051."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-burning-shores-how-to-solve-the-dino-digits-quiz"},
+        {"name": "VGKami", "url": "https://vgkami.com/horizon-forbidden-west-burning-shores-dino-digits-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy075",
+      "tip": {"fr": "Il se joue surtout en fouillant la carte du DLC, pas en suivant l'histoire.", "en": "It is mostly about searching the DLC's map, not following the story."},
+      "spoiler": {"fr": "Il y a sept babioles à trouver. Le trésor ne se déterre qu'une fois les sept en poche.", "en": "There are seven trinkets to find. The treasure can only be dug up once you have all seven."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-burning-shores-all-delvers-trinkets-locations"},
+        {"name": "VGKami", "url": "https://vgkami.com/horizon-forbidden-west-burning-shores-where-to-find-all-delvers-trinkets/"}
+      ]
+    },
+    {
+      "achievement": "Trophy076",
+      "tip": {"fr": "Il y en a six. Active l'émetteur, puis suis en volant la ligne de repères jusqu'au bout.", "en": "There are six. Activate the transmitter, then fly along the line of markers to the end."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-burning-shores-all-aerial-captures-locations"},
+        {"name": "VGKami", "url": "https://vgkami.com/horizon-forbidden-west-burning-shores-all-aerial-captures/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy077",
+      "tip": {"fr": "Apprends d'abord la compétence de Frappe accrochée. Elle ne marche que sur une machine mise à terre, et il te faut cinq types différents.", "en": "Learn the Machine Grapple Strike skill first. It only works on a machine that has been knocked down, and you need five different types."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy078",
+      "tip": {"fr": "Il faut la compétence qui permet de viser en planant. Prends de la hauteur et tire sur de petites machines.", "en": "You need the skill that lets you aim while gliding. Gain height and shoot small machines."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "Trophy079",
+      "tip": {"fr": "Le DLC a des sites de Batracides, marqués sur la carte comme les autres machines : retournes-y pour finir le compte.", "en": "The DLC has Bilegut sites, marked on the map like other machines: go back there to finish the count."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/horizon-forbidden-west-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/horizon-forbidden-west-burning-shores-complete-trophy-guide"}
       ]
     }
   ]

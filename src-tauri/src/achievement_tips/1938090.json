@@ -1,7 +1,7 @@
 {
   "appid": 1938090,
   "game": "Call of Duty",
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "hidden": {
     "jup_ob_youcanpetthedog": {"fr": "On peut caresser le chien !", "en": "You Can Pet The Dog"},
     "jup_ob_oneagainstall": {"fr": "Seul contre tous", "en": "One Against All"},
@@ -10,12 +10,36 @@
   },
   "tips": [
     {
+      "achievement": "acrappywaytodie",
+      "tip": {"fr": "Campagne de Modern Warfare II, mission « Dark Water » : en haut du premier escalier, tire sur les toilettes de gauche.", "en": "Modern Warfare II campaign, \"Dark Water\" mission: at the top of the first stairs, shoot the porta-potty on the left."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383218/article/call-of-duty-modern-warfare-2-crappy-way-to-die-achievement-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-a-crappy-way-to-die-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "crocodile",
+      "tip": {"fr": "Tue le premier garde sur le quai et prends son pistolet : il tire sous l'eau. Approche-toi des autres quais et replonge avant chaque tir.", "en": "Kill the first guard on the dock and take his pistol: it fires underwater. Get close to the other docks and dive again before each shot."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383060/article/call-of-duty-modern-warfare-2-crocodile-achievement-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-crocodile-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "gentlemanthief",
       "tip": {"fr": "Trois coffres : un dans « El Sin Nombre », deux dans « Seul ». Chaque code se lit dans le décor, près du coffre.", "en": "Three safes: one in \"El Sin Nombre\", two in \"Alone\". Each code can be read in the scenery, near the safe."},
       "spoiler": {"fr": "« El Sin Nombre » : chambre de Diego à l'étage, 02-02-19 (date sous le portrait de Lazar Salgado). « Seul » : bureau du café, porte à forcer, 10-10-80 (calendrier) ; puis bureau du garage de mécanique, 37-60-80.", "en": "\"El Sin Nombre\": Diego's bedroom upstairs, 02-02-19 (date under the portrait of Lazar Salgado). \"Alone\": the coffee shop office, door to pry open, 10-10-80 (calendar); then the office of the mechanic's garage, 37-60-80."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/383262/article/call-of-duty-modern-warfare-2-all-safe-codes-and-locations-gentleman-thief-achievement-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/safe-codes-cod-mw-2/"}
+      ]
+    },
+    {
+      "achievement": "mustbewind",
+      "tip": {"fr": "Il y a trois étages. Attends que deux gardes soient alignés et abats-les d'un coup. Au dernier étage, commence par les deux de droite.", "en": "There are three floors. Wait until two guards line up and take them out at once. On the last floor, start with the two on the right."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/384510/article/call-of-duty-modern-warfare-2-must-be-wind-achievement-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-must-be-wind-trophy-guide"}
       ]
     },
     {
@@ -28,12 +52,28 @@
       ]
     },
     {
+      "achievement": "onehijack",
+      "tip": {"fr": "Garde le même véhicule jusqu'à ce que tu rejoignes Price. Fais surtout attention au passage des mines : c'est là qu'il casse.", "en": "Keep the same vehicle until you reach Price. Be careful above all in the part with the mines: that is where it breaks."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/383258/article/call-of-duty-modern-warfare-2-keeping-this-one-achievement-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-keeping-this-one-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "testdrive",
       "tip": {"fr": "Quatre types se croisent souvent dans le convoi. Le cinquième est un véhicule civil garé au bord de la route : prends-le dès le début, il ne revient pas plus tard.", "en": "Four of the types show up often in the convoy. The fifth is a civilian vehicle parked at the roadside: take it early on, it does not come back later."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/383254/article/call-of-duty-modern-warfare-2-test-drive-achievement-trophy-guide/"},
         {"name": "GGRecon", "url": "https://www.ggrecon.com/guides/mw2-test-drive-achievement-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/test-drive-achievement-mw2/"}
+      ]
+    },
+    {
+      "achievement": "jup_sp_shotblocked",
+      "tip": {"fr": "Campagne de Modern Warfare III, mission « Flashpoint » : n'aide pas le soignant qui t'appelle. Surveille le fond de la salle et tire quand l'homme de droite lance l'arme.", "en": "Modern Warfare III campaign, \"Flashpoint\" mission: do not help the medic who calls you. Watch the back of the room and shoot when the man on the right throws the gun."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/480657/article/call-of-duty-modern-warfare-3-shot-blocked-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-mw3-2023-shot-blocked-trophy-guide"}
       ]
     },
     {

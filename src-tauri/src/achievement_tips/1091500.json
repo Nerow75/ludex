@@ -153,6 +153,24 @@
       ]
     },
     {
+      "achievement": "NotTheMobile",
+      "tip": {"fr": "Ce piratage tombe au hasard sur des ennemis : il faut parfois recommencer plusieurs fois. Vise ensuite un groupe d'ennemis serrés.", "en": "Enemies drop this quickhack at random: you may have to try several times. Then aim at a tight group of enemies."},
+      "spoiler": {"fr": "À Pacifica, depuis le point de voyage rapide de la Chapelle, monte l'escalier : les ennemis réunis là peuvent le laisser.", "en": "In Pacifica, from the Chapel fast travel point, climb the stairs: the enemies gathered there can drop it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Player Assist", "url": "https://playerassist.com/cyberpunk-2077-detonate-grenade-quickhack-location/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberpunk-2077-detonate-grenade-location/"}
+      ]
+    },
+    {
+      "achievement": "Fortuneteller",
+      "tip": {"fr": "La mission démarre pendant l'histoire. Il y a ensuite vingt fresques à trouver dans la ville et à scanner.", "en": "The job starts during the story. There are then twenty murals to find around the city and scan."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/cyberpunk-2077-all-ps5-ps4-trophies-and-how-to-unlock-the-platinum"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/cyberpunk-2077-tarot-graffiti-locations/"}
+      ]
+    },
+    {
       "achievement": "KingOfTheCups",
       "tip": {"fr": "Fais une sauvegarde avant Firestarter : les quatre fins de l'extension partent de là.", "en": "Save before Firestarter: the four endings of the expansion branch from there."},
       "spoiler": {"fr": "Dans Firestarter, aide Reed. À la fin de Somewhat Damaged, accepte de tuer So Mi comme elle le demande.", "en": "In Firestarter, help Reed. At the end of Somewhat Damaged, agree to kill So Mi as she asks."},
