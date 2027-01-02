@@ -1,8 +1,7 @@
 //! Cartes interactives pour le 100 % : un fichier par appid Steam, embarqué dans l'app.
 //! Ici, les points à trouver et ceux déjà cochés ; l'image vient de `map_images`.
 
-use crate::achievement_lists;
-use crate::library::{Game, Platform, vi_builds};
+use crate::achievement_lists::source_of;
 use crate::{blocking, lock, AppState};
 use serde::{Deserialize, Deserializer, Serialize};
 use std::collections::{BTreeMap, BTreeSet, HashSet};
@@ -118,9 +117,6 @@ const FILES: &[(u32, &str)] = &[
     (4_249_110, include_str!("game_maps/4249110.json")),
     (4_249_120, include_str!("game_maps/4249120.json")),
 ];
-
-/// GTA VI n'est pas sur Steam : numéro réservé, qu'aucun jeu de Steam ne porte.
-const GTA_VI: u32 = 6;
 
 /// Le même jeu vendu sous un autre appid : sa carte est celle du second.
 const SAME: &[(u32, u32)] = &[
@@ -277,14 +273,6 @@ pub struct MapView {
     zones: Vec<ZoneView>,
     points: Vec<PointView>,
     found: Found,
-}
-
-/// Numéro de la carte d'un jeu : l'appid de sa liste de succès, sauf pour GTA VI.
-pub fn source_of(game: &Game) -> Option<u32> {
-    if game.platform == Platform::Other && (game.platform_id == vi_builds::ID || game.title == vi_builds::TITLE) {
-        return Some(GTA_VI);
-    }
-    achievement_lists::source_of(game)
 }
 
 pub fn map_of(appid: u32) -> u32 {
@@ -514,11 +502,7 @@ mod tests {
 
     #[test]
     fn gta_vi_a_sa_carte_sans_appid_steam() {
-        let game = |platform, id: &str, title: &str| Game::new(platform, id, title, crate::library::Launch::Exec { path: "jeu.exe".into(), args: Vec::new() });
-        assert_eq!(source_of(&game(Platform::Other, vi_builds::ID, "Autre nom")), Some(GTA_VI));
-        assert_eq!(source_of(&game(Platform::Other, "abc", vi_builds::TITLE)), Some(GTA_VI), "ajouté à la main");
-        assert_ne!(source_of(&game(Platform::Other, "abc", "Un autre jeu")), Some(GTA_VI));
-        let v = view(GTA_VI, file_of(GTA_VI).unwrap(), &Found::new());
+        let v = view(crate::achievement_lists::GTA_VI, file_of(crate::achievement_lists::GTA_VI).unwrap(), &Found::new());
         assert!(v.links.is_empty() && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
     }
 
