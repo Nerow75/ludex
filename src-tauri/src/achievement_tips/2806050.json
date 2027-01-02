@@ -1,7 +1,7 @@
 {
   "appid": 2806050,
   "game": "Halo: Campaign Evolved",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "CAMPAIGN_CHALLENGE_0_56": {"fr": "Critique gastronomique", "en": "Food Critic"}
   },
@@ -39,6 +39,151 @@
       ]
     },
     {
+      "achievement": "COLLECTIBLE_1_18",
+      "tip": {"fr": "Un seul terminal par mission, missions bonus comprises. Quand tu l'as trouvé, tu peux arrêter de chercher dans cette mission.", "en": "Only one terminal per mission, bonus missions included. Once you have found it, you can stop looking in that mission."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-all-terminal-locations/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-every-terminal-location-for-lore-have-mercy/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_19",
+      "tip": {"fr": "Trois crânes et un terminal. Le premier crâne est là dès que tu prends le contrôle : fouille avant d'avancer.", "en": "Three skulls and one terminal. The first skull is there as soon as you take control: look around before moving on."},
+      "spoiler": {"fr": "Crânes : sur la passerelle au fond de la salle de départ, par les conteneurs de gauche ; en haut d'un râtelier de l'armurerie ; sous les deux pilotes, en retournant sur la passerelle de commandement après la cinématique. Terminal : après le bureau aux vitres brisées, pièce tout de suite à gauche.", "en": "Skulls: on the walkway at the back of the starting room, up the containers on the left; on top of a rack in the armoury; below the two pilots, by going back onto the bridge after the cutscene. Terminal: past the office with the broken windows, the room immediately on the left."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-pillar-of-autumn-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-the-pillar-of-autumn-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_20",
+      "tip": {"fr": "Trois crânes et un terminal. Le terminal vient en premier, puis les trois crânes près des canots de sauvetage.", "en": "Three skulls and one terminal. The terminal comes first, then the three skulls near the lifeboats."},
+      "spoiler": {"fr": "Terminal : dans le tunnel en Warthog, sous l'ouverture à droite. Crânes : au fond d'une grotte, en remontant la rivière ; sur les rochers du canot à l'éboulement ; en haut de la structure au-dessus du site souterrain, par un saut à la grenade.", "en": "Terminal: in the Warthog tunnel, below the opening on the right. Skulls: inside a cave, up the river; on the rocks at the rockslide lifeboat; on top of the structure above the underground site, with a grenade jump."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-halo-walkthrough-terminals-skulls"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-halo-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_21",
+      "tip": {"fr": "Trois crânes et un terminal. Le premier crâne est dehors : cherche-le avant de monter dans le vaisseau.", "en": "Three skulls and one terminal. The first skull is outside: look for it before boarding the ship."},
+      "spoiler": {"fr": "Crânes : sur une corniche sous la falaise, derrière l'ascenseur gravitationnel ; au bout des piliers violets, depuis l'étage de la grande salle ; derrière la porte fermée du hangar, à passer vite quand des ennemis en sortent. Terminal : dans les cellules, à droite de l'entrée.", "en": "Skulls: on a ledge below the cliff, behind the grav lift; at the end of the purple pillars, from the top level of the large room; behind the locked hangar door, to rush through when enemies come out. Terminal: in the cells, to the right of the entrance."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-truth-and-reconciliation-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-truth-and-reconciliation-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_22",
+      "tip": {"fr": "Trois crânes et un terminal. Le premier crâne se prend avant même d'entrer dans le premier bâtiment.", "en": "Three skulls and one terminal. You can take the first skull before even entering the first building."},
+      "spoiler": {"fr": "Crânes : dans la grotte à droite de la première entrée ; en haut de la colonne centrale gardée par des Chasseurs ; en contrebas, dans le puits éclairé en bleu après deux autres Chasseurs. Terminal : dans la salle de la console holographique, derrière elle.", "en": "Skulls: in the cave to the right of the first entrance; on top of the central column guarded by Hunters; below you in the blue-lit shaft, after two more Hunters. Terminal: in the room with the holographic console, behind it."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-silent-cartographer-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-the-silent-cartographer-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_23",
+      "tip": {"fr": "Trois crânes et un terminal. Garde ton char Scorpion en bon état : il sert à atteindre le premier crâne.", "en": "Three skulls and one terminal. Keep your Scorpion tank in good shape: you need it to reach the first skull."},
+      "spoiler": {"fr": "Crânes : juste après le pont glacé, à gauche, dans un trou de la roche, en montant sur le char ; sur l'arche au-dessus d'une rampe, une fois à pied ; sous le pont près des Banshees, à la fin. Terminal : bâtiment en haut de la longue montée, par une porte de côté.", "en": "Skulls: just past the icy bridge, on the left, in a hole in the rock, by standing on the tank; on the arch above a ramp, once on foot; under the bridge near the Banshees, at the end. Terminal: building at the top of the long climb, through a side door."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-assault-on-the-control-room-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-assault-on-the-control-room-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_24",
+      "tip": {"fr": "Trois crânes et un terminal. Il fait très sombre, et le premier crâne est tout au début.", "en": "Three skulls and one terminal. It is very dark, and the first skull is right at the start."},
+      "spoiler": {"fr": "Crânes : sur la butte près du grand arbre, au début ; sur le Marine apeuré qui te tire dessus, une fois abattu ; dans le marais à la fin, derrière un arbre tombé. Terminal : à l'intérieur, sur le chemin du retour, une fois le Parasite apparu.", "en": "Skulls: on the mound near the large tree, at the start; on the frightened Marine who shoots at you, once killed; in the swamp at the end, behind a fallen tree. Terminal: inside, on the way back, once the Flood has shown up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-343-guilty-spark-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-343-guilty-spark-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_25",
+      "tip": {"fr": "Trois crânes et un terminal. Prends ton temps dans chaque salle : les portes demandent souvent d'attendre.", "en": "Three skulls and one terminal. Take your time in each room: the doors often make you wait."},
+      "spoiler": {"fr": "Crânes : en haut d'une rampe, là où les Sentinelles apparaissent ; sur un rebord en face de la porte verrouillée, par les rampes ; au dernier étage, en bas de la rampe, aussitôt à gauche. Terminal : juste après le deuxième crâne, ouvre la pièce avec la console de gauche.", "en": "Skulls: at the top of a ramp, where the Sentinels appear; on a ledge facing the locked door, from the ramps; on the last floor, down the ramp, immediately left. Terminal: right after the second skull, open the room with the console on the left."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-library-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-the-library-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_26",
+      "tip": {"fr": "Trois crânes et un terminal. Le terminal est dans la toute première salle, et deux des crânes demandent un Banshee.", "en": "Three skulls and one terminal. The terminal is in the very first room, and two of the skulls need a Banshee."},
+      "spoiler": {"fr": "Crânes : sur la plateforme du bâtiment d'où tu sors, en Banshee ; au fond, derrière les trois rampes, après le premier générateur ; dans le bâtiment dont le panneau est sur le toit : ouvre la porte, puis vide deux salles d'ennemis.", "en": "Skulls: on the platform of the building you just left, by Banshee; at the back, behind the three ramps, after the first generator; in the building whose panel is on the roof: open the door, then clear two rooms of enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-two-betrayals-walkthrough-terminals-skulls"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-two-betrayals-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_27",
+      "tip": {"fr": "Trois crânes et un terminal. L'un des crânes n'existe qu'en difficulté héroïque ou légendaire, et il faut être rapide.", "en": "Three skulls and one terminal. One of the skulls only exists on Heroic or Legendary, and you must be quick."},
+      "spoiler": {"fr": "Crânes : dans l'ascenseur gravitationnel, en y courant sans te battre ; au fond du couloir derrière le char, accroupi dessous ; après la cinématique avec le capitaine, en frappant ce qu'il en reste. Terminal : par une porte du hangar, après deux Chasseurs.", "en": "Skulls: in the grav lift, by running there without fighting; at the end of the corridor behind the tank, by crouching under it; after the cutscene with the captain, by punching what is left. Terminal: through a door off the shuttle bay, past two Hunters."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-keyes-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-keyes-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_28",
+      "tip": {"fr": "Trois crânes et un terminal. Le dernier crâne se trouve pendant la fuite en Warthog : repère-le avant d'accélérer.", "en": "Three skulls and one terminal. The last skull is found during the Warthog escape: know where it is before you speed up."},
+      "spoiler": {"fr": "Terminal : dans la cantine, au début. Crânes : dans la grande salle des capsules cryogéniques ; au troisième étage des réacteurs, saute vers la porte ouverte et descends sur le passage étroit ; pendant la fuite, dans le deuxième tunnel sur le côté.", "en": "Terminal: in the canteen, near the start. Skulls: in the large room with the cryo pods; on the third floor of the reactors, jump to the open door and drop onto the narrow path; during the escape, in the second side tunnel."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-maw-walkthrough-terminals-skulls"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-the-maw-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_29",
+      "tip": {"fr": "Trois crânes et un terminal. Le dernier crâne et le terminal sont juste avant et juste après le même ascenseur.", "en": "Three skulls and one terminal. The last skull and the terminal are just before and just after the same lift."},
+      "spoiler": {"fr": "Crânes : après les deux Chasseurs blancs, à droite, en passant la porte près du vaisseau puis la tourelle ; un autre à l'étage de la salle d'entraînement ; le dernier près de l'ascenseur gravitationnel. Terminal : en haut de cet ascenseur, demi-tour, porte au fond à droite.", "en": "Skulls: after the two white Hunters, on the right, through the door near the ship and past the turret; another on the upper floor of the training room; the last one near the grav lift. Terminal: at the top of that lift, turn around, door at the back right."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-boarding-action-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-boarding-action-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_30",
+      "tip": {"fr": "Trois crânes et un terminal. L'un des crânes se prépare dès le début de la mission, en trois fois.", "en": "Three skulls and one terminal. One of the skulls has to be prepared from the start of the mission, in three steps."},
+      "spoiler": {"fr": "Crânes : brise le bouclier de la cible prioritaire à chacune de ses trois apparitions, puis fouille l'arène ; derrière une porte, avant le pont, à ouvrir en tirant sur deux caisses ; en hauteur dans la dernière vallée, en grimpant près de l'arbre à gauche. Terminal : après les prisonniers, face aux vitres.", "en": "Skulls: break the high-value target's shield each of the three times it appears, then search the arena; behind a door, before the bridge, opened by shooting two boxes; high up in the last valley, by climbing near the tree on the left. Terminal: past the prisoners, opposite the windows."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-most-dangerous-game-walkthrough-terminals-skulls"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-the-most-dangerous-game-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_31",
+      "tip": {"fr": "Trois crânes et un terminal. Le dernier crâne se prend depuis la plateforme mobile : il faut sauter vite.", "en": "Three skulls and one terminal. The last skull is taken from the moving platform: you have to jump quickly."},
+      "spoiler": {"fr": "Crânes : au bout de la passerelle, sans traverser le premier pont ; sur le rocher de la grande salle, en sautant depuis la flamme violette ; sur la plateforme mobile, saute à gauche et cours au coin du fond à droite. Terminal : dans l'armurerie après la cinématique du pont.", "en": "Skulls: at the end of the walkway, without crossing the first bridge; on the rock in the large room, by jumping from the purple flame; on the moving platform, jump left and run to the back right corner. Terminal: past the armoury after the bridge cutscene."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-heavy-burden-walkthrough-skulls-terminals"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-heavy-burden-skulls-terminal-locations/"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_33",
+      "tip": {"fr": "Chaque mission cache trois crânes. Près d'un crâne, tu entends un murmure. Un crâne reste acquis : tu peux rejouer une mission pour ceux qui manquent.", "en": "Every mission hides three skulls. Near a skull you hear a whisper. A skull stays yours: you can replay a mission for the ones you miss."},
+      "spoiler": {"fr": "L'un des crânes du Cartographe silencieux permet de voler. Prends-le tôt et active-le : les crânes en hauteur deviennent bien plus simples.", "en": "One of the skulls in The Silent Cartographer lets you fly. Get it early and turn it on: skulls placed high up become much easier."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-all-skull-locations-effects/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-every-skull-location-and-effect/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-silent-cartographer-walkthrough-skulls-terminals"}
+      ]
+    },
+    {
+      "achievement": "COLLECTIBLE_1_34",
+      "tip": {"fr": "Chaque mission cache trois crânes. Près d'un crâne, tu entends un murmure. Un crâne reste acquis : tu peux rejouer une mission pour ceux qui manquent.", "en": "Every mission hides three skulls. Near a skull you hear a whisper. A skull stays yours: you can replay a mission for the ones you miss."},
+      "spoiler": {"fr": "L'un des crânes du Cartographe silencieux permet de voler. Prends-le tôt et active-le : les crânes en hauteur deviennent bien plus simples.", "en": "One of the skulls in The Silent Cartographer lets you fly. Get it early and turn it on: skulls placed high up become much easier."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-all-skull-locations-effects/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-every-skull-location-and-effect/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/halo-campaign-evolved-the-silent-cartographer-walkthrough-skulls-terminals"}
+      ]
+    },
+    {
       "achievement": "REMIX_0_36",
       "tip": {"fr": "Ce mode s'ouvre dès que tu as trois crânes.", "en": "This mode opens as soon as you have three Skulls."},
       "sources": [
@@ -60,6 +205,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/halo-campaign-evolved-even-tempered-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "SKULL_FUN_1_49",
+      "tip": {"fr": "Trouve d'abord les dix-sept crânes qui ouvrent ce mode. Garde-le pour la fin : tes autres parties t'apprennent où sont les ennemis.", "en": "First find the seventeen skulls that open this mode. Save it for last: your other runs teach you where the enemies are."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/halo-campaign-evolved-how-to-unlock-all-58-trophies-and-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/halo-campaign-evolved-achievement-trophy-list/"}
       ]
     },
     {

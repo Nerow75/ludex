@@ -1,7 +1,7 @@
 {
   "appid": 1092790,
   "game": "Inscryption",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "STORY_PROGRESS_1": {"fr": "Artiste de sang", "en": "Blood Artist"},
     "STORY_PROGRESS_2": {"fr": "Insecte inoffensif", "en": "Innocuous Insect"},
@@ -36,6 +36,15 @@
     "KMOD_SPECIAL3": {"fr": "Lune blafarde", "en": "Bad Moon"}
   },
   "tips": [
+    {
+      "achievement": "STORY_PROGRESS_2",
+      "tip": {"fr": "Le livre de règles posé sur la table mérite d'être lu jusqu'au bout.", "en": "The rulebook on the table is worth reading all the way through."},
+      "spoiler": {"fr": "Le code du coffre est écrit dans le livre de règles. Ouvre le coffre : la punaise est libre.", "en": "The safe's code is written in the rulebook. Open the safe: the Stinkbug is free."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
     {
       "achievement": "STORY_PROGRESS_3",
       "tip": {"fr": "Une carte de loup en cage se cache dans le meuble aux casse-têtes. Joue-la en combat, puis laisse-la mourir.", "en": "A caged wolf card is hidden in the puzzle cabinet. Play it in battle, then let it die."},
@@ -102,6 +111,15 @@
       "achievement": "PART2_SPECIAL1",
       "tip": {"fr": "Achète des paquets et des cartes chez les marchands, et fouille partout : certaines cartes sont cachées dans le décor.", "en": "Buy packs and single cards from the merchants, and search everywhere: some cards are hidden in the scenery."},
       "spoiler": {"fr": "Le mannequin d'entraînement rapporte de l'argent autant de fois que tu veux.", "en": "The training dummy gives you money as many times as you like."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "PART2_SPECIAL2",
+      "tip": {"fr": "Possible, mais long. Cherche une carte qui devient plus forte à chaque fois qu'elle meurt.", "en": "Possible, but long. Look for a card that gets stronger every time it dies."},
+      "spoiler": {"fr": "La carte Ouroboros garde la force gagnée à chaque mort. Monte une boucle qui la sacrifie et la repose sans fin, puis attaque.", "en": "The Ouroboros card keeps the strength gained with each death. Build a loop that sacrifices and replays it endlessly, then attack."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}

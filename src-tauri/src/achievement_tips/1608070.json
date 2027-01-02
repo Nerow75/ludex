@@ -1,6 +1,6 @@
 {
   "appid": 1608070,
-  "game": "CRISIS CORE -FINAL FANTASY VII- REUNION",
+  "game": "Crisis Core Final Fantasy VII Reunion",
   "checked": "2027-01-01",
   "hidden": {
     "Trophy_Title_01": {"fr": "Tu dois vivre tes rêves", "en": "Embrace Your Dreams"},
@@ -20,6 +20,15 @@
     "Trophy_Title_49": {"fr": "Divinité régnante", "en": "Divine Rule Broken"}
   },
   "tips": [
+    {
+      "achievement": "Trophy_Title_24",
+      "tip": {"fr": "Quatre pièces, obtenues de quatre façons. L'armure est la plus longue : il faut finir l'OCN à 100 %.", "en": "Four pieces, obtained in four ways. The armor takes longest: you must bring the DMW to 100%."},
+      "spoiler": {"fr": "Le casque s'achète dans la boutique en ligne Shade. Le gant est dans un coffre d'une des toutes dernières missions de la série M9 : ouvre-les tous. Le bouclier vient du Pot magique de la mission M7-6-6.", "en": "The helm is sold by the online shop Shade. The glove is in a chest in one of the very last M9 missions: open them all. The shield comes from the Magic Pot in mission M7-6-6."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/423470/article/crisis-core-final-fantasy-vii-reunion-where-to-find-the-genji-equipment/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ffvii-crisis-core-genji-armor-set/"}
+      ]
+    },
     {
       "achievement": "Trophy_Title_25",
       "missable": true,

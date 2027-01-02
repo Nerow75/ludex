@@ -250,6 +250,14 @@
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-unlock-gold-wristband-in-forza-horizon-6/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-achievements-trophy-guide-roadmap/"}
       ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_55",
+      "tip": {"fr": "81 est le maximum : il faut trois étoiles dans les 27 chapitres. Une étoile suffit pour passer au suivant, et tu peux revenir améliorer ton score.", "en": "81 is the maximum: you need three stars in all 27 chapters. One star is enough to move on, and you can come back to improve your score."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/forza-horizon-6-all-story-events-81-stars-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/forza-horizon-6-stories-guide"}
+      ]
     }
   ]
 }
