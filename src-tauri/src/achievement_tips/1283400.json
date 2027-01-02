@@ -24,6 +24,14 @@
   },
   "tips": [
     {
+      "achievement": "SENSEOFDUTY",
+      "tip": {"fr": "Il y a 18 histoires d'habitants. Une cocarde bleu, blanc, rouge marque leur porte ou leur fenêtre.", "en": "There are 18 citizen stories. A blue, white and red cockade marks their door or window."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/steelrising/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/steelrising-all-citizen-story-locations-solutions"}
+      ]
+    },
+    {
       "achievement": "ALLLUDIAANCHORS",
       "tip": {"fr": "Ses échos suivent toute l'aventure, d'un quartier à l'autre. Fouille aussi après les boss et garde les yeux ouverts jusqu'à la dernière région.", "en": "Her echoes follow the whole adventure, from one district to the next. Search after bosses too, and keep looking up to the last region."},
       "spoiler": {"fr": "Un écho t'attend après le boss de la Bastille, un autre dans les jardins de Versailles, une fois que tu as parlé à la reine.", "en": "One echo waits after the boss of the Bastille, another in the gardens of Versailles, once you have spoken to the queen."},
@@ -62,6 +70,14 @@
       "sources": [
         {"name": "ActuGaming", "url": "https://www.actugaming.net/guide-debutant-steelrising-517734/"},
         {"name": "Millenium", "url": "https://www.millenium.org/guide/394577.html"}
+      ]
+    },
+    {
+      "achievement": "PROHEALER",
+      "tip": {"fr": "Il faut huit objets de Lavoisier, cachés dans des coffres : quatre ajoutent des doses, quatre soignent plus. Le premier est près d'un puits, à Saint-Cloud.", "en": "You need eight Lavoisier items, hidden in chests: four add doses, four heal more. The first is near a well, in Saint-Cloud."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/steelrising/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/steelrising-all-oil-burette-upgrade-material-locations-lovoisier-catalysts-subliminators"}
       ]
     },
     {

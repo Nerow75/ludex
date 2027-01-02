@@ -168,6 +168,14 @@
       ]
     },
     {
+      "achievement": "Repair_Anomaly",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Weapon_to_Level_5",
       "tip": {"fr": "Une arme progresse quand tu t'en sers : garde la même pendant l'histoire.", "en": "A weapon levels up as you use it: stick with the same one during the story."},
       "sources": [
@@ -181,6 +189,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/ratchet-and-clank-rift-apart-guide-10-beginners-tips-and-tricks-you-need-to-know"}
+      ]
+    },
+    {
+      "achievement": "Get_8_Weapons",
+      "tip": {"fr": "Il faut huit armes. Achète-en une nouvelle chez Mme Zurkon dès que tu as assez de boulons.", "en": "You need eight weapons. Buy a new one from Ms. Zurkon whenever you have enough bolts."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
@@ -210,12 +226,36 @@
       ]
     },
     {
+      "achievement": "Balloon_Bounce",
+      "tip": {"fr": "Le premier ballon vient tout seul pendant le prologue. Les deux autres sont dans une poche dimensionnelle de Corson V.", "en": "The first balloon comes on its own during the prologue. The other two are in a pocket dimension on Corson V."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Hot_Springs",
+      "tip": {"fr": "Sur Savali, des robots prennent le soleil près de Mme Zurkon. Approche-toi d'eux, c'est tout.", "en": "On Savali, robots are sunbathing near Ms. Zurkon. Walk up to them, that is all."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Rivet_TV",
       "tip": {"fr": "Il se joue dans un lieu calme, avec un objet du décor. Rien ne presse.", "en": "It happens in a quiet place, with an object of the scenery. There is no rush."},
       "spoiler": {"fr": "Sur Sargasso, entre dans la cachette de Rivet et allume la télévision au milieu de la pièce.", "en": "On Sargasso, enter Rivet's hideout and turn on the television in the middle of the room."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/ratchet-and-clank-rift-apart-how-to-unlock-all-hidden-trophies"}
+      ]
+    },
+    {
+      "achievement": "Grindrail_Trick_Jumps",
+      "tip": {"fr": "Fais un double saut sur un rail pour réaliser une figure. Les cinq peuvent se faire sur des rails différents.", "en": "Double jump on a rail to perform a trick. The five can be done on different rails."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
@@ -251,6 +291,14 @@
       ]
     },
     {
+      "achievement": "FunGuy_Uses",
+      "tip": {"fr": "Achète cette arme chez Mme Zurkon et lance-la au début de chaque combat : le compte se garde d'un combat à l'autre.", "en": "Buy this weapon from Ms. Zurkon and use it at the start of every fight: the count carries over between fights."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Kill_Topiaried_Enemies",
       "tip": {"fr": "L'arroseur topiaire les fige sur place. Pose-le au milieu d'un groupe, puis frappe avec ton arme la plus puissante.", "en": "The Topiary Sprinkler freezes them in place. Drop it in the middle of a group, then hit with your strongest weapon."},
       "sources": [
@@ -278,6 +326,30 @@
       ]
     },
     {
+      "achievement": "Kill_Grunthors",
+      "tip": {"fr": "Cherche ces grosses bêtes sur Sargasso : il y en a au moins cinq.", "en": "Look for these big beasts on Sargasso: there are at least five."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Kill_Detached_NefTrooper_Heads",
+      "tip": {"fr": "Certains soldats éjectent leur tête quand leur armure casse, et elle continue d'attaquer. Le compte monte tout seul pendant l'histoire.", "en": "Some troopers eject their head when their armor breaks, and it keeps attacking. The count goes up on its own during the story."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Max_Speed_Hoverboot_Double_Jumps",
+      "tip": {"fr": "Tu obtiens les hoverbottes sur Savali. Accélère à fond, puis fais un double saut.", "en": "You get the Hoverboots on Savali. Reach top speed, then double jump."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "Collect_First_RYNO_Plan",
       "tip": {"fr": "Un seul suffit ici, mais continue : il y en a dix, et les réunir tous donne une arme spéciale.", "en": "One is enough here, but keep going: there are ten, and gathering them all gives a special weapon."},
       "sources": [
@@ -292,6 +364,22 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/all-spybot-location-ratchet-and-clank-rift-apart/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/233590/article/ratchet-clank-rift-apart-how-to-unlock-the-ryno-spybot-locations/"}
+      ]
+    },
+    {
+      "achievement": "Zerpstones_Intro",
+      "tip": {"fr": "C'est une quête annexe de Sargasso. Les pierres sont indiquées sur ta carte.", "en": "It is a side quest on Sargasso. The stones are marked on your map."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "Blizar_Honey",
+      "tip": {"fr": "Suis la quête annexe du chef Tulio, sur Blizar.", "en": "Follow Chef Tulio's side quest, on Blizar."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ratchet-clank-una-dimension-aparte/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/ratchet-and-clank-rift-apart-all-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
