@@ -5,6 +5,78 @@
   "hidden": {},
   "tips": [
     {
+      "achievement": "COMPLETE_GEONOSIS_TATOOINE",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_BESPIN_CRAIT_HOTH",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_CANTONICA_YAVIN_AJAN",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_KAMINO",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_CORUSCANT_JAKKU_TAKODANA",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_KASHYYYK_KIJIMI",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_DQAR_NABOO_PASAANA",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_AHCHTO_ENDOR_KEF_EXEGOL",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_DAGOBAH_MUSTAFAR_UTAPAU",
+      "tip": {"fr": "Il faut tout y faire : briques Kyber, personnages, missions. L'espace autour compte aussi.", "en": "You need to do everything there: Kyber Bricks, characters, missions. The space around counts too."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "TRUE_JEDI_ONE_LEVEL",
       "tip": {"fr": "Refais les niveaux en jeu libre et casse tout. L'aimant à pièces et les multiplicateurs remplissent la jauge bien plus vite.", "en": "Replay the levels in Free Play and smash everything. The stud magnet and the multipliers fill the bar much faster."},
       "sources": [
@@ -18,6 +90,22 @@
       "sources": [
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/lego-star-wars-the-skywalker-saga-how-to-achieve-true-jedi-status/"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/296938/article/lego-star-wars-skywalker-saga-what-skills-you-need-to-unlock-first/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_CHALLENGES_ONE_LEVEL",
+      "tip": {"fr": "Chacun des 45 niveaux a trois défis. Lis-les avant de commencer, et rejoue le niveau s'il t'en manque.", "en": "Each of the 45 levels has three challenges. Read them before you start, and replay the level if you miss some."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LEVEL_CHALLENGES_ALL_LEVELS",
+      "tip": {"fr": "Chacun des 45 niveaux a trois défis. Lis-les avant de commencer, et rejoue le niveau s'il t'en manque.", "en": "Each of the 45 levels has three challenges. Read them before you start, and replay the level if you miss some."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
       ]
     },
     {
@@ -71,6 +159,30 @@
       ]
     },
     {
+      "achievement": "COMPLETE_ALL_GALAXY_EVENTS",
+      "tip": {"fr": "Il tombe quand tous les secteurs sont finis. Avance planète par planète et achète les rumeurs pour ce qui te manque.", "en": "It unlocks once every sector is done. Go planet by planet and buy rumours for what you are missing."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ALL_HUB_RACES",
+      "tip": {"fr": "Il y en a 38, suivies dans ton holoprojecteur. Certaines se courent dans l'espace, au-dessus des planètes.", "en": "There are 38, tracked in your holoprojector. Some take place in space, above the planets."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ALL_GALAXY_CHALLENGES",
+      "tip": {"fr": "Il y en a dix, répartis sur toute la galaxie. Les rumeurs expliquent chacun, et plusieurs demandent de trouver une vingtaine de cibles.", "en": "There are ten, spread over the whole galaxy. Rumours explain each one, and several ask you to find about twenty targets."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "JEDI_MIND_TRICKS_CANTINA",
       "tip": {"fr": "Vise quelqu'un avec un Jedi, maintiens la touche de changement de personnage et choisis « Panic » (panique) : il se bat avec les autres.", "en": "Target someone with a Jedi, hold the character swap button and choose \"Panic\": they fight the others."},
       "sources": [
@@ -79,11 +191,68 @@
       ]
     },
     {
+      "achievement": "RIDE_ALL_CREATURES",
+      "tip": {"fr": "Il y en a dix. Monte sur chaque nouvelle créature dès que tu la croises, dans les niveaux comme sur les planètes.", "en": "There are ten. Ride each new creature as soon as you meet it, in levels and on planets alike."},
+      "spoiler": {"fr": "Deux sont dans des niveaux des épisodes I et II, plusieurs à Mos Eisley sur Tatooine.", "en": "Two are in levels of Episodes I and II, several are in Mos Eisley on Tatooine."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "EARN_17K_STUDS",
+      "tip": {"fr": "Il vient presque tout seul : casse les objets du décor dès les premiers niveaux.", "en": "It comes almost on its own: smash scenery from the first levels on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "EARN_10B_STUDS",
       "tip": {"fr": "Chaque datacard achète un multiplicateur de pièces, de x2 à x10. Ils se cumulent : prends-les dans l'ordre.", "en": "Each datacard buys a stud multiplier, from x2 to x10. They stack: take them in order."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/298946/article/lego-star-wars-skywalker-saga-how-to-earn-unlimited-studs-fast-stud-farming-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-how-to-quickly-farm-studs"}
+      ]
+    },
+    {
+      "achievement": "DESTROY_100_TIE_FIGHTERS",
+      "tip": {"fr": "Le compte se cumule. Joue les niveaux de vol de l'épisode IV, puis les combats dans l'espace s'il en manque.", "en": "The count adds up. Play the flight levels of Episode IV, then the space battles if you are short."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEFEAT_3_ENEMIES_WITH_ONE_FORCE",
+      "tip": {"fr": "Attends que trois ennemis soient serrés, puis fais tout sauter : baril rouge ou grenade.", "en": "Wait until three enemies are packed together, then blow them up with a red barrel or a grenade."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMBAT_MULTIPLIER_OF_30",
+      "tip": {"fr": "C'est le nombre de coups à la suite qui compte. Un boss au sabre laser est parfait pour ça.", "en": "What counts is the number of hits in a row. A boss with a lightsaber is perfect for it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_FAULTYDROID_ON_TATOOINE",
+      "tip": {"fr": "Ces missions passent par plusieurs autres planètes : reviens voir les Jawas une fois l'histoire bien avancée.", "en": "These missions involve several other planets: come back to the Jawas once the story is well advanced."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ALL_GNK",
+      "tip": {"fr": "Il y a huit escortes, sur plusieurs planètes.", "en": "There are eight escorts, on several planets."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/lego-star-wars-la-saga-skywalker/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lego-star-wars-the-skywalker-saga-trophy-guide/"}
       ]
     },
     {

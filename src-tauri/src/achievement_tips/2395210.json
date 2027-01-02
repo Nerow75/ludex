@@ -21,6 +21,38 @@
       ]
     },
     {
+      "achievement": "ACH_MP_MATCH",
+      "tip": {"fr": "Une partie en écran partagé compte aussi : pas besoin de jouer en ligne.", "en": "A split-screen game counts too: no need to play online."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CREATE_CAS",
+      "tip": {"fr": "Va dans le menu des skateurs, choisis un nouveau skateur personnalisé et valide : il peut rester tel quel.", "en": "Go to the skater menu, pick a new custom skater and confirm: it can stay as it is."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_CREATE_CAP",
+      "tip": {"fr": "Le parc peut être très simple : pose quelques éléments, donne-lui un nom et publie-le depuis l'éditeur.", "en": "The park can be very simple: place a few pieces, name it and publish it from the editor."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEND_10000",
+      "tip": {"fr": "L'argent vient avec les objectifs et les défis. Dépense tout dans la boutique : c'est long, mais cela se fait en visant le reste.", "en": "Money comes with goals and challenges. Spend it all in the shop: it is long, but it comes while you go for the rest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "ACH_STAT_POINTS",
       "tip": {"fr": "Les points sont des objets à ramasser dans chaque niveau, et chaque skateur a les siens. Choisis un seul skateur pro et garde-le pour tous les niveaux.", "en": "The points are items to pick up in every level, and each skater has their own. Choose one pro skater and keep them for every level."},
       "sources": [
@@ -35,6 +67,70 @@
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-bonus-skaters-stats-and-how-to-unlock-them"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/tony-hawks-pro-skater-1-and-2-guide-how-to-unlock-officer-dick-and-the-alien"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/208538/article/tony-hawks-pro-skater-1-2-how-to-unlock-the-alien-officer-dick-jack-black-secret-characters-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SEMI_PRO",
+      "tip": {"fr": "Le menu des défis montre la liste de ce qu'il te reste à faire pour cette série.", "en": "The challenges menu shows the list of what you still have to do for this collection."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRO",
+      "tip": {"fr": "Le menu des défis montre la liste de ce qu'il te reste à faire pour cette série.", "en": "The challenges menu shows the list of what you still have to do for this collection."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GET_THERES",
+      "tip": {"fr": "La liste est dans le menu des défis. Chacun se réussit en un seul combo, et tu peux recommencer quand tu veux.", "en": "The list is in the challenges menu. Each one is done in a single combo, and you can retry whenever you like."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_GRAFFITI_100",
+      "tip": {"fr": "C'est un mode multijoueur, et le total s'additionne d'une partie à l'autre.", "en": "This is a multiplayer mode, and the total adds up from one game to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_HORSE_50",
+      "tip": {"fr": "C'est un mode multijoueur, et le total s'additionne d'une partie à l'autre.", "en": "This is a multiplayer mode, and the total adds up from one game to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_500_OBJECTS",
+      "tip": {"fr": "Ouvre l'éditeur de parc et pose des objets à la chaîne : leur emplacement n'a pas d'importance.", "en": "Open the park editor and place objects one after another: where they go does not matter."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_TA_5MIL",
+      "tip": {"fr": "C'est un mode multijoueur, et le total s'additionne d'une partie à l'autre.", "en": "This is a multiplayer mode, and the total adds up from one game to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_CM_2MIL",
+      "tip": {"fr": "C'est un mode multijoueur, et le total s'additionne d'une partie à l'autre.", "en": "This is a multiplayer mode, and the total adds up from one game to the next."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/tony-hawks-pro-skater-1-2/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/tony-hawks-pro-skater-1-plus-2-trophy-guide-all-ps5-ps4-trophies-and-how-to-get-the-platinum"}
       ]
     }
   ]

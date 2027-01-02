@@ -1,0 +1,200 @@
+{
+  "appid": 493340,
+  "game": "Planet Coaster",
+  "checked": "2027-01-01",
+  "hidden": {
+    "CoasterCrash1": {"fr": "Un accident est si vite arrivé", "en": "Crashing the Party"},
+    "SaltOnFries": {"fr": "Le sel de la vie", "en": "Salt on the Senses"},
+    "FireStaffMember": {"fr": "Vous êtes viré !", "en": "You're Fired!"},
+    "RaceWinner": {"fr": "Première marche du podium !", "en": "You're a winner!"}
+  },
+  "tips": [
+    {
+      "achievement": "OneBronzeStar",
+      "tip": {"fr": "Chaque scénario de la carrière affiche trois objectifs, du plus simple au plus dur : bronze, argent, or. Fais-les sur les premières cartes.", "en": "Each career scenario shows three objectives, from easiest to hardest: bronze, silver, gold. Do them on the first maps."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "OneSilverStar",
+      "tip": {"fr": "Chaque scénario de la carrière affiche trois objectifs, du plus simple au plus dur : bronze, argent, or. Fais-les sur les premières cartes.", "en": "Each career scenario shows three objectives, from easiest to hardest: bronze, silver, gold. Do them on the first maps."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "OneGoldStar",
+      "tip": {"fr": "Chaque scénario de la carrière affiche trois objectifs, du plus simple au plus dur : bronze, argent, or. Fais-les sur les premières cartes.", "en": "Each career scenario shows three objectives, from easiest to hardest: bronze, silver, gold. Do them on the first maps."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AllMainCampaignStars",
+      "tip": {"fr": "Le plus long du jeu : il faut remplir les trois objectifs de chaque scénario, les plus durs compris.", "en": "The longest one in the game: you need all three objectives of every scenario, the hardest ones included."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteChallenges1",
+      "tip": {"fr": "Lance une partie en mode Défi : les objectifs arrivent tout seuls pendant que tu construis ton parc.", "en": "Start a park in Challenge mode: objectives show up on their own while you build."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteChallenges2",
+      "tip": {"fr": "Lance une partie en mode Défi : les objectifs arrivent tout seuls pendant que tu construis ton parc.", "en": "Start a park in Challenge mode: objectives show up on their own while you build."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CompleteChallenges3",
+      "tip": {"fr": "Lance une partie en mode Défi : les objectifs arrivent tout seuls pendant que tu construis ton parc.", "en": "Start a park in Challenge mode: objectives show up on their own while you build."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Profit1_v2",
+      "tip": {"fr": "Ajoute des attractions et des boutiques, puis monte les prix tant que les visiteurs paient.", "en": "Add rides and shops, then raise prices for as long as guests keep paying."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Loan1",
+      "tip": {"fr": "Prends l'emprunt en carrière ou en mode Défi, puis rembourse-le en entier.", "en": "Take the loan in career or Challenge mode, then pay it all back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Marketing1",
+      "tip": {"fr": "Lance deux grosses campagnes en même temps : elles comptent dans le même mois.", "en": "Run two big campaigns at the same time: they count in the same month."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Research1",
+      "tip": {"fr": "Ouvre la fenêtre de recherche et lance n'importe quel projet : il suffit d'en terminer un.", "en": "Open the research window and start any project: finishing one is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterCrash1",
+      "tip": {"fr": "Construis-le exprès, près d'un endroit très fréquenté.", "en": "Build it on purpose, near a very busy spot."},
+      "spoiler": {"fr": "Laisse un circuit inachevé, dont le bout vise une allée pleine de visiteurs, puis lance le train.", "en": "Leave a track unfinished with its end pointing at a path full of guests, then launch the train."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SaltOnFries",
+      "tip": {"fr": "Regarde les réglages des recettes dans tes boutiques.", "en": "Look at the recipe settings in your shops."},
+      "spoiler": {"fr": "Ouvre une boutique de frites et pousse le sel au maximum dans son menu.", "en": "Open a fries shop and push the salt to the maximum in its menu."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "StaffTraining",
+      "tip": {"fr": "Ouvre la fiche d'un employé et lance ses formations l'une après l'autre. Compte plusieurs mois de jeu et augmente sa paie, sinon il part.", "en": "Open an employee's window and start training levels one after the other. It takes several in-game months, and raise their pay or they will leave."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterSpeed1",
+      "tip": {"fr": "Pas envie de construire ? Télécharge dans l'Atelier des montagnes russes qui atteignent déjà la valeur, pose-les dans un parc d'essai et teste-les.", "en": "Don't feel like building? Download a coaster from the Workshop that already reaches the figure, place it in a test park and test it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterSpeed2",
+      "tip": {"fr": "Pas envie de construire ? Télécharge dans l'Atelier des montagnes russes qui atteignent déjà la valeur, pose-les dans un parc d'essai et teste-les.", "en": "Don't feel like building? Download a coaster from the Workshop that already reaches the figure, place it in a test park and test it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterSpeed3",
+      "tip": {"fr": "Pas envie de construire ? Télécharge dans l'Atelier des montagnes russes qui atteignent déjà la valeur, pose-les dans un parc d'essai et teste-les.", "en": "Don't feel like building? Download a coaster from the Workshop that already reaches the figure, place it in a test park and test it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterDrop1",
+      "tip": {"fr": "Pas envie de construire ? Télécharge dans l'Atelier des montagnes russes qui atteignent déjà la valeur, pose-les dans un parc d'essai et teste-les.", "en": "Don't feel like building? Download a coaster from the Workshop that already reaches the figure, place it in a test park and test it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterDrop2",
+      "tip": {"fr": "Pas envie de construire ? Télécharge dans l'Atelier des montagnes russes qui atteignent déjà la valeur, pose-les dans un parc d'essai et teste-les.", "en": "Don't feel like building? Download a coaster from the Workshop that already reaches the figure, place it in a test park and test it."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterAirtime1",
+      "tip": {"fr": "Un modèle de l'Atelier qui a déjà assez de passages en apesanteur suffit : pose-le dans un parc et lance le test.", "en": "A Workshop design that already has enough airtime moments will do: place it in a park and run the test."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterAirtime2",
+      "tip": {"fr": "Un modèle de l'Atelier qui a déjà assez de passages en apesanteur suffit : pose-le dans un parc et lance le test.", "en": "A Workshop design that already has enough airtime moments will do: place it in a park and run the test."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CoasterAirtime3",
+      "tip": {"fr": "Un modèle de l'Atelier qui a déjà assez de passages en apesanteur suffit : pose-le dans un parc et lance le test.", "en": "A Workshop design that already has enough airtime moments will do: place it in a park and run the test."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RaceWinner",
+      "tip": {"fr": "Place-toi toi-même aux commandes.", "en": "Take the controls yourself."},
+      "spoiler": {"fr": "Construis une piste de karts, passe en caméra embarquée avant le départ et conduis jusqu'à la victoire.", "en": "Build a go-kart track, switch to the ride camera before the start and drive to the win."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/planet-coaster/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/planet-coaster-trophy-guide/"}
+      ]
+    }
+  ]
+}

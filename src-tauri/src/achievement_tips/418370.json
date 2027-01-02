@@ -1,6 +1,6 @@
 {
   "appid": 418370,
-  "game": "Resident Evil 7",
+  "game": "Resident Evil 7 Biohazard",
   "checked": "2027-01-01",
   "hidden": {},
   "tips": [
@@ -13,11 +13,224 @@
       ]
     },
     {
+      "achievement": "ACHIEVEMENT_12",
+      "tip": {"fr": "Franchis n'importe quelle porte, retourne-toi et referme-la. Cela arrive souvent sans y penser.", "en": "Go through any door, turn around and close it. It often happens without thinking about it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_13",
+      "tip": {"fr": "Garde la touche de garde enfoncée face à n'importe quel ennemi et encaisse un coup.", "en": "Hold the guard key in front of any enemy and take one hit."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_14",
+      "tip": {"fr": "Quand tu examines un objet, fais-le tourner dans tous les sens : certains s'ouvrent ou cachent autre chose.", "en": "When you examine an item, turn it every way: some of them open or hide something else."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_15",
+      "tip": {"fr": "Les crochets sont rares. Le premier facile à trouver est dans la maison principale.", "en": "Lock picks are rare. The first easy one is in the main house."},
+      "spoiler": {"fr": "Il est dans une boîte en métal de la buanderie, au rez-de-chaussée. Examine la boîte pour l'ouvrir.", "en": "It is in a metal box in the laundry room, on the ground floor. Examine the box to open it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_16",
+      "tip": {"fr": "L'occasion se présente plusieurs fois. Essaie un mauvais objet avant de résoudre l'énigme, car elle se ferme ensuite.", "en": "You get several chances. Try a wrong item before solving the puzzle, because it locks afterwards."},
+      "spoiler": {"fr": "La première est dans le grand hall de la maison principale : pose le balancier de l'horloge sur le piédestal.", "en": "The first one is in the main hall of the main house: put the clock pendulum on the plinth."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_17",
+      "tip": {"fr": "Une seule dose suffit, et tu en trouves en explorant. Elle montre les objets cachés autour de toi.", "en": "A single dose is enough, and you find some while exploring. It shows the hidden items around you."},
+      "spoiler": {"fr": "La première est dans le salon, juste après la première énigme d'ombres.", "en": "The first one is in the drawing room, right after the first shadow puzzle."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_18",
+      "tip": {"fr": "Un seul sac à dos suffit, sur tous ceux du jeu.", "en": "A single backpack is enough, out of all those in the game."},
+      "spoiler": {"fr": "Le plus simple est dans la salle de sauvegarde de la vieille maison, près du magnétophone.", "en": "The easiest one is in the save room of the old house, near the tape recorder."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_19",
+      "missable": true,
+      "tip": {"fr": "Choisis une cible faible qui tombe en un seul coup : un gros insecte fait l'affaire.", "en": "Pick a weak target that falls in one hit: a big insect will do."},
+      "spoiler": {"fr": "Dans la vieille maison, approche-toi doucement d'un gros insecte volant posé sur un mur et frappe-le. Les petits essaims ne comptent pas.", "en": "In the old house, walk slowly up to a big flying insect resting on a wall and hit it. Small swarms do not count."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_20",
+      "missable": true,
+      "tip": {"fr": "C'est dans la vieille maison. Les meubles couverts d'insectes comptent aussi. Prends de quoi te soigner.", "en": "This is in the old house. Cabinets covered with insects count too. Bring something to heal with."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_21",
+      "missable": true,
+      "tip": {"fr": "Sauvegarde en arrivant dans la vieille maison : c'est le seul endroit où le faire. Prends ton brûleur et des munitions.", "en": "Save when you reach the old house: this is the only place to do it. Bring your burner and some ammo."},
+      "spoiler": {"fr": "Brûle les insectes qu'elle envoie, puis tire-lui dessus jusqu'à ce qu'elle parte.", "en": "Burn the insects she sends, then shoot her until she leaves."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_22",
+      "missable": true,
+      "tip": {"fr": "Cela se passe pendant le combat contre Jack à la morgue. Attends qu'il écarte les lames en grand, puis baisse-toi.", "en": "This happens in the fight against Jack in the morgue. Wait until he opens the blades wide, then crouch."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_23",
+      "missable": true,
+      "tip": {"fr": "Le fusil à pompe est le plus simple, sur des ennemis faibles et groupés.", "en": "The shotgun is the easiest way, on weak enemies close together."},
+      "spoiler": {"fr": "Dans la vieille maison, tire sur deux gros insectes côte à côte.", "en": "In the old house, shoot two big insects side by side."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_24",
+      "missable": true,
+      "tip": {"fr": "Fais une sauvegarde à part avant le combat contre elle dans la serre. Quand elle grimpe aux murs, prépare le fusil à pompe.", "en": "Make a separate save before the fight against her in the greenhouse. When she climbs the walls, get the shotgun ready."},
+      "spoiler": {"fr": "Elle saute quand tu es trop loin pour qu'elle t'attrape : tire pendant qu'elle est en l'air.", "en": "She jumps when you are too far for her to grab you: shoot while she is in the air."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_25",
+      "missable": true,
+      "tip": {"fr": "La bombe ne se colle que si l'ennemi t'attrape. Laisse-le te plaquer, pose-la, puis fais-la exploser.", "en": "The bomb only sticks if the enemy grabs you. Let it pin you down, place the bomb, then set it off."},
+      "spoiler": {"fr": "Ces bombes apparaissent sur le bateau, d'abord dans la cassette.", "en": "These bombs show up on the ship, first in the videotape."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_26",
+      "missable": true,
+      "tip": {"fr": "Il y a huit mélanges : herbe, poudre, combustible solide et suppléments, chacun avec les deux fluides. Fabrique chaque objet une fois, sans devoir l'utiliser.", "en": "There are eight mixes: herb, gunpowder, solid fuel and supplements, each with both fluids. Craft each item once, no need to use it."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_27",
+      "missable": true,
+      "tip": {"fr": "Reste caché dès qu'elle approche. Si elle te voit, tu peux recommencer le passage.", "en": "Stay hidden as soon as she gets near. If she sees you, you can start the section again."},
+      "spoiler": {"fr": "La cassette est dans la salle de jeux, à l'étage de la maison principale.", "en": "The tape is in the recreation room, upstairs in the main house."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_28",
+      "missable": true,
+      "tip": {"fr": "Les réponses des énigmes ne changent jamais. Fais la cassette une première fois pour les apprendre, puis va vite.", "en": "The puzzle answers never change. Play the tape once to learn them, then go fast."},
+      "spoiler": {"fr": "Ouvre le cadenas pour prendre la poupée de paille, brûle-la sur la cuisinière et prends la clé dans le tonneau.", "en": "Open the padlock to get the straw doll, burn it on the stove and take the key from the barrel."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_29",
+      "missable": true,
+      "tip": {"fr": "Il y en a quatre, à voir dans la même partie.", "en": "There are four, to watch in the same playthrough."},
+      "spoiler": {"fr": "Elles sont dans la maison d'amis, la salle de jeux de la maison principale, le grenier de la chambre d'enfant et le bateau.", "en": "They are in the guest house, the recreation room of the main house, the attic of the kid's room and the ship."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_30",
+      "missable": true,
+      "tip": {"fr": "Il y en a 18 à trouver dans une même partie. Ne quitte pas la propriété sans les avoir : il n'y a pas de retour possible.", "en": "There are 18 to find in one playthrough. Do not leave the property without them: there is no way back."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/89987/article/resident-evil-7-biohazard-all-antique-coins-locations-upgrades-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/89871/article/resident-evil-7-biohazard-all-20-statue-locations-mr-nowhere-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_31",
+      "missable": true,
+      "tip": {"fr": "Il y en a 33 dans cette difficulté, à trouver dans une même partie.", "en": "There are 33 in this difficulty, to find in one playthrough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/90627/article/resident-evil-7-all-33-antique-coin-locations-madhouse-difficulty-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_32",
+      "tip": {"fr": "Il y en a 32 à lire. Garde plusieurs sauvegardes : certains lieux se ferment en avançant.", "en": "There are 32 to read. Keep several saves: some places close as you go on."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/89872/article/resident-evil-7-biohazard-all-32-files-the-devil-is-in-the-details-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_34",
+      "missable": true,
+      "tip": {"fr": "Il y en a 20, à casser dans une même partie. Garde des balles pour celles qui sont hors de portée du couteau.", "en": "There are 20, to break in one playthrough. Keep some bullets for those out of reach of the knife."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/89871/article/resident-evil-7-biohazard-all-20-statue-locations-mr-nowhere-guide/"}
+      ]
+    },
+    {
       "achievement": "ACHIEVEMENT_35",
       "tip": {"fr": "Garde-le pour une deuxième partie, avec les récompenses de fin. Il donne une scie circulaire et des lunettes qui montrent les objets, utiles pour la suite.", "en": "Keep it for a second run, with the endgame rewards. It gives a circular saw and glasses that show items, useful for what comes next."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/90464/article/resident-evil-7-biohazard-heres-what-you-unlock-for-finishing-re7/"},
         {"name": "Stevivor", "url": "https://stevivor.com/guides/resident-evil-7-item-guide-end-game-unlocks/"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_36",
+      "missable": true,
+      "tip": {"fr": "Le jeu t'oblige à l'ouvrir trois fois : ne l'ouvre jamais en dehors de ces moments.", "en": "The game forces you to open it three times: never open it outside of those moments."},
+      "spoiler": {"fr": "C'est avant la salle de la fête, juste après celle-ci, puis après la fuite du bateau.", "en": "That is before the party room, right after it, then after escaping from the ship."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/91160/article/resident-evil-7-biohazard-100-achievement-trophy-guide/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-7-biohazard/"}
       ]
     },
     {

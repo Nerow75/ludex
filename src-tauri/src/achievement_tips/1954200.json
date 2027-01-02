@@ -1,7 +1,7 @@
 {
   "appid": 1954200,
   "game": "Kena: Bridge of Spirits",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "ACH_ABILITY_BOW": {"fr": "Chasseur dans la forêt", "en": "Hunter in the Forest"},
     "ACH_ABILITY_BOMB": {"fr": "Maîtrisez votre pouvoir", "en": "Harness Your Power"},
@@ -70,11 +70,172 @@
       ]
     },
     {
+      "achievement": "ACH_RELIC_KNIFE",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_LANTERN",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_FOOD_OFFERING",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_OX",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_HAMMER",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_VILLAGE_HEART",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_VILLAGE_CREST",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_INCENSE",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RELIC_HARPOON",
+      "tip": {"fr": "Automatique pendant l'histoire : rien à chercher.", "en": "Automatic during the story: nothing to look for."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_ARROW",
+      "tip": {"fr": "Débloque d'abord la flèche imprégnée dans les améliorations des Rot. La flèche doit traverser trois ennemis, même s'ils ne sont pas bien alignés.", "en": "First unlock the infused arrow in the Rot upgrades. The arrow must go through three enemies, even if they are not perfectly lined up."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
       "achievement": "ACH_CHALLENGE_MOTH",
       "tip": {"fr": "Attends que la phalène vole bas, puis lance ta bombe.", "en": "Wait for the moth to fly low, then throw your bomb."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/kena-bridge-of-spirits-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_CRIT",
+      "tip": {"fr": "Il te faut l'arc. Cherche un ennemi couvert de cristaux jaunes et enchaîne trois tirs rapides dessus.", "en": "You need the bow. Look for an enemy covered with yellow crystals and fire three quick shots at them."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_MULTISHOT",
+      "tip": {"fr": "Il faut l'amélioration de l'arc qui divise la flèche. Attends un combat avec beaucoup d'ennemis.", "en": "You need the bow upgrade that splits the arrow. Wait for a fight with many enemies."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_BOMB",
+      "tip": {"fr": "Affaiblis un ennemi, lance une bombe vers lui et tire dessus avec l'arc pendant qu'elle est encore en l'air.", "en": "Weaken an enemy, throw a bomb toward it and shoot the bomb with your bow while it is still in the air."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_SHIELD_STICKS",
+      "tip": {"fr": "Ne tape pas dans le bouclier : passe derrière lui et frappe dans le dos.", "en": "Do not hit the shield: get behind it and strike its back."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_MAGE_BOMB",
+      "missable": true,
+      "tip": {"fr": "Quand il te lance une bombe, pare-la avec ton bouclier pour la lui renvoyer. C'est elle qui doit le tuer. Sauvegarde avant le combat.", "en": "When it throws a bomb at you, parry it with your shield to send it back. The bomb must be what kills it. Save before the fight."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_PARRY_KILL",
+      "tip": {"fr": "Regroupe trois ennemis affaiblis autour de toi et pare juste avant le coup : la parade les touche tous.", "en": "Gather three weakened enemies around you and parry right before the hit: the parry hurts them all."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_COMBAT_ACTIONS",
+      "tip": {"fr": "Choisis un long combat et fais durer : chaque action vide une partie de la barre de courage, qui se remplit en attaquant.", "en": "Pick a long fight and make it last: each action uses part of the courage bar, which fills up as you attack."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHALLENGE_DASH_KILL",
+      "tip": {"fr": "Débloque l'élan, affaiblis un groupe serré de trois ennemis, puis fonce à travers.", "en": "Unlock the dash, weaken a tight group of three enemies, then dash through them."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_ABILITY_ALL",
+      "tip": {"fr": "Améliore les capacités de Kena et celles des Rot. Explore bien : le karma gagné en chemin suffit.", "en": "Upgrade both Kena's abilities and those of the Rot. Explore well: the karma you earn along the way is enough."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "ACH_PHOTO_MODE",
+      "tip": {"fr": "Ouvre le mode photo à n'importe quel moment et prends une image.", "en": "Open photo mode at any time and take a picture."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/kena-bridge-of-spirits-ps5-ps4-trophy-guide-all-trophies-and-how-to-get-the-platinum"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/kena-bridge-of-spirits/"}
       ]
     },
     {

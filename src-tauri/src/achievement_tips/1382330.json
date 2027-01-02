@@ -1,7 +1,7 @@
 {
   "appid": 1382330,
   "game": "Persona 5 Strikers",
-  "checked": "2026-12-27",
+  "checked": "2027-01-01",
   "hidden": {
     "NEW_ACHIEVEMENT_1_1": {"fr": "Cage de la luxure fermée", "en": "Cage of Lust Closed"},
     "NEW_ACHIEVEMENT_1_2": {"fr": "Cage de la vanité conquise", "en": "Cage of Vanity Conquered"},
@@ -16,6 +16,167 @@
     "NEW_ACHIEVEMENT_2_14": {"fr": "Aller simple", "en": "No Looking Back"}
   },
   "tips": [
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_12",
+      "tip": {"fr": "Il vient très tôt : appuie sur les deux touches dès qu'elles s'affichent.", "en": "It comes very early: press the two keys as soon as they show up on screen."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_13",
+      "tip": {"fr": "L'encens se gagne surtout avec les requêtes. Utilise le premier que tu reçois.", "en": "You mostly earn incense from requests. Use the first one you get."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_14",
+      "tip": {"fr": "Frappe la faiblesse d'un ennemi jusqu'à ce qu'il tombe, puis lance l'assaut quand la touche s'affiche.", "en": "Hit an enemy's weakness until it falls, then launch the attack when the key shows up."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_15",
+      "tip": {"fr": "Consulte la fiche de l'ennemi pour connaître sa faiblesse, puis utilise la Persona qui convient. Un même groupe ne compte pas à chaque coup.", "en": "Check the enemy's sheet to learn its weakness, then use a Persona that fits. The same group does not count on every hit."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_16",
+      "tip": {"fr": "En combat, saute sur les voitures, les lampadaires et les autres objets signalés, puis attaque depuis là.", "en": "In a fight, jump onto cars, lamps and other marked objects, then attack from there."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_17",
+      "tip": {"fr": "Ils ressemblent à un gros bijou rouge. Le combat dure 30 secondes : garde tes meilleures attaques pour eux.", "en": "They look like a big red jewel. The fight lasts 30 seconds: save your best attacks for them."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_18",
+      "tip": {"fr": "C'est un boss secret, pour après l'histoire. Termine d'abord les combats de boss demandés par les requêtes.", "en": "This is a secret boss, for after the story. First finish the boss fights asked for in the requests."},
+      "spoiler": {"fr": "Il faut battre chaque boss de Prison deux fois de plus, avec les deux séries de requêtes, et toutes les Ombres suprêmes. La dernière requête t'envoie au bout de la Prison d'Okinawa.", "en": "You must beat each Jail boss two more times, through both sets of requests, and every Dire Shadow. The last request sends you to the end of the Okinawa Jail."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_19",
+      "tip": {"fr": "Une partie des Personas ne s'obtient que par fusion. Il faut aussi une Nouvelle partie + pour la toute dernière.", "en": "Some Personas can only be obtained through fusion. You also need a New Game+ for the very last one."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_20",
+      "tip": {"fr": "Il vient en jouant, sur le chemin du succès qui demande de toutes les monter.", "en": "It comes as you play, on the way to the achievement that asks to max them all."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
     {
       "achievement": "NEW_ACHIEVEMENT_1_21",
       "tip": {"fr": "À garder pour la fin : une requête répétable d'après l'histoire donne beaucoup d'expérience de LIEN.", "en": "Save it for the end: a repeatable request after the story gives a lot of BOND experience."},
@@ -32,6 +193,31 @@
       "sources": [
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/218588/article/persona-5-strikers-how-to-get-99-stats-for-your-personas-max-stats-guide/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_23",
+      "tip": {"fr": "Dans les Prisons, arrive dans le dos d'un ennemi et attaque avant qu'il te voie.", "en": "In the Jails, come up behind an enemy and attack before it sees you."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_24",
+      "tip": {"fr": "Tu en es proche à la fin de l'histoire. Fais tourner l'équipe et refais les combats de requêtes pour finir.", "en": "You are close to it at the end of the story. Rotate your team and replay request fights to finish."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_25",
+      "missable": true,
+      "tip": {"fr": "Parle à tes amis chaque jour et fais leurs requêtes dès qu'elles apparaissent : certaines disparaissent quand l'histoire avance.", "en": "Talk to your friends every day and do their requests as soon as they show up: some vanish as the story moves on."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
       ]
     },
     {
@@ -128,6 +314,81 @@
       "sources": [
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/persona-5-strikers-unlock-master-arts/"},
         {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_6",
+      "tip": {"fr": "Il vient avec la toute première requête, au début du jeu.", "en": "It comes with the very first request, early in the game."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_7",
+      "tip": {"fr": "Il vient en chemin. Ne t'arrête pas à 50 : il en faut bien plus pour obtenir tous les succès.", "en": "It comes along the way. Do not stop at 50: you need many more to earn every achievement."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_8",
+      "tip": {"fr": "Ouvre les cubes qui flottent dans les Prisons : il y en a partout.", "en": "Open the cubes floating in the Jails: they are everywhere."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_9",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_10",
+      "missable": true,
+      "tip": {"fr": "Achète les recettes dans les restaurants de chaque ville avant de partir : tu ne pourras pas y revenir. L'histoire t'en donne quelques-unes.", "en": "Buy the recipes in each city's restaurants before you leave: you cannot come back. The story gives you a few."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"},
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_11",
+      "tip": {"fr": "Ouvre souvent la boutique de Sophia : il suffit d'acheter un seul article marqué en promotion.", "en": "Open Sophia's shop often: you only need to buy a single item marked as on sale."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_12",
+      "tip": {"fr": "Parle à tous tes amis juste avant de quitter une ville : l'un d'eux t'en offre un.", "en": "Talk to all your friends right before leaving a city: one of them gives you one."},
+      "spoiler": {"fr": "À Sendai, c'est Yusuke, le dernier jour.", "en": "In Sendai, it is Yusuke, on the last day."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_13",
+      "tip": {"fr": "Il faut une compétence de LIEN pour ouvrir les coffres verrouillés : prends-la tôt.", "en": "You need a BOND skill to open locked chests: get it early."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_2_14",
+      "tip": {"fr": "À garder pour la toute fin. Lancer la partie suffit, sans la jouer.", "en": "Save it for the very end. Starting the game is enough, no need to play it."},
+      "spoiler": {"fr": "La Nouvelle partie + s'ouvre après avoir vaincu la Faucheuse. Choisis la difficulté Impossible en la lançant.", "en": "New Game+ opens after you beat the Reaper. Pick the Merciless difficulty when you start it."},
+      "sources": [
+        {"name": "Games Atlas", "url": "https://www.gamesatlas.com/articles/persona-5-strikers-platinum-trophy-guide"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/persona-5-strikers/"}
       ]
     }
   ]
