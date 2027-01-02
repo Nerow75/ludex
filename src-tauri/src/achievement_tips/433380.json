@@ -1,0 +1,110 @@
+{
+  "appid": 433380,
+  "game": "Back in 1995",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_Clear_SecondEnding": {"fr": "You came back there.", "en": "You came back there."},
+    "ACH_Get_Flashlight": {"fr": "Did I play video games because I was miserable?", "en": "Did I play video games because I was miserable?"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_Clear_Stage1_1",
+      "tip": {"fr": "Trouve la clé de la pièce du milieu, puis écoute le téléphone qui s'y trouve. Impossible à rater.", "en": "Find the key to the middle room, then answer the phone inside. Cannot be missed."},
+      "spoiler": {"fr": "La clé est sur le toit, derrière le climatiseur.", "en": "The key is on the roof, behind the air conditioning unit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Clear_Stage_Office1",
+      "tip": {"fr": "Récupère les documents manquants, puis quitte les lieux par la tyrolienne du toit. Impossible à rater.", "en": "Get the missing documents, then leave by the zip line on the roof. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Clear_Stage_Office2",
+      "tip": {"fr": "Remets le courant, prends l'ascenseur, puis la tyrolienne. Impossible à rater.", "en": "Restore the power, take the lift, then the zip line. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Clear_Stage_Penthouse",
+      "tip": {"fr": "Lis les notes laissées dans chaque pièce : c'est ce qui débloque la sortie. Impossible à rater.", "en": "Read the notes left in every room: that is what opens the exit. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Clear_FirstEnding",
+      "tip": {"fr": "Automatique à la fin de l'histoire, juste après le quatrième niveau.", "en": "Automatic at the end of the story, right after the fourth stage."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Clear_SecondEnding",
+      "tip": {"fr": "Continue jusqu'au bout, même quand la partie semble terminée.", "en": "Keep going to the very end, even when the game seems to be over."},
+      "spoiler": {"fr": "Après la première fin, une version très courte du jeu recommence toute seule. Repasse par les sorties de chaque zone.", "en": "After the first ending, a very short version of the game starts on its own. Go through the exit of each area again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Get_Pipewrench",
+      "missable": true,
+      "tip": {"fr": "Fouille bien les premières pièces de l'histoire. Il n'y a pas de sauvegarde automatique : garde une sauvegarde par niveau.", "en": "Search the first rooms of the story well. There is no autosave: keep one save per stage."},
+      "spoiler": {"fr": "Au deuxième niveau, elle est près du médecin.", "en": "In the second stage, it is near the doctor."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Get_Shotgun",
+      "missable": true,
+      "tip": {"fr": "Il est au troisième niveau, là où l'on mange.", "en": "It is in the third stage, where people eat."},
+      "spoiler": {"fr": "Il est appuyé dans la cuisine, à côté de la salle de restauration.", "en": "It is propped up in the kitchen, next to the food court."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Get_Pistol",
+      "missable": true,
+      "tip": {"fr": "Il est au deuxième niveau, dans un bureau. Fais une sauvegarde à part au début de chaque niveau.", "en": "It is in the second stage, in an office. Make a separate save at the start of each stage."},
+      "spoiler": {"fr": "Il est posé sur un bureau, dans la pièce où se trouve le tableau blanc avec un code.", "en": "It lies on a desk, in the room that has the whiteboard with a code."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Get_Flashlight",
+      "tip": {"fr": "Continue jusqu'au bout, même quand la partie semble terminée.", "en": "Keep going to the very end, even when the game seems to be over."},
+      "spoiler": {"fr": "Après la première fin, reprends la clé derrière le climatiseur et ouvre la porte du milieu.", "en": "After the first ending, take the key behind the air conditioning unit again and open the middle door."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_Collect_RandellMemo",
+      "missable": true,
+      "tip": {"fr": "Il y en a trois, un par niveau à partir du deuxième. Fais une sauvegarde à part au début de chaque niveau.", "en": "There are three, one per stage from the second one on. Make a separate save at the start of each stage."},
+      "spoiler": {"fr": "Deuxième niveau : derrière la porte à code, après le pistolet. Troisième : là où se trouve le fusil à pompe. Quatrième : dans la pièce au-dessus de la salle à manger.", "en": "Second stage: behind the code door, after the pistol. Third: in the same place as the shotgun. Fourth: in the room above the dining room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/back-in-1995-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/back-in-1995-trophy-guide/"}
+      ]
+    }
+  ]
+}

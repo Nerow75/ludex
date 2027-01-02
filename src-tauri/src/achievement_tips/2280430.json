@@ -1,0 +1,244 @@
+{
+  "appid": 2280430,
+  "game": "The Berlin Apartment",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_67_EjectCore": {"fr": "Mon livre, mon nom !", "en": "My book, my name!"},
+    "ACH_67_SaveStory": {"fr": "Prête-plume", "en": "Ghostwriter"},
+    "ACH_45_Candles": {"fr": "Lumières dans l'obscurité", "en": "Lights in the dark"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_89_Done",
+      "tip": {"fr": "Automatique à la fin de l'épisode, impossible à rater.", "en": "Automatic at the end of the episode, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_33_Done",
+      "tip": {"fr": "Automatique à la fin de l'épisode, impossible à rater.", "en": "Automatic at the end of the episode, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_Done",
+      "tip": {"fr": "Automatique à la fin de l'épisode, impossible à rater.", "en": "Automatic at the end of the episode, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Done",
+      "tip": {"fr": "Automatique à la fin de l'épisode, impossible à rater.", "en": "Automatic at the end of the episode, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_89_Erich",
+      "tip": {"fr": "Parle-lui après chaque étape de l'épisode, même la plus petite. Certaines répliques n'affichent pas de point d'exclamation.", "en": "Talk to him after every step of the episode, even the smallest. Some of his lines do not show an exclamation mark."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_89_Outfit",
+      "tip": {"fr": "Quand l'histoire te demande de te changer, essaie les trois tenues de l'armoire avant de choisir.", "en": "When the story asks you to change clothes, try on all three outfits in the wardrobe before choosing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_89_Paperplane",
+      "tip": {"fr": "Pas besoin de viser parfaitement : tu peux encore diriger l'avion une fois lancé.", "en": "No need for a perfect aim: you can still steer the plane once it is in the air."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_89_Binoculars",
+      "tip": {"fr": "Il y a neuf points à regarder. Ne quitte pas la fenêtre avant de les avoir tous commentés.", "en": "There are nine points to look at. Do not leave the window before commenting on all of them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_89_Water_TV",
+      "tip": {"fr": "Fais-le quand l'histoire te donne l'arrosoir pour les plantes.", "en": "Do it when the story gives you the watering can for the plants."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_33_Picture",
+      "tip": {"fr": "Prends la photo dès que tu as l'appareil, avant d'avoir fini la liste des affaires à emporter.", "en": "Take the picture as soon as you have the camera, before finishing the packing list."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_33_Bird",
+      "tip": {"fr": "Après le coup de téléphone, retourne voir l'oiseau et parle-lui plusieurs fois de suite.", "en": "After the phone call, go back to the bird and talk to it several times in a row."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_33_PackEverything",
+      "tip": {"fr": "Certains objets se rangent l'un dans l'autre : mets l'appareil photo dans son étui. Garde une place libre dans la valise pour la pierre.", "en": "Some items fit inside one another: put the camera in its case. Keep a free spot in the suitcase for the stone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_33_Drawers",
+      "tip": {"fr": "Ouvre tous les tiroirs avant d'avoir fini la liste des affaires à emporter : chaque pièce en a, même celles du travail.", "en": "Open every drawer before finishing the packing list: every room has some, even the work rooms."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_Coffee",
+      "tip": {"fr": "Automatique quand l'histoire t'envoie faire un café. Avant d'entrer, pense à rester dans les couloirs pour l'autre succès.", "en": "Automatic when the story sends you to make a coffee. Before going in, remember to stay in the corridors for the other achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_EjectCore",
+      "tip": {"fr": "Cela se joue sur un choix, à la fin d'un épisode. Recharge ensuite le dernier point de contrôle pour voir l'autre possibilité.", "en": "It comes down to a choice at the end of an episode. Then reload the last checkpoint to see the other option."},
+      "spoiler": {"fr": "C'est le tout dernier choix de l'épisode 1967 : il y a deux réponses, et chacune donne son succès.", "en": "It is the very last choice of the 1967 episode: there are two answers, and each gives its own achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_SaveStory",
+      "tip": {"fr": "Cela se joue sur un choix, à la fin d'un épisode. Recharge ensuite le dernier point de contrôle pour voir l'autre possibilité.", "en": "It comes down to a choice at the end of an episode. Then reload the last checkpoint to see the other option."},
+      "spoiler": {"fr": "C'est le tout dernier choix de l'épisode 1967 : il y a deux réponses, et chacune donne son succès.", "en": "It is the very last choice of the 1967 episode: there are two answers, and each gives its own achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_Maze",
+      "tip": {"fr": "Quand tu vas chercher le café, reste à marcher dans les couloirs jusqu'au succès, avant d'entrer dans la salle.", "en": "When you go for the coffee, keep walking in the corridors until the achievement pops, before entering the room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_67_CheckDoors",
+      "tip": {"fr": "En quittant le bureau, essaie chaque porte du couloir avant d'avancer dans l'histoire.", "en": "When you leave the desk, try every door in the corridor before moving the story on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_20_Sandwich",
+      "missable": true,
+      "tip": {"fr": "Prépare un vrai sandwich et apporte-le. Recharge ensuite le dernier point de contrôle pour l'autre succès du déjeuner.", "en": "Make a proper sandwich and bring it over. Then reload the last checkpoint for the other lunch achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_20_Fasting",
+      "missable": true,
+      "tip": {"fr": "N'utilise aucun aliment pour le déjeuner. Recharge ensuite le dernier point de contrôle pour l'autre succès du repas.", "en": "Do not use any food for lunch. Then reload the last checkpoint for the other meal achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_20_Paperplane",
+      "missable": true,
+      "tip": {"fr": "N'importe quel objet à lancer convient, comme le ballon de football.", "en": "Any object you can throw will do, such as the football."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_20_Window",
+      "missable": true,
+      "tip": {"fr": "Prends un des gros cartons et jette-le par la fenêtre où est installé le conduit à gravats.", "en": "Take one of the big boxes and throw it out of the window where the rubble chute is fitted."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_20_Tiles",
+      "missable": true,
+      "tip": {"fr": "Vise les murs de la salle de bains et continue même quand l'histoire peut avancer : il en faut 100, pas la totalité.", "en": "Go for the bathroom walls and keep going even when the story can move on: you need 100, not all of them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Radio",
+      "tip": {"fr": "Elle est dans la pièce dès le début de l'épisode : allume-la tout de suite.", "en": "It is in the room from the start of the episode: turn it on right away."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Hat",
+      "tip": {"fr": "Attends la fin de la décoration : c'est au moment de s'habiller pour sortir que tu peux le prendre.", "en": "Wait until the decorating is done: you can take it when it is time to dress to go out."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Tree",
+      "tip": {"fr": "Ramasse des décorations à l'extérieur. Inutile de toutes les trouver pour remplir le sapin.", "en": "Pick up decorations outside. You do not need to find them all to fill the tree."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Candles",
+      "tip": {"fr": "Repère d'abord tout ce qu'il y a à allumer, puis fais le tour d'une traite.", "en": "First spot everything there is to light, then do the whole round in one go."},
+      "spoiler": {"fr": "Il y en a sept, et elles s'éteignent vite : deux sont dans le couloir, cinq dans la pièce.", "en": "There are seven, and they burn out quickly: two are in the hallway, five in the room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "ACH_45_Soup",
+      "tip": {"fr": "Au repas, compte tes cuillerées avant de laisser l'épisode se terminer.", "en": "At the dinner, count your spoonfuls before letting the episode end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-berlin-apartment-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/the-berlin-apartment-achievement-guide"}
+      ]
+    }
+  ]
+}

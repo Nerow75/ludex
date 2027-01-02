@@ -1,0 +1,88 @@
+{
+  "appid": 466630,
+  "game": "The Pedestrian",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Warehouse",
+      "tip": {"fr": "Automatique vers la fin de l'entrepôt, le premier niveau. Impossible à rater.", "en": "Automatic near the end of the warehouse, the first level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Subway",
+      "tip": {"fr": "Automatique vers la fin du métro, le deuxième niveau. Impossible à rater.", "en": "Automatic near the end of the subway, the second level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Downtown",
+      "tip": {"fr": "Automatique dès le début du centre-ville, le troisième niveau. Impossible à rater.", "en": "Automatic right at the start of downtown, the third level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "University",
+      "tip": {"fr": "Automatique dès le début de l'université, le quatrième niveau. Impossible à rater.", "en": "Automatic right at the start of the university, the fourth level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "InnerCity",
+      "tip": {"fr": "Automatique à la toute fin du cinquième niveau. Impossible à rater.", "en": "Automatic at the very end of the fifth level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Rooftops_1",
+      "tip": {"fr": "Automatique au début des toits, avec les premières énigmes de peinture. Impossible à rater.", "en": "Automatic early on the rooftops, with the first paint puzzles. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Rooftops_2",
+      "tip": {"fr": "Automatique plus loin sur les toits, le niveau le plus long. Impossible à rater.", "en": "Automatic further along the rooftops, the longest level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Rooftops_3",
+      "tip": {"fr": "Automatique plus loin sur les toits, le niveau le plus long. Impossible à rater.", "en": "Automatic further along the rooftops, the longest level. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Finale_1",
+      "tip": {"fr": "Automatique au début du dernier niveau, avec la dernière pièce. Impossible à rater.", "en": "Automatic at the start of the last level, with the last part. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Apartment_1",
+      "tip": {"fr": "Automatique à la fin du jeu. Impossible à rater.", "en": "Automatic at the end of the game. Cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-pedestrian-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-pedestrian-trophy-guide/"}
+      ]
+    }
+  ]
+}
