@@ -153,7 +153,7 @@ struct Category {
     key: String,
     #[serde(default)]
     achievement: Option<String>,
-    /// Montrée à l'ouverture, sur une carte sans succès lié.
+    /// Montrée à l'ouverture. Sans aucune marque : les sortes liées à un succès, sinon toutes.
     #[serde(default)]
     start: bool,
     name: Text,
@@ -514,7 +514,7 @@ mod tests {
     #[test]
     fn gta_vi_a_sa_carte_sans_appid_steam() {
         let v = view(crate::achievement_lists::GTA_VI, file_of(crate::achievement_lists::GTA_VI).unwrap(), &Found::new());
-        assert!(v.links.is_empty() && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
+        assert!(v.links.iter().any(|l| l.achievement == "GTAVI_31") && v.categories.iter().any(|c| c.start) && v.categories.iter().any(|c| !c.start));
     }
 
     #[test]

@@ -24,10 +24,10 @@
   "categories": [
     {"key": "artifact", "name": {"fr": "Intel : artefacts", "en": "Intel: Artifacts"}, "start": true},
     {"key": "audio", "name": {"fr": "Intel : enregistrements audio", "en": "Intel: Audio Logs"}, "start": true},
-    {"key": "quest", "name": {"fr": "Quête principale", "en": "Main Quest"}},
+    {"key": "quest", "name": {"fr": "Quête principale", "en": "Main Quest"}, "start": true},
     {"key": "egg", "name": {"fr": "Secrets", "en": "Easter Eggs"}},
     {"key": "perk", "name": {"fr": "Atouts", "en": "Perks"}},
-    {"key": "tool", "name": {"fr": "Sacré punch, arsenal, fabrication", "en": "Pack-a-Punch, Arsenal, Crafting"}},
+    {"key": "tool", "name": {"fr": "Sacré punch, arsenal, fabrication", "en": "Pack-a-Punch, Arsenal, Crafting"}, "start": true},
     {"key": "box", "name": {"fr": "Boîtes mystère", "en": "Mystery Boxes"}},
     {"key": "weapon", "name": {"fr": "Armes murales", "en": "Wall Buys"}},
     {"key": "radio", "name": {"fr": "Radios des factions", "en": "Faction Radios"}},
