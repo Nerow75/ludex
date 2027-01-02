@@ -40,12 +40,68 @@
       ]
     },
     {
+      "achievement": "NotACatPerson",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
       "achievement": "Quixotry",
       "tip": {"fr": "C'est une énigme plus qu'un duel : prends une arme à feu et la Transmutation de stase.", "en": "This is a puzzle more than a duel: bring a firearm and the Stasis Transmutation."},
       "spoiler": {"fr": "Tire sur les orbes rouges, puis fige les engrenages avec la stase pour atteindre l'orbe bleu. Le combat finit en haut, contre un œil.", "en": "Shoot the red orbs, then freeze the gears with Stasis to reach the blue orb. The fight ends at the top, against an eye."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-slaughtermill-guide/"},
         {"name": "AllThings.How", "url": "https://allthings.how/valor-mortis-how-to-beat-the-slaughtermill-and-claim-30-000-catalysts/"}
+      ]
+    },
+    {
+      "achievement": "MyDyingBride",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "TrueOath",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "LamentOfTheLimbs",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "NoMercy",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "Behemoth",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
+      ]
+    },
+    {
+      "achievement": "SelfSlain",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/valor-mortis-all-achievements-trophy-list/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/valor-mortis"}
       ]
     },
     {

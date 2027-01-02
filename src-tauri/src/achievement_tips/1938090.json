@@ -52,6 +52,14 @@
       ]
     },
     {
+      "achievement": "nobodywasthere",
+      "tip": {"fr": "Tire seulement quand ton coéquipier te le dit, et vise la tête des ennemis protégés. Si l'alarme part, recharge le dernier point de contrôle.", "en": "Only fire when your teammate tells you to, and aim for the head of armoured enemies. If the alarm goes off, reload the last checkpoint."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/call-of-duty-modern-warfare-2-2022-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-nobody-was-there-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "onehijack",
       "tip": {"fr": "Garde le même véhicule jusqu'à ce que tu rejoignes Price. Fais surtout attention au passage des mines : c'est là qu'il casse.", "en": "Keep the same vehicle until you reach Price. Be careful above all in the part with the mines: that is where it breaks."},
       "sources": [
@@ -69,11 +77,27 @@
       ]
     },
     {
+      "achievement": "thefloorislava",
+      "tip": {"fr": "Joue cette mission en difficulté basse. Saute d'un conteneur à l'autre et recharge le point de contrôle dès que tu touches le pont.", "en": "Play this mission on a low difficulty. Jump from container to container and reload the checkpoint as soon as you touch the deck."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/call-of-duty-modern-warfare-2-2022-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-2022-modern-warfare-2-dont-touch-the-deck-trophy-guide"}
+      ]
+    },
+    {
       "achievement": "jup_sp_shotblocked",
       "tip": {"fr": "Campagne de Modern Warfare III, mission « Flashpoint » : n'aide pas le soignant qui t'appelle. Surveille le fond de la salle et tire quand l'homme de droite lance l'arme.", "en": "Modern Warfare III campaign, \"Flashpoint\" mission: do not help the medic who calls you. Watch the back of the room and shoot when the man on the right throws the gun."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/480657/article/call-of-duty-modern-warfare-3-shot-blocked-achievement-guide/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-mw3-2023-shot-blocked-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "jup_sp_enjoythelittlethings",
+      "tip": {"fr": "Le garage est tout au nord de la carte, à l'extérieur de la villa. Viens avec des explosifs, c'est bien plus rapide.", "en": "The garage is at the far north of the map, outside the mansion. Bring explosives, it is much faster."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/479966/article/call-of-duty-modern-warfare-3-think-shell-notice-achievement-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/call-of-duty-mw3-2023-think-shell-notice-trophy-guide"}
       ]
     },
     {

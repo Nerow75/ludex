@@ -37,6 +37,15 @@
   },
   "tips": [
     {
+      "achievement": "STORY_PROGRESS_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
       "achievement": "STORY_PROGRESS_2",
       "tip": {"fr": "Le livre de règles posé sur la table mérite d'être lu jusqu'au bout.", "en": "The rulebook on the table is worth reading all the way through."},
       "spoiler": {"fr": "Le code du coffre est écrit dans le livre de règles. Ouvre le coffre : la punaise est libre.", "en": "The safe's code is written in the rulebook. Open the safe: the Stinkbug is free."},
@@ -69,6 +78,15 @@
       "sources": [
         {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
       ]
     },
     {
@@ -105,6 +123,69 @@
         {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
         {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "PART3_ARCHIVIST",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "PART3_PHOTOGRAPHER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "PART3_CANVAS",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "PART3_TELEGRAPHER",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "STORY_PROGRESS_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/inscryption-100-full-achievement-guide.html"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/inscryption-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/inscryption-all-achievements/"}
       ]
     },
     {

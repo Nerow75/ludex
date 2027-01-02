@@ -24,6 +24,14 @@
       ]
     },
     {
+      "achievement": "a_projectile_grabs",
+      "tip": {"fr": "Attrape l'objet quand il est entouré de vert. Entouré de rouge, il te blesse.", "en": "Catch the item when it is circled in green. Circled in red, it hurts you."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "a_basket_hat",
       "tip": {"fr": "La louve grand-mère lâche un panier quand tu la bats. Attrape-le et lance-le sur un loup sans casque.", "en": "The granny wolf drops a basket when you beat her. Catch it and throw it at a wolf without a helmet."},
       "sources": [
@@ -41,11 +49,35 @@
       ]
     },
     {
+      "achievement": "a_rain_of_hooves",
+      "tip": {"fr": "Le moindre coup reçu remet la série à zéro : esquive plutôt que d'attaquer à tout prix.", "en": "Any hit you take resets the combo: dodge rather than attack at all costs."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "a_rocket_bender",
       "tip": {"fr": "Quand une fusée vide passe au-dessus de toi, saute et frappe-la pour qu'elle s'écrase sur un loup.", "en": "When an empty rocket flies above you, jump and hit it so that it crashes into a wolf."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
         {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_1hp_25",
+      "tip": {"fr": "Dans ce mode, un seul coup reçu termine la partie. Joue la prudence et esquive d'abord.", "en": "In this mode, a single hit ends the game. Play it safe and dodge first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_1hp_50",
+      "tip": {"fr": "Dans ce mode, un seul coup reçu termine la partie. Joue la prudence et esquive d'abord.", "en": "In this mode, a single hit ends the game. Play it safe and dodge first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"}
       ]
     }
   ]

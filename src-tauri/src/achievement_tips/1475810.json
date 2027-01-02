@@ -24,6 +24,62 @@
   },
   "tips": [
     {
+      "achievement": "ACH_001",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_002",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_003",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_004",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_005",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_006",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
+      "achievement": "ACH_007",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/ghostwire-tokyo-all-trophies-and-how-to-get-platinum/"},
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/ghostwire-tokyo/"}
+      ]
+    },
+    {
       "achievement": "ACH_008",
       "tip": {"fr": "Chaque katashiro porte des esprits jusqu'à la cabine téléphonique la plus proche, où tu les transfères. Achètes-en d'autres tôt : tu feras moins d'allers-retours.", "en": "Each katashiro carries spirits to the nearest phone booth, where you transfer them. Buy more of them early: you will make fewer trips."},
       "sources": [

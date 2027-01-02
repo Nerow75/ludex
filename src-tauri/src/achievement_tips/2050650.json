@@ -27,6 +27,14 @@
       ]
     },
     {
+      "achievement": "2",
+      "tip": {"fr": "Ça se passe chez le Marchand : n'importe quelle amélioration suffit, même la moins chère.", "en": "It happens at the Merchant's: any upgrade is enough, even the cheapest."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-4-remake/"},
+        {"name": "S4G", "url": "https://space4games.com/de/games/resident-evil-4-remake-trophaeen-guide/"}
+      ]
+    },
+    {
       "achievement": "3",
       "tip": {"fr": "L'amélioration spéciale se débloque quand toutes les autres améliorations de l'arme sont achetées : concentre ton argent sur une seule arme.", "en": "The exclusive upgrade unlocks once every other upgrade on that weapon is bought: put your money into a single weapon."},
       "sources": [
@@ -190,6 +198,14 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-all-weapons-locations"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/resident-evil-4-remake-all-weapon-locations"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "tip": {"fr": "Il y en a 19, affichées sur des papiers bleus. Prends chaque papier que tu vois et règle-le avant de quitter la zone : il est possible d'en faire échouer.", "en": "There are 19, posted on blue papers. Take every paper you see and settle it before leaving the area: some of them can be failed."},
+      "sources": [
+        {"name": "Trofeos PSN", "url": "https://trofeospsn.com/guia-platino/resident-evil-4-remake/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/resident-evil-4-remake-all-blue-request-notes-solutions"}
       ]
     },
     {

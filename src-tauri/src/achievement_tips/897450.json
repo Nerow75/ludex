@@ -202,6 +202,71 @@
         {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
       ]
+    },
+    {
+      "achievement": "5MonkeyCrafts",
+      "tip": {"fr": "Mets le singe en mode apprentissage devant un établi, lance la fabrication sous ses yeux, puis arrête. Donne-lui ensuite l'outil : il prend le relais.", "en": "Put the monkey in training mode next to a crafting bench, start the item in front of it, then stop. Give it the tool: it takes over."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MonkeyTrainedForCombat",
+      "tip": {"fr": "Mets le singe en mode apprentissage, puis frappe un ennemi ou un animal devant lui. Donne-lui une arme.", "en": "Put the monkey in training mode, then hit an enemy or an animal in front of it. Give it a weapon."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SleptInBed",
+      "tip": {"fr": "Le lit seul ne suffit pas : fabrique aussi une couverture.", "en": "The bed alone is not enough: craft a blanket too."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ElementalWeapons",
+      "tip": {"fr": "Une seule île n'a pas tout : il faudra commencer une autre partie ou rejoindre celle d'un autre joueur.", "en": "A single island does not have everything: you will have to start another game or join another player's."},
+      "spoiler": {"fr": "Il y a huit armes, et seulement quatre labyrinthes par partie.", "en": "There are eight weapons, and only four labyrinths per game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GoldStatue",
+      "tip": {"fr": "C'est le dernier objet de la partie or du fourneau : fabrique d'abord les autres objets en or.", "en": "It is the last item in the furnace's gold section: craft the other gold items first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LeftStartingArea",
+      "tip": {"fr": "Sors simplement de la petite zone où la partie commence.", "en": "Just walk out of the small area where the game starts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "500Harvested",
+      "tip": {"fr": "Il vient tout seul en jouant : rien à préparer.", "en": "It comes on its own as you play: nothing to prepare."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MP_BuildStructure",
+      "tip": {"fr": "Rejoins la partie d'un autre joueur et demande-lui l'autorisation de construire : il doit te la donner.", "en": "Join another player's game and ask for permission to build: they have to grant it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-survivalists-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-survivalists-trophy-guide/"}
+      ]
     }
   ]
 }
