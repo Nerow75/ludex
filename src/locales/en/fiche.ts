@@ -395,6 +395,7 @@ export default {
     goalRemove: "Delete the goal",
     goalRemoveLabel: (name: string) => `Delete the goal "${name}"`,
     manualList: (launcher: string) => `${launcher} doesn't share your achievements with Ludex. These come from the game's Steam version: tick the ones you've done`,
+    manualConsole: "This game isn't on Steam. These are the trophies of its console version: tick the ones you've done",
     manualSteam: "Steam doesn't have your progress on this PC yet. Tick what you've done, or launch the game once: Steam will take over",
     manualNone: "No known achievement list for this game. Add your own goals and tick them as you go",
     outlook: {

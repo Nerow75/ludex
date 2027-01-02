@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Achievement, AchievementTips } from "./api";
-import { completionHours, isSecret, progressOf, remaining, shown, tipSources, todoCount, withTips } from "./guide";
+import { completionHours, isConsole, isSecret, progressOf, remaining, shown, tipSources, todoCount, withTips } from "./guide";
 
 function ach(apiName: string, unlocked: boolean, globalPercent: number | null, hidden = false): Achievement {
   return {
@@ -79,5 +79,11 @@ describe("guide 100 %", () => {
     expect(tipSources({ checked: "2026-12-27", tips: { A: tip("Zed", "Alpha"), B: tip("Zed", "Beta") } })).toEqual(["Zed", "Alpha", "Beta"]);
     expect(tipSources({ checked: "2026-12-27", tips: { CACHE: { ...tip(), tip: null, missable: true } } })).toEqual([]);
     expect(tipSources(null)).toEqual([]);
+  });
+});
+
+describe("isConsole", () => {
+  it("reconnaît un trophée d'un jeu absent de Steam, pas un succès Steam ni un objectif", () => {
+    expect(["GTAVI_01", "RARE", "ludex:0011"].map((name) => isConsole(ach(name, false, null)))).toEqual([true, false, false]);
   });
 });

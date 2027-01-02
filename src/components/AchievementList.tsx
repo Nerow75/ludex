@@ -26,7 +26,7 @@ import {
   type HelpTarget,
 } from "../lib/api";
 import { formatDate, formatPercent } from "../lib/format";
-import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isGoal, progressOf, shown, tipSources, todoCount, withTips, type GuideMode } from "../lib/guide";
+import { completionHours, GOAL_MAX, GUIDE_MODE_KEY, GUIDE_MODES, isConsole, isGoal, progressOf, shown, tipSources, todoCount, withTips, type GuideMode } from "../lib/guide";
 import { t } from "../lib/i18n";
 import { guidesFor } from "../lib/playerGuides";
 import { remember, remembered } from "../lib/library";
@@ -255,7 +255,7 @@ export function AchievementList({ game, expanded = false, onHunt, map, onMap }: 
   const ready = load.state === "ready";
   const empty = ready && list.length > 0 && rows.length === 0 ? (mode === "todo" ? text.noTodo : text.done) : null;
   const listed = list.some((a) => !isGoal(a));
-  const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
+  const origin = !expanded || !manual || !ready ? null : !listed ? text.manualNone : list.some(isConsole) ? text.manualConsole : game.platform === "steam" ? text.manualSteam : text.manualList(PLATFORM_LABEL[game.platform]);
   const sources = tipSources(tips);
   const tipNote = !ready || !listed || p.left === 0 ? null : sources.length > 0 ? text.tipsBy(sources) : text.tipsNone;
   const mapOf = (a: Achievement): RowMap | undefined => {

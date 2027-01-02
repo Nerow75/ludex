@@ -397,6 +397,7 @@ export default {
     goalRemove: "Supprimer l'objectif",
     goalRemoveLabel: (name: string) => `Supprimer l'objectif « ${name} »`,
     manualList: (launcher: string) => `${launcher} ne donne pas tes succès à Ludex. Voici ceux de la version Steam du jeu : coche ceux que tu as faits`,
+    manualConsole: "Ce jeu n'est pas sur Steam. Voici les trophées de sa version console : coche ceux que tu as faits",
     manualSteam: "Steam n'a pas encore ta progression sur ce PC. Coche ce que tu as fait, ou lance le jeu une fois : Steam prendra le relais",
     manualNone: "Aucune liste de succès connue pour ce jeu. Ajoute tes propres objectifs et coche-les au fur et à mesure",
     outlook: {

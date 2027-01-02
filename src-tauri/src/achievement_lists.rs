@@ -1,7 +1,7 @@
 use crate::achievement_guides::{api_name_ok, appid_of};
 use crate::achievement_marks::GOAL_PREFIX;
 use crate::library::manual::clean_text;
-use crate::library::{Achievement, AchievementStore, Game};
+use crate::library::{Achievement, AchievementStore, Game, Platform, vi_builds};
 use crate::steam_owned::Failure;
 use crate::{diagnostic, lock};
 use serde::{Deserialize, Serialize};
@@ -20,6 +20,50 @@ const MAX_NAME: usize = 120;
 const MAX_DESCRIPTION: usize = 400;
 const MAX_ITEMS: usize = 2000;
 const MAX_CACHED_GAMES: usize = 2000;
+
+/// GTA VI n'est pas sur Steam : numéro réservé, qu'aucun jeu de Steam ne porte.
+pub const GTA_VI: u32 = 6;
+
+/// Jeux absents de Steam : la liste est écrite par Ludex et embarquée, rien n'est demandé au réseau.
+const BUNDLED: &[(u32, &str)] = &[(GTA_VI, include_str!("achievement_lists/6.json"))];
+
+#[derive(Deserialize)]
+struct Text {
+    fr: String,
+    en: String,
+}
+
+impl Text {
+    fn read(self) -> String {
+        if crate::i18n::french() { self.fr } else { self.en }
+    }
+}
+
+#[derive(Deserialize)]
+struct Written {
+    key: String,
+    #[serde(default)]
+    hidden: bool,
+    name: Text,
+    description: Text,
+}
+
+#[derive(Deserialize)]
+struct Bundle {
+    items: Vec<Written>,
+}
+
+fn bundled(appid: u32) -> Option<Vec<Item>> {
+    let (_, raw) = BUNDLED.iter().find(|(id, _)| *id == appid)?;
+    let bundle: Bundle = serde_json::from_str(raw).ok()?;
+    Some(
+        bundle
+            .items
+            .into_iter()
+            .map(|w| Item { key: w.key, name: w.name.read(), description: Some(w.description.read()), icon: None, icon_gray: None, hidden: w.hidden, percent: None })
+            .collect(),
+    )
+}
 
 fn now() -> u64 {
     SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs())
@@ -196,15 +240,25 @@ pub fn get() -> Option<&'static Lists> {
     STATE.get()
 }
 
+/// Numéro de la liste d'un jeu : son appid Steam, sauf pour GTA VI.
 pub fn source_of(game: &Game) -> Option<u32> {
+    if game.platform == Platform::Other && (game.platform_id == vi_builds::ID || game.title == vi_builds::TITLE) {
+        return Some(GTA_VI);
+    }
     if game.emulation.is_some() || game.is_tool { None } else { appid_of(game) }
 }
 
 pub fn known(appid: u32) -> Vec<Item> {
+    if let Some(items) = bundled(appid) {
+        return items;
+    }
     get().and_then(|s| lock(&s.cache).ok().map(|c| c.items(appid).to_vec())).unwrap_or_default()
 }
 
 pub fn read(appid: u32) -> Result<Vec<Item>, String> {
+    if let Some(items) = bundled(appid) {
+        return Ok(items);
+    }
     let Some(lists) = get() else { return Ok(Vec::new()) };
     let lang = crate::i18n::steam_language();
     let _guard = lists.fetching.lock().unwrap_or_else(|e| e.into_inner());
@@ -245,6 +299,18 @@ mod tests {
         assert_eq!(items[0].percent, Some(38.4));
         assert_eq!((items[1].name.as_str(), items[1].percent, items[1].hidden), ("Un secret", Some(3.1), true));
         assert_eq!((items[2].name.as_str(), items[2].percent), ("AchBare", None), "sans nom, la clé sert ; pourcentage hors bornes écarté");
+    }
+
+    #[test]
+    fn gta_vi_a_sa_liste_sans_appid_steam() {
+        let game = |platform, id: &str, title: &str| Game::new(platform, id, title, crate::library::Launch::Exec { path: "jeu.exe".into(), args: Vec::new() });
+        assert_eq!(source_of(&game(Platform::Other, vi_builds::ID, "Autre nom")), Some(GTA_VI));
+        assert_eq!(source_of(&game(Platform::Other, "abc", vi_builds::TITLE)), Some(GTA_VI), "ajouté à la main");
+        assert_ne!(source_of(&game(Platform::Other, "abc", "Un autre jeu")), Some(GTA_VI));
+        let items = read(GTA_VI).unwrap();
+        assert_eq!((items.len(), items.iter().filter(|i| i.hidden).count()), (55, 28));
+        assert_eq!(dedup(items.clone().into_iter()), items, "clés uniques, textes déjà propres");
+        assert_eq!(items[1].view(GTA_VI, false, false).name, "", "trophée caché");
     }
 
     #[test]
