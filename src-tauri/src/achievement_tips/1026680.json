@@ -1,6 +1,6 @@
 {
   "appid": 1026680,
-  "game": "Final Fantasy VIII Remastered",
+  "game": "FINAL FANTASY VIII - REMASTERED",
   "checked": "2027-01-02",
   "hidden": {
     "NEW_ACHIEVEMENT_1_23": {"fr": "Minotaure annihilé", "en": "Omega Destroyed"}
@@ -23,6 +23,14 @@
       ]
     },
     {
+      "achievement": "NEW_ACHIEVEMENT_1_2",
+      "tip": {"fr": "Automatique au tout début de l'histoire : bats-le dans la caverne de feu et il te rejoint. Impossible à rater.", "en": "Automatic at the very start of the story: beat him in the Fire Cavern and he joins you. Cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8927-final-fantasy-viii-gf-guide-locations-to-get-every-guardian-force-summon-missable-gfs-abilities-and-more"}
+      ]
+    },
+    {
       "achievement": "NEW_ACHIEVEMENT_1_3",
       "tip": {"fr": "Elle se vole à un boss avec la commande qui sert à voler la magie. Si tu l'oublies, une seconde chance existe dans le dernier donjon.", "en": "You draw it from a boss, with the Draw command. If you forget, there is a second chance in the final dungeon."},
       "spoiler": {"fr": "Vole-la au boss volant en haut de la tour de Dollet, pendant l'examen. Sinon, au boss Tri-Point (nom anglais) du dernier donjon.", "en": "Draw it from the flying boss at the top of the Dollet tower, during the exam. Otherwise, from the Tri-Point boss in the final dungeon."},
@@ -37,6 +45,22 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8930-final-fantasy-viii-weapons-guide-weapons-monthly-magazine-locations-ultimate-weapons-and-upgrade-materials"},
         {"name": "VGKami", "url": "https://vgkami.com/final-fantasy-viii-complete-weapons-list/"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_6",
+      "tip": {"fr": "Prends tes premières cartes auprès d'un élève à l'étage de l'université de Balamb, près de l'ascenseur, puis défie n'importe qui.", "en": "Get your first cards from a student on the second floor of Balamb Garden, near the lift, then challenge anyone."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8936-final-fantasy-viii-triple-triad-guide-rare-card-locations-queen-of-cards-card-club-quest"}
+      ]
+    },
+    {
+      "achievement": "NEW_ACHIEVEMENT_1_7",
+      "tip": {"fr": "Une fois au SeeD, la paie tombe toute seule pendant que tu te déplaces : marche.", "en": "Once you are in SeeD, the pay comes on its own as you travel: just walk."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-VIII/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/8922-final-fantasy-viii-seed-rank-guide-written-test-answers-field-exam-choices-and-grading"}
       ]
     },
     {

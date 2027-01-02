@@ -1,11 +1,108 @@
 {
   "appid": 668580,
   "game": "Atomic Heart",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "overKill": {"fr": "Mission accomplie", "en": "Overkill"}
   },
   "tips": [
+    {
+      "achievement": "killEzhihaWithoutDamage",
+      "missable": true,
+      "tip": {"fr": "Ne tire pas une seule fois : attire-le contre les appareils de l'arène jusqu'à ce que tous soient détruits. Si un coup part trop tôt, recharge ta sauvegarde.", "en": "Never fire a shot: lure it into the devices of the arena until all of them are destroyed. If you shoot too soon, reload your save."},
+      "spoiler": {"fr": "Ces appareils sortent du sol avec le choc électrique du gant. C'est le boss qui doit les casser, pas toi.", "en": "The devices rise from the ground with the glove's electric shock. The boss has to break them, not you."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443429/article/atomic-heart-how-to-reach-the-exhibition-beat-the-hog-7-hedgie-boss-brave-new-world-quest-guide/"}
+      ]
+    },
+    {
+      "achievement": "killEziha",
+      "tip": {"fr": "Impossible à rater, c'est le premier grand boss du monde ouvert. Esquive, puis tire sur son point rouge dès qu'il s'arrête.", "en": "Cannot be missed, it is the first big boss of the open world. Dodge, then shoot its red spot as soon as it stops."},
+      "spoiler": {"fr": "Il t'attend au centre de l'Arène, devant l'entrée de l'Exposition (VDNH).", "en": "It waits in the middle of the Arena, in front of the way into the Exhibition (VDNH)."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443429/article/atomic-heart-how-to-reach-the-exhibition-beat-the-hog-7-hedgie-boss-brave-new-world-quest-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "killIvy",
+      "tip": {"fr": "C'est un boss de l'histoire, tu le croises forcément.", "en": "It is a story boss, you will meet it anyway."},
+      "spoiler": {"fr": "Il est dans l'Exposition (VDNH), sous la grande baleine. On y arrive par une porte du troisième étage.", "en": "It is in the Exhibition (VDNH), under the big whale. A third floor door leads there."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/448005/article/atomic-heart-how-to-complete-the-exhibition-all-tereshkova-part-locations/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "killNatasha",
+      "tip": {"fr": "C'est un boss de l'histoire, tu le croises forcément.", "en": "It is a story boss, you will meet it anyway."},
+      "spoiler": {"fr": "Le combat a lieu dans le théâtre.", "en": "The fight takes place in the theater."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/444223/article/atomic-heart-how-to-complete-testing-ground-12-puzzle-solutions-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"}
+      ]
+    },
+    {
+      "achievement": "playthroughVavilov",
+      "tip": {"fr": "Automatique : c'est la fin du premier grand lieu de l'histoire.", "en": "Automatic: it is the end of the first big place of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443427/article/atomic-heart-how-to-get-to-lesnaya-station-train-ticket-location-guide/"}
+      ]
+    },
+    {
+      "achievement": "playthroughLesnaya",
+      "tip": {"fr": "Il faut d'abord ouvrir le portail du village, puis trouver un billet de train. Les deux font partie de l'histoire.", "en": "First open the village gate, then find a train ticket. Both are part of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/443427/article/atomic-heart-how-to-get-to-lesnaya-station-train-ticket-location-guide/"}
+      ]
+    },
+    {
+      "achievement": "playthroughVDNH",
+      "tip": {"fr": "Automatique : ce lieu fait partie de l'histoire.", "en": "Automatic: this place is part of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "playthroughTheater",
+      "tip": {"fr": "Automatique : ce lieu fait partie de l'histoire.", "en": "Automatic: this place is part of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "playthroughHospital",
+      "tip": {"fr": "Automatique : ce lieu fait partie de l'histoire.", "en": "Automatic: this place is part of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "playthroughPavlov",
+      "tip": {"fr": "Automatique : ce lieu fait partie de l'histoire.", "en": "Automatic: this place is part of the story."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-guide-how-to-unlock-all-trophies-and-achievements"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/atomic-heart-all-collectible-locations"}
+      ]
+    },
+    {
+      "achievement": "collectAllWeapons",
+      "tip": {"fr": "Presque toutes les armes viennent de plans rangés dans des coffres. Fouille les salles de repos dès le complexe Vavilov, puis fabrique chaque arme.", "en": "Nearly all weapons come from blueprints kept in chests. Search the break rooms from the Vavilov Complex on, then craft each weapon."},
+      "spoiler": {"fr": "Le plan du Dominator, lui, vient de Mamie Zina.", "en": "The Dominator blueprint comes from Granny Zina."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/atomic-heart-all-weapons-locations-and-how-to-upgrade-all-of-them"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/448017/article/atomic-heart-how-to-unlock-blueprints-all-blueprint-locations-guide/"}
+      ]
+    },
     {
       "achievement": "researchHelloPhone",
       "missable": true,

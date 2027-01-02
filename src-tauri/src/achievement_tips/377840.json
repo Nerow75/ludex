@@ -1,9 +1,20 @@
 {
   "appid": 377840,
-  "game": "Final Fantasy IX",
-  "checked": "2027-01-01",
+  "game": "FINAL FANTASY IX",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
+    {
+      "achievement": "CgkIgrPmjcATEAIQEQ",
+      "missable": true,
+      "tip": {"fr": "N'en laisse passer aucune : achète son lot à chaque rencontre, sinon la récompense finale est perdue. Plusieurs lieux ne se revisitent pas.", "en": "Skip none of them: buy the bundle at every meeting, or the final reward is lost. Several places cannot be visited again."},
+      "spoiler": {"fr": "Huit rencontres. La dernière est au disque 4, dans le clocher d'Alexandrie, pour 5 555 gils.", "en": "Eight meetings. The last is on disc 4, in the steeple in Alexandria, for 5,555 gil."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stiltzkin.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_14.html"}
+      ]
+    },
     {
       "achievement": "CgkIgrPmjcATEAIQFw",
       "tip": {"fr": "Finis d'abord la chasse aux trésors du chocobo. Ensuite, le refuge des chocobos te lance sur les plages : arrête-toi sur chacune et appuie sur le bouton d'action.", "en": "First finish the chocobo treasure hunt. Then the chocobo haven sends you to the beaches: stop on each one and press the action button."},
@@ -31,6 +42,15 @@
       ]
     },
     {
+      "achievement": "CgkIgrPmjcATEAIQGg",
+      "tip": {"fr": "Il fait partie de la quête de la Mog-Poste : porte les lettres de Mog en Mog jusqu'au bout.", "en": "It is part of the Mognet Central quest: carry the letters from Moogle to Moogle until the end."},
+      "spoiler": {"fr": "Après la dernière lettre, parle à Ruby dans le petit théâtre d'Alexandrie.", "en": "After the last letter, talk to Ruby in the mini-theatre in Alexandria."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-mognet.html"}
+      ]
+    },
+    {
       "achievement": "CgkIgrPmjcATEAIQHw",
       "tip": {"fr": "Il apparaît au hasard dans les forêts de la carte du monde, et pose seize questions en tout. Aucune ne se rate : reviens quand tu veux, réponses en main.", "en": "It shows up at random in the forests of the world map, and asks sixteen questions in all. None can be missed: come back any time, answers at hand."},
       "sources": [
@@ -44,6 +64,127 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10877-final-fantasy-ix-chocobo-guide-hot-cold-abilities-colors-and-how-to-reach-lagoon-air-garden-paradise"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQIg",
+      "missable": true,
+      "tip": {"fr": "Il faut trois cafés rares à rapporter au vieil homme qui vit au pied de la montagne près de Dali. Termine avant la fin du disque 3.", "en": "You need three rare coffees for the old man living at the foot of the mountain near Dali. Finish before the end of disc 3."},
+      "spoiler": {"fr": "Le premier est caché dans la végétation au pied de la porte Sud, le deuxième à gauche dans la cuisine d'Eiko, le troisième chez le maire de Dali, derrière le moulin, au disque 3.", "en": "The first is hidden in the greenery at the foot of South Gate, the second on the left side of Eiko's kitchen, the third at the mayor's in Dali, behind the windmill, on disc 3."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Rare-Coffees.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part-six.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_9.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_10.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQIw",
+      "tip": {"fr": "Chaque Stellazzio rendu donne une récompense, et il y en a treize : dix suffisent, tu peux donc en oublier trois.", "en": "Every Stellazzio you hand in gives one reward, and there are thirteen: ten are enough, so you can miss three."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-stellazzio.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQJA",
+      "tip": {"fr": "C'est la toute dernière récompense de la reine Stella : il faut lui rapporter les treize Stellazzio.", "en": "It is Queen Stella's very last reward: bring her all thirteen Stellazzio."},
+      "spoiler": {"fr": "Le treizième n'apparaît qu'une fois les douze autres rendus, au même endroit que celui du Scorpion : en anglais : Quan's Dwelling, à l'étage du bas.", "en": "The thirteenth only appears once the other twelve are handed in, in the same place as Scorpio: Quan's Dwelling, on the lower level."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-stellazzio.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQKQ",
+      "tip": {"fr": "Le duel d'épée du tout début se rejoue autant de fois que tu veux. Recommence jusqu'à un score élevé avant de continuer.", "en": "The sword duel at the very start can be replayed as often as you like. Repeat it until you get a high score before moving on."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part-one.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQKg",
+      "missable": true,
+      "tip": {"fr": "Tu as douze minutes. Un gros monstre arrive à mi-parcours dans le quartier des affaires : c'est là que tout se joue.", "en": "You have twelve minutes. A big monster shows up partway through in the Business District: that is where it is decided."},
+      "spoiler": {"fr": "Les points comptent pour chaque participant. Pour que Bibi l'emporte, laisse Djidane et Freyja tomber K.-O. face à ce monstre, qui arrive quand il reste un peu plus de quatre minutes.", "en": "Points count for each fighter. To let Vivi win, have Zidane and Freya knocked out against that monster, who shows up with a little over four minutes left."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part-five.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQLQ",
+      "tip": {"fr": "Frappe la paroi du chantier à la pioche dans la route des fossiles. C'est long, le hasard décide : continue jusqu'à ce qu'elle sorte.", "en": "Strike the rock wall with the pickaxe at the dig site in Fossil Roo. It is slow and down to luck: keep going until it drops."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_74.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQLg",
+      "tip": {"fr": "Il est coincé au chantier de fouilles. Frappe la paroi plusieurs fois au même endroit.", "en": "He is stuck at the dig site. Hit the wall several times in the same spot."},
+      "spoiler": {"fr": "Cherche du côté gauche, au niveau supérieur.", "en": "Look on the left side, on the upper level."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_74.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQLw",
+      "missable": true,
+      "tip": {"fr": "Une course contre Hippaul, à Alexandrie, au début du disque 3 seulement. Alterne deux boutons le plus vite possible : il accélère à chaque victoire.", "en": "A race against Hippaul in Alexandria, only at the start of disc 3. Alternate two buttons as fast as you can: he speeds up after every win."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_10.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQTQ",
+      "missable": true,
+      "tip": {"fr": "Il n'y a que quatre occasions dans toute la partie. La première est dès l'ouverture : il faut un score parfait au duel d'épée.", "en": "There are only four chances in the whole game. The first is right at the start: you need a perfect score in the sword duel."},
+      "spoiler": {"fr": "Les suivantes : la statue du chemin de montagne (en anglais : Conde Petie Mountain Path), en y posant les quatre pierres de couleur, et Stiltzkin à Alexandrie au disque 4. La dernière vient d'un des gentils monstres.", "en": "The next ones: the statue on the Conde Petie Mountain Path, once the four coloured stones are in place, and Stiltzkin in Alexandria on disc 4. The last comes from one of the friendly monsters."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part-one.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_66.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_14.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQTw",
+      "tip": {"fr": "Elle est cachée au début du dernier grand lieu, Memoria. Fouille avant le premier gardien.", "en": "It is hidden early in the last big area, Memoria. Search before the first guardian."},
+      "spoiler": {"fr": "Dans les ruines aux vitraux, entre sur le petit balcon près du sommet, juste avant le long pont courbe.", "en": "In the ruins with ornate windows, step onto the small balcony near the top, just before the long curved bridge."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_39.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQUA",
+      "tip": {"fr": "Elles sont cachées à Memoria. Fouille les bords des escaliers avant chaque gardien.", "en": "They are hidden in Memoria. Search the edges of the stairs before each guardian."},
+      "spoiler": {"fr": "Sur la plateforme basse, à gauche, devant l'œil géant dans le ciel.", "en": "On the left side of the lower platform, before the giant eye in the sky."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_39.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQUQ",
+      "tip": {"fr": "Elle est cachée à Memoria, à peu près à mi-chemin.", "en": "It is hidden in Memoria, about halfway through."},
+      "spoiler": {"fr": "Dans la salle qui suit le combat contre Merilith, à gauche de la pierre tombale.", "en": "In the room after the fight against Maliris, on the left side of the gravestone."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_39.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQUg",
+      "tip": {"fr": "Elle est cachée à Memoria, vers la fin. Regarde de chaque côté en haut des échelles.", "en": "It is hidden in Memoria, near the end. Look on both sides at the top of the ladders."},
+      "spoiler": {"fr": "En haut de la première échelle, à gauche, avant le combat contre Kaozium.", "en": "At the top of the first ladder, on the left, before the fight against Lich."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part_39.html"}
       ]
     },
     {
@@ -89,6 +230,24 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/10878-final-fantasy-ix-mountain-cracks-dive-spots-healing-beaches-locations-treasures"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQWQ",
+      "tip": {"fr": "Le coloroscope est dans la chambre de l'auberge de Dali, à gauche. Il coûte 10 gils et le résultat est au hasard : recommence.", "en": "The color fortune machine is in the inn bedroom in Dali, on the left. It costs 10 gil and the result is random: keep trying."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part-four.html"}
+      ]
+    },
+    {
+      "achievement": "CgkIgrPmjcATEAIQWg",
+      "missable": true,
+      "tip": {"fr": "Quand la foule te demande par où fuir, chaque réponse compte.", "en": "When the crowd asks which way to run, every answer counts."},
+      "spoiler": {"fr": "Réponses, dans l'ordre : à droite, à gauche, le pont à droite, puis dis que vous n'êtes pas encore à l'abri.", "en": "Answers, in order: right, left, cross the bridge to the right, then say you are not safe yet."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-IX/Achievements-and-Trophies/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2016/04/final-fantasy-ix-walkthrough-part.html"}
       ]
     }
   ]

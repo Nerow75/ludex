@@ -1,7 +1,7 @@
 {
   "appid": 2515020,
-  "game": "Final Fantasy XVI",
-  "checked": "2026-12-27",
+  "game": "FINAL FANTASY XVI",
+  "checked": "2027-01-02",
   "hidden": {
     "1000": {"fr": "Toute une histoire", "en": "The Chronicler"},
     "1001": {"fr": "Un souvenir d'antan", "en": "Awoken"},
@@ -197,6 +197,48 @@
       ]
     },
     {
+      "achievement": "1020",
+      "tip": {"fr": "La contre-attaque part quand cette compétence arrête un projectile ou un sort : cherche un ennemi qui attaque de loin.", "en": "The counter triggers when this ability stops a projectile or a spell: look for an enemy that attacks from afar."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-all-eikons-and-best-eikon-abilities"}
+      ]
+    },
+    {
+      "achievement": "1021",
+      "tip": {"fr": "Cette compétence attire un petit ennemi vers toi, même en l'air. Affaiblis-le d'abord au sol, puis achève-le avant de retomber.", "en": "This ability pulls a small enemy to you, even in midair. Weaken it on the ground first, then finish it before you land."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-all-eikons-and-best-eikon-abilities"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1022",
+      "tip": {"fr": "Les trois sont des compétences de Garuda. Saute, puis enchaîne-les sans toucher le sol : chacune doit atteindre sa cible.", "en": "All three are Garuda abilities. Jump, then chain them without touching the ground: each one must hit its target."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1023",
+      "tip": {"fr": "Lance d'abord les boules sur l'ennemi, puis frappe-le : chaque coup en fait éclater. Ça vient en jouant.", "en": "Fire the balls at the enemy first, then hit it: each blow sets some off. It comes as you play."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-all-eikons-and-best-eikon-abilities"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1024",
+      "tip": {"fr": "C'est l'ennemi qui doit toucher la boule de foudre, pas toi. Choisis un adversaire qui attaque souvent et laisse-le frapper.", "en": "The enemy has to hit the ball of lightning, not you. Pick one that attacks often and let it strike."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-all-eikons-and-best-eikon-abilities"}
+      ]
+    },
+    {
       "achievement": "1025",
       "tip": {"fr": "Garde le blocage de Titan et laisse l'ennemi frapper : dix coups arrêtés au total suffisent.", "en": "Hold Titan's block and let the enemy hit you: ten blocked hits in total are enough."},
       "sources": [
@@ -302,8 +344,35 @@
       ]
     },
     {
+      "achievement": "1041",
+      "tip": {"fr": "Lis les indices de chaque avis de recherche et regarde souvent le tableau : de nouvelles cibles arrivent jusqu'à la fin du jeu.", "en": "Read the clues on each bounty and check the board often: new targets keep coming until the end of the game."},
+      "spoiler": {"fr": "Il faut vaincre toutes les cibles d'élite, sans exception.", "en": "You have to defeat every notorious mark, without exception."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14425-final-fantasy-xvi-hunt-locations-all-ff16-notorious-mark-hunt-targets-rewards"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1042",
+      "tip": {"fr": "C'est un défi de combat facultatif, caché dans le monde. Un seul suffit, n'importe lequel.", "en": "It is an optional combat challenge hidden in the world. Just one is enough, any of them."},
+      "spoiler": {"fr": "Examine un chronolithe et termine son épreuve.", "en": "Examine a chronolith and finish its trial."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "1043",
       "tip": {"fr": "Seuls comptent les objets affichés au mur dans la chambre de Clive. Beaucoup viennent de quêtes secondaires.", "en": "Only the items shown on the wall in Clive's chambers count. Many of them come from side quests."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1013",
+      "tip": {"fr": "Les armes et les pièces d'armure comptent, qu'elles soient fabriquées ou améliorées. Passe à la forge quand tu as de nouveaux matériaux.", "en": "Weapons and armour both count, whether crafted or upgraded. Stop by the smith when you have new materials."},
       "sources": [
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
@@ -334,12 +403,38 @@
       ]
     },
     {
+      "achievement": "1044",
+      "tip": {"fr": "La réputation vient surtout des quêtes secondaires et des chasses : fais-les au fur et à mesure, et passe réclamer chaque récompense.", "en": "Renown mostly comes from side quests and hunts: do them as you go, and come back to claim each reward."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-renown-ff16/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
+      "achievement": "1045",
+      "tip": {"fr": "Approche-toi de ton chien, face à lui, et utilise la commande qui s'affiche. Cinq fois suffisent, tout de suite si tu veux.", "en": "Walk up to your dog, face him, and use the prompt that appears. Five times are enough, right away if you like."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/pet-torgal-dog-ff16/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
+      ]
+    },
+    {
       "achievement": "1047",
       "tip": {"fr": "C'est la récompense d'une quête secondaire marquée d'un signe +. Fais-la dès qu'elle apparaît : tu te déplaceras bien plus vite.", "en": "It is the reward for a side quest marked with a + sign. Do it as soon as it shows up: you will travel much faster."},
       "spoiler": {"fr": "La quête s'appelle « The White-Winged Wonder » en anglais.", "en": "The quest is The White-Winged Wonder."},
       "sources": [
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/final-fantasy-16-how-to-get-a-chocobo-when-you-ride-alone-trophy-guide"}
+      ]
+    },
+    {
+      "achievement": "1035",
+      "tip": {"fr": "Commence par activer tous les obélisques, puis ouvre chaque carte et cherche les zones encore pâles.", "en": "Start by activating every obelisk, then open each map and look for areas that are still faded."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"}
       ]
     },
     {
@@ -357,6 +452,31 @@
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/final-fantasy-16-xvi-trophy-list-ff16/"}
+      ]
+    },
+    {
+      "achievement": "2002",
+      "tip": {"fr": "Automatique à la fin de l'extension, impossible à rater.", "en": "Automatic at the end of the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-echoes-of-the-fallen-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "2000",
+      "tip": {"fr": "Il faut être tout près de la fin du jeu, avec deux quêtes secondaires terminées.", "en": "You must be very close to the end of the game, with two side quests finished."},
+      "spoiler": {"fr": "Ces deux quêtes, en anglais : « Where There's a Will » et « Priceless ». Parle ensuite à la marchande du repaire.", "en": "The two quests are Where There's a Will and Priceless. Then talk to the merchant at the Hideaway."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/15216-youll-need-to-be-at-the-endgame-to-access-the-final-fantasy-xvi-echoes-of-the-fallen-dlc-story-quests"}
+      ]
+    },
+    {
+      "achievement": "2001",
+      "tip": {"fr": "Automatique pendant l'extension, impossible à rater.", "en": "Automatic during the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-echoes-of-the-fallen-walkthrough"}
       ]
     },
     {
@@ -384,11 +504,68 @@
       ]
     },
     {
+      "achievement": "3000",
+      "tip": {"fr": "Il faut être tout près de la fin du jeu, avec deux quêtes secondaires terminées.", "en": "You must be very close to the end of the game, with two side quests finished."},
+      "spoiler": {"fr": "Ces deux quêtes, en anglais : « Where There's a Will » et « Priceless ». Lis ensuite la lettre sur la table de lecture de Clive.", "en": "The two quests are Where There's a Will and Priceless. Then read the letter on Clive's reading table."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-the-rising-tide-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "3001",
+      "tip": {"fr": "Automatique pendant l'extension, impossible à rater.", "en": "Automatic during the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-the-rising-tide-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "3002",
+      "tip": {"fr": "Automatique pendant l'extension, impossible à rater.", "en": "Automatic during the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-the-rising-tide-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "3003",
+      "tip": {"fr": "Automatique pendant l'extension, impossible à rater.", "en": "Automatic during the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-the-rising-tide-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "3004",
+      "tip": {"fr": "Automatique à la fin de l'extension, impossible à rater.", "en": "Automatic at the end of the expansion, cannot be missed."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-the-rising-tide-walkthrough"}
+      ]
+    },
+    {
       "achievement": "3005",
       "tip": {"fr": "Ce mode n'existe qu'en Nouvelle partie +, après une première fin du jeu.", "en": "This mode only exists in New Game +, after finishing the game once."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/final-fantasy-16-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum"},
         {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"}
+      ]
+    },
+    {
+      "achievement": "3010",
+      "tip": {"fr": "Ce sont les quêtes secondaires de la région ajoutée par l'extension. Parle à ses habitants entre deux donjons de l'histoire.", "en": "These are the side quests of the region the expansion adds. Talk to its people between story dungeons."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Achievements-and-Trophies/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/14424-final-fantasy-xvi-quest-guide-all-side-quests-how-to-complete-them-including-the-rising-tide"}
+      ]
+    },
+    {
+      "achievement": "3011",
+      "tip": {"fr": "C'est une épreuve de chronolithe, dans la région ajoutée par l'extension.", "en": "It is a chronolith trial, in the region the expansion adds."},
+      "sources": [
+        {"name": "Jegged", "url": "https://jegged.com/Games/Final-Fantasy-XVI/Chronoliths/Trial-by-Water.html"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/496160/article/final-fantasy-16-the-rising-tide-where-to-find-the-leviathan-chronolith-trial-by-water-location/"}
       ]
     }
   ]

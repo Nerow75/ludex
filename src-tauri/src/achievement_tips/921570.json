@@ -1,0 +1,141 @@
+{
+  "appid": 921570,
+  "game": "OCTOPATH TRAVELER",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACHIEVEMENT_033",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : Western Stillsnow Wilds.", "en": "Area to explore: Western Stillsnow Wilds."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_034",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : Western Noblecourt Flats.", "en": "Area to explore: Western Noblecourt Flats."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_035",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : Moonstruck Coast.", "en": "Area to explore: Moonstruck Coast."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_036",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : North Stonegard Pass.", "en": "Area to explore: North Stonegard Pass."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_037",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : Northern Wellspring Sands.", "en": "Area to explore: Northern Wellspring Sands."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_038",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : East Saintsbridge Traverse.", "en": "Area to explore: East Saintsbridge Traverse."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_039",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : East Victors Hollow Trail.", "en": "Area to explore: East Victors Hollow Trail."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_040",
+      "tip": {"fr": "Ce métier s'obtient dans un sanctuaire. Surveille l'icône à colonnes sur la petite carte.", "en": "This job comes from a shrine. Watch for the pillar icon on the minimap."},
+      "spoiler": {"fr": "Zone à explorer, en anglais : South Quarrycrest Pass.", "en": "Area to explore: South Quarrycrest Pass."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_041",
+      "tip": {"fr": "Ce métier avancé est gardé par un boss difficile : viens au niveau 50 au moins.", "en": "This advanced job is guarded by a tough boss: come at level 50 at least."},
+      "spoiler": {"fr": "Zone du sanctuaire, en anglais : West Everhold Pass.", "en": "Shrine area: West Everhold Pass."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_042",
+      "tip": {"fr": "Ce métier avancé est gardé par un boss difficile : viens au niveau 50 au moins.", "en": "This advanced job is guarded by a tough boss: come at level 50 at least."},
+      "spoiler": {"fr": "Zone du sanctuaire, en anglais : Wispermill Flats.", "en": "Shrine area: Wispermill Flats."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_043",
+      "tip": {"fr": "Ce métier avancé est gardé par un boss difficile : viens au niveau 50 au moins.", "en": "This advanced job is guarded by a tough boss: come at level 50 at least."},
+      "spoiler": {"fr": "Zone du sanctuaire, en anglais : North Riverford Traverse.", "en": "Shrine area: North Riverford Traverse."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_044",
+      "tip": {"fr": "Ce métier avancé est gardé par un boss difficile : viens au niveau 50 au moins.", "en": "This advanced job is guarded by a tough boss: come at level 50 at least."},
+      "spoiler": {"fr": "Zone du sanctuaire, en anglais : East Duskbarrow Trail.", "en": "Shrine area: East Duskbarrow Trail."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156897/article/octopath-traveler-how-to-unlock-8-sub-jobs-4-advanced-jobs-secret-classes-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7477-octopath-traveler-job-shrines-secondary-job-subclass-unlock-locations"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_059",
+      "tip": {"fr": "Il faut avoir fini les huit histoires, puis deux suites de quêtes secondaires.", "en": "You must first finish all eight stories, then two chains of side stories."},
+      "spoiler": {"fr": "Termine les quêtes de Kit, le voyageur croisé au tout début, et celles nommées « Daughter of the Dark God ». L'Impresario du West S'warkii Trail t'ouvre ensuite les ruines de Cornebourg.", "en": "Finish the quests of Kit, the traveler met at the very start, and those named \"Daughter of the Dark God\". The Impresario on the West S'warkii Trail then opens the Ruins of Hornburg."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/156898/article/octopath-traveler-how-to-unlock-the-true-ending-secret-ending-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2022/06/octopath-traveler-walkthrough-side_17.html"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_063",
+      "tip": {"fr": "Elles se débloquent en achetant des aptitudes de combat, et restent acquises quand tu retires le métier : fais tourner les métiers entre les personnages.", "en": "They unlock as you buy battle skills, and stay learned when you remove the job: rotate the jobs between characters."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/157550/article/octopath-traveler-how-to-deal-more-than-9999-damage-advanced-combat-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7479-octopath-traveler-passive-skills-passive-skills-for-all-classes"}
+      ]
+    },
+    {
+      "achievement": "ACHIEVEMENT_068",
+      "tip": {"fr": "Une attaque plafonne à 9 999 sans la quatrième aptitude de soutien du guerrier. Elle reste acquise même en changeant de métier secondaire.", "en": "An attack caps at 9,999 without the warrior's fourth support skill. It stays learned even if you change secondary job."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/157550/article/octopath-traveler-how-to-deal-more-than-9999-damage-advanced-combat-guide/"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/7479-octopath-traveler-passive-skills-passive-skills-for-all-classes"}
+      ]
+    }
+  ]
+}

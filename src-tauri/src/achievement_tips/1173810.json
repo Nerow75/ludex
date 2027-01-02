@@ -1,0 +1,183 @@
+{
+  "appid": 1173810,
+  "game": "FINAL FANTASY V",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Nouveau départ", "en": "Take the First Step"},
+    "scenario_2": {"fr": "Soif de connaître : essence du vent", "en": "Passion- Essence of Wind"},
+    "scenario_3": {"fr": "Dévouement : essence de l'eau", "en": "Devotion- Essence of Water"},
+    "scenario_4": {"fr": "Bravoure : essence du feu", "en": "Courage- Essence of Flame"},
+    "scenario_5": {"fr": "Chocobo noir mythique", "en": "Endangered Creature"},
+    "scenario_6": {"fr": "Vestige d'une ancienne civilisation", "en": "Ancient Relic"},
+    "scenario_7": {"fr": "Espérance : essence de la terre", "en": "Hope- Essence of Earth"},
+    "scenario_8": {"fr": "Vers un autre monde", "en": "Whole New Realm"},
+    "scenario_9": {"fr": "Sentiments confiés", "en": "Entrusted Hearts"},
+    "scenario_10": {"fr": "Passation de pouvoir", "en": "Powers Bequeathed"},
+    "scenario_11": {"fr": "Vers le monde d'origine", "en": "The Return Home"},
+    "scenario_12": {"fr": "Quatre âmes", "en": "Four Hearts Together"}
+  },
+  "tips": [
+    {
+      "achievement": "scenario_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-one.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-one.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-six_15.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-seven.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_5",
+      "tip": {"fr": "Automatique pendant l'histoire : tu as besoin de lui pour voler.", "en": "Automatic during the story: you need it to fly."},
+      "spoiler": {"fr": "Il est dans la forêt au sud de Crescent.", "en": "It is in the forest south of Crescent."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-nine.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-ten.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-eleven.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-twelve.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part_86.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_10",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part_71.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_11",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part_99.html"}
+      ]
+    },
+    {
+      "achievement": "get_sealed_weapon",
+      "tip": {"fr": "Elles se débloquent trois par trois, contre quatre tablettes gardées dans des donjons du dernier monde.", "en": "They unlock three at a time, in exchange for four tablets kept in dungeons of the last world."},
+      "spoiler": {"fr": "Les tablettes sont dans la pyramide de Moore, le temple de l'île, la grande fosse marine et les chutes d'Istory. Rapporte-les au château scellé de Kuza.", "en": "The tablets are in the Pyramid of Moore, the Island Shrine, the Great Sea Trench and Istory Falls. Bring them to the Sealed Castle of Kuza."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-twenty_23.html"}
+      ]
+    },
+    {
+      "achievement": "get_hidden_job",
+      "tip": {"fr": "Il faut un sous-marin et un boss qui t'observe : ne fais absolument rien pendant environ deux minutes et le combat se gagne tout seul.", "en": "You need a submarine and a boss who watches you: do nothing at all for about two minutes and the fight wins itself."},
+      "spoiler": {"fr": "C'est Gogo, au fond de la tour de Walse engloutie. Descends vite, l'air est compté.", "en": "It is Gogo, at the bottom of the sunken Tower of Walse. Go down quickly, your air is limited."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-twenty.html"}
+      ]
+    },
+    {
+      "achievement": "piano_master",
+      "tip": {"fr": "Il y a huit pianos, presque tous dans les pubs. Joue de chacun dès que tu arrives dans une nouvelle ville.", "en": "There are eight pianos, nearly all in pubs. Play each one as soon as you reach a new town."},
+      "spoiler": {"fr": "Tule, Carwen, Karnak, Jachol et Crescent dans le premier monde, Regole (derrière un passage secret du pub) et Moore dans le deuxième, puis le village fantôme (en anglais : Phantom Village).", "en": "Tule, Carwen, Karnak, Jachol and Crescent in the first world, Regole (behind a secret passage in the pub) and Moore in the second, then the Phantom Village."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-two.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-nine.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-three.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-seven.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part_71.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-twenty_72.html"}
+      ]
+    },
+    {
+      "achievement": "job_master_22",
+      "tip": {"fr": "N'oublie pas la classe secrète, qui compte aussi. Elle se trouve dans un lieu facultatif du dernier monde.", "en": "Do not forget the secret job, which counts too. It is found in an optional place of the last world."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2015/09/final-fantasy-v-walkthrough-part-twenty.html"}
+      ]
+    },
+    {
+      "achievement": "level_all_50",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie l'expérience jusqu'à quatre fois. Règle-la au maximum avant de faire monter l'équipe.", "en": "In the config menu, the boost option multiplies experience up to four times. Set it to the maximum before levelling the party."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_500000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    }
+  ]
+}

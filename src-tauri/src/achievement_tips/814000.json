@@ -1,7 +1,7 @@
 {
   "appid": 814000,
   "game": "ONE PIECE ODYSSEY",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Trophy_002": {"fr": "Conquérant des ennemis de défi", "en": "Challenge Enemy Conqueror"},
     "Trophy_003": {"fr": "Chapitre final terminé", "en": "Final Chapter Clear"},
@@ -25,6 +25,22 @@
       "sources": [
         {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/trophy-achievements-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_005",
+      "tip": {"fr": "Tout part de la quête du médiateur Marzin, au chapitre 2. Ensuite, passe voir le tableau de chaque taverne et de chaque bar.", "en": "It all starts with Mediator Marzin's quest in Chapter 2. After that, check the board in every tavern and bar."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-bounty.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_006",
+      "tip": {"fr": "Une fois l'histoire d'un lieu finie, retournes-y : des souvenirs à réparer apparaissent alors sur la carte.", "en": "Once a place's story is over, go back there: memories to mend then show up on the map."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-memory.html"}
       ]
     },
     {
@@ -101,6 +117,22 @@
       ]
     },
     {
+      "achievement": "Trophy_026",
+      "tip": {"fr": "Tout part de la quête du médiateur Marzin, au chapitre 2. Ensuite, passe voir le tableau de chaque taverne et de chaque bar.", "en": "It all starts with Mediator Marzin's quest in Chapter 2. After that, check the board in every tavern and bar."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-bounty.html"}
+      ]
+    },
+    {
+      "achievement": "Trophy_027",
+      "tip": {"fr": "Une fois l'histoire d'un lieu finie, retournes-y : des souvenirs à réparer apparaissent alors sur la carte.", "en": "Once a place's story is over, go back there: memories to mend then show up on the map."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-memory.html"}
+      ]
+    },
+    {
       "achievement": "Trophy_030",
       "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
       "sources": [
@@ -173,6 +205,14 @@
       ]
     },
     {
+      "achievement": "Trophy_040",
+      "tip": {"fr": "Ces attaques de groupe se gagnent en réparant des souvenirs : chacun en donne une aux personnages qui y prennent part.", "en": "You earn these team attacks by mending memories: each one gives one to the characters who take part."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-memory.html"}
+      ]
+    },
+    {
       "achievement": "Trophy_045",
       "tip": {"fr": "Cette compétence arrive au chapitre 4. Joue Robin et ramasse les points marqués d'un rouleau : il y en a beaucoup plus que nécessaire.", "en": "This skill comes in chapter 4. Play as Robin and pick up the spots marked with a scroll: there are far more than you need."},
       "sources": [
@@ -194,6 +234,14 @@
       "sources": [
         {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
         {"name": "NAGuide", "url": "https://www.naguide.com/one-piece-odyssey-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_048",
+      "tip": {"fr": "Un pont coûte des boulons et de la ferraille. Ramasse-les partout : chaque type de pont demande son type de boulon.", "en": "A bridge costs bolts and junk. Pick them up everywhere: each kind of bridge needs its own kind of bolt."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2023/01/one-piece-odyssey-walkthrough-part_24.html"}
       ]
     }
   ]

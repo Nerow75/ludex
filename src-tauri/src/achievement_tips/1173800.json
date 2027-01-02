@@ -1,0 +1,191 @@
+{
+  "appid": 1173800,
+  "game": "FINAL FANTASY IV",
+  "checked": "2027-01-02",
+  "hidden": {
+    "scenario_1": {"fr": "Incendie et résolution", "en": "Inflammatory Decisions"},
+    "scenario_3": {"fr": "Porteur de la lumière", "en": "The Light's Chosen"},
+    "scenario_4": {"fr": "Au-delà de la tristesse", "en": "Overcoming Grief"},
+    "scenario_5": {"fr": "Amour et amitié retrouvés", "en": "Reforged Love"},
+    "scenario_6": {"fr": "Vers le monde souterrain", "en": "To the Depths"},
+    "scenario_7": {"fr": "Pouvoirs éveillés par la furie", "en": "Inflamed Anger"},
+    "scenario_8": {"fr": "Vers la Lune", "en": "To the Moon"},
+    "scenario_9": {"fr": "Second combat", "en": "Rematch"},
+    "scenario_10": {"fr": "Vers la planète bleue", "en": "To the Blue Planet"}
+  },
+  "tips": [
+    {
+      "achievement": "scenario_1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part-one.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part-four_20.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part-six.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part-eight.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part-nine.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_7",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_22.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_8",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_29.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_9",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_55.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_10",
+      "tip": {"fr": "C'est le boss final. Tu ne peux pas le blesser au début : sers-toi d'abord du cristal qu'on vient de te donner.", "en": "This is the final boss. You cannot hurt it at first: use the crystal you were just given."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_62.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_11",
+      "tip": {"fr": "Ramène un objet rare à un collectionneur, puis apporte le métal reçu au forgeron du monde souterrain. L'épée n'est prête qu'un peu plus tard dans l'histoire.", "en": "Bring a rare item to a collector, then take the metal he gives you to the smith of the underworld. The sword is ready only a little later in the story."},
+      "spoiler": {"fr": "La queue de rat est dans la grotte qui mène au pays des invocations. Donne-la dans la grotte au sud de Mythril, où l'on va en aéroglisseur, puis va chez Kokkol, au sud-est du monde souterrain. Reviens après avoir obtenu la baleine lunaire.", "en": "The rat tail is in the cave leading to the Land of Summons. Hand it over in the cave south of Mythril, reached by hovercraft, then see Kokkol, in the south-east of the underworld. Come back once you have the Lunar Whale."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_5.html"}
+      ]
+    },
+    {
+      "achievement": "scenario_12",
+      "tip": {"fr": "La queue rose est un butin très rare, dans le dernier donjon. Vole des sirènes avec ton ninja (en anglais : Siren) : cet objet fait apparaître à coup sûr le groupe d'ennemis le plus rare du coin.", "en": "The pink tail is a very rare drop in the last dungeon. Steal Sirens with your ninja: that item always summons the rarest enemy group of the area."},
+      "spoiler": {"fr": "Utilise-les au cinquième sous-sol, dans la petite salle près de l'escalier qui descend : tu y croises cinq princesses flans. La queue se range dans les objets clés.", "en": "Use them on the fifth basement, in the small room near the stairs down: you will meet five Flan Princesses. The tail goes into your key items."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12742-final-fantasy-iv.html"}
+      ]
+    },
+    {
+      "achievement": "get_weapon",
+      "tip": {"fr": "Ces armes sont dans le dernier donjon, chacune gardée par un boss. Fouille tous les couloirs de côté : beaucoup passent par des murs cachés.", "en": "These weapons are in the last dungeon, each guarded by a boss. Search every side path: many go through hidden walls."},
+      "spoiler": {"fr": "Murasame au deuxième sous-sol, Ragnarok au cinquième, la lance sacrée (en anglais : Holy Lance) au septième et Masamune au huitième.", "en": "Murasame on the second basement, Ragnarok on the fifth, the Holy Lance on the seventh and Masamune on the eighth."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_62.html"}
+      ]
+    },
+    {
+      "achievement": "all_summon",
+      "tip": {"fr": "Cinq invocations sont facultatives. Cherche-les dès que ton vaisseau survole la lave, avant d'aller sur la Lune.", "en": "Five summons are optional. Look for them as soon as your airship can fly over lava, before going to the Moon."},
+      "spoiler": {"fr": "Bats Asura puis Léviathan au pays des invocations. Ensuite viennent Odin, sous le château de Baron, la sylphe, en réveillant Yang avec la poêle de sa femme, et Bahamut, dans une grotte de la Lune.", "en": "Beat Asura, then Leviathan in the Land of Summons. Then come Odin, under Baron Castle, the Sylph, by waking Yang with his wife's frying pan, and Bahamut, in a cave on the Moon."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11698-final-fantasy-iv-summons-locations-hidden-summon-unlocks-moves"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_5.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_23.html"},
+        {"name": "Arr Pee Geez", "url": "https://www.arrpeegeez.com/2014/08/final-fantasy-iv-walkthrough-part_75.html"}
+      ]
+    },
+    {
+      "achievement": "all_hidden_summon",
+      "tip": {"fr": "Ce sont quatre butins très rares, laissés par des ennemis ordinaires. Les sirènes volées avec ton ninja aident à faire revenir trois d'entre eux.", "en": "These are four very rare drops from ordinary enemies. Sirens stolen with your ninja help bring three of them back."},
+      "spoiler": {"fr": "Il s'agit du gobelin, de la cocatrice, du flagelleur mental (en anglais : Mind Flayer) et de la bombe. Le premier se trouve autour de Baron, le troisième dans la grotte magnétique. La bombe vient des Balloon et se cherche sans sirène.", "en": "They are the Goblin, the Cockatrice, the Mind Flayer and the Bomb. The first is found around Baron, the third in the Magnetic Cave. The Bomb comes from Balloons and has to be farmed without Sirens."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11698-final-fantasy-iv-summons-locations-hidden-summon-unlocks-moves"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12742-final-fantasy-iv.html"}
+      ]
+    },
+    {
+      "achievement": "level_all_70",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie l'expérience jusqu'à quatre fois. Règle-la au maximum avant de faire monter l'équipe.", "en": "In the config menu, the boost option multiplies experience up to four times. Set it to the maximum before levelling the party."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "picture_book_197",
+      "missable": true,
+      "tip": {"fr": "Certains donjons ferment pour toujours quand tu en sors. Regarde la carte et le bestiaire avant de passer à la suite.", "en": "Some dungeons close for good once you leave. Check the map and the bestiary before moving on."},
+      "spoiler": {"fr": "La tour de Babel en fait partie, à chacun de tes deux passages.", "en": "The Tower of Babel is one of them, on each of your two visits."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12742-final-fantasy-iv.html"}
+      ]
+    },
+    {
+      "achievement": "total_gil_10000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_100000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "total_gil_500000",
+      "tip": {"fr": "Dans le menu de configuration, l'option des bonus multiplie les gils gagnés jusqu'à quatre fois.", "en": "In the config menu, the boost option multiplies the gil you earn up to four times."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/news/2023/04/final-fantasy-pixel-remasters-new-exp-money-boosts-dont-disable-trophies"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/final-fantasy-pixel-remaster-on-pc-finally-gets-assistance-features-classic-font"}
+      ]
+    },
+    {
+      "achievement": "treasure_box_342",
+      "missable": true,
+      "tip": {"fr": "Certains donjons ferment pour toujours quand tu en sors. Regarde la carte et le bestiaire avant de passer à la suite.", "en": "Some dungeons close for good once you leave. Check the map and the bestiary before moving on."},
+      "spoiler": {"fr": "La tour de Babel en fait partie, à chacun de tes deux passages.", "en": "The Tower of Babel is one of them, on each of your two visits."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/12742-final-fantasy-iv.html"}
+      ]
+    }
+  ]
+}
