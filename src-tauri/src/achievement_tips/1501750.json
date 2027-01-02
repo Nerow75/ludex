@@ -40,6 +40,61 @@
   },
   "tips": [
     {
+      "achievement": "TLOTF_ACHIEVEMENT_004",
+      "tip": {"fr": "Explore tout, puis échange les souvenirs des boss contre leurs armes auprès de Molhu, une fois le Bol des révélations rapporté.", "en": "Explore everything, then trade the boss remembrances for their weapons with Molhu, once you have brought the Bowl of Revelations."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-weapon-locations-weapon-collector-trophy-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/weapon-collector-lords-of-the-fallen-2023/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-boss-weapons-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_005",
+      "tip": {"fr": "Chaque tenue compte quatre pièces. Beaucoup de boss donnent la leur : échange leur souvenir auprès de Molhu.", "en": "Each set has four pieces. Many bosses give theirs: trade their remembrance with Molhu."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/ironclad-lords-of-the-fallen-2023/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-boss-weapons-in-lords-of-the-fallen/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_009",
+      "tip": {"fr": "Il y en a 20. Six se trouvent dans le décor, le reste s'achète. Le dernier sort oblige à voir une fin précise : garde cette partie.", "en": "There are 20. Six are found in the world, the rest are bought. The last spell forces you to reach one specific ending: keep that run."},
+      "spoiler": {"fr": "Deux sorts s'échangent contre le souvenir d'Adyr, et ce combat n'existe que dans la fin de Radiance. Les autres viennent de Damarose, d'une captive du refuge et de Molhu.", "en": "Two spells are traded for Adyr's remembrance, and that fight only exists in the Radiant ending. The others come from Damarose, the Tortured Prisoner and Molhu."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-inferno-spell-locations-inferno-adept-trophy-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/inferno-adept-lords-of-the-fallen-2023/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_010",
+      "tip": {"fr": "Il y en a 20. Six se trouvent dans le décor, les autres viennent de trois vendeurs : avance leurs quêtes pour tout débloquer.", "en": "There are 20. Six are found in the world, the others come from three sellers: progress their quests to unlock everything."},
+      "spoiler": {"fr": "Dunmire en vend sept et Stomund quatre. Molhu échange les trois derniers contre les souvenirs de Pieta, de Tancred et de la Juge Clerc.", "en": "Dunmire sells seven and Stomund four. Molhu trades the last three for the remembrances of Pieta, Tancred and Judge Cleric."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-radiance-spell-locations-radiant-adept-trophy-guide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/radiant-adept-lords-of-the-fallen-2023/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_011",
+      "tip": {"fr": "Il y en a 19. Cinq se ramassent dans le monde de l'Umbral, tout le reste vient de Molhu.", "en": "There are 19. Five are picked up in the Umbral realm, all the rest comes from Molhu."},
+      "spoiler": {"fr": "Cinq sorts demandent un souvenir de boss : Congrégateur de chair, Saint étouffé, Corneille évidée, et Promesse inviolée pour deux d'entre eux.", "en": "Five spells need a boss remembrance: Congregator of Flesh, Hushed Saint, Hollow Crow, and Unbroken Promise for two of them."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-all-umbral-spell-locations-umbral-adept"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/umbral-adept-lords-of-the-fallen-2023/"}
+      ]
+    },
+    {
+      "achievement": "TLOTF_ACHIEVEMENT_013",
+      "tip": {"fr": "Parle à tout le monde jusqu'au bout et touche chaque autel : plusieurs gestes viennent de là.", "en": "Talk to everyone until the end and touch every shrine: several gestures come from there."},
+      "spoiler": {"fr": "Dunmire en donne un au Pont du Repos astral, l'autel « Shrine of the Putrid Mother » un autre. Un troisième t'attend dans la grotte de glace, sur la route bloquée.", "en": "Dunmire gives one at Skyrest Bridge, the Shrine of the Putrid Mother another. A third waits in the ice cave, by the blocked road."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/gesture-collector-lords-of-the-fallen-2023/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-exacter-dunmire-in-lords-of-the-fallen/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/shrine-of-the-putrid-mother-lords-of-the-fallen/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/lords-of-the-fallen-2023-andreas-of-ebb-side-quest-guide-antanas-legacy"}
+      ]
+    },
+    {
       "achievement": "TLOTF_ACHIEVEMENT_014",
       "tip": {"fr": "Les objets d'amélioration sont surtout dans l'Umbral : change de monde dès qu'un corps brille dans un mur, et vide-le avec la lampe.", "en": "The upgrade items are mostly in Umbral: switch worlds when a body glows in a wall, and drain it with the lamp."},
       "spoiler": {"fr": "Il te faut des Saintly Quintessence. Donne-les à Pieta, au Pont du Repos astral. Les derniers niveaux en demandent plusieurs.", "en": "You need Saintly Quintessence. Give them to Pieta at Skyrest Bridge. The last levels ask for several."},

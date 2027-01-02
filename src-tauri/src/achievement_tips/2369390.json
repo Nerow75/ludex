@@ -133,6 +133,24 @@
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/mythical-animal-locations-fc6/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-mythical-animal-locations-ultimate-predator-trophy-achievement-guide"}
       ]
+    },
+    {
+      "achievement": "FC6_Ach_64",
+      "tip": {"fr": "Il y en a sept. Deux sont juste là où tu commences.", "en": "There are seven. Two are right where you start."},
+      "spoiler": {"fr": "Les autres : dans le bateau au milieu du volcan, à côté d'un corps au nord-est, et sur les lieux de « Checking Out », « You Hit The Ground » et « Balancing Point ».", "en": "The others: in the boat in the middle of the volcano, next to a body in the north-east, and at the sites of Checking Out, You Hit The Ground and Balancing Point."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-diary-page-locations-dear-diary-trophy-achievement-guide-vaas-insanity-dlc"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/far-cry-6-all-7-diary-page-locations-vaas-insanity-dlc-dear-diary-guide/"}
+      ]
+    },
+    {
+      "achievement": "FC6_Ach_65",
+      "tip": {"fr": "Il y en a dix. Le premier est au-dessus de ta tête, dans un bâtiment de la zone de départ.", "en": "There are ten. The first is above your head, in a building of the starting area."},
+      "spoiler": {"fr": "À l'ouest : une barque et le bout d'un ponton. Au nord : un seau sur la plage. Puis la tour avant le volcan, un arbre creux au sud et les mains d'une statue.", "en": "To the west: a boat and the end of a pier. To the north: a bucket on the beach. Then the tower before the volcano, a hollow tree in the south and a statue's hands."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/far-cry-6-all-vaas-chibis-locations-puff-puff-vaas-trophy-achievement-guidevaas-insanity-dlc"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/far-cry-6-all-10-chibi-toy-locations-vaas-insanity-dlc-puff-puff-vaas-guide/"}
+      ]
     }
   ]
 }

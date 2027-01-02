@@ -16,11 +16,53 @@
   },
   "tips": [
     {
+      "achievement": "BummerVacation",
+      "tip": {"fr": "Trois quêtes annexes, toutes dans le même niveau.", "en": "Three side quests, all in the same level."},
+      "spoiler": {"fr": "C'est l'Île du Poisson rouge. Mme Puff veut qu'on ramasse les déchets de la plage, dans l'eau aussi. Carlo est coincé derrière un rocher, à faire sauter avec un baril. Fred a perdu son ticket : il est au bout de la rivière, au-delà de la jungle.", "en": "It is Goldfish Island. Mrs. Puff wants the beach cleared of trash, in the water too. Squidward needs a rock blown up with a barrel. Fred has lost his ticket: it is at the end of the river, past the jungle."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/spongebob-squarepants-titans-of-the-tide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-all-trash-collected-side-quest/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-find-the-ticket-for-fred/"}
+      ]
+    },
+    {
+      "achievement": "ExquisiteShenanigans",
+      "tip": {"fr": "Deux quêtes annexes, toutes les deux dans le même niveau.", "en": "Two side quests, both in the same level."},
+      "spoiler": {"fr": "C'est le palais de Neptune. Gary attend à droite de l'entrée : ses friandises sont dans la cuisine, derrière la grande porte du hall. Guillaume est dans le hall : il veut la statue posée dans un coin de la salle au trésor.", "en": "It is Neptune's Palace. Gary waits to the right of the entrance: his snacks are in the kitchen, behind the large door of the main hall. Squilliam is in the hall: he wants the statue in a corner of the treasure room."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/spongebob-squarepants-titans-of-the-tide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-gary-find-snail-bites/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-find-something-special-for-squilliam-side-quest/"}
+      ]
+    },
+    {
+      "achievement": "FromDungeonToCrawler",
+      "tip": {"fr": "Deux quêtes annexes, toutes les deux dans le même niveau.", "en": "Two side quests, both in the same level."},
+      "spoiler": {"fr": "C'est Atlantis City. Tom est dans une cellule, près de Kassandra : casse le sol d'une autre cellule pour trouver son chocolat. Le chien de Karen est tout près de la dernière boule, avant l'enseigne au burger.", "en": "It is Atlantis City. Tom is in a cell, near Kassandra: break the floor of another cell to find the chocolate. Karen's dog is close to the last boulder, by the burger sign."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/spongebob-squarepants-titans-of-the-tide"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-from-dungeon-to-crawler-find-chocolate-side-quest/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-find-spot-barnacle-boy-costume/"}
+      ]
+    },
+    {
       "achievement": "ChefsKiss",
       "tip": {"fr": "Le mini-jeu est dans la cuisine du navire. Le même mini-jeu sert pour une quête secondaire et un costume, avec un score bien plus bas.", "en": "The minigame is in the ship's kitchen. The same minigame is used for a side quest and a costume, with a much lower score."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"}
+      ]
+    },
+    {
+      "achievement": "KeepOnDiggin",
+      "tip": {"fr": "Il y en a quatre : un sur l'île, trois à Bikini Bottom.", "en": "There are four: one on the island, three in Bikini Bottom."},
+      "spoiler": {"fr": "Le premier est sur la plage du début, à droite. Les trois autres sont sur la même île flottante, après une glissade. L'un d'eux est caché sous un rocher : lance un baril explosif dessus.", "en": "The first is on the starting beach, to the right. The other three are on the same floating island, after a slide. One of them is hidden under a rock: throw an explosive barrel at it."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/spongebob-squarepants-titans-of-the-tide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-save-the-citizens-unlocking-the-keep-on-digging-trophy/"}
       ]
     },
     {
@@ -63,6 +105,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/every-costume-in-spongebob-squarepants-titans-of-the-tide-and-how-to-unlock-them/"},
         {"name": "100% Guides", "url": "https://www.100pguides.com/guides/spongebob-squarepants-titans-of-the-tide-all-side-quests"}
+      ]
+    },
+    {
+      "achievement": "CoolThemOff",
+      "tip": {"fr": "Joue Patrick : il attrape un fantôme et le lance. Sauvegarde puis recharge la partie pour les faire revenir.", "en": "Play as Patrick: he grabs a ghost and throws it. Save, then reload the game to bring them back."},
+      "spoiler": {"fr": "Un bon endroit : Atlantis City, juste après la première descente en boule. Quatre fantômes t'attendent près de la vase.", "en": "A good spot: Atlantis City, right after the first boulder slide. A group of ghosts is waiting next to the goo."},
+      "sources": [
+        {"name": "100% Guides", "url": "https://www.100pguides.com/trophy-guides/spongebob-squarepants-titans-of-the-tide"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/spongebob-squarepants-titans-of-the-tide/spongebob-squarepants-titans-of-the-tide-ghosts-into-goo-unlocking-cool-them-off-trophy/"}
       ]
     },
     {

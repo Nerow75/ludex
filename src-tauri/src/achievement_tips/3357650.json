@@ -15,11 +15,68 @@
   },
   "tips": [
     {
+      "achievement": "1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "tip": {"fr": "C'est un mode qui s'ouvre après la fin : dix simulations à réussir, tous les secteurs à 100 % et les boss à rebattre en plus forts.", "en": "This mode opens after the ending: ten simulations to clear, every sector at 100% and the bosses to beat again in a stronger form."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-unlocking-the-true-ending-a-spoiler-free-guide/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-secret-ending-how-to-get-the-true-ending/"}
+      ]
+    },
+    {
       "achievement": "11",
       "tip": {"fr": "Impossible au premier essai : cette difficulté s'ouvre après avoir fini le jeu, et demande une partie toute neuve. Prévois donc deux parties.", "en": "Not possible on the first go: this difficulty opens once you have finished the game, and needs a brand new game. So plan for two runs."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "tip": {"fr": "Parle-lui dès ton premier retour au Refuge, et recommence à chaque passage : d'autres succès dépendent de ces discussions.", "en": "Talk to her the first time you come back to the Shelter, and do it again on every visit: other achievements depend on these talks."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
       ]
     },
     {
@@ -31,11 +88,35 @@
       ]
     },
     {
+      "achievement": "15",
+      "tip": {"fr": "La première mémoire se trouve en suivant l'histoire. Retourne ensuite au Refuge et parle à Diana.", "en": "The first memory comes along the story path. Then go back to the Shelter and talk to Diana."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-read-earth-memories-all-rem-locations/"}
+      ]
+    },
+    {
       "achievement": "16",
       "tip": {"fr": "Chaque secteur a sa propre série. Termine la fouille d'un seul secteur plutôt que d'en ramasser un peu partout.", "en": "Each sector has its own series. Finish searching one sector rather than picking up a few everywhere."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Commence par la première carte, la plus petite. Certaines cases restent fermées tant qu'une zone rouge précise n'est pas sécurisée.", "en": "Start with the first board, the smallest one. Some tiles stay locked until you secure a specific Red Zone."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-how-to-find-and-use-cabin-coins/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-cabin-stamp-club-how-to-unlock-all-rewards/"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "tip": {"fr": "Les simulations s'ouvrent au Refuge avec les données d'entraînement trouvées dans les secteurs. Une seule réussie suffit, sans les bonus.", "en": "Simulations open in the Shelter with the training data found in the sectors. Clearing a single one is enough, without the bonus goals."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
       ]
     },
     {
@@ -55,6 +136,32 @@
       ]
     },
     {
+      "achievement": "22",
+      "tip": {"fr": "Ces faux murs ne se révèlent que de tout près : longe les parois des culs-de-sac.", "en": "These fake walls only show up when you stand very close: walk along the walls of dead ends."},
+      "spoiler": {"fr": "Il y en a un à la fin du premier secteur : il cache la mémoire terrestre aux crayons.", "en": "There is one at the end of the first sector: it hides the Crayons memory."},
+      "sources": [
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-solar-power-plant-collectibles-how-to-find-all-sector-1-collectibles/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-rem-all-read-earth-memory-locations/"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Tends l'oreille : ces figurines font du bruit quand tu es tout près. Il faut leur tirer dessus, pas les ramasser.", "en": "Listen carefully: these figurines make a noise when you are close. You have to shoot them, not pick them up."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-mini-cabin-locations-unlocking-the-mini-hunter-supreme-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Il y en a 15, trois par secteur, et elles font du bruit quand tu approches. Tu peux revenir les chercher après la fin.", "en": "There are 15, three per sector, and they make a noise when you get close. You can come back for them after the ending."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-mini-cabin-locations-unlocking-the-mini-hunter-supreme-trophy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
       "achievement": "25",
       "tip": {"fr": "Le lunum pur se trouve surtout dans les zones rouges et les coffres bien cachés. Le chemin de l'histoire n'en donne presque pas.", "en": "Pure Lunum is mostly found in red zones and well hidden chests. The story path gives almost none."},
       "sources": [
@@ -66,6 +173,39 @@
       "achievement": "26",
       "missable": true,
       "tip": {"fr": "C'est le succès à surveiller. Passe à l'imprimante avant chaque nouveau secteur et fabrique tout ce qu'elle propose, avant la fin de l'histoire.", "en": "This is the one to watch. Visit the printer before each new sector and make everything it offers, before the end of the story."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Vise le premier secteur, le plus petit. Deux objets y attendent un pouvoir obtenu au secteur 2 : reviens après.", "en": "Aim for the first sector, the smallest one. Two items there need a power you get in sector 2: come back afterwards."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-solar-power-plant-collectibles-how-to-find-all-sector-1-collectibles/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "tip": {"fr": "Ne cherche pas à le tuer : pendant la traversée des mines, descends sur le sable pour l'attirer, pirate-le et tire jusqu'à ce qu'il parte.", "en": "Do not try to kill it: while crossing the mines, step onto the sand to draw it out, hack it and shoot until it leaves."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-courage-in-desperation-how-to-repel-the-lunadigger/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-how-to-beat-the-lunadigger-sector-4-boss/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "L'ennemi à viser est le robot aux quatre boucliers, dans les mines de lunum. Fais passer ton hacking par un nœud Confusion.", "en": "The enemy to aim for is the bot with four shields, in the Lunum Mines. Route your hack through a Confuse node."},
+      "sources": [
+        {"name": "Selphie1999Gaming", "url": "https://selphie1999gaming.com/game-guides/pragmata/pragmata-can-i-borrow-that-how-to-borrow-a-shield-from-an-enemy/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"}
+      ]
+    },
+    {
+      "achievement": "34",
+      "tip": {"fr": "Attends que l'ennemi soit ouvert par un hacking, puis enchaîne l'attaque spéciale de Hugh et tes armes les plus fortes.", "en": "Wait until a hack has opened up the enemy, then chain Hugh's special attack with your strongest weapons."},
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/pragmata-trophy-achievement-guide/"},
         {"name": "S4G", "url": "https://space4games.com/en/games-en/pragmata-trophy-guide-all-achievements/"}
