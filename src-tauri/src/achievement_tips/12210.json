@@ -317,6 +317,30 @@
       ]
     },
     {
+      "achievement": "E1KNOCKOFF",
+      "tip": {"fr": "Rien ne t'oblige à le faire en une course : le total s'additionne. Enchaîne les courses de motos et frappe à la batte chaque pilote qui passe à ta portée.", "en": "You do not need to do it in one race: the total adds up. Keep playing the bike races and swing the bat at every rider within reach."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Get_Good_Wood"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tlad/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "E1BUDDYSTAT",
+      "tip": {"fr": "Appelle Terry et Clay à chaque guerre de gangs, encore et encore. C'est ce qui fait monter leur résistance le plus vite.", "en": "Call Terry and Clay for every gang war, again and again. That is the fastest way to raise their toughness."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tlad/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Full_Chat"}
+      ]
+    },
+    {
+      "achievement": "E2BASEJUMP",
+      "tip": {"fr": "Il y en a 15, marqués par une icône de parachute sur la carte. Ils s'ouvrent après la mission « High Dive ».", "en": "There are 15, marked with a parachute icon on the map. They open after the mission High Dive."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Base_Jumps_in_TBOGT"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/base-jumps/"}
+      ]
+    },
+    {
       "achievement": "E2TRINITY",
       "tip": {"fr": "Automatique pendant l'histoire de l'épisode, impossible à rater. Il tombe avec la mission « Not So Fast ».", "en": "Automatic during the episode's story, and you cannot miss it. It comes with the mission \"Not So Fast\"."},
       "sources": [
@@ -330,6 +354,62 @@
       "sources": [
         {"name": "GTA Top", "url": "https://gta-top.com/en/gta-4/the-ballad-of-gay-tony"},
         {"name": "GTA Wiki", "url": "https://gta.wiki/w/Maestro"}
+      ]
+    },
+    {
+      "achievement": "E2DRUGS",
+      "tip": {"fr": "Suis les icônes de pilule sur la carte, après la mission « Corner Kids ». Elles reviennent sans fin et sont de plus en plus dures : vise la tête, un seul tir suffit.", "en": "Follow the pill icons on the map, after the mission Corner Kids. They never run out and get harder each time: aim for the head, one shot is enough."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Drug_Wars"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/drug-wars/"}
+      ]
+    },
+    {
+      "achievement": "E2FIGHTC",
+      "tip": {"fr": "L'entrée est dans une ruelle de North Holland, après la mission « Momma's Boy ». Il faut gagner six manches de trois adversaires. À partir de la troisième, ils ont des battes et des couteaux : désarme-les.", "en": "The way in is an alley in North Holland, after the mission Momma's Boy. You must win six rounds of three opponents each. From the third one on, they carry bats and knives: disarm them."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/L.C._Cage_Fighters"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/cage-fighting/"}
+      ]
+    },
+    {
+      "achievement": "E2GOLF",
+      "tip": {"fr": "Les quatre balles n'ont pas à se suivre. Une fois la visée et la force trouvées, garde les mêmes et recommence.", "en": "The four balls do not have to be in a row. Once you have found the aim and the power, keep them and repeat."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Four_Play"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"}
+      ]
+    },
+    {
+      "achievement": "E2FAIRFLAIR",
+      "tip": {"fr": "Finis d'abord l'histoire : tu peux ensuite rejouer chaque mission depuis le téléphone pour améliorer ta note.", "en": "Finish the story first: you can then replay every mission from the phone to improve your score."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Departure_Time"}
+      ]
+    },
+    {
+      "achievement": "E2FREEFALL",
+      "tip": {"fr": "Monte en hélicoptère jusqu'à l'altitude maximale, saute, et n'ouvre le parachute qu'au tout dernier moment.", "en": "Take a helicopter up to its maximum height, jump, and only open the parachute at the very last moment."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Adrenaline_Junkie"}
+      ]
+    },
+    {
+      "achievement": "E2DANCE",
+      "tip": {"fr": "Les deux clubs sont Maisonette 9 et Hercules. Va sur la piste, lance la danse et réussis chaque touche en rythme, une fois dans chacun.", "en": "The two clubs are Maisonette 9 and Hercules. Go to the dance floor, start the dance and hit every prompt on the beat, once in each."},
+      "sources": [
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Catch_the_Bus"},
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/nightclub-activities/"}
+      ]
+    },
+    {
+      "achievement": "E2ALLFLAIR",
+      "tip": {"fr": "Finis d'abord l'histoire : tu peux ensuite rejouer chaque mission depuis le téléphone et viser ses objectifs un par un.", "en": "Finish the story first: you can then replay every mission from the phone and go for its goals one by one."},
+      "sources": [
+        {"name": "GTA Master", "url": "https://gtamaster.com/tbogt/100-percent-walkthrough/achievements/"},
+        {"name": "GTA Wiki", "url": "https://gta.wiki/w/Departure_Time"}
       ]
     }
   ]
