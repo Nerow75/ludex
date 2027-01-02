@@ -1,6 +1,6 @@
 {
   "appid": 1817070,
-  "game": "Marvel's Spider-Man Remastered",
+  "game": "Marvel’s Spider-Man Remastered",
   "checked": "2027-01-01",
   "hidden": {
     "masterofmasters": {"fr": "Premier de corvée", "en": "Master of Masters"},
@@ -44,11 +44,47 @@
   },
   "tips": [
     {
+      "achievement": "masterofmasters",
+      "tip": {"fr": "Il vient au bout d'une longue série de défis en ville. Les réussir suffit, ton score ne compte pas.", "en": "It comes at the end of a long series of challenges in the city. Passing them is enough, your score does not matter."},
+      "spoiler": {"fr": "Finis les 16 défis de Taskmaster : il t'attaque alors. Il est rapide, reste prêt à esquiver.", "en": "Finish the 16 Taskmaster challenges: he then attacks you. He is fast, so be ready to dodge."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
+      ]
+    },
+    {
       "achievement": "asuitforallseasons",
       "tip": {"fr": "Certaines tenues ne s'achètent pas avec des jetons : elles demandent tous les sacs à dos, toutes les photos secrètes ou 100 % de la ville.", "en": "Some suits are not bought with tokens: they ask for all the backpacks, all the secret photos or 100% of the city."},
       "sources": [
         {"name": "Push Square", "url": "https://www.pushsquare.com/guides/marvels-spider-man-remastered-all-suits-and-how-to-unlock-them"},
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/161413/article/spider-man-ps4-all-costumes-guide-how-to-unlock-every-bonus-suit/"}
+      ]
+    },
+    {
+      "achievement": "grounded",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Electro et Vulture se battent dans les airs : reste en mouvement, esquive, puis frappe dès qu'une ouverture se présente.", "en": "Electro and Vulture fight in the air: keep moving, dodge, then strike as soon as there is an opening."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
+      ]
+    },
+    {
+      "achievement": "stingandsmash",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "Rhino est seul au début : profites-en pour le blesser. Quand Scorpion arrive, occupe-toi de lui, c'est lui qui attaque de loin.", "en": "Rhino is alone at first: use that to hurt him. When Scorpion joins in, deal with him, he is the one attacking from afar."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
+      ]
+    },
+    {
+      "achievement": "shockandawe",
+      "tip": {"fr": "Automatique pendant l'histoire. Esquive jusqu'à ce qu'une ouverture se présente, puis frappe.", "en": "Automatic during the story. Dodge until you see an opening, then strike."},
+      "spoiler": {"fr": "À la fin du combat contre Shocker, tire sur le lustre avec tes toiles pour le faire tomber sur lui.", "en": "At the end of the fight against Shocker, pull the chandelier down onto him with your webs."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/marvels-spider-man-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/marvels-spider-man-mega-guide-how-to-unlock-all-suits-skills-farming-tokens-upgrade-gadgets-and-more"}
       ]
     },
     {

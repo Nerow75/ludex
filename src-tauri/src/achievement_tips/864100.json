@@ -1,0 +1,102 @@
+{
+  "appid": 864100,
+  "game": "Sagebrush",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_COLLECT_ALL_TAPES": {"fr": "Archivist", "en": "Archivist"},
+    "ACH_ENTER_RANCH": {"fr": "Welcome to Black Sage Ranch", "en": "Welcome to Black Sage Ranch"},
+    "ACH_COLLECT_4_TAPES": {"fr": "Poking Around", "en": "Poking Around"},
+    "ACH_COLLECT_8_TAPES": {"fr": "Piecing It Together", "en": "Piecing It Together"},
+    "ACH_PREGNANCY_TEST": {"fr": "Genesis 3:16", "en": "Genesis 3:16"},
+    "ACH_CHAPEL": {"fr": "I Love You All So Much", "en": "I Love You All So Much"},
+    "ACH_SEAL": {"fr": "The Eighth Star", "en": "The Eighth Star"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_COLLECT_ALL_TAPES",
+      "missable": true,
+      "tip": {"fr": "Fouille chaque bâtiment et chaque caravane. Entrer dans le dernier bâtiment empêche de revenir en arrière : aie tout le reste avant.", "en": "Search every building and every trailer. Entering the last building stops you from going back: have everything else first."},
+      "spoiler": {"fr": "Il y en a 12 : salle commune, remise, école, presbytère, trois caravanes, une près du feu de camp, la salle de purification, la mine, et les deux dernières dans la chapelle.", "en": "There are 12: community hall, shed, school, rectory, three trailers, one near the fire pit, the cleansing room, the mines, and the last two in the chapel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_DUSK",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_NIGHT",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_REACH_MORNING",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENTER_RANCH",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PREGNANCY_TEST",
+      "missable": true,
+      "tip": {"fr": "Regarde aussi dans les sanitaires.", "en": "Check the bathrooms too."},
+      "spoiler": {"fr": "Le test est dans la cabane de droite, près des caravanes.", "en": "The test is in the bathroom shed on the right, near the trailers."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FLASHLIGHT",
+      "missable": true,
+      "tip": {"fr": "Les piles sont sur la table de la remise, à côté de la deuxième cassette.", "en": "The batteries are on the table in the shed, next to the second tape."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BASEBALL",
+      "missable": true,
+      "tip": {"fr": "Le terrain de baseball est près du feu de camp. Pars du marbre et touche les bases dans le sens inverse des aiguilles d'une montre, en courant, puis reviens au marbre.", "en": "The baseball field is near the fire pit. Start at home plate and touch the bases counter-clockwise, running, then return to home plate."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPEL",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SEAL",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sagebrush-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/sagebrush-trophy-guide/"}
+      ]
+    }
+  ]
+}

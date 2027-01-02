@@ -1,0 +1,96 @@
+{
+  "appid": 848060,
+  "game": "Story of a Gladiator",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "DECAPITATION_ACH",
+      "tip": {"fr": "Achète la compétence de décapitation à l'entraînement, puis achève les ennemis quand leur vie est basse : à pleine vie, le coup ne compte pas.", "en": "Buy the decapitation skill at the training ground, then finish enemies when their health is low: at full health the hit does not count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DOUBLEKILL_ACH",
+      "tip": {"fr": "Attends la campagne romaine : les ennemis y sont nombreux et collés les uns aux autres. Regroupe-les, affaiblis-les et termine d'un seul coup.", "en": "Wait for the Roman campaign: enemies are many and close together there. Group them, weaken them and finish with a single hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TRIPLEKILL_ACH",
+      "tip": {"fr": "Attends la campagne romaine : les ennemis y sont nombreux et collés les uns aux autres. Regroupe-les, affaiblis-les et termine d'un seul coup.", "en": "Wait for the Roman campaign: enemies are many and close together there. Group them, weaken them and finish with a single hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BACKSTAB_ACH",
+      "tip": {"fr": "Passe derrière l'ennemi avec la roulade d'esquive, puis frappe. Recommence si le premier essai ne compte pas.", "en": "Get behind the enemy with the dodge roll, then strike. Try again if the first one does not count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MAXLEVEL_ACH",
+      "tip": {"fr": "Tu en es proche en finissant les trois campagnes. Pour le reste, rejoue les niveaux de boss, les plus rentables en expérience.", "en": "You are close to it once the three campaigns are done. For the rest, replay the boss levels, the best ones for experience."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FAVORGODS_ACH",
+      "tip": {"fr": "Une amulette monte seule avec les étoiles gagnées dans les niveaux. Il vient en visant les 90 étoiles.", "en": "An amulet levels up by itself with the stars earned in levels. It comes while you aim for the 90 stars."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SWORDSMAN_ACH",
+      "tip": {"fr": "Tout s'achète à la boutique d'armes et d'armures. S'il te manque des pièces, rejoue un niveau facile à forte récompense, comme ceux des boss.", "en": "Everything is sold at the weapons and armour shop. If you are short on coins, replay an easy level with a good reward, like the boss ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SHIELDMAN_ACH",
+      "tip": {"fr": "Tout s'achète à la boutique d'armes et d'armures. S'il te manque des pièces, rejoue un niveau facile à forte récompense, comme ceux des boss.", "en": "Everything is sold at the weapons and armour shop. If you are short on coins, replay an easy level with a good reward, like the boss ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ARMORMAN_ACH",
+      "tip": {"fr": "Tout s'achète à la boutique d'armes et d'armures. S'il te manque des pièces, rejoue un niveau facile à forte récompense, comme ceux des boss.", "en": "Everything is sold at the weapons and armour shop. If you are short on coins, replay an easy level with a good reward, like the boss ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DEATHPIT_ACH",
+      "tip": {"fr": "Le niveau 5 de la campagne africaine a une fosse. Attends qu'un ennemi soit au bord et pousse-le avec le coup de pied, sans tomber toi-même.", "en": "Level 5 of the African campaign has a pit. Wait until an enemy stands at the edge and push them in with the kick, without falling in yourself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BEASTSLAYER_ACH",
+      "tip": {"fr": "Les bêtes arrivent dans la campagne africaine : finis-la et tu auras ton compte.", "en": "Beasts show up in the African campaign: finish it and you will have enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/story-of-a-gladiator-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/story-of-a-gladiator-trophy-guide/"}
+      ]
+    }
+  ]
+}

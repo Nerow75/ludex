@@ -1,0 +1,160 @@
+{
+  "appid": 1059890,
+  "game": "Devious Dungeon 2",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "level_up",
+      "tip": {"fr": "Impossible à rater : quelques ennemis du premier niveau suffisent.", "en": "Impossible to miss: a few enemies in the first level are enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "book_worm",
+      "tip": {"fr": "Ce sont des livres rouges, parfois dans des salles secrètes. Fouille chaque niveau.", "en": "They are red books, sometimes in secret rooms. Search every level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "catlike_reflexes",
+      "tip": {"fr": "Reste face à un ennemi archer et frappe quand la flèche arrive sur toi.", "en": "Stay facing an archer enemy and strike as the arrow reaches you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "not_lost",
+      "tip": {"fr": "Ouvre la carte une fois pendant un niveau.", "en": "Open the map once during a level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "locksmith",
+      "tip": {"fr": "Il y a une clé par niveau, obligatoire pour sortir : il vient en avançant.", "en": "There is one key per level, needed to leave: it comes as you progress."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_trinket",
+      "tip": {"fr": "Passe à la boutique d'Olaf, en ville ou à sa caravane entre les niveaux, et prends la moins chère.", "en": "Visit Olaf's shop, in town or at his caravan between levels, and take the cheapest one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bought_potion",
+      "tip": {"fr": "Passe à la boutique d'Olaf, en ville ou à sa caravane entre les niveaux, et prends la moins chère.", "en": "Visit Olaf's shop, in town or at his caravan between levels, and take the cheapest one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "holy_hands",
+      "tip": {"fr": "Le prêtre est à côté de la caravane d'Olaf, entre les niveaux. Le soin coûte 50 pièces.", "en": "The priest is next to Olaf's caravan, between levels. The healing costs 50 coins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "crate_crusher",
+      "tip": {"fr": "Casse chaque caisse que tu croises : il vient en jouant.", "en": "Smash every crate you come across: it comes as you play."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "death_bringer",
+      "tip": {"fr": "Il vient en jouant, sans rien chercher.", "en": "It comes as you play, no need to look for it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "wanted_dead",
+      "tip": {"fr": "Un mini-boss se reconnaît à sa barre de vie rouge au-dessus de la tête. Il y en a 12, et la page des avis de recherche dans le menu montre ceux qu'il te reste.", "en": "You can tell a mini-boss by the red health bar above its head. There are 12, and the wanted page in the menu shows the ones you have left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bounty_hunter_1",
+      "tip": {"fr": "Un mini-boss se reconnaît à sa barre de vie rouge au-dessus de la tête. Il y en a 12, et la page des avis de recherche dans le menu montre ceux qu'il te reste.", "en": "You can tell a mini-boss by the red health bar above its head. There are 12, and the wanted page in the menu shows the ones you have left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "bounty_hunter_2",
+      "tip": {"fr": "Un mini-boss se reconnaît à sa barre de vie rouge au-dessus de la tête. Il y en a 12, et la page des avis de recherche dans le menu montre ceux qu'il te reste.", "en": "You can tell a mini-boss by the red health bar above its head. There are 12, and the wanted page in the menu shows the ones you have left."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss1",
+      "tip": {"fr": "Évite les rochers lancés, les pics qui sortent du sol et ses courses d'un bout à l'autre.", "en": "Avoid the thrown rocks, the spikes coming out of the ground and its runs back and forth."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss2",
+      "tip": {"fr": "Méfie-toi de la grande épée qui tourne et des lames lancées : esquive, puis frappe.", "en": "Watch out for the big spinning sword and the thrown blades: dodge, then strike."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss3",
+      "tip": {"fr": "Il marche vers toi, saute et donne des coups de poing. Garde de la place pour reculer.", "en": "He walks towards you, leaps and punches. Keep some room to back off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss4",
+      "tip": {"fr": "Évite ses boules de feu et recule quand il avance en frappant.", "en": "Avoid its fireballs and back off when it advances swinging."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "boss5",
+      "tip": {"fr": "Évite ses tirs de magie et écarte-toi quand il traverse la salle avec son arme.", "en": "Avoid the magic shots and get clear when the boss crosses the room with its weapon."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "legendary_hero",
+      "tip": {"fr": "Bats le dernier boss, dans la crypte. Il fait apparaître des ennemis, lance des pots qui mettent le feu et des boules de magie.", "en": "Beat the final boss, in the crypt. It summons enemies, throws jars that set things on fire and shoots balls of magic."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/devious-dungeon-2-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/devious-dungeon-2-trophy-guide/"}
+      ]
+    }
+  ]
+}

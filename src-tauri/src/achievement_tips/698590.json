@@ -1,0 +1,152 @@
+{
+  "appid": 698590,
+  "game": "DemonsTier",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ach_block_1",
+      "tip": {"fr": "Impossible à rater : laisse-toi toucher par les premiers ennemis.", "en": "Impossible to miss: let the first enemies hit you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_2",
+      "tip": {"fr": "Elles s'achètent à la boutique avec tes jetons. Prends-en avant chaque vraie tentative.", "en": "They are sold at the shop for your tokens. Buy some before every serious run."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_3",
+      "tip": {"fr": "Les boss laissent un grand coffre qui peut contenir un plan d'arme. Il vaut pour le personnage joué : apporte-le au forgeron.", "en": "Bosses drop a large chest that can hold a weapon blueprint. It is for the character you are playing: take it to the blacksmith."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_18",
+      "tip": {"fr": "Elle arrive en boutique quand tu as fini le palier 2. Mets 40 000 jetons de côté.", "en": "It reaches the shop once you have finished Tier 2. Save 40,000 tokens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_6",
+      "tip": {"fr": "C'est l'un des deux boss possibles de l'étage 3. Évite ses tirs et garde-le dans ta visée.", "en": "It is one of the two possible bosses of floor 3. Dodge its shots and keep it in your sights."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_7",
+      "tip": {"fr": "Étage 6. Quand une ligne de tirs traverse l'écran, marche vers elle et bloque au bon moment.", "en": "Floor 6. When a line of shots crosses the screen, walk towards it and block at the right time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_8",
+      "tip": {"fr": "Étage 8. Vise-le sans arrêt et change de hauteur pour passer entre les tirs qui viennent des côtés.", "en": "Floor 8. Keep aiming at it and change height to slip between the shots coming from the sides."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_9",
+      "tip": {"fr": "Étage 11. Il disparaît puis revient ailleurs : garde tes distances et tire dès qu'il est là. Ne vise pas ses renforts, esquive-les.", "en": "Floor 11. It vanishes and comes back elsewhere: keep your distance and shoot as soon as it is there. Do not aim at its helpers, dodge them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_10",
+      "tip": {"fr": "Par moments, tes tirs ne lui font plus rien. Attends ses grosses boules lumineuses et bloque-les : c'est le renvoi qui le blesse.", "en": "At times your shots no longer hurt him. Wait for his big glowing balls and block them: sending them back is what hurts him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_11",
+      "tip": {"fr": "Par moments, tes tirs ne lui font plus rien. Attends ses grosses boules lumineuses et bloque-les : c'est le renvoi qui le blesse.", "en": "At times your shots no longer hurt him. Wait for his big glowing balls and block them: sending them back is what hurts him."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_12",
+      "tip": {"fr": "Ouvre tous ceux que tu croises : il vient en quelques parties, et ils donnent de l'or et de la vie.", "en": "Open every one you see: it comes within a few runs, and they give gold and health."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_13",
+      "tip": {"fr": "Elle garde l'étage 3, mais un autre boss peut prendre sa place. Refais le début du donjon jusqu'à cinq victoires.", "en": "She guards floor 3, but another boss can take her place. Replay the start of the dungeon until you have five wins."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_4",
+      "tip": {"fr": "Les prisonniers sont aux étages 2, 5 et 9. Il faut une clé d'argent par prisonnier : pars avec trois. Ils se battent ensuite à tes côtés.", "en": "The prisoners are on floors 2, 5 and 9. You need one silver key each: set off with three. They then fight by your side."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_15",
+      "tip": {"fr": "Un personnage qui attaque de loin rend ce palier bien plus simple. Libère les prisonniers en route, ils t'aident contre les boss.", "en": "A character who attacks from afar makes this tier much easier. Free the prisoners on the way, they help against bosses."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_16",
+      "tip": {"fr": "Prends la Valkyrie, débloquée au palier 1 : elle frappe fort et sa capacité la soigne.", "en": "Take the Valkyrie, unlocked by Tier 1: she hits hard and her ability heals her."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_17",
+      "tip": {"fr": "Prends la Valkyrie, débloquée au palier 1 : elle frappe fort et sa capacité la soigne.", "en": "Take the Valkyrie, unlocked by Tier 1: she hits hard and her ability heals her."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_5",
+      "tip": {"fr": "Les prisonniers sont aux étages 2, 5 et 9. Il faut une clé d'argent par prisonnier : pars avec trois. Ils se battent ensuite à tes côtés.", "en": "The prisoners are on floors 2, 5 and 9. You need one silver key each: set off with three. They then fight by your side."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_block_14",
+      "tip": {"fr": "Ils s'achètent à la taverne avec les jetons gagnés en tuant des ennemis.", "en": "You buy them at the tavern with the tokens you earn by killing enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/demons-tier-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/demons-tier-trophy-guide/"}
+      ]
+    }
+  ]
+}

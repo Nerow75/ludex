@@ -1,0 +1,124 @@
+{
+  "appid": 916030,
+  "game": "A Summer with the Shiba Inu",
+  "checked": "2027-01-01",
+  "hidden": {
+    "FIRST_ARINA_COMPLETE": {"fr": "Baked Fan-shu", "en": "Baked Fan-shu"},
+    "SECOND_ARINA_COMPLETE": {"fr": "Ai-yu jelly", "en": "Ai-yu jelly"},
+    "THIRD_ARINA_COMPLETE": {"fr": "Xue-la gamsung", "en": "Xue-la gamsung"},
+    "NASA": {"fr": "New ARI Solitary ARI (NASA)", "en": "New ARI Solitary ARI (NASA)"},
+    "BEST": {"fr": "A Syd Trip", "en": "A Syd Trip"},
+    "MAP": {"fr": "Maximum a posteriori", "en": "Maximum a posteriori"},
+    "STOCHASTIC": {"fr": "Stochastic", "en": "Stochastic"},
+    "MY_EVERYTHING": {"fr": "My Everything", "en": "My Everything"}
+  },
+  "tips": [
+    {
+      "achievement": "REALITY",
+      "tip": {"fr": "N'importe quelle fin le donne. Garde une sauvegarde aux grands choix : il faut plusieurs parties pour tout voir.", "en": "Any ending gives it. Keep a save at the big choices: you need several playthroughs to see everything."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TEXT_ME_MAYBE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "THANK_U_NEXT",
+      "missable": true,
+      "tip": {"fr": "Au moment de quitter Canine-da, pars sans dire au revoir.", "en": "When you leave Canine-da, go without saying goodbye."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ISLAND",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MEET_QL",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MLE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_CLUE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ENDURE_SURVIVE",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_FLASHBACK",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CANINE_DA",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RELU",
+      "tip": {"fr": "Sous l'eau, règle l'affaire sur place au lieu de fuir.", "en": "Underwater, settle the matter on the spot instead of running."},
+      "spoiler": {"fr": "Choisis « I know his pendant location. Eliminate on the spot ».", "en": "Choose \"I know his pendant location. Eliminate on the spot\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ALS",
+      "tip": {"fr": "Pendant ARIna 12, accepte de faire équipe.", "en": "During ARIna 12, agree to team up."},
+      "spoiler": {"fr": "C'est avec Trapper qu'il faut s'associer.", "en": "Trapper is the one to partner with."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BEAGLENETTA",
+      "tip": {"fr": "Automatique pendant l'histoire : impossible à rater.", "en": "Automatic during the story: impossible to miss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-summer-with-the-shiba-inu-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/a-summer-with-the-shiba-inu-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "appid": 1338100,
+  "game": "Teratopia",
+  "checked": "2027-01-01",
+  "hidden": {
+    "34": {"fr": "The Ragon", "en": "The Ragon"}
+  },
+  "tips": [
+    {
+      "achievement": "1",
+      "tip": {"fr": "Le bleu est là dès le départ. Le vert t'attend dans la deuxième zone, sur une plateforme au-dessus du téléporteur, et le jaune dans le cimetière d'os.", "en": "Blue is there from the start. Green waits in the second area, on a platform above the teleporter, and yellow in the bone graveyard."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "2",
+      "tip": {"fr": "Impossible à rater : bats les six premiers boss, puis pose leurs sceaux dans les trous du mur.", "en": "Impossible to miss: beat the first six bosses, then place their seals in the holes of the wall."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "missable": true,
+      "tip": {"fr": "Ouvre d'abord quelques coffres spéciaux pour augmenter ta capacité, ramasse autant de sbires que possible, puis appelle-les tous en même temps.", "en": "First open a few special chests to raise your capacity, pick up as many minions as you can, then call them all at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "missable": true,
+      "tip": {"fr": "Après chaque boss, des coffres roses apparaissent dans le niveau : reviens-y avec des yeux pour les ouvrir. Les coffres spéciaux, qui donnent de la capacité, ne comptent pas.", "en": "After each boss, pink chests appear in the level: go back with eyes to open them. The special chests that raise your capacity do not count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "missable": true,
+      "tip": {"fr": "Tu apprends ce coup en montant de niveau. Place-toi à mi-distance d'un katou, l'ennemi qui crache des pierres, et renvoie-les sur les ennemis.", "en": "You learn this move by levelling up. Stand at mid range from a Katoo, the enemy that spits stones, and bounce them back at the enemies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "6",
+      "tip": {"fr": "Il y a cinq classes, et tu les as toutes après le frère hippie. Ramasse de quoi appeler un sbire de chacune, puis fais-les sortir ensemble.", "en": "There are five classes, and you have them all after the hippie brother. Pick up what you need to call one of each, then bring them out together."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "missable": true,
+      "tip": {"fr": "Dès que tu as deux pouvoirs, lance le premier, change tout de suite et lance le second.", "en": "As soon as you have two powers, use the first one, switch right away and use the second."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "8",
+      "missable": true,
+      "tip": {"fr": "La plante est dans la zone rouge, après la grande muraille. Range tes sbires avant d'approcher : si elle en mange un seul, c'est raté. Attire les ennemis, ressors du niveau et recommence jusqu'à ce qu'elle soit repue.", "en": "The plant is in the red area, after the big wall. Put your minions away before you get close: if it eats a single one, it is over. Lure enemies, leave the level and repeat until it has had enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "missable": true,
+      "tip": {"fr": "Ils sont dans l'arène de Vicka. Renvoie leurs tirs pour les tuer tous les cinq avant de la battre : le combat ne se refait pas.", "en": "They are in Vicka's arena. Bounce their shots back to kill all five before you beat her: the fight cannot be replayed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "10",
+      "missable": true,
+      "tip": {"fr": "Appelle un ingénieur près d'une tourelle, il s'installe dedans. Affaiblis les ennemis et laisse-lui le coup final.", "en": "Call an engineer near a turret and it climbs in. Weaken the enemies and leave it the final blow."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "missable": true,
+      "tip": {"fr": "Maintiens l'attaque puis relâche. Prends l'habitude de finir les ennemis comme ça.", "en": "Hold the attack, then release. Make a habit of finishing enemies that way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "12",
+      "missable": true,
+      "tip": {"fr": "C'est un pouvoir du personnage bleu. Repère un ennemi entouré d'une lueur, active le pouvoir et tue-le vite. Les deux n'ont pas à tomber d'un coup, mais fais-le avant la dernière porte.", "en": "It is a power of the blue character. Find an enemy with a glow around it, turn the power on and kill it fast. The two do not have to fall at once, but do it before the last gate."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "missable": true,
+      "tip": {"fr": "Les carottes sont dans la zone rouge, après la grande muraille. Envoie des ingénieurs dessus et refais la zone jusqu'à 20.", "en": "The carrots are in the red area, after the big wall. Send engineers at them and replay the area until you reach 20."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "Achète un costume dans la première zone, puis équipe-le en choisissant ton personnage.", "en": "Buy a costume in the first area, then equip it when you choose your character."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "15",
+      "tip": {"fr": "Appelle un sbire pour l'occuper, puis frappe le boss dans le dos.", "en": "Call a minion to keep it busy, then hit the boss from behind."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "17",
+      "tip": {"fr": "Détruis d'abord les enceintes pour le faire descendre. Laisse tes sbires l'occuper pendant que tu frappes, et sers-toi d'un ingénieur sur la platine quand les portes s'ouvrent.", "en": "Destroy the speakers first to bring him down. Let your minions keep him busy while you hit, and use an engineer on the turntable when the gates open."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "18",
+      "tip": {"fr": "Évite la fumée autour de lui. Quand la fleur au-dessus de sa tête est pleine d'eau, envoie un ingénieur la renverser, puis attaque à fond.", "en": "Stay out of the smoke around him. When the flower above his head is full of water, send an engineer to tip it over, then go all in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "Esquive ses charges sur le côté. Quand ses tombes sont là, attire-le dedans : il s'assomme et tu peux frapper.", "en": "Sidestep his charges. Once his tombstones are up, lure him into one: he stuns himself and you can hit."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "22",
+      "tip": {"fr": "Ici, tu perds si ta vie se remplit : les ennemis t'en envoient, alors esquive leurs tirs comme des coups.", "en": "Here you lose if your health fills up: enemies shoot it at you, so dodge their shots as if they hurt."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Ce combat se joue aux canons. Casse d'abord les coffres qu'elle te lance, puis tire sur elle.", "en": "This fight is played with cannons. Break the chests she throws at you first, then shoot at her."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "Garde tes distances et laisse faire les sbires : elle crache du feu, qui s'esquive.", "en": "Keep your distance and let the minions work: she spits fire, which you can dodge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "missable": true,
+      "tip": {"fr": "Après chaque boss, un coffre spécial apparaît dans le niveau. Reviens tous les ouvrir avec tes yeux avant la dernière porte.", "en": "After each boss, a special chest appears in the level. Go back and open them all with your eyes before the last gate."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "26",
+      "missable": true,
+      "tip": {"fr": "Il faut y être avant d'entrer chez le dernier boss. L'expérience vient des ennemis, des coffres et des boss.", "en": "You must get there before going in to face the last boss. Experience comes from enemies, chests and bosses."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "27",
+      "tip": {"fr": "Ils partent tout seuls en ouvrant les coffres et les améliorations de capacité.", "en": "They go by themselves as you open chests and capacity upgrades."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "missable": true,
+      "tip": {"fr": "Il y en a quatre par personnage, 2 100 membres en tout. Cette monnaie vient des entrées du Teratopedia. Achète tout dans la première zone avant la dernière porte.", "en": "There are four per character, 2,100 limbs in all. That currency comes from the Teratopedia entries. Buy everything in the first area before the last gate."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "29",
+      "missable": true,
+      "tip": {"fr": "Dans les deux combats, n'active pas le mécanisme toi-même : la platine de Punko et la fleur pleine d'eau du frère hippie doivent l'être par un ingénieur. Chaque boss ne se combat qu'une fois.", "en": "In both fights, do not use the mechanism yourself: Punko's turntable and the hippie brother's water flower must be triggered by an engineer. Each boss can only be fought once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "31",
+      "missable": true,
+      "tip": {"fr": "Chaque personnage a un costume à 100 membres qui double les dégâts reçus. Porte-le pour battre Gardenia, Vicka et Bertha : une seule victoire sans lui et c'est raté.", "en": "Each character has a 100 limb costume that doubles the damage taken. Wear it to beat Gardenia, Vicka and Bertha: a single win without it and it is over."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "missable": true,
+      "tip": {"fr": "Pendant le combat, place beaucoup de sbires sur une tombe et défends les deux autres toi-même. Si une tombe casse, attends la série suivante sans tuer le boss.", "en": "During the fight, put plenty of minions on one tombstone and defend the other two yourself. If one breaks, wait for the next set without killing the boss."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "missable": true,
+      "tip": {"fr": "Ils sont juste après la dernière porte. Ne cours pas vers le boss : tue-les tous d'abord.", "en": "They are right behind the last gate. Do not run to the boss: kill them all first."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/teratopia-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/teratopia-trophy-guide/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "appid": 560300,
+  "game": "Thy Sword",
+  "checked": "2027-01-01",
+  "hidden": {
+    "BAD_FRIEND": {"fr": "Bad friend", "en": "Bad friend"},
+    "BULLSEYE": {"fr": "Bullseye", "en": "Bullseye"},
+    "NO_LUCK": {"fr": "No luck", "en": "No luck"},
+    "MARKSMAN": {"fr": "Marksman", "en": "Marksman"},
+    "LOOT": {"fr": "Loot!", "en": "Loot!"},
+    "SMITHEREENS": {"fr": "Smithereens", "en": "Smithereens"},
+    "RING_THE_BELL": {"fr": "Ring the Bell", "en": "Ring the Bell"}
+  },
+  "tips": [
+    {
+      "achievement": "TREASURE",
+      "tip": {"fr": "Un corbeau porte la clé. Il s'envole si tu approches : abats-le à l'arc.", "en": "A crow carries the key. It flies off if you get close: shoot it with a bow."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "BULLSEYE",
+      "tip": {"fr": "Mets-toi à ciel ouvert, tire une flèche droit vers le haut et ne bouge plus.", "en": "Stand under open sky, shoot an arrow straight up and do not move."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MARKSMAN",
+      "tip": {"fr": "Vise les chauves-souris, présentes dans beaucoup de niveaux. L'arc s'achète au marchand, et la Valkyrie l'a dès le départ.", "en": "Aim at the bats, found in many levels. The merchant sells a bow, and the Valkyrie starts with one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "LOOT",
+      "tip": {"fr": "Fouille bien le cinquième et dernier jour d'une zone : un trou dans le sol mène au trésor.", "en": "Search the fifth and last day of an area carefully: a gap in the floor leads to the treasure."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SMITHEREENS",
+      "tip": {"fr": "Attends de n'avoir plus qu'un point de vie, colle-toi à un baril rouge et frappe-le. Fais-le au premier jour d'une zone pour perdre peu.", "en": "Wait until you have one health point left, stand next to a red barrel and hit it. Do it on the first day of an area to lose little."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "READY_FOR_BATTLE",
+      "tip": {"fr": "Le tutoriel se choisit tout en haut de la liste au lancement. Termine-le et sors.", "en": "The tutorial is offered when you start the game. Finish it and leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "VICTORY",
+      "tip": {"fr": "Le dernier boss s'ouvre quand tu as battu les cinq autres et pris leurs cristaux. Il demande plusieurs essais : apprends ses attaques.", "en": "The last boss opens once you have beaten the other five and taken their crystals. It takes several tries: learn his attacks."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DRAGONSLAYER",
+      "tip": {"fr": "Monte sur les plateformes pour éviter ses flammes, puis cours le frapper quand il s'arrête.", "en": "Use the platforms to avoid its flames, then run in and hit it when it stops."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MIGHT_OVER_MAGIC",
+      "tip": {"fr": "Il se téléporte et crée des copies. Repère le vrai, frappe-le vite, puis évite sa magie.", "en": "He teleports and creates copies. Find the real one, hit him fast, then avoid his magic."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ARACHNICIDE",
+      "tip": {"fr": "Vise la tête à l'arc, ou monte aux cordes pour la frapper à l'épée. Elle charge ensuite : esquive et recommence.", "en": "Aim at the head with a bow, or climb the ropes to hit it with a sword. She then charges: dodge and repeat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PILE_OF_BONES",
+      "tip": {"fr": "Occupe-toi du roi, au sol, et reste collé à lui. La reine reste en l'air.", "en": "Deal with the king, on the ground, and stay close to him. The queen stays in the air."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "UNITE_THE_CRYSTALS",
+      "tip": {"fr": "Chacun des cinq boss de zone en donne un : il vient avec le cinquième.", "en": "Each of the five area bosses gives one: it comes with the fifth."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "RING_THE_BELL",
+      "tip": {"fr": "Regarde bien le décor quand tu choisis ton personnage : quelque chose peut être frappé.", "en": "Look closely at the scenery when you choose your character: something can be hit."},
+      "spoiler": {"fr": "C'est la lanterne, à droite de l'écran titre.", "en": "It is the lantern, on the right of the title screen."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/thy-sword-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/thy-sword-trophy-guide/"}
+      ]
+    }
+  ]
+}

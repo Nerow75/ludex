@@ -1,0 +1,52 @@
+{
+  "appid": 424280,
+  "game": "Iron Snout",
+  "checked": "2027-01-01",
+  "hidden": {
+    "a_get_humped": {"fr": "Forbidden Love", "en": "Forbidden Love"},
+    "a_wolf_skewer": {"fr": "Wolf Skewer", "en": "Wolf Skewer"}
+  },
+  "tips": [
+    {
+      "achievement": "a_total_kills_1000",
+      "tip": {"fr": "Il se fait en jouant : tes combats s'additionnent. Change de niveau de temps en temps pour ne pas te lasser.", "en": "It comes from playing: all your fights add up. Switch levels now and then so you do not get bored."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_get_humped",
+      "tip": {"fr": "Laisse faire le petit loup qui saute sur toi au lieu de le frapper.", "en": "Let the little wolf that jumps on you stay there instead of hitting it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_basket_hat",
+      "tip": {"fr": "La louve grand-mère lâche un panier quand tu la bats. Attrape-le et lance-le sur un loup sans casque.", "en": "The granny wolf drops a basket when you beat her. Catch it and throw it at a wolf without a helmet."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_wolf_skewer",
+      "tip": {"fr": "Regarde le décor du premier niveau, en haut à gauche, et laisse le sang activé dans les options : sans lui, le succès ne tombe pas.", "en": "Look at the scenery of the first level, at the top left, and keep blood turned on in the options: without it the achievement does not come."},
+      "spoiler": {"fr": "Projette un loup en l'air, puis donne le coup final vers la gauche pour l'envoyer sur la branche.", "en": "Knock a wolf into the air, then land the final blow to the left to send it onto the branch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "a_rocket_bender",
+      "tip": {"fr": "Quand une fusée vide passe au-dessus de toi, saute et frappe-la pour qu'elle s'écrase sur un loup.", "en": "When an empty rocket flies above you, jump and hit it so that it crashes into a wolf."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/iron-snout-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/iron-snout-trophy-guide/"}
+      ]
+    }
+  ]
+}

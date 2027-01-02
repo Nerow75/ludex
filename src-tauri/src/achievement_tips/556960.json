@@ -1,0 +1,72 @@
+{
+  "appid": 556960,
+  "game": "Lost Wing",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Total_Destruction",
+      "tip": {"fr": "Fonce tout droit dans un obstacle. Perdre une aile ne suffit pas.", "en": "Fly straight into an obstacle. Losing a wing is not enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Machinegun",
+      "tip": {"fr": "Tirer use de l'énergie : ramasse les orbes en route et il vient en quelques parties.", "en": "Firing uses energy: pick up the orbs on the way and it comes within a few runs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Invincible",
+      "tip": {"fr": "Les points de contrôle sont violets, avec des bonus de 8 000 points. Évite tout contact jusque-là.", "en": "Checkpoints are purple, with 8,000 point bonuses. Avoid any contact until then."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Lost_Wing",
+      "tip": {"fr": "Passe tout près d'un obstacle pour ne le toucher que du bord du vaisseau.", "en": "Fly very close to an obstacle so that only the edge of your ship touches it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Exterminator",
+      "tip": {"fr": "Tire sur tout ce qui bloque la piste : il vient en quelques parties.", "en": "Shoot everything that blocks the track: it comes within a few runs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Inverted",
+      "tip": {"fr": "Ramasse le bonus qui retourne la piste, et attends-toi à des commandes inversées.", "en": "Pick up the power-up that flips the track, and expect inverted controls."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Paint_job",
+      "tip": {"fr": "Le vaisseau rouge s'ouvre au niveau 2. L'expérience vient à chaque partie, même perdue.", "en": "The red ship opens at level 2. You earn experience in every run, even a lost one."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Bomber",
+      "tip": {"fr": "Il peut tomber dès le tutoriel. Sinon, garde ta bombe pour un passage chargé.", "en": "It can come as early as the tutorial. Otherwise, save your bomb for a crowded stretch."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/lost-wing-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/lost-wing-trophy-guide/"}
+      ]
+    }
+  ]
+}

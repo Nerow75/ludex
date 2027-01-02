@@ -1,0 +1,136 @@
+{
+  "appid": 1153540,
+  "game": "Concept Destruction",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "TheArtist",
+      "tip": {"fr": "Prends une rampe pour sortir de l'arène, puis roule jusqu'à la zone de peinture. Le mode Tourism laisse tout le temps.", "en": "Use a ramp to leave the arena, then drive to the paint zone. Tourism mode gives you all the time you need."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheBully",
+      "tip": {"fr": "La ZIP JX est la plus grosse voiture, la TIFA X/2 la plus petite. Fais-le en mode Tourism, sans pression.", "en": "The ZIP JX is the biggest car, the TIFA X/2 the smallest. Do it in Tourism mode, with no pressure."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheChampion",
+      "tip": {"fr": "Finir chaque épreuve compte plus que tout casser : ne cherche le contact que si tu en as besoin.", "en": "Finishing every event matters more than wrecking everyone: only look for contact when you need it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheCollector",
+      "tip": {"fr": "Détruis une voiture et ramasse la batterie qui saute. Elles s'additionnent d'une épreuve à l'autre.", "en": "Destroy a car and grab the battery that flies out. They add up from one event to the next."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheEscapist",
+      "tip": {"fr": "L'arène a une ouverture : repère-la et sors simplement en roulant.", "en": "The arena has a gap: spot it and simply drive out."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheHater",
+      "tip": {"fr": "Choisis Tourism dans les épreuves seules et prends une grosse voiture.", "en": "Choose Tourism among the single events and take a big car."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheKiller",
+      "tip": {"fr": "Il vient pendant l'école : une leçon demande de détruire une voiture.", "en": "It comes during School: one lesson asks you to destroy a car."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheLearner",
+      "tip": {"fr": "Il y a trois courtes leçons, dans School au menu principal : conduire, détruire une voiture, survivre.", "en": "There are three short lessons, under School in the main menu: driving, destroying a car, surviving."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThePilot",
+      "tip": {"fr": "Dans The Rooftop, prends de l'élan, mets le turbo et saute par une rampe.", "en": "In The Rooftop, get a run-up, use turbo and jump off a ramp."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ThePlayer",
+      "tip": {"fr": "Renverse la canette géante au centre du terrain : le ballon est dessus. Va ensuite le toucher.", "en": "Knock down the giant can in the middle of the field: the ball is on top of it. Then go and touch it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheRebel",
+      "tip": {"fr": "Une règle posée dans le décor sert de rampe. Monte dessus avec le turbo pour passer par-dessus le bord.", "en": "A ruler in the scenery works as a ramp. Drive up it with turbo to get over the edge."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheRoofer",
+      "tip": {"fr": "Monte sur la partie haute, tourne-toi vers le bâtiment du milieu et saute sur son toit avec le turbo.", "en": "Get to the upper part, face the building in the middle and jump onto its roof with turbo."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheScorer",
+      "tip": {"fr": "Prends une rampe avec le turbo, bien en face des poteaux.", "en": "Take a ramp with turbo, lined up with the posts."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheSerialKiller",
+      "tip": {"fr": "Remets beaucoup d'adversaires dans les réglages, puis enchaîne sur une épreuve seule.", "en": "Put plenty of opponents back in the settings, then go for it in a single event."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheSurvivor",
+      "tip": {"fr": "Le piège : les rivaux s'éliminent entre eux avant les 3 minutes. Change les réglages pour qu'ils tiennent plus longtemps.", "en": "The catch: rivals wipe each other out before 3 minutes. Change the settings so that they last longer."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TheTourist",
+      "tip": {"fr": "Lance le mode Tourism et laisse passer 5 minutes, sans détruire tous les rivaux.", "en": "Start Tourism mode and let 5 minutes go by, without destroying every rival."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/concept-destruction-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/concept-destruction-trophy-guide/"}
+      ]
+    }
+  ]
+}

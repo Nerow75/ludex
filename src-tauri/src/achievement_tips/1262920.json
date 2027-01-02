@@ -1,0 +1,88 @@
+{
+  "appid": 1262920,
+  "game": "Horned Knight",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "PLAYERDIE3TIMES",
+      "tip": {"fr": "Il vient souvent tout seul. Sinon, jette-toi dans la lave : elle tue d'un coup.", "en": "It often comes by itself. Otherwise, jump into the lava: it kills at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "PLAYERDIE27TIMES",
+      "tip": {"fr": "Il vient souvent tout seul. Sinon, jette-toi dans la lave : elle tue d'un coup.", "en": "It often comes by itself. Otherwise, jump into the lava: it kills at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILLED10ENEMIES",
+      "tip": {"fr": "Le premier niveau a déjà assez d'ennemis.", "en": "The first level already has enough enemies."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILLED50ENEMIES",
+      "tip": {"fr": "Tue tout ce que tu croises : chaque niveau en est plein.", "en": "Kill everything you meet: every level is full of them."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GETEXTRALIFE",
+      "tip": {"fr": "Tuer des ennemis remplit une jauge, puis te rend un cœur. Ne fuis pas les combats.", "en": "Killing enemies fills a gauge, then gives you a heart. Do not run from fights."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GET7EXTRALIFE",
+      "tip": {"fr": "Tuer des ennemis remplit une jauge, puis te rend un cœur. Ne fuis pas les combats.", "en": "Killing enemies fills a gauge, then gives you a heart. Do not run from fights."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DO10DASHE",
+      "tip": {"fr": "La ruée s'apprend au premier niveau et sert tout le temps : il vient en jouant.", "en": "You learn the dash in the first level and use it all the time: it comes as you play."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DO40DASHE",
+      "tip": {"fr": "La ruée s'apprend au premier niveau et sert tout le temps : il vient en jouant.", "en": "You learn the dash in the first level and use it all the time: it comes as you play."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TUTORIALCOMPLETED",
+      "tip": {"fr": "C'est tout simplement le premier niveau.", "en": "It is simply the first level."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "COMPLETECHAPTER",
+      "tip": {"fr": "Le chapitre a huit niveaux, et le dernier est un boss. Tue ses petits ennemis pour récupérer des cœurs.", "en": "The chapter has eight levels, and the last one is a boss. Kill its small enemies to get hearts back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/horned-knight-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/horned-knight-trophy-guide/"}
+      ]
+    }
+  ]
+}
