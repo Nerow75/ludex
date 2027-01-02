@@ -641,7 +641,11 @@ export interface GameMap {
   /** Une seule image, ou une par niveau. */
   plans: { key: string; name: string; width: number; height: number; image: string }[];
   /** `start` : montrée à l'ouverture, avant celles liées à un succès. `goal` : combien le jeu en demande. */
-  categories: { key: string; name: string; start?: boolean; goal?: string | null }[];
+  categories: { key: string; name: string; start?: boolean; goal?: string | null; byHand?: boolean }[];
+  /** Ludex sait cocher cette carte avec la sauvegarde ; `byHand` sur une sorte : sauf celle-ci. */
+  readsSave: boolean;
+  /** Ce qu'il faut savoir avant de compter sur la sauvegarde, déjà dans la langue du joueur. */
+  saveLimit: string | null;
   /** Ce que demande un succès : une sorte d'objets, partout ou dans une seule zone. */
   links: MapLink[];
   zones: { key: string; plan: string; name: string; at: [number, number] | null }[];
@@ -686,6 +690,15 @@ export interface MapSave {
 }
 /** `null` : sauvegarde absente, ou d'un jeu que Ludex ne sait pas lire. Sans `slot`, la partie la plus récente. */
 export const mapSave = (id: string, slot: string | null) => invoke<MapSave | null>("map_save", { id, slot });
+/** Jeu dont la carte se coche avec la sauvegarde. `owned` : dans la bibliothèque. `byHand` : sortes de points à cocher soi-même. */
+export interface MapSaveGame {
+  map: number;
+  title: string;
+  owned: boolean;
+  byHand: string[];
+  limit: string | null;
+}
+export const mapSaveGames = () => invoke<MapSaveGame[]>("map_save_games");
 export type MapHelp = "photos" | "video";
 /** Recherche construite par Rust d'après le point : aucune adresse ne part d'ici. */
 export const openMapHelp = (id: string, point: string, target: MapHelp) => invoke<void>("open_map_help", { id, point, target });

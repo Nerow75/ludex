@@ -1,0 +1,139 @@
+{
+  "appid": 975470,
+  "game": "Silver Chains",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Trick",
+      "missable": true,
+      "tip": {"fr": "Six rencontres, et aucune ne doit te prendre : cache-toi tout de suite dans l'armoire la plus proche et attends qu'elle soit partie.", "en": "Six encounters, and none may catch you: hide in the nearest closet at once and wait until she is gone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Diligent",
+      "missable": true,
+      "tip": {"fr": "Aucun choix de chapitre : une page oubliée oblige à refaire une partie. Regarde chaque table, bureau et lit avant de quitter une pièce.", "en": "There is no chapter select: a missed page means another playthrough. Check every table, desk and bed before you leave a room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Inquisitive",
+      "tip": {"fr": "Rapporte l'ornement du portrait du troisième étage jusqu'au petit bureau du premier, pose-le sur le tableau et tourne les symboles.", "en": "Bring the ornament from the third floor portrait to the small study on the first floor, put it on the painting and turn the symbols."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Welcome",
+      "tip": {"fr": "Automatique au début : suis le ballon dans le premier couloir.", "en": "Automatic early on: follow the ball in the first corridor."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Liberator",
+      "tip": {"fr": "Repère les objets avec le monocle, mais range-le pour courir. Pour la broche, dégage une partie des débris, fais un tour pour semer le monstre, puis reviens.", "en": "Spot the items with the monocle, but put it away to run. For the brooch, clear part of the rubble, do a lap to lose the monster, then come back."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Musician",
+      "tip": {"fr": "Ouvre la boîte à musique de la coiffeuse avec sa clé, puis réussis le petit jeu. Cache-toi juste après.", "en": "Open the music box on the dresser with its key, then beat the little game. Hide right after."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Keeper",
+      "tip": {"fr": "Le jeu te les fait trouver en avançant, comme la broche de la boîte à musique et la bague. La dernière, la balle, est sur une table du troisième étage.", "en": "The game leads you to them as you go, like the brooch in the music box and the ring. The last one, the ball, is on a third floor table."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Herbalist",
+      "tip": {"fr": "Il y en a cinq : la table de la bibliothèque, un livre au grenier, le bureau de la pièce secrète, la pièce à code du troisième étage et le passage caché sous la salle de classe.", "en": "There are five: the library table, a book in the attic, the desk in the secret room, the third floor room with the code and the hidden passage under the classroom."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Victim",
+      "tip": {"fr": "Garde-le pour la fin : une fois le succès sans capture obtenu, recharge ta sauvegarde et laisse-toi prendre.", "en": "Keep it for last: once you have the achievement for never being caught, load your save and let her catch you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Keymaster",
+      "tip": {"fr": "Elles servent toutes à avancer. La dernière est à la bibliothèque, derrière le panneau au symbole de soleil.", "en": "You need them all to move on. The last one is in the library, behind the panel with the sun symbol."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Obsession",
+      "tip": {"fr": "Ouvre le coffre de la chambre pour lancer la vision, puis poursuis les poupées et frappe les deux premières.", "en": "Open the chest in the bedroom to start the vision, then chase the dolls and hit the first two."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Restorer",
+      "tip": {"fr": "Dans la salle de classe, les trois morceaux sont au bout d'une étagère, sur un petit bureau et dans le cadre du bureau du professeur.", "en": "In the classroom, the three pieces are at the end of a bookshelf, on a small desk and in the frame on the teacher's desk."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Pianist",
+      "tip": {"fr": "Après la salle à manger, prends la page posée sur le piano, puis joue.", "en": "After the dining room, take the page lying on the piano, then play."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Memory",
+      "tip": {"fr": "Automatique vers la fin : prends la photo dans la bibliothèque, réveille la Mère et cours te cacher.", "en": "Automatic near the end: take the photo in the library, wake the Mother up and run to hide."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Eagle",
+      "missable": true,
+      "tip": {"fr": "Entre la cuisine et la salle à manger, regarde le mur à gauche de la porte : des noms y sont marqués.", "en": "Between the kitchen and the dining room, look at the wall to the left of the door: names are marked on it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    },
+    {
+      "achievement": "Theseus",
+      "tip": {"fr": "Sauvegarde avant d'ouvrir la porte du labyrinthe au troisième étage : le temps part dès l'ouverture. Cours sans t'arrêter et recharge si tu te trompes.", "en": "Save before you open the maze door on the third floor: the clock starts as soon as it opens. Keep running and reload if you go wrong."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/silver-chains-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/silverchains.aspx"}
+      ]
+    }
+  ]
+}

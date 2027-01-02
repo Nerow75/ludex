@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { gameMap, mapSave, openMapHelp, setMapFound, type Game, type GameMap as MapData, type MapHelp, type MapPoint, type MapSave } from "../lib/api";
 import { formatPlaytime, relativeTime } from "../lib/format";
-import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, kindOf, isShown, keepInside, keptSlot, NO_SAVE, placeOf, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type View } from "../lib/gameMap";
+import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, kindOf, isShown, keepInside, keptSlot, NO_SAVE, placeOf, saveSupport, startCategories, startPlan, withFound, ZOOM_STEP, zoomAt, type PlanCount, type SaveSupport, type View } from "../lib/gameMap";
 import { reducedMotion } from "../lib/accessibility";
 import { t } from "../lib/i18n";
 import { remember, rememberedText } from "../lib/library";
@@ -16,6 +16,7 @@ export interface GameMapState {
   /** Trouvés dans la sauvegarde : ils ne se décochent pas à la main. */
   saved: ReadonlySet<string>;
   save: SaveState | null;
+  support: SaveSupport;
   error: string | null;
   tick: (points: string[], value: boolean) => Promise<boolean>;
   /** Ouvre dans le navigateur une recherche de photos ou de vidéos de l'endroit. */
@@ -33,7 +34,7 @@ const SAVE_EVERY = 10_000;
 const NOTHING: ReadonlySet<string> = new Set();
 
 /** La sauvegarde du jeu, relue pendant que la carte est à l'écran : elle se coche au fil de la partie. */
-function useMapSave(id: string, appid: number | null): SaveState | null {
+function useMapSave(id: string, appid: number | null): { state: SaveState | null; save: MapSave | null | undefined } {
   const [read, setRead] = useState<{ id: string; save: MapSave | null } | null>(null);
   const [kept, setKept] = useState("");
   useEffect(() => {
@@ -60,8 +61,8 @@ function useMapSave(id: string, appid: number | null): SaveState | null {
       window.removeEventListener("focus", update);
     };
   }, [id, appid, kept]);
-  const save = read?.id === id ? read.save : null;
-  return useMemo(() => {
+  const save = read?.id === id ? read.save : undefined;
+  const state = useMemo(() => {
     if (!save || appid === null) return null;
     const choose = (slot: string) => {
       const next = slot === NO_SAVE ? NO_SAVE : keptSlot(save, slot);
@@ -70,6 +71,7 @@ function useMapSave(id: string, appid: number | null): SaveState | null {
     };
     return { save, used: kept !== NO_SAVE, choose };
   }, [save, appid, kept]);
+  return { state, save };
 }
 
 /** `undefined` pendant la lecture, `null` pour un jeu sans carte. */
@@ -117,12 +119,12 @@ export function useGameMap(id: string): GameMapState | null | undefined {
   );
   const map = load?.id === id ? load.map : undefined;
   const shown = map ?? null;
-  const save = useMapSave(id, shown?.appid ?? null);
+  const { state: save, save: latest } = useMapSave(id, shown?.appid ?? null);
   const inSave = save?.used ? save.save : null;
   const saved = useMemo(() => (inSave ? new Set(inSave.found) : NOTHING), [inSave]);
   const found = useMemo(() => (saved.size > 0 ? withFound(ticked, [...saved], true) : ticked), [ticked, saved]);
   if (map === undefined) return undefined;
-  return shown && { map: shown, found, saved, save, error, tick, look };
+  return shown && { map: shown, found, saved, save, support: saveSupport(shown, latest), error, tick, look };
 }
 
 const SEEN = (appid: number) => `mapSeen.${appid}`;
@@ -497,7 +499,7 @@ function PlanPick({ plans, value, onChange }: { plans: PlanCount[]; value: strin
 const isBroken = (save: MapSave) => save.slots.some((s) => s.key === save.slot && !s.readable);
 
 /** La partie dont la sauvegarde coche la carte. */
-function SavePick({ state: { save, used, choose } }: { state: SaveState }) {
+function SavePick({ state: { save, used, choose }, limit }: { state: SaveState; limit: string | null }) {
   const text = t.fiche.map;
   const broken = used && isBroken(save);
   return (
@@ -515,7 +517,7 @@ function SavePick({ state: { save, used, choose } }: { state: SaveState }) {
         ))}
         <option value={NO_SAVE}>{text.saveOff}</option>
       </select>
-      {broken && <p role="status">{text.saveBroken}</p>}
+      {broken ? <p role="status">{text.saveBroken}</p> : used && limit && <p>{limit}</p>}
     </div>
   );
 }
@@ -525,8 +527,9 @@ const SHOWN = (appid: number) => `mapShown.${appid}`;
 
 /** Onglet « Carte » : tous les objets du jeu, avec une liste pour choisir lesquels voir. */
 export function MapTab({ game, state, only }: { game: Game; state: GameMapState; only: readonly string[] | null }) {
-  const { map, found, error } = state;
+  const { map, found, error, support } = state;
   const text = t.fiche.map;
+  const followed = state.save?.used === true && !isBroken(state.save.save);
   const [on, setOn] = useState<ReadonlySet<string>>(() => (only ? new Set(only) : startCategories(map, rememberedText(SHOWN(map.appid)))));
   const [hideFound, setHideFound] = useState(false);
   const counts = useMemo(() => countCategories(map, found), [map, found]);
@@ -544,8 +547,10 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
       <div className="gmap-tab">
         <section className="gmap-side" aria-label={text.filters}>
           <h3>{text.found(found.size, map.points.length)}</h3>
-          <p>{state.save?.used && !isBroken(state.save.save) ? text.saveNote : text.foundNote}</p>
-          {state.save && <SavePick state={state.save} />}
+          <p>{followed ? text.saveNote : text.foundNote}</p>
+          {state.save && <SavePick state={state.save} limit={map.saveLimit} />}
+          {support === "missing" && <div className="gmap-side__save"><p>{[text.saveMissing, map.saveLimit].filter(Boolean).join(". ")}</p></div>}
+          {support === "hand" && <div className="gmap-side__save"><p>{text.saveUnread}</p></div>}
           <ul>
             {counts.map((c) => (
               <li key={c.key}>
@@ -554,6 +559,7 @@ export function MapTab({ game, state, only }: { game: Game; state: GameMapState;
                   <span>
                     {c.name}
                     {c.goal && <em>{c.goal}</em>}
+                    {followed && c.byHand && <em>{text.byHand}</em>}
                   </span>
                   <small>{c.found}/{c.total}</small>
                 </button>

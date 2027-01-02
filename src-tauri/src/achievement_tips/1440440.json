@@ -1,0 +1,72 @@
+{
+  "appid": 1440440,
+  "game": "Sam & Max Save the World",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ach_101_1": {"fr": "More Than Jerks", "en": "More Than Jerks"},
+    "ach_102_1": {"fr": "Dairy Creamer", "en": "Dairy Creamer"},
+    "ach_103_1": {"fr": "Rat King", "en": "Rat King"},
+    "ach_104_1": {"fr": "Achievement Hunter", "en": "Achievement Hunter"},
+    "ach_105_1": {"fr": "Powerful Stash", "en": "Powerful Stash"},
+    "ach_106_1": {"fr": "Headless Hugh", "en": "Headless Hugh"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_101_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_102_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_103_1",
+      "tip": {"fr": "Il se joue à l'épisode 3, sur un jeu du casino. Recommence autant de fois qu'il le faut.", "en": "It is played in episode 3, on a casino game. Try again as many times as you need."},
+      "spoiler": {"fr": "Mets un jeton dans Whack Da Ratz et tire sur les rats jaune orangé, pas sur les verts : il faut 21 points.", "en": "Put a token in Whack Da Ratz and shoot the yellow-orange rats, not the green ones: you need 21 points."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_103_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_104_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_105_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach_106_2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sam-max-save-the-world-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/samandmaxseason1.aspx"}
+      ]
+    }
+  ]
+}

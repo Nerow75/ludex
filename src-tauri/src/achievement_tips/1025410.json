@@ -1,0 +1,230 @@
+{
+  "appid": 1025410,
+  "game": "Metamorphosis",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_ASSISTANT_PATH": {"fr": "A helping leg", "en": "A helping leg"},
+    "ACH_AGENT_PATH": {"fr": "What is 'Kafkaesque'?", "en": "What is 'Kafkaesque'?"},
+    "ACH_THEEND": {"fr": "Metamorphosis", "en": "Metamorphosis"},
+    "ACH_STICKINESS": {"fr": "Spiderbug", "en": "Spiderbug"},
+    "ACH_BETRAYAL": {"fr": "Josef who?", "en": "Josef who?"},
+    "ACH_CENSOR": {"fr": "More blameless than those earlier generations", "en": "More blameless than those earlier generations"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_UNLOCK_ALL",
+      "tip": {"fr": "Une partie, puis le dernier chapitre refait pour voir l'autre fin. Le choix des chapitres s'ouvre après la première fin.", "en": "One playthrough, then the last chapter again to see the other ending. Chapter select opens after your first ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_LETTER",
+      "tip": {"fr": "Premier chapitre : elle est tout en haut du bureau, après les chaises et les tiroirs.", "en": "First chapter: it is at the very top of the desk, after the chairs and the drawers."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_JOSEPH_WAKEUP",
+      "tip": {"fr": "Sur son bureau, éteins d'abord le ventilateur, puis grimpe dans le réveil et fais tourner le mécanisme.", "en": "On his desk, turn the fan off first, then climb into the alarm clock and spin the mechanism."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_LAWYER",
+      "tip": {"fr": "Près du port, monte sur la plateforme de l'horloge et règle-la sur 2 h 15 : c'est l'heure d'ouverture.", "en": "Near the harbour, climb to the clock platform and set it to 2:15: that is the opening time."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_PROCEDURE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHIP_SAIL",
+      "tip": {"fr": "Automatique pendant l'histoire, une fois le certificat en main : reparle à Charon au port.", "en": "Automatic during the story, once you have the certificate: talk to Charon again at the harbour."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BUGVILLAGE",
+      "tip": {"fr": "Automatique à la fin du chapitre du village. Termine les autres objectifs du village avant d'appuyer sur le bouton du projecteur.", "en": "Automatic at the end of the village chapter. Finish the other village tasks before you press the projector's button."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ASSISTANT_PATH",
+      "tip": {"fr": "Au village, quelqu'un est enfermé.", "en": "In the village, someone is locked up."},
+      "spoiler": {"fr": "Parle à l'insecte du fauteuil de réalisateur, en haut du projecteur, puis va à la prison et ouvre la cellule.", "en": "Talk to the bug in the director's chair at the top of the projector, then go to the prison and open the cell."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_AGENT_PATH",
+      "tip": {"fr": "Au village, intéresse-toi au bar.", "en": "In the village, have a look at the bar."},
+      "spoiler": {"fr": "Parle à l'insecte adossé au mur près du bar, fais parler les clients, puis reviens lui raconter.", "en": "Talk to the bug leaning on the wall near the bar, get the customers to talk, then go back and report."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOWER",
+      "tip": {"fr": "Automatique au dernier chapitre : parle à l'insecte de la cellule, appuie sur le bouton au sol, puis cours.", "en": "Automatic in the last chapter: talk to the bug in the cell, press the button on the floor, then run."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_THEEND",
+      "tip": {"fr": "Il dépend de la fin que tu choisis.", "en": "It depends on the ending you choose."},
+      "spoiler": {"fr": "C'est la fin où le verdict est signé tel quel et rangé à l'étage 3.", "en": "It is the ending where the verdict is signed as it is and stored on floor 3."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_STICKINESS",
+      "tip": {"fr": "Deux matières aident à grimper partout.", "en": "Two substances help you climb anything."},
+      "spoiler": {"fr": "Marche dans la substance jaune ou dans l'encre, puis grimpe le long d'un mur jusqu'à te retrouver à l'envers.", "en": "Walk through the yellow stuff or through ink, then climb a wall until you are upside down."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_LENNI",
+      "tip": {"fr": "Une seule des deux fins le donne. Le dernier chapitre se rejoue après la première.", "en": "Only one of the two endings gives it. You can replay the last chapter after the first one."},
+      "spoiler": {"fr": "C'est celle où tu caches tout le texte du verdict avec de l'encre avant de le brûler.", "en": "It is the one where you cover all the text of the verdict with ink before you burn it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_PREACHER",
+      "tip": {"fr": "Au village, parle plusieurs fois au prédicateur : au début, puis au fil de tes missions.", "en": "In the village, talk to the preacher several times: at the start, then as your tasks go on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BAJJAH",
+      "tip": {"fr": "Au village, trouve la voyante (« Wisewoman ») et parle à qui garde son entrée, puis entre.", "en": "In the village, find the Wisewoman and talk to whoever guards her entrance, then go in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BETRAYAL",
+      "tip": {"fr": "Au dernier chapitre, il dépend de ton choix sur le verdict.", "en": "In the last chapter, it depends on what you do with the verdict."},
+      "spoiler": {"fr": "Signe le verdict sans rien cacher, puis range-le à l'étage 3.", "en": "Sign the verdict without hiding anything, then store it on floor 3."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SANDWITCH_ELEVATOR",
+      "tip": {"fr": "Chambre de Josef : monte sur les tartines de l'assiette et attends qu'on te soulève jusqu'à l'étagère.", "en": "Josef's room: climb on the bread on the plate and wait until you are lifted up to the shelf."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEATH",
+      "tip": {"fr": "Une chute de haut, n'importe quelle eau, le câble qui fait des étincelles chez l'avocat, la presse du tapis roulant, puis la fournaise juste après. N'oublie pas le poison.", "en": "A high fall, any water, the sparking cable at the lawyer's, the press on the conveyor belt, then the furnace right after. Don't forget the poison."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_EFFIGY",
+      "tip": {"fr": "Il y en a 20. Par chapitre : Preface 1, Joseph's Room 4, Strange Corridors 2, Lawyer's Office 5, The Procedure 3, The Village 4, Tower 1.", "en": "There are 20. By chapter: Preface 1, Joseph's Room 4, Strange Corridors 2, Lawyer's Office 5, The Procedure 3, The Village 4, Tower 1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_JOSEPH_TRIAL_DATE",
+      "tip": {"fr": "Lis la date dans le registre ouvert, règle-la sur le calendrier à molettes du bureau, puis fais sonner la cloche.", "en": "Read the date in the open ledger, set it on the desk calendar with dials, then ring the bell."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILLTIGER",
+      "tip": {"fr": "Chambre de Josef, le tiroir à la boîte à musique : enduis-toi les pattes, grimpe par le peigne et passe par-dessus le tigre jusqu'au plateau du bureau.", "en": "Josef's room, the drawer with the music box: get your feet sticky, climb up the comb and go over the tiger to the desk top."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CENSOR",
+      "tip": {"fr": "Au dernier chapitre, tu peux agir sur le verdict.", "en": "In the last chapter, you can change the verdict."},
+      "spoiler": {"fr": "Mets-toi de l'encre sur les pattes et couvre tout le texte du document, puis signe. Porte-le à l'étage au-dessus du 3, pour le brûler.", "en": "Get ink on your feet and cover all the text on the document, then sign it. Take it to the floor above 3 to burn it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_MEET_HUNGERARTIST",
+      "tip": {"fr": "Automatique dans la chambre de Josef, en suivant le chemin.", "en": "Automatic in Josef's room, just follow the path."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_HELP_HUNGERARTIST",
+      "tip": {"fr": "Chambre de Josef : passe derrière le livre « Ulysses » et saute sur le levier rouge pour couper l'eau, puis descends.", "en": "Josef's room: go behind the \"Ulysses\" book and jump on the red lever to shut off the water, then go down."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CERTIFICATE",
+      "tip": {"fr": "Dans le bureau de l'avocat, répare le câble avec tes pattes collantes, puis fais tourner la roue de la machine.", "en": "Inside the lawyer's desk, mend the cable with your sticky feet, then turn the wheel of the machine."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROBOARM",
+      "tip": {"fr": "Lis le code E6 sur la note, règle les molettes de gauche sur E6, puis appuie sur le bouton de droite.", "en": "Read the code E6 on the note, set the dials on the left to E6, then press the button on the right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/metamorphosis-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/metamorphosis.aspx"}
+      ]
+    }
+  ]
+}

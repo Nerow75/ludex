@@ -1,0 +1,158 @@
+{
+  "appid": 545540,
+  "game": "The Infectious Madness of Doctor Dekker",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Twenty Questions",
+      "tip": {"fr": "Il vient en jouant : continue d'interroger chaque patient une fois le point orange atteint, jusqu'au point vert.", "en": "It comes as you play: keep questioning each patient after the amber dot, until it turns green."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Century",
+      "tip": {"fr": "Il vient en jouant : continue d'interroger chaque patient une fois le point orange atteint, jusqu'au point vert.", "en": "It comes as you play: keep questioning each patient after the amber dot, until it turns green."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Curious",
+      "tip": {"fr": "Il vient en jouant : continue d'interroger chaque patient une fois le point orange atteint, jusqu'au point vert.", "en": "It comes as you play: keep questioning each patient after the amber dot, until it turns green."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Committed",
+      "tip": {"fr": "Il vient en jouant : continue d'interroger chaque patient une fois le point orange atteint, jusqu'au point vert.", "en": "It comes as you play: keep questioning each patient after the amber dot, until it turns green."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Inquisitive",
+      "missable": true,
+      "tip": {"fr": "Ne passe pas à l'acte suivant tant qu'un patient n'a pas son point vert : vise toutes les questions de chaque acte.", "en": "Do not move on to the next act while a patient lacks the green dot: aim for every question in each act."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Intern",
+      "tip": {"fr": "Il compte les réponses obtenues, pas les questions posées. Va jusqu'au point vert de chacun, à chaque acte.", "en": "It counts the responses you get, not the questions you ask. Get everyone to the green dot, in every act."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "House Officer",
+      "tip": {"fr": "Il compte les réponses obtenues, pas les questions posées. Va jusqu'au point vert de chacun, à chaque acte.", "en": "It counts the responses you get, not the questions you ask. Get everyone to the green dot, in every act."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Registrar",
+      "tip": {"fr": "Il compte les réponses obtenues, pas les questions posées. Va jusqu'au point vert de chacun, à chaque acte.", "en": "It counts the responses you get, not the questions you ask. Get everyone to the green dot, in every act."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Practitioner",
+      "tip": {"fr": "Il compte les réponses obtenues, pas les questions posées. Va jusqu'au point vert de chacun, à chaque acte.", "en": "It counts the responses you get, not the questions you ask. Get everyone to the green dot, in every act."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Movie Length",
+      "tip": {"fr": "Rien à chercher : il tombe au temps de jeu, sans objectif particulier.", "en": "Nothing to look for: it comes with time played, with no special goal."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Part Timer",
+      "tip": {"fr": "Rien à chercher : il tombe au temps de jeu, sans objectif particulier.", "en": "Nothing to look for: it comes with time played, with no special goal."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Lucky Guess",
+      "missable": true,
+      "tip": {"fr": "Il faut trouver la bonne personne dès la première accusation, à la fin de l'acte 5. Elle change d'une partie à l'autre : la réponse d'un guide ne sert à rien.", "en": "You must name the right person on your first accusation, at the end of act 5. It changes from one game to the next, so an answer from a guide is no use."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Mind Games",
+      "tip": {"fr": "Les points de folie viennent des questions que tu poses. Poses-en le plus possible à chaque patient, même les plus étranges.", "en": "Insanity points come from the questions you ask. Ask each patient as many as you can, even the strangest ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Slightly Mad",
+      "tip": {"fr": "Les points de folie viennent des questions que tu poses. Poses-en le plus possible à chaque patient, même les plus étranges.", "en": "Insanity points come from the questions you ask. Ask each patient as many as you can, even the strangest ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Seeing Things",
+      "tip": {"fr": "Les points de folie viennent des questions que tu poses. Poses-en le plus possible à chaque patient, même les plus étranges.", "en": "Insanity points come from the questions you ask. Ask each patient as many as you can, even the strangest ones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Youthulhu",
+      "missable": true,
+      "tip": {"fr": "Pour 400 points de folie, pose absolument toutes les questions de chaque acte, même les plus étranges, avant de passer au suivant.", "en": "For 400 insanity points, ask every single question in each act, even the strangest, before moving on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Cher This",
+      "missable": true,
+      "tip": {"fr": "C'est à l'acte 5. Ramène Nathan à ce qu'il disait lors de votre première séance.", "en": "It is in act 5. Bring Nathan back to what was said in your first session."},
+      "spoiler": {"fr": "Demande-lui : « Didn't you tell me in our first session that you couldn't time travel? ».", "en": "Ask: \"Didn't you tell me in our first session that you couldn't time travel?\""},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    },
+    {
+      "achievement": "Hintless Wonder",
+      "missable": true,
+      "tip": {"fr": "N'utilise aucun indice, du début à la fin. Si tu bloques, cherche la question à poser dans un guide.", "en": "Do not use a single hint, from start to finish. If you are stuck, look up the question to ask in a guide."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-infectious-madness-of-doctor-dekker-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/infectiousmadness.aspx"}
+      ]
+    }
+  ]
+}

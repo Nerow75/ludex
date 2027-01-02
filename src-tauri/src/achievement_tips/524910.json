@@ -1,0 +1,160 @@
+{
+  "appid": 524910,
+  "game": "Hidden Through Time",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FindAnObjective",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindTenObjectives",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindTwentyFiveObjectives",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindFiftyObjectives",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindOneHundredObjectives",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllObjectivesOfAMap",
+      "tip": {"fr": "Trouve tous les objets d'une carte de l'histoire. La première est la plus courte.", "en": "Find every object on one story map. The first one is the shortest."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllObjectivesOfFiveMaps",
+      "tip": {"fr": "Seules les cartes de l'histoire comptent. Vide chaque carte avant de passer à la suivante et tu l'auras en route.", "en": "Only story maps count. Clear every map before you move on and you will get it along the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllObjectivesOfTenMaps",
+      "tip": {"fr": "Seules les cartes de l'histoire comptent. Vide chaque carte avant de passer à la suivante et tu l'auras en route.", "en": "Only story maps count. Clear every map before you move on and you will get it along the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllObjectivesOfFifteenMaps",
+      "tip": {"fr": "Seules les cartes de l'histoire comptent. Vide chaque carte avant de passer à la suivante et tu l'auras en route.", "en": "Only story maps count. Clear every map before you move on and you will get it along the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllObjectivesOfAllMaps",
+      "tip": {"fr": "Les quatre époques complètes, soit 26 cartes. Il tombe avec le dernier objet de l'histoire.", "en": "All four eras complete, 26 maps in total. It unlocks with the last story object."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllCavemenObjectives",
+      "tip": {"fr": "Tous les objets de la première époque, les cartes 1 à 6.", "en": "Every object of the first era, maps 1 to 6."},
+      "sources": [
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FindAllMedievalObjectives",
+      "tip": {"fr": "Tous les objets des cartes 7 à 13.", "en": "Every object on maps 7 to 13."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllEgyptianObjectives",
+      "tip": {"fr": "Tous les objets des cartes 14 à 20.", "en": "Every object on maps 14 to 20."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindAllWesternObjectives",
+      "tip": {"fr": "Tous les objets des cartes 21 à 26, les dernières.", "en": "Every object on maps 21 to 26, the last ones."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "CompleteAnOnlineMap",
+      "tip": {"fr": "Joue des cartes créées par d'autres joueurs, dans le mode en ligne. Il en faut 50 pour tous les succès en ligne.", "en": "Play maps made by other players, in the online mode. You need 50 of them for all the online achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "CompleteFiveOnlineMaps",
+      "tip": {"fr": "Joue des cartes créées par d'autres joueurs, dans le mode en ligne. Il en faut 50 pour tous les succès en ligne.", "en": "Play maps made by other players, in the online mode. You need 50 of them for all the online achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "CompleteTenOnlineMaps",
+      "tip": {"fr": "Joue des cartes créées par d'autres joueurs, dans le mode en ligne. Il en faut 50 pour tous les succès en ligne.", "en": "Play maps made by other players, in the online mode. You need 50 of them for all the online achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "CompleteTwentyFiveOnlineMaps",
+      "tip": {"fr": "Joue des cartes créées par d'autres joueurs, dans le mode en ligne. Il en faut 50 pour tous les succès en ligne.", "en": "Play maps made by other players, in the online mode. You need 50 of them for all the online achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    },
+    {
+      "achievement": "CompleteFiftyOnlineMaps",
+      "tip": {"fr": "Joue des cartes créées par d'autres joueurs, dans le mode en ligne. Il en faut 50 pour tous les succès en ligne.", "en": "Play maps made by other players, in the online mode. You need 50 of them for all the online achievements."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hidden-through-time-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime.aspx"}
+      ]
+    }
+  ]
+}

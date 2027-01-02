@@ -277,6 +277,7 @@ const ANSWERS: Record<string, Answer> = {
   achievement_tips: () => null,
   game_map: ({ id }) => maps?.mapOf(find(id), lang) ?? null,
   map_save: ({ id, slot }) => maps?.saveOf(find(id), slot) ?? null,
+  map_save_games: () => maps?.saveGames(shelf, lang) ?? [],
   set_map_found: ({ id, points, value }) => maps?.tickMap(id, points, value),
   open_map_help: ({ id, point, target }) => maps?.openMapHelp(find(id), point, target),
   game_clip: () => null,

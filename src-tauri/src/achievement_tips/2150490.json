@@ -1,0 +1,48 @@
+{
+  "appid": 2150490,
+  "game": "Gnomdom",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Fill_The_Bucket",
+      "tip": {"fr": "Devant la maison des gnomes, actionne le puits jusqu'à remplir le seau, dix fois.", "en": "Outside the gnomes' house, use the well until the bucket is full, ten times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/gnomdom-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gnomdom.aspx"}
+      ]
+    },
+    {
+      "achievement": "Finish_Story",
+      "tip": {"fr": "Automatique après les douze énigmes, impossible à rater.", "en": "Automatic after the twelve puzzles, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/gnomdom-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gnomdom.aspx"}
+      ]
+    },
+    {
+      "achievement": "Collect_Polaroids",
+      "tip": {"fr": "Une photo par énigme, douze en tout : cherche-la avant de libérer le gnome.", "en": "One photo per puzzle, twelve in all: look for it before you free the gnome."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/gnomdom-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gnomdom.aspx"}
+      ]
+    },
+    {
+      "achievement": "Click_Vegetables",
+      "tip": {"fr": "Clique 50 fois sur les salades devant la maison des gnomes.", "en": "Click the lettuces outside the gnomes' house 50 times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/gnomdom-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gnomdom.aspx"}
+      ]
+    },
+    {
+      "achievement": "Click_Flowers",
+      "tip": {"fr": "Clique 50 fois sur les fleurs devant la maison des gnomes.", "en": "Click the flowers outside the gnomes' house 50 times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/gnomdom-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gnomdom.aspx"}
+      ]
+    }
+  ]
+}

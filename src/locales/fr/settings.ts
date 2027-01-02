@@ -1,6 +1,6 @@
 // Textes français (langue de référence) de l'espace « settings » : Paramètres, emplacement des
 // données, diagnostic, écran de premier lancement, export et import. Voir `src/lib/i18n.ts`.
-import { frNum } from "../fmt";
+import { frList, frNum } from "../fmt";
 
 /** « 1 jeu », « 1 240 jeux » (singulier pour 0 et 1, comme le reste de Ludex). */
 const count = (n: number, one: string, many: string) => `${frNum(n)} ${n > 1 ? many : one}`;
@@ -349,6 +349,15 @@ export default {
     removed: "Dossier de jeux retiré",
     removedDetail: "Les fichiers n'ont pas bougé",
   },
+  maps: {
+    title: "Cartes cochées par ta sauvegarde",
+    note: "Ludex lit ta sauvegarde, sans la modifier, et coche sur la carte du jeu ce que tu as déjà trouvé. Versions Steam, GOG et Epic, pas celles du Game Pass. Les autres cartes se cochent à la main.",
+    none: "Aucun jeu pris en charge dans ta bibliothèque.",
+    others: (n: number) => `${count(n, "autre jeu pris en charge", "autres jeux pris en charge")}, pas dans ta bibliothèque`,
+    all: "Toutes les sortes d'objets se cochent",
+    byHand: (kinds: string[]) => `À cocher à la main : ${frList(kinds)}`,
+  },
+
   emulation: {
     title: "Émulation",
     note: "Ludex lance les jeux de tes émulateurs installés. Il ne télécharge jamais de ROM, de BIOS, de firmware ni de clé, et ne modifie rien chez les émulateurs.",

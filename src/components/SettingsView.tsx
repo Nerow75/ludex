@@ -6,6 +6,7 @@ import { splitSources } from "../lib/scan";
 import { LauncherIcon } from "./LauncherIcon";
 import { AccountsPanel } from "./AccountsPanel";
 import { EmulationPanel } from "./EmulationPanel";
+import { MapSavesPanel } from "./MapSavesPanel";
 import { GameFoldersPanel } from "./GameFoldersPanel";
 import { GgDealsKey } from "./GgDealsKey";
 import {
@@ -836,6 +837,8 @@ export function SettingsView({ scan, onScan, onShown, onWelcome, tips, onTips, o
           </section>
 
           {page === "library" && <GameFoldersPanel scan={scan} onScan={onScan} onToast={onToast} onMore={onAddGames} />}
+
+          {page === "library" && <MapSavesPanel scan={scan} />}
 
           {page === "library" && <EmulationPanel scan={scan} onScan={onScan} onToast={(title) => onToast({ title })} />}
 

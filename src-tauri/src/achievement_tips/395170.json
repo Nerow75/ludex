@@ -1,0 +1,168 @@
+{
+  "appid": 395170,
+  "game": "DISTRAINT: Deluxe Edition",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ach.second": {"fr": "Coffee, Please!", "en": "Coffee, Please!"},
+    "ach.fourth": {"fr": "The Electrician", "en": "The Electrician"},
+    "ach.fifth": {"fr": "The Fire Maker", "en": "The Fire Maker"},
+    "ach.secret.one": {"fr": "The Long Walk", "en": "The Long Walk"},
+    "ach.secret.two": {"fr": "Where Is Your Dignity?", "en": "Where Is Your Dignity?"},
+    "ach.secret.three": {"fr": "Cheer Up, Mate!", "en": "Cheer Up, Mate!"},
+    "ach.secret.four": {"fr": "Sniff This!", "en": "Sniff This!"},
+    "ach.secret.five": {"fr": "The Whistle", "en": "The Whistle"},
+    "ach.secret.six": {"fr": "Jackpot", "en": "Jackpot"},
+    "ach.secret.seven": {"fr": "A Flower To You, Beautiful!", "en": "A Flower To You, Beautiful!"},
+    "ach.secret.eight": {"fr": "Hah, Hah, Hah", "en": "Hah, Hah, Hah"},
+    "ach.secret.nine": {"fr": "The Light", "en": "The Light"}
+  },
+  "tips": [
+    {
+      "achievement": "ach.first",
+      "tip": {"fr": "Automatique pendant l'histoire : dans l'appartement, parle à Mme Goodwin, puis examine le fauteuil à bascule, la porte et la photo.", "en": "Automatic during the story: in the flat, talk to Mrs Goodwin, then look at the rocking chair, the door and the picture."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.second",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "La cafetière se remplit dans la chambre, avec l'eau qui goutte du plafond.", "en": "Fill the coffee pot in the bedroom, with the water dripping from the ceiling."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.third",
+      "tip": {"fr": "Automatique pendant l'histoire, à la fin du passage en forêt.", "en": "Automatic during the story, at the end of the forest part."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.fourth",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Dans la maison de retraite, trouve la clé du local électrique et touche les cinq carrés dans le bon ordre. Il change à chaque partie.", "en": "In the nursing home, find the key to the breaker room and press the five squares in the right order. It changes with every game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.fifth",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Dans la cabane, prends les allumettes du salon et le papier de la corbeille de la chambre, puis utilise-les sur la cheminée.", "en": "In the cabin, take the matches from the living room and the paper from the bedroom bin, then use them on the fireplace."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.sixth",
+      "tip": {"fr": "Automatique pendant l'histoire : apporte le livre de blues aux musiciens de l'appartement 26.", "en": "Automatic during the story: take the blues book to the musicians in apartment 26."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.seventh",
+      "tip": {"fr": "Automatique à la fin du jeu. Fais les succès cachés avant : plusieurs se ratent.", "en": "Automatic at the end of the game. Do the hidden achievements first: several can be missed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.one",
+      "missable": true,
+      "tip": {"fr": "En forêt, essaie tes objets sur le décor.", "en": "In the forest, try your items on the scenery."},
+      "spoiler": {"fr": "Avec la clé ou un autre objet en main, retourne tout à gauche et utilise-le sur le panneau.", "en": "With the key or another item in hand, go back to the far left and use it on the sign."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.two",
+      "missable": true,
+      "tip": {"fr": "À tenter tout au début, chez Price.", "en": "Try it right at the start, at Price's home."},
+      "spoiler": {"fr": "Une fois la cafetière en main, utilise-la sur les toilettes avant de la remplir ailleurs.", "en": "Once you hold the coffee pot, use it on the toilet before you fill it elsewhere."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.three",
+      "missable": true,
+      "tip": {"fr": "Dans l'appartement 24, essaie tes objets sur les gens.", "en": "In apartment 24, try your items on people."},
+      "spoiler": {"fr": "Offre le billet de cinq dollars à l'homme du balcon, avant de t'en servir ailleurs.", "en": "Offer the five dollar bill to the man on the balcony, before you use it elsewhere."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.four",
+      "missable": true,
+      "tip": {"fr": "En forêt, après la cabane, avant de quitter la zone.", "en": "In the forest, after the cabin, before you leave the area."},
+      "spoiler": {"fr": "Prends le bidon d'essence sous le bureau de la remise, puis utilise-le sur le chien, plus loin à droite.", "en": "Take the gasoline can under the desk in the shed, then use it on the dog, further right."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.five",
+      "missable": true,
+      "tip": {"fr": "Dans la maison de retraite, parle à tout le monde et garde tes objets.", "en": "In the nursing home, talk to everyone and keep your items."},
+      "spoiler": {"fr": "Chambre deux : prends la cloche au patient et le cintre dans l'armoire, puis montre le cintre à la femme de ménage dans le hall.", "en": "Room two: get the cowbell from the patient and the hanger from the wardrobe, then show the hanger to the cleaning lady in the lobby."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.six",
+      "tip": {"fr": "Dans l'appartement 24. Le passage est chronométré.", "en": "In apartment 24. This part is timed."},
+      "spoiler": {"fr": "Le billet de cinq dollars, utilisé au téléphone, te donne une pièce. Respire la fumée verte, repars vite au salon et mets la pièce dans la machine à sous.", "en": "The five dollar bill, used on the phone, gets you a coin. Smell the green smoke, hurry back to the lounge and put the coin in the slot machine."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.seven",
+      "missable": true,
+      "tip": {"fr": "Dans la maison de retraite, avant de la quitter.", "en": "In the nursing home, before you leave it."},
+      "spoiler": {"fr": "Prends la fleur de la chambre trois et donne-la à l'infirmière de l'accueil.", "en": "Take the flower from room three and give it to the nurse at the reception."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.eight",
+      "missable": true,
+      "tip": {"fr": "Dans les bureaux, avec la salle de café.", "en": "In the offices, with the coffee room."},
+      "spoiler": {"fr": "Prends le sel dans le coffre ouvert, mets-le dans la machine à café, va parler à Jenni, suis-la et parle-lui encore.", "en": "Take the salt from the open safe, put it in the coffee machine, go and talk to Jenni, follow her and talk to her again."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    },
+    {
+      "achievement": "ach.secret.nine",
+      "tip": {"fr": "Au cimetière, fouille aussi l'arrière.", "en": "In the cemetery, search the back part too."},
+      "spoiler": {"fr": "Passe par la cabane du fossoyeur pour trouver une planche, pose-la sur le trou et continue tout à droite.", "en": "Go through the grave digger's cabin to find a plank, put it over the hole and keep going to the far right."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/distraint-deluxe-edition-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/distraint.aspx"}
+      ]
+    }
+  ]
+}

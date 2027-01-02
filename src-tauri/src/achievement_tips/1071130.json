@@ -1,0 +1,176 @@
+{
+  "appid": 1071130,
+  "game": "The Procession to Calvary",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_02",
+      "tip": {"fr": "À l'hôpital de campagne, rends service aux trois chevaliers, puis demande ses béquilles à l'homme qui en porte.", "en": "At the field hospital, help the three knights, then ask the man on crutches for them."},
+      "spoiler": {"fr": "Coupe ce qui gêne le chevalier au repos avec les ciseaux, tapote la tête du chevalier discret et donne les chaussettes au chevalier allongé.", "en": "Use the scissors on the resting knight, pat the reticent knight on the head and give the socks to the reclining knight."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_03",
+      "tip": {"fr": "Le numéro de l'archer nu te donne une pomme : ramasse-la une fois la flèche tirée. Elle sert ensuite en ville.", "en": "The nude bowman's act gets you an apple: pick it up once the arrow is fired. You then need it in town."},
+      "spoiler": {"fr": "Montre l'homme sur la roue à la femme à l'âne, mets-le dans sa charrette, puis donne la pomme à l'âne.", "en": "Show the man on the wheel to the woman with the donkey, put him in the cart, then give the apple to the donkey."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_04",
+      "tip": {"fr": "En ville, demande au magicien de t'apprendre à marcher sur l'eau : il veut des baies violettes. Le buisson est à droite du pont, hors de la ville.", "en": "In town, ask the magician to teach you to walk on water: they want purple berries. The bush is to the right of the bridge, outside town."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_05",
+      "missable": true,
+      "tip": {"fr": "Entre dans la basilique et touche le tout petit lion posé sur le sol.", "en": "Enter the Basilica and touch the tiny lion on the floor."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_06",
+      "tip": {"fr": "Lis d'abord la partition dans ton inventaire. Au théâtre, parle à la grande fille, inscris-toi au concours et choisis les vers dans l'ordre de la chanson.", "en": "First read the music in your inventory. At the theater, talk to the tall lass, enter the contest and pick the lines in the order of the song."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_07",
+      "tip": {"fr": "Le magicien de rue, près de la colline aux crucifiés, attend deux objets : des pinces et un tas d'os.", "en": "The street magician, near the crucifixion hill, needs two items: pliers and a pile of bones."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_08",
+      "tip": {"fr": "Au cimetière, parle à l'homme coincé derrière le rocher. Demande-lui de pousser de son côté, puis pousse le rocher du tien.", "en": "At the graveyard, talk to the man stuck behind the boulder. Ask them to push from their side, then push the boulder from yours."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_09",
+      "tip": {"fr": "Un livre manque à la bibliothèque du manoir. Rends-le et tu reçois une couronne. Avant, fais tirer l'archer nu dessus : un autre succès en dépend.", "en": "A book is missing from the library in the manor. Return it and you get a crown. First, have the nude bowman shoot it: another achievement depends on it."},
+      "spoiler": {"fr": "Le livre se trouve dans la tombe du cimetière : échange-le contre l'agneau.", "en": "The book is in the grave at the graveyard: swap it for the lamb."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_10",
+      "tip": {"fr": "Il te faut une carte et une clé. À la galerie, compare la carte avec le tableau qui montre des bâtiments et du ciel.", "en": "You need a map and a key. In the gallery, compare the map with the painting of some buildings and some sky."},
+      "spoiler": {"fr": "Clique sur le tableau à l'endroit marqué sur la carte : un coffre apparaît. La clé se prend par la fenêtre du manoir, une fois la mouffette du salon dérangée.", "en": "Click the painting at the spot marked on the map: a safe appears. The key is taken through the manor window, once you have poked the skunk in the lounge."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_11",
+      "tip": {"fr": "Il faut offrir un sacrifice sur l'autel de la grotte. Écoute bien ce que l'homme-oiseau en dit.", "en": "You need to leave a sacrifice on the altar in the cave. Listen to what the bird-man says about it."},
+      "spoiler": {"fr": "Mets la tête coupée dans le tonneau d'insectes, reprends-la, remets-la : tu obtiens un crâne. Pose-le sur l'autel, puis reparle à l'homme-oiseau.", "en": "Put the severed head in the barrel of bugs, take it back, put it in again: you get a skull. Place it on the altar, then talk to the bird-man again."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_12",
+      "tip": {"fr": "Au manoir, une jeune fille échange son améthyste contre une perle.", "en": "In the manor, a girl swaps an amethyst for a pearl."},
+      "spoiler": {"fr": "La perle vient de l'homme-oiseau de la grotte, une fois ton sacrifice fait.", "en": "The pearl comes from the bird-man in the cave, once your sacrifice is made."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_13",
+      "tip": {"fr": "Prends des insectes dans le tonneau de la grotte et donne-les à la mouffette, sur la colline.", "en": "Take some bugs from the barrel in the cave and give them to the skunk on the hill."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_14",
+      "tip": {"fr": "Joue une nouvelle partie en force : tue ceux qui te barrent la route au lieu de leur rendre service.", "en": "Play a new game by force: kill those who stand in your way instead of helping them."},
+      "spoiler": {"fr": "Une fois dans la basilique, attaque aussi Heavenly Peter, puis laisse la dernière scène se dérouler.", "en": "Once in the Basilica, attack Heavenly Peter too, then let the last scene play out."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_15",
+      "tip": {"fr": "Fais une sauvegarde à part avant l'entretien final : plusieurs fins partent de là.", "en": "Make a separate save before the final talk: several endings start from there."},
+      "spoiler": {"fr": "Choisis « Rich, you say... », range ton épée, puis laisse la scène aller au bout sans violence.", "en": "Pick \"Rich, you say...\", put your sword away, then get through the scene without violence."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_16",
+      "tip": {"fr": "Fais une sauvegarde à part avant l'entretien final : plusieurs fins partent de là.", "en": "Make a separate save before the final talk: several endings start from there."},
+      "spoiler": {"fr": "Tue Heavenly Peter avec ton épée. De retour chez Immortal John, passe d'écran en écran et tue tous ceux que tu peux.", "en": "Kill Heavenly Peter with your sword. Once back with Immortal John, go from screen to screen and kill everyone you can."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_18",
+      "missable": true,
+      "tip": {"fr": "Dans la tombe du cimetière, échange l'agneau contre le livre. Il faut ensuite que l'archer nu tire dessus.", "en": "In the grave at the graveyard, swap the lamb for the book. Then you need the nude bowman to shoot it."},
+      "spoiler": {"fr": "Pose le livre sur la tête de l'homme attaché à l'arbre, puis parle à l'archer.", "en": "Put the book on the head of the man tied to the tree, then talk to the bowman."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_19",
+      "missable": true,
+      "tip": {"fr": "Au tout début, à droite, clique sur l'un des personnages prosternés devant Immortal John.", "en": "At the very start, on the right, click one of the grovellers in front of Immortal John."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_20",
+      "missable": true,
+      "tip": {"fr": "Dans la basilique, clique sept fois sur l'érudit qui lit son livre, à gauche.", "en": "In the Basilica, click seven times on the scholar reading a book on the left."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_21",
+      "missable": true,
+      "tip": {"fr": "À faire dans une nouvelle partie : tue tous ceux qui se trouvent entre toi et la basilique, sans en oublier un seul.", "en": "Do it in a new game: kill everyone standing between you and the Basilica, without missing anyone."},
+      "spoiler": {"fr": "Sept morts : l'homme aux béquilles, l'archer nu, le supplicié, l'homme attaché à l'arbre, le prêtre endormi dans la tombe (touche-le pour le réveiller), un garde de la porte et le passeur.", "en": "Seven kills: the man on crutches, the nude bowman, the torturee, the man tied to the tree, the priest asleep in the grave (poke them awake), one gatekeeper and the ferryman."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/the-procession-to-calvary-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/processiontocalvary.aspx"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "appid": 430410,
+  "game": "Memoranda",
+  "checked": "2027-01-02",
+  "hidden": {
+    "VINYL_DONE": {"fr": "New Tunes", "en": "New Tunes"},
+    "BACKERS_DONE": {"fr": "Met the Backers", "en": "Met the Backers"},
+    "PHOTOS_DONE": {"fr": "Artsy Photos", "en": "Artsy Photos"}
+  },
+  "tips": [
+    {
+      "achievement": "DOLLHOUSE_DONE",
+      "tip": {"fr": "Parle au fabricant de poupées, puis observe le tableau de famille : il donne la réponse du théâtre de marionnettes.", "en": "Talk to the doll maker, then look at the family painting: it gives the answer to the puppet show."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "FREQUENCIES_DONE",
+      "tip": {"fr": "Combine le jus d'orange de chez toi et le propane de la ruelle sombre, donne le mélange au chanteur d'opéra, puis apporte à Qardash ce qui en sort.", "en": "Combine the orange juice from home with the propane from the dark alleyway, give the mix to the opera singer, then bring Qardash what comes out."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "FISCHERMANN_DONE",
+      "tip": {"fr": "Prends la potion « Humanimal » dans le bureau de Dabchick et utilise-la sur Fischermann, à la plage.", "en": "Take the Humanimal potion from Dabchick's office and use it on Fischermann at the beach."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "SLEEP_DONE",
+      "tip": {"fr": "Fait partie de l'histoire : retourne dans ton appartement et examine ton lit.", "en": "Part of the story: go back to your apartment and look at your bed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "SAILOR_DONE",
+      "tip": {"fr": "Prends le coquillage plein de sable à la plage, fais-le nettoyer par Phil l'éléphant, puis donne-le à celui qui attend à l'extérieur de la ville.", "en": "Take the sand-filled seashell from the beach, have Phil the elephant clean it, then give it to the one waiting in the outskirts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "MONKEY_DONE",
+      "tip": {"fr": "C'est la fin du jeu : parle au singe, utilise l'anesthésiant sur lui, puis donne-lui les plaques du soldat.", "en": "It is the end of the game: talk to the monkey, use the anesthetic on him, then give him the soldier tags."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "VINYL_DONE",
+      "tip": {"fr": "Un objet du phare a sa place chez toi.", "en": "Something in the lighthouse belongs in your home."},
+      "spoiler": {"fr": "Prends le disque vinyle à l'étage du phare et pose-le sur le gramophone de ton appartement.", "en": "Take the vinyl record upstairs in the lighthouse and put it on the gramophone in your apartment."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "BACKERS_DONE",
+      "tip": {"fr": "Regarde les portraits et affiches accrochés aux murs partout où tu passes.", "en": "Look at the portraits and posters on the walls everywhere you go."},
+      "spoiler": {"fr": "Cinq à regarder : la photo de Vicky chez toi, l'affiche de film au 4e étage, la photo d'Arash au rez-de-chaussée, celle de Michael à l'étage du phare et celle de Gabor chez la fleuriste.", "en": "Five to look at: Vicky's photo at home, the movie poster on the 4th floor, Arash's photo on the ground floor, Michael's upstairs in the lighthouse and Gabor's in the flower shop."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "PHOTOS_DONE",
+      "tip": {"fr": "Dès que tu as l'appareil photo, sers-t'en sur les personnages les plus étranges.", "en": "Once you have the camera, use it on the strangest characters."},
+      "spoiler": {"fr": "Sept photos : Dabchick, Phil l'éléphant, l'épouvantail, Fischermann, le chanteur d'opéra, le vieux marin et la super grenouille de la ruelle.", "en": "Seven photos: Dabchick, Phil the elephant, the scarecrow, Fischermann, the opera singer, the old sailor and Superfrog in the alleyway."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    },
+    {
+      "achievement": "SPAGHETTI_DONE",
+      "tip": {"fr": "Trouve l'appareil à tonalités chez Qardash, utilise-le sur le téléphone à l'étage du phare, puis retourne au cottage.", "en": "Get the DTMF machine at Qardash's, use it on the phone upstairs in the lighthouse, then go back to the cottage."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/memoranda-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/memoranda.aspx"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "appid": 1201550,
+  "game": "Mad Experiments: Escape Room",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "FINISH_ROOM_1",
+      "tip": {"fr": "Tous les indices sont dans la pièce. Le dernier code est un mot de six lettres, à taper sur le coffre une fois alimenté.", "en": "Every clue is in the room. The last code is a six-letter word, typed on the safe once it has power."},
+      "spoiler": {"fr": "Orbes du haut : jaune, jaune, bleu, rouge, rouge. Orbes de la cave : rouge, rouge, bleu, jaune, jaune. Code du coffre : SPIRIT.", "en": "Orbs upstairs: yellow, yellow, blue, red, red. Orbs in the cellar: red, red, blue, yellow, yellow. Safe code: SPIRIT."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6394-mad-experiments-escape-room.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/madexperiments.aspx"}
+      ]
+    },
+    {
+      "achievement": "ROOM_1_SPEEDRUNNER",
+      "tip": {"fr": "Finis la salle une première fois, puis recommence : les codes ne changent pas. Seules quelques étapes sont nécessaires.", "en": "Finish the room once, then start over: the codes do not change. Only a few steps are needed."},
+      "spoiler": {"fr": "Petit placard (312), appareil électrique, clé du vase, générateur de la cave, interrupteur. Orbes : rouge, rouge, bleu, jaune, jaune en bas, l'inverse en haut. Puis SPIRIT.", "en": "Small cupboard (312), electrical device, key in the vase, generator in the cellar, light switch. Orbs: red, red, blue, yellow, yellow downstairs, the reverse upstairs. Then SPIRIT."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6394-mad-experiments-escape-room.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/madexperiments.aspx"}
+      ]
+    },
+    {
+      "achievement": "ROOM_1_MASTER_MIND",
+      "tip": {"fr": "Ne demande aucun indice en plus pendant toute la salle 1. Si tu bloques, ouvre plutôt le spoiler.", "en": "Do not ask for any extra clue in the whole of room 1. If you are stuck, open the spoiler instead."},
+      "spoiler": {"fr": "Petit placard : 312. Clé de la cave : dans le vase. Armoire : H2O. Cheminée : 132112. Coffre : SPIRIT.", "en": "Small cupboard: 312. Cellar key: in the vase. Cabinet: H2O. Fireplace: 132112. Safe: SPIRIT."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/6394-mad-experiments-escape-room.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/madexperiments.aspx"}
+      ]
+    }
+  ]
+}

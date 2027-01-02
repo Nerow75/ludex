@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameMap, MapSave } from "./api";
-import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, isShown, keepInside, keptSlot, kindOf, placeOf, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
+import { askedBy, bringIn, closeUp, countCategories, countPlans, crowded, fit, freshSave, isShown, keepInside, keptSlot, kindOf, midSentence, placeOf, saveSupport, splitOwned, startCategories, startPlan, withFound, ZOOM_MAX, zoomAt, zoomMin } from "./gameMap";
 
 const world = { w: 4000, h: 2000 };
 const box = { w: 800, h: 600 };
@@ -10,6 +10,8 @@ const map: GameMap = {
   checked: "2027-01-01",
   credit: "© Studio",
   note: null,
+  readsSave: true,
+  saveLimit: null,
   plans: [
     { key: "main", name: "Surface", width: world.w, height: world.h, image: "" },
     { key: "low", name: "Sous-sol", width: 100, height: 100, image: "" },
@@ -188,5 +190,28 @@ describe("carte cochée par la sauvegarde", () => {
     const now = { ...save, found: ["a", "b"] };
     expect(freshSave(save, now)).toBe(now);
     expect(freshSave(save, null)).toBeNull();
+  });
+});
+
+describe("prise en charge de la sauvegarde", () => {
+  const save: MapSave = { slots: [], slot: "a", found: [] };
+
+  it("dit si la carte se coche à la main, ou si une partie a été trouvée", () => {
+    expect(saveSupport({ ...map, readsSave: false }, null)).toBe("hand");
+    expect(saveSupport(map, null)).toBe("missing");
+    expect(saveSupport(map, save)).toBe("found");
+  });
+
+  it("n'annonce pas de partie absente tant que Ludex cherche", () => {
+    expect(saveSupport(map, undefined)).toBe("looking");
+  });
+
+  it("écrit une sorte au milieu d'une phrase sans toucher aux noms propres ni aux sigles", () => {
+    expect(["Croix de Miquella", "Églises", "VHS"].map(midSentence)).toEqual(["croix de Miquella", "églises", "VHS"]);
+  });
+
+  it("met les jeux du joueur à part, sans changer l'ordre", () => {
+    const games = [{ title: "A", owned: false }, { title: "B", owned: true }, { title: "C", owned: false }];
+    expect(splitOwned(games)).toEqual({ mine: [games[1]], others: [games[0], games[2]] });
   });
 });

@@ -20,6 +20,12 @@ Les noms d'objets, de salles et de lieux appartiennent aux éditeurs des jeux. L
 | `1546970.json` | [jeanropke/GTA3Map](https://github.com/jeanropke/GTA3Map) | domaine public (Unlicense) |
 | `1546990.json` | [Kryen112/GTAVC_AP_Poptracker](https://github.com/Kryen112/GTAVC_AP_Poptracker), [Kryen112/GTA-Vice-City-AP](https://github.com/Kryen112/GTA-Vice-City-AP) | MIT |
 | `1547000.json` | [Flentric/SA.MapCollectibles](https://github.com/Flentric/SA.MapCollectibles) | MIT |
+| `553420.json` et `tunic.rs` | [SapphireSapphic/TunicTracker](https://github.com/SapphireSapphic/TunicTracker), [silent-destroyer/tunic-randomizer-archipelago](https://github.com/silent-destroyer/tunic-randomizer-archipelago) ; drapeaux du jeu d'origine lus dans [silent-destroyer/TunicVanillaChecklist](https://github.com/silent-destroyer/TunicVanillaChecklist), essais sur les parties de [RigelM13/TunicSaveManager](https://github.com/RigelM13/TunicSaveManager) | MIT, MIT, sans licence (faits seulement), MIT |
+| `813230.json` et `animal_well.rs` | [Silverfeelin/AnimalWell-Helper](https://github.com/Silverfeelin/AnimalWell-Helper), places des bits dans [apocalyptech/animalwellsave](https://github.com/apocalyptech/animalwellsave), salle de chaque coffre dans [Kein/awsgtools](https://github.com/Kein/awsgtools) | MIT, GPL-3.0, sans licence (faits seulement) |
+| `1321440.json` et `cassette_beasts.rs` | [sitskin/apCassetteBeasts](https://github.com/sitskin/apCassetteBeasts), équipe dans [Yukitty/CassetteBeasts-custompartners](https://github.com/Yukitty/CassetteBeasts-custompartners), format recoupé avec [niwayandm/cassette-beasts-editor](https://github.com/niwayandm/cassette-beasts-editor) | MIT, MIT, sans licence (faits seulement) |
+| `692850.json` et `bloodstained.rs` | numéros des démons : voir la carte ; format de [jeromydean/bloodsaved](https://github.com/jeromydean/bloodsaved) et [frost-jrs/bloodstained-collection-companion](https://github.com/frost-jrs/bloodstained-collection-companion), essais sur les parties du premier | MIT |
+| `1211020.json` et `wobbly_life.rs` | [Decryptu/wobblylife-decrypted](https://github.com/Decryptu/wobblylife-decrypted), format recoupé avec [hankeye2014-boop/Wobbly-Life-Save-Studio](https://github.com/hankeye2014-boop/Wobbly-Life-Save-Studio) | MIT |
+| `814380.json` et `sekiro.rs` | format et places de [cadenbrannan2004-pixel/Sekiro-Tracker](https://github.com/cadenbrannan2004-pixel/Sekiro-Tracker), liste des objets de [yenix4/ArchipelagoSekiro](https://github.com/yenix4/ArchipelagoSekiro), numéros de drapeaux lus dans les notes de thefifthmatt reprises par [antonovanton000/SekiroArchipelagoClient](https://github.com/antonovanton000/SekiroArchipelagoClient), essai sur la partie de [z0gSh1u/sekiro-corrupt-save-fix](https://github.com/z0gSh1u/sekiro-corrupt-save-fix) | MIT, MIT, sans licence (faits seulement), MIT |
 | `gta.rs` | écrit pour Ludex ; format observé sur de vraies parties publiques et recoupé avec les éditeurs de Haddy18 | sans licence : lus seulement, rien de repris |
 | `kraken.rs` | réécrit depuis [oozextract](https://github.com/lvlvllvlvllvlvl/oozextract) et sa version JavaScript de hogwarts-legacy-save-map | MIT |
 
@@ -41,6 +47,16 @@ Copyright (c) 2026 Kryen (Kryen112)
 Copyright (c) 2026 Flentric
 Copyright (c) 2024 Marioalexsan/Vultumast
 Copyright (c) 2026 RwSaveTool contributors
+Copyright (c) 2024 SapphireSapphic, Br00ty
+Copyright (c) 2023 silentdestroyer
+Copyright (c) 2024 Silverfeelin
+Copyright (c) 2024 Sam Itskin
+Copyright (c) 2025 jeromydean
+Copyright (c) 2026 Bloodstained Collection Companion contributors
+Copyright (c) 2026 Decrypt
+Copyright (c) 2026 hankeye
+Copyright (c) 2026 Caden Brannan
+Copyright (c) 2017 LLCoolDave (Archipelago)
 Copyright (c) oozextract contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
