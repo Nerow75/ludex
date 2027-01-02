@@ -1,0 +1,89 @@
+{
+  "appid": 463510,
+  "game": "Norman's Great Illusion",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "first_choise_achievement",
+      "tip": {"fr": "Une question morale arrive au bout de quelques jours : n'importe quelle réponse convient.", "en": "A moral question comes up after a few days: any answer will do."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "first_end_achievement",
+      "tip": {"fr": "Il y a sept fins, et n'importe laquelle suffit. La plus rapide : rate exprès la route et le travail.", "en": "There are seven endings, and any one will do. The quickest way: fail the drive and the work on purpose."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "earn_promotion_achievement",
+      "tip": {"fr": "Conduis et travaille bien chaque jour : elle arrive après plusieurs primes, vers la huitième journée.", "en": "Drive and work well every day: it comes after several bonuses, around the eighth day."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "broke_car_achievement",
+      "tip": {"fr": "Rate exprès le mini-jeu de conduite plusieurs fois de suite.", "en": "Fail the driving minigame on purpose several times in a row."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "lose_at_work_minigame_achievement",
+      "tip": {"fr": "Au travail, donne exprès de mauvaises réponses jusqu'à ce que tous les points soient rouges.", "en": "At work, give wrong answers on purpose until all the dots are red."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "earn_bonus_achievement",
+      "tip": {"fr": "Termine une journée de travail avec deux fautes au plus. Dans les calculs, « : » veut dire diviser.", "en": "Finish a working day with two mistakes at most. In the sums, \":\" means divide."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "earn_penalty_achievement",
+      "tip": {"fr": "Au travail, donne exprès de mauvaises réponses jusqu'à ce que tous les points soient rouges.", "en": "At work, give wrong answers on purpose until all the dots are red."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "terror_ending_achievement",
+      "tip": {"fr": "Rate exprès la route et le travail dès le premier jour, puis choisis de te venger du patron de l'usine.", "en": "Fail the drive and the work on purpose from day one, then choose to take revenge on the factory owner."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "secret_organization_ending_achievement",
+      "tip": {"fr": "Rate exprès la route et le travail dès le premier jour, puis choisis le cercle d'études clandestin.", "en": "Fail the drive and the work on purpose from day one, then choose the clandestine study circle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "cristmas_achievement",
+      "tip": {"fr": "Travaille bien chaque jour et choisis les réponses qui plaisent à tes collègues, jusqu'à l'hiver.", "en": "Work well every day and choose the answers that please your colleagues, until winter."},
+      "spoiler": {"fr": "Aide à organiser la grève et soutiens tes collègues.", "en": "Help organise the strike and support your colleagues."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/normans-great-illusion-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/normans-great-illusion-trophy-guide/"}
+      ]
+    }
+  ]
+}
