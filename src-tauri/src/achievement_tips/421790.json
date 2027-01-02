@@ -1,0 +1,115 @@
+{
+  "appid": 421790,
+  "game": "The Bradwell Conspiracy",
+  "checked": "2027-01-02",
+  "hidden": {
+    "TBC_MAIN_01": {"fr": "Bienvenue au musée Stonehenge de Bradwell", "en": "Welcome to the Bradwell Stonehenge Museum"},
+    "TBC_MAIN_02": {"fr": "Nom de code : Substance", "en": "Code name: Substance"},
+    "TBC_MAIN_03": {"fr": "Plein d'énergie", "en": "Full of energy"},
+    "TBC_MAIN_04": {"fr": "Plans, complots et pièges", "en": "Plans, plots and honeypots"},
+    "TBC_MAIN_05": {"fr": "Une carte du monde", "en": "A map of the world"},
+    "TBC_MAIN_06": {"fr": "Une équipe de DEUX", "en": "A team of TWO"},
+    "TBC_SIDE_05": {"fr": "Amour félin", "en": "Cat Lover"},
+    "TBC_SIDE_06": {"fr": "Amour canin", "en": "Dog Lover"}
+  },
+  "tips": [
+    {
+      "achievement": "TBC_MAIN_01",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_MAIN_02",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_MAIN_03",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_MAIN_04",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_MAIN_05",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_MAIN_06",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_01",
+      "tip": {"fr": "Vingt livres, sur les bureaux et les bancs. Les derniers sont dans l'aile privée et dans la salle de maintenance du tunnel d'accès.", "en": "Twenty books, on desks and benches. The last ones are in the private wing and in the maintenance room of the access tunnel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_02",
+      "tip": {"fr": "Il y a 44 e-mails, sur les ordinateurs, les tablettes et un écran. Les trois derniers sont dans la salle de maintenance du tunnel d'accès.", "en": "There are 44 emails, on computers, tablets and a screen. The last three are in the maintenance room of the access tunnel."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_03",
+      "tip": {"fr": "Les dix mémos sont dans les e-mails : ouvre chaque e-mail et lance l'audio s'il y en a un. Le dernier est dans le bureau de Melissa Bradwell.", "en": "The ten memos are inside the emails: open every email and play the audio if there is one. The last one is in Melissa Bradwell's office."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_04",
+      "tip": {"fr": "Infirmerie, première chambre de patient : tire la chasse d'eau, lave-toi les mains au lavabo, puis sors.", "en": "Infirmary, first patient care room: flush the toilet, wash your hands at the sink, then leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_05",
+      "tip": {"fr": "Il dépend d'un test, au début du jeu.", "en": "It depends on a test, early in the game."},
+      "spoiler": {"fr": "Salle des chats et des chiens : imprime cinq chats et un chien. L'autre succès demande l'inverse.", "en": "Cats or dogs room: print five cats and one dog. The other achievement needs the opposite."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    },
+    {
+      "achievement": "TBC_SIDE_06",
+      "tip": {"fr": "Il dépend d'un test, au début du jeu.", "en": "It depends on a test, early in the game."},
+      "spoiler": {"fr": "Salle des chats et des chiens : imprime cinq chiens et un chat. L'autre succès demande l'inverse.", "en": "Cats or dogs room: print five dogs and one cat. The other achievement needs the opposite."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/the-bradwell-conspiracy-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/bradwellconspiracy.aspx"}
+      ]
+    }
+  ]
+}

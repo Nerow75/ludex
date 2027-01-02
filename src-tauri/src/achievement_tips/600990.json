@@ -1,0 +1,155 @@
+{
+  "appid": 600990,
+  "game": "The Gardens Between",
+  "checked": "2027-01-02",
+  "hidden": {
+    "HitFrendtWithPopCorn": {"fr": "Tir amical", "en": "Friendly Fire"},
+    "MusicStation4": {"fr": "Trouvé !", "en": "Found You!"},
+    "FinaleG2_Oscilloscope": {"fr": "Ne pas toucher !", "en": "Don't touch that!"}
+  },
+  "tips": [
+    {
+      "achievement": "MovingInSnapshot",
+      "tip": {"fr": "Souvenir 1 : avance puis recule le temps jusqu'à voir bouger la porte, et reste sur cet instant quelques secondes.", "en": "Memory 1: move time forward and back until you see the door move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "BackyardSnapshot",
+      "tip": {"fr": "Souvenir 2 : avance puis recule le temps jusqu'à voir bouger la glacière, et reste sur cet instant quelques secondes.", "en": "Memory 2: move time forward and back until you see the icebox move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "LoungeSnapshot",
+      "tip": {"fr": "Souvenir 3 : avance puis recule le temps jusqu'à voir bouger la télé, et reste sur cet instant quelques secondes.", "en": "Memory 3: move time forward and back until you see the TV move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "TreehouseSnapshot",
+      "tip": {"fr": "Souvenir 4 : avance puis recule le temps jusqu'à voir bouger l'affiche, et reste sur cet instant quelques secondes.", "en": "Memory 4: move time forward and back until you see the poster move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "MuseumSnapshot",
+      "tip": {"fr": "Souvenir 5 : avance puis recule le temps jusqu'à voir bouger l'œuf, et reste sur cet instant quelques secondes.", "en": "Memory 5: move time forward and back until you see the egg move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "DrainSnapshot",
+      "tip": {"fr": "Souvenir 6 : avance puis recule le temps jusqu'à voir bouger le robinet, et reste sur cet instant quelques secondes.", "en": "Memory 6: move time forward and back until you see the tap move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "StargazingSnapshot",
+      "tip": {"fr": "Souvenir 7 : avance puis recule le temps jusqu'à voir bouger le télescope, et reste sur cet instant quelques secondes.", "en": "Memory 7: move time forward and back until you see the telescope move, and stay on that moment for a few seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "FinishGame",
+      "tip": {"fr": "Automatique à la fin du jeu, impossible à rater.", "en": "Automatic at the end of the game, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "CleanupBoardgame",
+      "tip": {"fr": "Automatique en résolvant le niveau, impossible à rater.", "en": "Automatic when you solve the level, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "KillSuperSillyCrow",
+      "missable": true,
+      "tip": {"fr": "Niveau 3-2 : recule jusqu'à ce que l'oiseau du jeu vidéo devienne un corbeau, puis, avec l'appareil, avance le temps jusqu'à sa défaite.", "en": "Level 3-2: go back until the bird in the video game turns into a crow, then use the device to move time forward until it is defeated."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "CatchCloth",
+      "tip": {"fr": "Automatique en résolvant le niveau, impossible à rater.", "en": "Automatic when you solve the level, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "HitFrendtWithPopCorn",
+      "missable": true,
+      "tip": {"fr": "Il se fait dans un souvenir, pas dans un niveau.", "en": "It is done in a memory, not in a level."},
+      "spoiler": {"fr": "Souvenir 3 : avance et recule le temps pour que Frendt reçoive le pop-corn cinq fois.", "en": "Memory 3: move time forward and back so that Frendt gets hit by the popcorn five times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "LearnSaw",
+      "tip": {"fr": "Automatique en résolvant le niveau, impossible à rater.", "en": "Automatic when you solve the level, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "GoFishingWithPulley",
+      "tip": {"fr": "Automatique en résolvant le niveau, impossible à rater.", "en": "Automatic when you solve the level, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "MusicStation4",
+      "missable": true,
+      "tip": {"fr": "Dans la partie avec les musiques de couleur.", "en": "In the part with the coloured music tracks."},
+      "spoiler": {"fr": "Niveau 7-2 : avec un orbe dans la lanterne, redescends jusqu'au brouillard du bas et éclaire ce qu'il cache.", "en": "Level 7-2: with an orb in the lantern, go back down to the fog at the bottom and light up what it hides."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "TouchTheSky",
+      "tip": {"fr": "Automatique en résolvant le niveau, impossible à rater.", "en": "Automatic when you solve the level, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    },
+    {
+      "achievement": "FinaleG2_Oscilloscope",
+      "missable": true,
+      "tip": {"fr": "Dans le dernier niveau, prends ton temps près des machines.", "en": "In the last level, take your time near the machines."},
+      "spoiler": {"fr": "Deuxième écran : arrête-toi juste derrière l'oscilloscope et attends que la foudre tombe dessus.", "en": "Second screen: stop right behind the oscilloscope and wait for lightning to strike it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-gardens-between-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/gardensbetween.aspx"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "appid": 2304640,
+  "game": "Hidden Through Time 2: Myths & Magic",
+  "checked": "2027-01-02",
+  "hidden": {
+    "FIND_SECRET_MEDIEVAL": {"fr": "L'antre du dragon", "en": "The Dragon's Lair"},
+    "FIND_SECRET_GREEK": {"fr": "Enfin chez soi", "en": "Home At Last"},
+    "FIND_SECRET_80S": {"fr": "Nouvelle voiture", "en": "A New Ride"},
+    "FIND_SECRET_ARABIAN": {"fr": "Sésame ouvre-toi !", "en": "Open Sesame!"}
+  },
+  "tips": [
+    {
+      "achievement": "COMPLETE_ALL_ACHIEVS",
+      "tip": {"fr": "Automatique avec tous les autres succès.", "en": "Automatic with every other achievement."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_OBJECTS_80s",
+      "tip": {"fr": "Tous les objets des sept cartes de cette époque.", "en": "Every object on the seven maps of this era."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_OBJECTS_GREEK",
+      "tip": {"fr": "Tous les objets des sept cartes de cette époque.", "en": "Every object on the seven maps of this era."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_OBJECTS_MEDIEVAL",
+      "tip": {"fr": "Tous les objets des sept cartes de cette époque.", "en": "Every object on the seven maps of this era."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_OBJECTS_ARABIAN",
+      "tip": {"fr": "Tous les objets des sept cartes de cette époque.", "en": "Every object on the seven maps of this era."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_ALL_OBJECTS",
+      "tip": {"fr": "Tous les objets des sept cartes de chacune des quatre époques.", "en": "Every object on the seven maps of each of the four eras."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_SECRET_FIRST",
+      "tip": {"fr": "Chaque carte cache un objet secret de plus : œuf de dragon, trident, bidon d'essence ou petit coffre selon l'époque.", "en": "Every map hides one more secret object: dragon egg, trident, gas can or tiny chest depending on the era."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_SECRET_MEDIEVAL",
+      "tip": {"fr": "Il dépend des objets secrets de l'époque.", "en": "It depends on the era's secret objects."},
+      "spoiler": {"fr": "Trouve les sept œufs de dragon, un par carte du Moyen Âge : un niveau de plus s'ouvre.", "en": "Find the seven dragon eggs, one on each Middle Ages map: an extra level opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_SECRET_GREEK",
+      "tip": {"fr": "Il dépend des objets secrets de l'époque.", "en": "It depends on the era's secret objects."},
+      "spoiler": {"fr": "Trouve les sept tridents, un par carte grecque : un niveau de plus s'ouvre.", "en": "Find the seven tridents, one on each Greek map: an extra level opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_SECRET_80S",
+      "tip": {"fr": "Il dépend des objets secrets de l'époque.", "en": "It depends on the era's secret objects."},
+      "spoiler": {"fr": "Trouve les sept bidons d'essence, un par carte des années 80 : un niveau de plus s'ouvre.", "en": "Find the seven gas cans, one on each 80s map: an extra level opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_SECRET_ARABIAN",
+      "tip": {"fr": "Il dépend des objets secrets de l'époque.", "en": "It depends on the era's secret objects."},
+      "spoiler": {"fr": "Trouve les sept petits coffres, un par carte des Mille et Une Nuits : un niveau de plus s'ouvre.", "en": "Find the seven tiny chests, one on each 1001 Nights map: an extra level opens."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_OBJECTS_FIRST",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_OBJECTS_TEN",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_OBJECTS_TWENTYFIVE",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "FIND_OBJECTS_FIFTY",
+      "tip": {"fr": "Il vient tout seul en avançant dans l'histoire.", "en": "It comes on its own as you go through the story."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "SAVE_MAP",
+      "tip": {"fr": "Dans le mode Architecte, pose un seul objet et sauvegarde.", "en": "In Architect mode, place a single object and save."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ONLINE_ONE",
+      "tip": {"fr": "Termine des cartes en ligne et note-les à la fin. Cinq suffisent pour les trois succès. Beaucoup de cartes populaires sont très courtes.", "en": "Finish online maps and rate them at the end. Five are enough for all three achievements. Many popular maps are very short."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ONLINE_THREE",
+      "tip": {"fr": "Termine des cartes en ligne et note-les à la fin. Cinq suffisent pour les trois succès. Beaucoup de cartes populaires sont très courtes.", "en": "Finish online maps and rate them at the end. Five are enough for all three achievements. Many popular maps are very short."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ONLINE_FIVE",
+      "tip": {"fr": "Termine des cartes en ligne et note-les à la fin. Cinq suffisent pour les trois succès. Beaucoup de cartes populaires sont très courtes.", "en": "Finish online maps and rate them at the end. Five are enough for all three achievements. Many popular maps are very short."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/hidden-through-time-2-myths-magic-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/hiddenthroughtime2.aspx"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "appid": 2357910,
+  "game": "Home Safety Hotline",
+  "checked": "2027-01-02",
+  "hidden": {
+    "GameFinished": {"fr": "Junior Supervisor", "en": "Junior Supervisor"},
+    "Fired": {"fr": "Unemployed", "en": "Unemployed"}
+  },
+  "tips": [
+    {
+      "achievement": "Day1Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "Day3Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "Day4Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "Day5Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "PerfectGame",
+      "tip": {"fr": "Toutes les réponses justes, chaque jour. Certains appels ressemblent à une réponse évidente et en cachent une autre : lis bien chaque indice.", "en": "Every answer right, every day. Some calls look like an obvious answer and hide another one: read every clue."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "Day2Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    },
+    {
+      "achievement": "Day6Complete",
+      "tip": {"fr": "Automatique à la fin de la journée. Compare chaque appel avec les fiches avant de répondre.", "en": "Automatic at the end of the day. Compare each call with the entries before you answer."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/home-safety-hotline-answers-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/homesafetyhotline.aspx"}
+      ]
+    }
+  ]
+}

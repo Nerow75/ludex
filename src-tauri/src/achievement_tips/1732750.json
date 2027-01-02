@@ -1,0 +1,184 @@
+{
+  "appid": 1732750,
+  "game": "Havsala: Into the Soul Palace",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_OLD_DIARY": {"fr": "Regarde en arrière pour voir plus loin.", "en": "Look back to see ahead."},
+    "ACH_ORPHEUS": {"fr": "Tu as rendu Orphée jaloux.", "en": "You made Orpheus jealous."},
+    "ACH_DOG": {"fr": "Pas de pièce, mais voilà un succès.", "en": "It doesn't give a coin, but here's an achievement."},
+    "ACH_TOO_MANY_TAROTS": {"fr": "Je refuse mon destin !", "en": "I will not accept my fate!"},
+    "ACH_POKE_THE_RAVEN": {"fr": "Laisse donc cet oiseau tranquille.", "en": "Leave the bird alone."},
+    "ACH_MARCEL_PRANK": {"fr": "Je t’ai bien eu ! Hé hé.", "en": "You've been tricked! Hehe."}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_CH_ONE",
+      "tip": {"fr": "Automatique à la fin du chapitre, après la question de la carte de tarot.", "en": "Automatic at the end of the chapter, after the tarot card question."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH_TWO",
+      "tip": {"fr": "Automatique à la fin du chapitre, après la question de la carte de tarot.", "en": "Automatic at the end of the chapter, after the tarot card question."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH_THREE",
+      "tip": {"fr": "Automatique à la fin du chapitre, après la question de la carte de tarot.", "en": "Automatic at the end of the chapter, after the tarot card question."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_TAROTS",
+      "tip": {"fr": "Trois cartes viennent avec l'histoire. Les deux dernières sont au chapitre 4, dans le coffre réglé sur +1471 puis sur +1525.", "en": "Three cards come with the story. The last two are in chapter 4, in the safe set to +1471 then +1525."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BELLEK_PERFECT",
+      "missable": true,
+      "tip": {"fr": "Réponds juste aux trois questions de mémoire : 6, puis orange, puis 4.", "en": "Get all three memory questions right: 6, then orange, then 4."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BELLEK_FAIL",
+      "tip": {"fr": "Il faut une deuxième partie : donne une mauvaise réponse aux trois questions de mémoire.", "en": "You need a second game: give a wrong answer to all three memory questions."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ONESHOT",
+      "tip": {"fr": "Finis une partie d'une traite, sans quitter le jeu. La deuxième est la plus simple, tu connais les solutions.", "en": "Finish a game in one go, without quitting. The second one is the easiest, you know the solutions."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_NO_HINT",
+      "missable": true,
+      "tip": {"fr": "Finis le jeu sans jamais demander d'indice au corbeau. À faire dès la première partie.", "en": "Finish the game without ever asking the raven for a hint. Do it in your first game."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_OLD_DIARY",
+      "tip": {"fr": "Dès le chapitre 2, regarde bien le bureau.", "en": "From chapter 2, take a good look at the desk."},
+      "spoiler": {"fr": "Les journaux des chapitres passés sont dans la boîte en haut à gauche du bureau. Lis-en un.", "en": "The diaries of past chapters are in the box at the top left of the desk. Read one."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SALVINO_YNES",
+      "tip": {"fr": "Chapitre 4 : le coffre réglé sur +1471, puis sur +1525, donne deux journaux. Lis-les jusqu'au bout.", "en": "Chapter 4: the safe set to +1471, then +1525, gives two diaries. Read them to the end."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_READ_ALL_BOOKS",
+      "tip": {"fr": "De nouveaux livres arrivent à chaque chapitre : lis-les tous, page après page, jusqu'au chapitre 4.", "en": "New books arrive with every chapter: read them all, page after page, until chapter 4."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ORPHEUS",
+      "tip": {"fr": "Il se fait devant la lyre.", "en": "It is done in front of the lyre."},
+      "spoiler": {"fr": "Reste sur l'écran de la lyre cinq minutes sans rien toucher.", "en": "Stay on the lyre screen for five minutes without touching anything."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOG",
+      "tip": {"fr": "Chapitre 2, dans le livre animé du festival.", "en": "Chapter 2, in the animated festival book."},
+      "spoiler": {"fr": "Donne l'os au chien.", "en": "Give the bone to the dog."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOO_MANY_HINTS",
+      "tip": {"fr": "Dans une deuxième partie, donne des friandises au corbeau du balcon pour prendre plus de cinq indices.", "en": "In a second game, give treats to the raven on the balcony to take more than five hints."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_LYRE_PERFECT",
+      "missable": true,
+      "tip": {"fr": "La lyre, du premier coup : cordes 1, 3, 4, 7, 5, 1 en partant de la gauche.", "en": "The lyre, on the first try: strings 1, 3, 4, 7, 5, 1 from the left."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPREAD_A_TAROT",
+      "tip": {"fr": "Ouvre le livre de tarot sous le coffre, va à la dernière page et choisis « Spread ».", "en": "Open the tarot book below the safe, go to the last page and choose \"Spread\"."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOO_MANY_TAROTS",
+      "tip": {"fr": "Une fois ne suffit pas.", "en": "Once is not enough."},
+      "spoiler": {"fr": "Refais le tirage de tarot plusieurs fois de suite, cinq ou six en tout.", "en": "Do the tarot reading again several times in a row, five or six in all."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_POKE_THE_RAVEN",
+      "tip": {"fr": "Il se fait sur le balcon.", "en": "It is done on the balcony."},
+      "spoiler": {"fr": "Clique vingt fois sur le corbeau.", "en": "Click the raven twenty times."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_MARCEL_PRANK",
+      "tip": {"fr": "Chapitre 3, au télescope : ne lis que la moitié de la note.", "en": "Chapter 3, at the telescope: read only half of the note."},
+      "spoiler": {"fr": "Vise la Grande Ourse, mets le symbole brun d'Uranus, baisse les lentilles 1, 3, 4 et 6, puis regarde.", "en": "Aim at Ursa Major, set the brown Uranus symbol, lower lenses 1, 3, 4 and 6, then look."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENDGAME",
+      "tip": {"fr": "Automatique à la fin du jeu, impossible à rater.", "en": "Automatic at the end of the game, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/havsala-into-the-soul-palace-100-full-walkthrough-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/havsala.aspx"}
+      ]
+    }
+  ]
+}

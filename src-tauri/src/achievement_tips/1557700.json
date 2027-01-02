@@ -1,0 +1,135 @@
+{
+  "appid": 1557700,
+  "game": "The World After",
+  "checked": "2027-01-02",
+  "hidden": {
+    "BOTTLES_MARC": {"fr": "Bateau ivre", "en": "Drunken master"},
+    "SCHATTENJAGER": {"fr": "Schattenjäger", "en": "Schattenjäger"},
+    "MAP_JULIE": {"fr": "X marque la direction", "en": "X marks the spot"},
+    "GEL_CRAFT": {"fr": "Expert en fait-main", "en": "DIY expert"},
+    "ANNOYING": {"fr": "Insiste jusqu'au bout", "en": "Never give up"},
+    "GUN": {"fr": "Franc-tireur", "en": "Gunslinger"},
+    "NOGUN": {"fr": "Pacifiste", "en": "Pacifist"}
+  },
+  "tips": [
+    {
+      "achievement": "OUT_OF_THE_HOUSE",
+      "tip": {"fr": "Automatique en sortant de la maison, au début.", "en": "Automatic when you leave the house, at the start."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "GOOD_CODE",
+      "tip": {"fr": "Automatique pendant l'histoire : la valise du château s'ouvre avec 1374.", "en": "Automatic during the story: the suitcase in the castle opens with 1374."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "BOTTLES_MARC",
+      "tip": {"fr": "Au début, quand tu rencontres Mark, regarde autour de lui.", "en": "At the start, when you meet Mark, look around."},
+      "spoiler": {"fr": "Clique sur ses cinq bouteilles de vin.", "en": "Click the five wine bottles."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "GATE_OPENED",
+      "tip": {"fr": "Automatique pendant l'histoire : le pied-de-biche est sur l'étagère, la nuit. Utilise-le sur le portail, le jour.", "en": "Automatic during the story: the crowbar is on the shelf, at night. Use it on the gate, by day."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "MAP_JULIE",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Tire deux fois sur le cerf-volant avec l'arc, puis prends la carte.", "en": "Shoot the kite twice with the bow, then take the map."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "GEL_CRAFT",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "spoiler": {"fr": "Mets la vodka et l'aloe vera dans le flacon vide.", "en": "Put the vodka and the aloe vera in the empty bottle."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "HIDDEN_LOG",
+      "missable": true,
+      "tip": {"fr": "Scanne tous les QR codes avec ton téléphone avant la bonne fin : il y en a dix, du mur près de la maison au portail de pierre.", "en": "Scan every QR code with your phone before the good ending: there are ten, from the wall near the house to the stone gate."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "COWS",
+      "tip": {"fr": "Au pré des vaches, reste sans rien faire une quarantaine de secondes.", "en": "In the cow pasture, do nothing for about forty seconds."},
+      "sources": [
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"}
+      ]
+    },
+    {
+      "achievement": "VISUAL_NOVEL",
+      "tip": {"fr": "Après la fin, lance le petit roman visuel des bonus et finis-le. Les étapes sont presque les mêmes.", "en": "After the ending, start the little visual novel in the bonus section and finish it. The steps are almost the same."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "VODKA_ORANGE",
+      "tip": {"fr": "Dans la cuisine, utilise la vodka trouvée devant la maison sur le jus.", "en": "In the kitchen, use the vodka found outside the house on the juice."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "END3",
+      "tip": {"fr": "Automatique à la fin de l'histoire, si tu laisses l'arme où elle est.", "en": "Automatic at the end of the story, if you leave the gun where it is."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "ANNOYING",
+      "tip": {"fr": "Parle à tout le monde plus longtemps que nécessaire.", "en": "Talk to everyone for longer than you need to."},
+      "spoiler": {"fr": "Reviens voir Mark le jour, après Larry, et épuise toutes ses réponses.", "en": "Go back to Mark by day, after Larry, and go through every line of dialogue."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "GUN",
+      "tip": {"fr": "Sauvegarde juste après la valise : deux succès dépendent de ton choix.", "en": "Save right after the suitcase: two achievements depend on your choice."},
+      "spoiler": {"fr": "Laisse l'arme pour l'un, recharge et prends-la pour l'autre.", "en": "Leave the gun for one, reload and take it for the other."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    },
+    {
+      "achievement": "NOGUN",
+      "tip": {"fr": "Sauvegarde juste après la valise : deux succès dépendent de ton choix.", "en": "Save right after the suitcase: two achievements depend on your choice."},
+      "spoiler": {"fr": "Laisse l'arme pour l'un, recharge et prends-la pour l'autre.", "en": "Leave the gun for one, reload and take it for the other."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/10544-the-world-after.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/worldafter.aspx"}
+      ]
+    }
+  ]
+}

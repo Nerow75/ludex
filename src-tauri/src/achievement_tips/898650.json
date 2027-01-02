@@ -1,0 +1,181 @@
+{
+  "appid": 898650,
+  "game": "The Shapeshifting Detective",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "play_it_again_sam",
+      "tip": {"fr": "Tout premier choix, face à l'agent X : réponds « Who are you? ». Le jeu recommence, rien n'est perdu.", "en": "Very first choice, facing Agent X: answer \"Who are you?\". The game restarts, nothing is lost."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "you_had_one_job",
+      "tip": {"fr": "Chapitre 2 (18:00), avec Sam : dis à Oscar « I'm a shapeshifting detective ». Il ne te croit pas, ça ne compte pas comme un aveu.", "en": "Chapter 2 (18:00), as Sam: tell Oscar \"I'm a shapeshifting detective\". Oscar doesn't believe you, so it doesn't count as revealing yourself."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "a_woman_scorned",
+      "tip": {"fr": "Chapitre 1 : interroge Violet sous plusieurs apparences, dont celle du chef Dupont, puis reviens la voir avec l'apparence de Sam.", "en": "Chapter 1: question Violet in several shapes, including Chief Dupont's, then go back to her as Sam."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "patient_listener",
+      "tip": {"fr": "Chapitre 2, avec Sam : laisse Lexie parler de sa planche de ouija et encourage-la à chaque réponse.", "en": "Chapter 2, as Sam: let Lexie talk about the ouija board and encourage her with every answer."},
+      "sources": [
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "chameleon",
+      "tip": {"fr": "Dans une même partie, prends au moins une fois chacune des apparences de ta chambre. La dernière arrive au chapitre 5.", "en": "In a single game, take each of the shapes in your bedroom at least once. The last one comes in chapter 5."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "play_me_by_the_hour",
+      "tip": {"fr": "Automatique à la fin du premier chapitre : parle à tout le monde, puis appelle un taxi.", "en": "Automatic at the end of the first chapter: talk to everyone, then hail a cab."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "strong_silent_type",
+      "tip": {"fr": "Face à l'agent X, supprime la question « Who are you? » au lieu de la poser.", "en": "Facing Agent X, delete the question \"Who are you?\" instead of asking it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "book_em_danny",
+      "tip": {"fr": "Chapitre 2 : accuse Lexie de mentir sur son alibi (« Yes, it's obstruction of justice »), puis raconte tout au chef Dupont. Il tombe au début du chapitre 4.", "en": "Chapter 2: accuse Lexie of lying about the alibi (\"Yes, it's obstruction of justice\"), then tell Chief Dupont everything. It unlocks at the start of chapter 4."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "heavy_rayne",
+      "missable": true,
+      "tip": {"fr": "Chapitre 1, avec Bronwyn, parle à Rayne et finis par « No », puis « Stay ». Il bloque « Hashtag Winning » dans cette partie.", "en": "Chapter 1, as Bronwyn, talk to Rayne and end with \"No\", then \"Stay\". It locks you out of \"Hashtag Winning\" for that game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "voyeur",
+      "tip": {"fr": "Chapitre 3 (19:00), avec Sam chez Zak : questionne-le sur les photos de Dorota et finis par « Show me ».", "en": "Chapter 3 (19:00), as Sam at Zak's: ask about Dorota's pictures and end with \"Show me\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "put_a_ring_on_it",
+      "tip": {"fr": "Chapitre 5, avec Ellis : va voir Poe et réponds oui.", "en": "Chapter 5, as Ellis: go and see Poe and say yes."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "highlander",
+      "tip": {"fr": "Chapitre 4, avec Lexie : une fois les prisonnières libérées, parle à Bronwyn et choisis « Because you're immortal? ».", "en": "Chapter 4, as Lexie: once the prisoners are free, talk to Bronwyn and pick \"Because you're immortal?\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "video_saved_the_radio_star",
+      "tip": {"fr": "Chapitre 6 (22:00) : protège Ellis toi-même. Le choix « Chief Dupont » ne marche que selon le coupable de ta partie.", "en": "Chapter 6 (22:00): protect Ellis yourself. The choice \"Chief Dupont\" only works depending on who the killer is in your game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "show_me_some_skin",
+      "missable": true,
+      "tip": {"fr": "Chapitre 4, avec Lexie chez Zak : accepte chaque étape de la séance photo. Il bloque « Hashtag Winning » dans cette partie.", "en": "Chapter 4, as Lexie at Zak's: accept every step of the photo shoot. It locks you out of \"Hashtag Winning\" for that game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "oscar_winning_performance",
+      "tip": {"fr": "Chapitre 2, avec Bronwyn chez Oscar : accepte le rendez-vous, puis encourage Oscar jusqu'au bout.", "en": "Chapter 2, as Bronwyn at Oscar's: accept the date, then encourage Oscar all the way."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "poetent",
+      "tip": {"fr": "Chapitre 4, avec Zak : demande à Ellis de poser. Au chapitre 5 (21:00), toujours avec Zak, va voir Poe.", "en": "Chapter 4, as Zak: ask Ellis to pose. In chapter 5 (21:00), still as Zak, go and see Poe."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "bullseye",
+      "tip": {"fr": "Après avoir vu les photos de Dorota, chapitre 4 (20:00), avec Oscar chez Zak : « Did you touch her? », puis le coup de pied.", "en": "After you have seen Dorota's pictures, chapter 4 (20:00), as Oscar at Zak's: \"Did you touch her?\", then the kick."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "look_mum_im_a_detective",
+      "missable": true,
+      "tip": {"fr": "À la fin, donne le bon nom au chef du premier coup. Le coupable change à chaque partie : c'est toujours Violet, Rayne ou Zak.", "en": "At the end, give the chief the right name on the first try. The killer changes with every game: it is always Violet, Rayne or Zak."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "chicken",
+      "tip": {"fr": "Chapitre 6 (22:00) : choisis d'envoyer un agent chez Ellis, puis nomme le chef Dupont.", "en": "Chapter 6 (22:00): choose to send an officer to Ellis's house, then name Chief Dupont."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "the_big_sleep",
+      "tip": {"fr": "Il dépend du coupable de ta partie et d'une erreur volontaire à la fin.", "en": "It depends on who the killer is in your game, and on a mistake made on purpose at the end."},
+      "spoiler": {"fr": "Si le coupable est Rayne, accuse quelqu'un d'autre, puis prends l'apparence de Rayne pendant la confrontation.", "en": "If the killer is Rayne, accuse someone else, then take Rayne's shape during the confrontation."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    },
+    {
+      "achievement": "hashtag_winning",
+      "missable": true,
+      "tip": {"fr": "Finis le jeu sans révéler ton pouvoir. Évite « Heavy Rayne », « Show Me Some Skin » et « The Big Sleep » dans cette partie.", "en": "Finish the game without revealing your power. Avoid \"Heavy Rayne\", \"Show Me Some Skin\" and \"The Big Sleep\" in that game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/the-shapeshifting-detective-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/shapeshiftingdetective.aspx"}
+      ]
+    }
+  ]
+}

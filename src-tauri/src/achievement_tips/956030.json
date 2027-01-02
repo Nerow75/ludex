@@ -1,0 +1,224 @@
+{
+  "appid": 956030,
+  "game": "Creaks",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ArtCollector",
+      "tip": {"fr": "Automatique au premier tableau examiné.", "en": "Automatic with the first painting you look at."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "HomeSweetHome",
+      "tip": {"fr": "Tableau animé du début : fais sauter le personnage par-dessus tous les obstacles.", "en": "Moving painting near the start: make the character jump over every obstacle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "MeadowSong",
+      "tip": {"fr": "Tableau animé : joue les notes dans l'ordre 1, 3, 4, 2, de haut en bas, pour faire chanter le chien.", "en": "Moving painting: play the notes in the order 1, 3, 4, 2, from top to bottom, to make the dog sing."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "TheKnight",
+      "tip": {"fr": "Tableau animé, juste après la salle « The Blue Library » : bloque en haut ou en bas selon l'attaque montrée, puis frappe.", "en": "Moving painting, right after the room \"The Blue Library\": block high or low to match the attack shown, then strike."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "TimeForTea",
+      "tip": {"fr": "Tableau animé : avance vers la droite quand personne ne regarde, et cache-toi sinon.", "en": "Moving painting: move right when nobody is looking, and hide otherwise."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Dancer",
+      "tip": {"fr": "Tableau animé : refais les pas du danseur d'à côté.", "en": "Moving painting: copy the moves of the dancer next to you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Sunrise",
+      "tip": {"fr": "Tableau animé : vise avec les deux fusils et abats les animaux avant qu'ils arrivent sur toi.", "en": "Moving painting: aim both guns and shoot the animals before they reach you."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "GoodBoy",
+      "tip": {"fr": "Tableau animé : mène le chien à droite en évitant les lumières, et n'avance que lorsqu'elles sont éteintes.", "en": "Moving painting: lead the dog to the right while avoiding the lights, and move only when they are off."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "CatsBack",
+      "tip": {"fr": "Tableau animé, entre les salles « Behind the Trophies » et « Gazebo » : c'est un labyrinthe de portes, trouve la bonne suite dans chaque pièce.", "en": "Moving painting, between the rooms \"Behind the Trophies\" and \"Gazebo\": it is a maze of doors, find the right sequence in each room."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "TheAmazingMagician",
+      "tip": {"fr": "Tableau animé : fais flotter chaque artiste à travers le cerceau, jusqu'au lit de droite.", "en": "Moving painting: float each performer through the hoop, onto the bed on the right."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Swimmers",
+      "tip": {"fr": "Tableau animé : fais nager le poisson et réalise les figures affichées au tableau.", "en": "Moving painting: make the fish swim and perform the tricks shown on the board."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "ArtLover",
+      "tip": {"fr": "Il y a 35 tableaux. Examine chacun d'eux, y compris ceux des salles secrètes.", "en": "There are 35 paintings. Look at each one, including those in the secret rooms."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "SecretRoomDiscovered",
+      "tip": {"fr": "Automatique dans la première salle secrète, peu après le tableau « Meadow Song ».", "en": "Automatic in the first secret room, shortly after the painting \"Meadow Song\"."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "TheBlueLibrary",
+      "tip": {"fr": "Salle secrète, entre la première salle secrète et le tableau « The Knight ». Il suffit d'y entrer.", "en": "Secret room, between the first secret room and the painting \"The Knight\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Stalactites",
+      "tip": {"fr": "Salle secrète, entre les tableaux « The Knight » et « Time for Tea ». Il suffit d'y entrer.", "en": "Secret room, between the paintings \"The Knight\" and \"Time for Tea\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Scrolls",
+      "tip": {"fr": "Salle secrète, juste après le tableau « Time for Tea ». Il suffit d'y entrer.", "en": "Secret room, right after the painting \"Time for Tea\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "BehindTheCurtain",
+      "tip": {"fr": "Salle secrète, entre la salle « Scrolls » et le tableau « Dancer ». Il suffit d'y entrer.", "en": "Secret room, between the room \"Scrolls\" and the painting \"Dancer\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "TheEgyptian",
+      "tip": {"fr": "Salle secrète, entre les tableaux « Dancer » et « Sunrise ». Il suffit d'y entrer.", "en": "Secret room, between the paintings \"Dancer\" and \"Sunrise\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Backstage",
+      "tip": {"fr": "Salle secrète, juste après le tableau « Good Boy ». Il suffit d'y entrer.", "en": "Secret room, right after the painting \"Good Boy\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "BehindTheTrophies",
+      "tip": {"fr": "Salle secrète, juste après la salle « Backstage ». Il suffit d'y entrer.", "en": "Secret room, right after the room \"Backstage\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Gazebo",
+      "tip": {"fr": "Salle secrète, peu avant le tableau « The Amazing Magician ». Il suffit d'y entrer.", "en": "Secret room, shortly before the painting \"The Amazing Magician\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "OldBones",
+      "tip": {"fr": "Salle secrète, entre les tableaux « The Amazing Magician » et « The Exceptional Singer ». Il suffit d'y entrer.", "en": "Secret room, between the paintings \"The Amazing Magician\" and \"The Exceptional Singer\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "Shed",
+      "tip": {"fr": "Salle secrète, juste après le tableau « The Exceptional Singer ». Il suffit d'y entrer.", "en": "Secret room, right after the painting \"The Exceptional Singer\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "HurryUp",
+      "tip": {"fr": "Salle secrète, peu avant le tableau « Swimmers ». Il suffit d'y entrer.", "en": "Secret room, shortly before the painting \"Swimmers\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "DarkCorner",
+      "tip": {"fr": "Salle secrète, peu après le tableau « Swimmers ». Il suffit d'y entrer.", "en": "Secret room, shortly after the painting \"Swimmers\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "InTheDeep",
+      "tip": {"fr": "Salle secrète, la dernière, après la salle « Dark Corner ». Il suffit d'y entrer.", "en": "Secret room, the last one, after the room \"Dark Corner\". Just walk in."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    },
+    {
+      "achievement": "ThroughTheNight",
+      "tip": {"fr": "Automatique à la fin du jeu, impossible à rater.", "en": "Automatic at the end of the game, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/creaks-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/creaks.aspx"}
+      ]
+    }
+  ]
+}

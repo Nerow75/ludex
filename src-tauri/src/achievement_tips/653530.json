@@ -1,0 +1,141 @@
+{
+  "appid": 653530,
+  "game": "Return of the Obra Dinn",
+  "checked": "2027-01-02",
+  "hidden": {
+    "ACH_KILLERCAPTAIN": {"fr": "C'est la faute du capitaine", "en": "Captain Did It"},
+    "ACH_ENDING_BAD": {"fr": "Abandonnez le navire", "en": "Abandon Ship"},
+    "ACH_ENDING_GOOD": {"fr": "Obra Ding", "en": "Obra Done"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_CHAPTERSOLVED_01",
+      "tip": {"fr": "Un seul Sort à trouver. Le livre ne valide que par trois : il te faut donc deux autres réponses justes, prises ailleurs.", "en": "Only one fate to find. The book only confirms in threes, so you need two other right answers from elsewhere."},
+      "spoiler": {"fr": "Samuel Peters, écrasé par la cargaison.", "en": "Samuel Peters, crushed by falling cargo."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_02",
+      "tip": {"fr": "Deux Sorts à trouver. Le livre ne valide que par trois : il te faut donc une autre réponse juste, prise ailleurs.", "en": "Two fates to find. The book only confirms in threes, so you need another right answer from elsewhere."},
+      "spoiler": {"fr": "Solomon Syed et Renfred Rajub, morts de maladie tous les deux.", "en": "Solomon Syed and Renfred Rajub, both dead from illness."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_03",
+      "tip": {"fr": "Trois Sorts à trouver, avec le nom du tueur pour chacun.", "en": "Three fates to find, with the killer's name for each."},
+      "spoiler": {"fr": "Nunzio Pasqua, poignardé par Edward Nichols. Hok-Seng Lau, abattu par Henry Brennan. Timothy Butement, abattu par Edward Nichols.", "en": "Nunzio Pasqua, knifed by Edward Nichols. Hok-Seng Lau, shot by Henry Brennan. Timothy Butement, shot by Edward Nichols."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_04",
+      "tip": {"fr": "Huit Sorts à trouver. Pour certains, plusieurs causes de la mort sont acceptées.", "en": "Eight fates to find. For some of them, several causes of death are accepted."},
+      "spoiler": {"fr": "Li Hong et Patrick O'Hagan, transpercés par une bête. Samuel Galligan, poignardé par It-Beng Sia. Bun-Lan Lim, tué par une bête. It-Beng Sia, brûlé. Edward Nichols, abattu par Chioh Tan. Aleksei Toporov et Alarcus Nikishin, noyés par une bête.", "en": "Li Hong and Patrick O'Hagan, speared by a beast. Samuel Galligan, knifed by It-Beng Sia. Bun-Lan Lim, killed by a beast. It-Beng Sia, burned. Edward Nichols, shot by Chioh Tan. Aleksei Toporov and Alarcus Nikishin, drowned by a beast."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-of-the-obra-dinn-hints-and-solutions-in-chronological-order.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_05",
+      "tip": {"fr": "Cinq Sorts à trouver. Pour certains, plusieurs causes de la mort sont acceptées.", "en": "Five fates to find. For some of them, several causes of death are accepted."},
+      "spoiler": {"fr": "Chioh Tan et Hamadou Diom, empalés par une bête. Thomas Sefton, frappé par la queue d'une bête. William Wasim, écrasé par la cargaison. John Naples, tué par Fillip Dahl.", "en": "Chioh Tan and Hamadou Diom, spiked by a beast. Thomas Sefton, struck by a beast's tail. William Wasim, crushed by cargo. John Naples, killed by Fillip Dahl."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-of-the-obra-dinn-hints-and-solutions-in-chronological-order.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_06",
+      "tip": {"fr": "Neuf Sorts à trouver. Pour certains, plusieurs causes de la mort sont acceptées.", "en": "Nine fates to find. For some of them, several causes of death are accepted."},
+      "spoiler": {"fr": "Huang Li, électrocuté. Nicholas Botterill et Winston Smith, transpercés par une bête. Marcus Gibbs et Emil O'Farrell, empalés par une bête. James Wallace et Jie Zhang, tués par une bête. Charles Hershtik, brûlé. Zungi Sathi, abattu par Charles Miner.", "en": "Huang Li, electrocuted. Nicholas Botterill and Winston Smith, speared by a beast. Marcus Gibbs and Emil O'Farrell, spiked by a beast. James Wallace and Jie Zhang, killed by a beast. Charles Hershtik, burned. Zungi Sathi, shot by Charles Miner."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/return-of-the-obra-dinn-hints-and-solutions-in-chronological-order.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_07",
+      "tip": {"fr": "Seize Sorts à trouver : c'est le plus gros chapitre. Sept d'entre eux partagent la même cause.", "en": "Sixteen fates to find: it is the biggest chapter. Seven of them share the same cause."},
+      "spoiler": {"fr": "Noyés par la bête : Gul, N. Peters, Booth, McKay, Lee, Dalton, Miner. Écrasés par la bête : Spratt, Akbar. Canon de la bête : Wolff, Shirley. Linde, assommé par N. Peters. Andersen, écrasé par un canon. Milroy, explosion. Maba, déchiqueté par la bête. Abigail Hoscut Witterel, écrasée par le gréement.", "en": "Drowned by the beast: Gul, N. Peters, Booth, McKay, Lee, Dalton, Miner. Crushed by the beast: Spratt, Akbar. Beast's cannon: Wolff, Shirley. Linde, clubbed by N. Peters. Andersen, crushed by a cannon. Milroy, explosion. Maba, torn apart by the beast. Abigail Hoscut Witterel, crushed by rigging."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_09",
+      "tip": {"fr": "Dix Sorts à trouver. Parcours toute la liste des Sorts possibles avant de répondre.", "en": "Ten fates to find. Go through the whole list of possible fates before you answer."},
+      "spoiler": {"fr": "Klestil, déchiqueté par une bête. Moss, tué à l'épée par Volkov. Volkov, abattu par Emily Jackson. Wiater, abattu par Davies. Davies, assommé par Brennan. Lanke, poignardé par Wiater. Vivants en Afrique : Emily Jackson, Jane Bird, Davey James, Henry Evans.", "en": "Klestil, torn apart by a beast. Moss, killed with a sword by Volkov. Volkov, shot by Emily Jackson. Wiater, shot by Davies. Davies, clubbed by Brennan. Lanke, knifed by Wiater. Alive in Africa: Emily Jackson, Jane Bird, Davey James, Henry Evans."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CHAPTERSOLVED_10",
+      "tip": {"fr": "Quatre Sorts à trouver, liés entre eux.", "en": "Four fates to find, all linked."},
+      "spoiler": {"fr": "William Hoscut, abattu par le capitaine Robert Witterel. Henry Brennan, poignardé par le capitaine. Lewis Walker, assommé par le capitaine. Robert Witterel, suicide par balle.", "en": "William Hoscut, shot by Captain Robert Witterel. Henry Brennan, knifed by the captain. Lewis Walker, clubbed by the captain. Robert Witterel, suicide with a gun."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILLERCAPTAIN",
+      "tip": {"fr": "Il demande de remplir le livre exprès avec de fausses réponses, après avoir vu toutes les scènes.", "en": "It asks you to fill the book with wrong answers on purpose, after watching every scene."},
+      "spoiler": {"fr": "Accuse le capitaine Robert Witterel de toutes les morts.", "en": "Blame Captain Robert Witterel for every death."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/features/going-platinum-return-of-the-obra-dinn-on-ps4-one-of-the-best-games-with-one-of-the-worst-trophies"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/returnoftheobradinn.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANYSOLVED_06",
+      "tip": {"fr": "Le livre valide les Sorts par trois : dès que trois sont justes, ils se figent. Sûr de deux noms ? Essaie les possibilités du troisième.", "en": "The book confirms fates in threes: once three are right, they lock in. Sure of two? Try the options for the third."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3292-return-of-the-obra-dinn.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/features/going-platinum-return-of-the-obra-dinn-on-ps4-one-of-the-best-games-with-one-of-the-worst-trophies"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANYSOLVED_15",
+      "tip": {"fr": "Le livre valide les Sorts par trois : dès que trois sont justes, ils se figent. Sûr de deux noms ? Essaie les possibilités du troisième.", "en": "The book confirms fates in threes: once three are right, they lock in. Sure of two? Try the options for the third."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3292-return-of-the-obra-dinn.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/features/going-platinum-return-of-the-obra-dinn-on-ps4-one-of-the-best-games-with-one-of-the-worst-trophies"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANYSOLVED_30",
+      "tip": {"fr": "Le livre valide les Sorts par trois : dès que trois sont justes, ils se figent. Sûr de deux noms ? Essaie les possibilités du troisième.", "en": "The book confirms fates in threes: once three are right, they lock in. Sure of two? Try the options for the third."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3292-return-of-the-obra-dinn.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/features/going-platinum-return-of-the-obra-dinn-on-ps4-one-of-the-best-games-with-one-of-the-worst-trophies"}
+      ]
+    },
+    {
+      "achievement": "ACH_ANYSOLVED_45",
+      "tip": {"fr": "Le livre valide les Sorts par trois : dès que trois sont justes, ils se figent. Sûr de deux noms ? Essaie les possibilités du troisième.", "en": "The book confirms fates in threes: once three are right, they lock in. Sure of two? Try the options for the third."},
+      "sources": [
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/167751/article/return-of-the-obra-dinn-all-crewmember-names-fates-100-completion-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/3292-return-of-the-obra-dinn.html"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/features/going-platinum-return-of-the-obra-dinn-on-ps4-one-of-the-best-games-with-one-of-the-worst-trophies"}
+      ]
+    }
+  ]
+}

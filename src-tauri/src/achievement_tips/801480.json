@@ -1,0 +1,269 @@
+{
+  "appid": 801480,
+  "game": "Agent A: A puzzle in disguise",
+  "checked": "2027-01-02",
+  "hidden": {
+    "InfiltrateSecretLair": {"fr": "Expert en infiltration", "en": "Infiltrator"},
+    "LocateRubyLaRouge": {"fr": "Localiser Ruby La Rouge", "en": "Target Acquired"},
+    "DisableAlarmSystem": {"fr": "Cambrioleur", "en": "Cat Burglar"},
+    "OpenStoneDoorway": {"fr": "Sésame, ouvre-toi", "en": "Open Sesame"},
+    "DisarmElectricPool": {"fr": "Électricien", "en": "The Electrician"},
+    "AccessHiddenPoolDoor": {"fr": "Secrets cachés", "en": "Secrets Await"},
+    "HitKillSwitch": {"fr": "Sauver le monde...", "en": "Save the day...!?"},
+    "SneakIntoRubysHideout": {"fr": "Tout en finesse", "en": "Very Very Shh-neaky"},
+    "UncoverRubysMission": {"fr": "Détective expert", "en": "Recon Expert"},
+    "DownloadRubysMission": {"fr": "Extracteur d'informations", "en": "The Extraction"},
+    "BroadcastWarningToAgentB": {"fr": "Expert en discrétion", "en": "Radar Rebel"},
+    "FindRubysSubmarine": {"fr": "Super détective", "en": "Super Sleuth"},
+    "SabotageSubmarine": {"fr": "Coup de grâce", "en": "The Final Blow"}
+  },
+  "tips": [
+    {
+      "achievement": "InfiltrateSecretLair",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "LocateRubyLaRouge",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "DisableAlarmSystem",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "OpenStoneDoorway",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "DisarmElectricPool",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "AccessHiddenPoolDoor",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "HitKillSwitch",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "SneakIntoRubysHideout",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "UncoverRubysMission",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "DownloadRubysMission",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "BroadcastWarningToAgentB",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "FindRubysSubmarine",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "SabotageSubmarine",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeGlissandroGlide",
+      "tip": {"fr": "Au piano de l'étage : clique sur la touche marquée, garde le bouton enfoncé et glisse sur tout le clavier.", "en": "At the piano upstairs: click the marked key, hold the button and slide across the whole keyboard."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeFingerPlunge",
+      "tip": {"fr": "Dans la salle de bain : laisse le robinet ouvert et garde le clic sur la bonde jusqu'à ce que le lavabo se remplisse de nouveau.", "en": "In the bathroom: leave the tap on and hold your click on the drain until the sink fills up again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeTargetPractise",
+      "tip": {"fr": "Au stand de tir, une fois la boîte rouillée ouverte, tire encore et encore jusqu'à toucher la cible cent fois.", "en": "At the gun range, once the rusty box is open, keep firing until you have hit the target a hundred times."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeBoingBoing",
+      "tip": {"fr": "Dehors, près de l'arbre : clique dix fois très vite sur l'antenne posée sur la boîte en métal.", "en": "Outside, near the tree: click the antenna on top of the metal box ten times, very fast."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeBefriendOnyx",
+      "tip": {"fr": "Pêche un poisson avec le hors-bord, puis glisse-le dans la chatière du niveau -1.", "en": "Catch a fish with the speedboat, then push it through the cat flap on level -1."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeWukaWuka",
+      "tip": {"fr": "Sur le gramophone, une fois le tournevis délogé, fais tourner le disque à la main dans les deux sens pendant dix secondes.", "en": "On the gramophone, once the screwdriver is out, spin the record by hand back and forth for ten seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeBadHairDay",
+      "tip": {"fr": "Dehors, garde le clic sur une chose électrifiée, clôture ou piscine, pendant une dizaine de secondes.", "en": "Outside, hold your click on something electrified, the fence or the pool, for about ten seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeCatchAndRelease",
+      "tip": {"fr": "Accroche le filet à l'arrière du hors-bord, fais l'aller-retour jusqu'au phare et rejette le poisson à l'eau.", "en": "Attach the net to the back of the speedboat, go to the lighthouse and back, and throw the fish back into the water."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeSashimiBuzzCut",
+      "missable": true,
+      "tip": {"fr": "Pêche un autre poisson et lance-le encore une fois dans le grand ventilateur du conduit, puis ramasse les arêtes.", "en": "Catch another fish and throw it into the big fan in the vent once more, then pick up the bones."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeAchievement69",
+      "tip": {"fr": "Au bureau de Ruby, à l'étage : compose *69 sur le téléphone.", "en": "At Ruby's desk, upstairs: dial *69 on the phone."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeSpyderWeb",
+      "missable": true,
+      "tip": {"fr": "Il y en a six : dans le placard du grand plan, dans le conduit, dans la boîte de la clé du phare, puis dans le phare. La dernière est au fond du coffre ouvert avec la clé en forme de crâne.", "en": "There are six: in the cabinet near the big blueprint, in the vent, in the box with the lighthouse key, then in the lighthouse. The last one is at the bottom of the chest opened with the skull key."},
+      "sources": [
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ChallengeBirdBuffet",
+      "tip": {"fr": "Apporte un poisson à Günther, au bout de la corde, et parle-lui. Recommence jusqu'à ce qu'il ait le hoquet.", "en": "Take a fish to Günther, down the rope, and talk to him. Repeat until he gets the hiccups."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeShoePhone",
+      "missable": true,
+      "tip": {"fr": "Rappelle Spy Buy depuis le bureau et choisis l'option 2. Le colis arrive dans la boîte aux lettres.", "en": "Call Spy Buy again from the study and pick option 2. The parcel arrives in the letterbox."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeTrevorConversations",
+      "missable": true,
+      "tip": {"fr": "Trevor est dans le trou de souris. Parle-lui à chaque passage, puis donne-lui la baguette au fromage.", "en": "Trevor is in the mouse hole. Talk to him every time you pass by, then give him the cheesy baguette."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeGuntherConversations",
+      "missable": true,
+      "tip": {"fr": "Parle à Günther à chaque poisson donné, jusqu'au hoquet.", "en": "Talk to Günther with every fish you give him, until he gets the hiccups."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeAPartingGift",
+      "missable": true,
+      "tip": {"fr": "Garde les arêtes obtenues la deuxième fois et donne-les à ton alliée, tout à la fin.", "en": "Keep the fish bones from the second time and give them to your ally, at the very end."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    },
+    {
+      "achievement": "ChallengeSpeedRun",
+      "missable": true,
+      "tip": {"fr": "Garde-le pour une deuxième partie : les cinq chapitres en moins de deux heures, sans rien faire d'autre.", "en": "Keep it for a second playthrough: all five chapters in under two hours, doing nothing else."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/agent-a-a-puzzle-in-disguise-trophy-guide/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/agenta.aspx"}
+      ]
+    }
+  ]
+}

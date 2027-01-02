@@ -1,0 +1,149 @@
+{
+  "appid": 1281490,
+  "game": "The Night is Grey",
+  "checked": "2027-01-02",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_CH1",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH2",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH3",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH4",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH5",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_CH6",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_MINES",
+      "missable": true,
+      "tip": {"fr": "Les mines sont au chapitre 3. Passe dans chaque salle avant d'en sortir.", "en": "The mines are in chapter 3. Visit every room before you leave."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_ITEMS",
+      "missable": true,
+      "tip": {"fr": "Montre chaque objet à Hannah dès que tu le ramasses, et encore une fois après l'avoir combiné avec un autre.", "en": "Show every item to Hannah as soon as you pick it up, and again once you have combined it with another."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_GLASSES",
+      "missable": true,
+      "tip": {"fr": "Au chapitre 1, prends le chiffon blanc et utilise-le sur tes lunettes, encore et encore, jusqu'à ce que le succès tombe.", "en": "In chapter 1, take the white cloth and use it on your glasses, again and again, until the achievement pops."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_STORKY",
+      "missable": true,
+      "tip": {"fr": "C'est au chapitre 2, près du boîtier électrique et de sa clôture.", "en": "It is in chapter 2, near the power box and its fence."},
+      "spoiler": {"fr": "Utilise Storky sur le fil barbelé.", "en": "Use Storky on the barbed wire."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOCS",
+      "missable": true,
+      "tip": {"fr": "Ouvre chaque journal, rapport et carnet que tu croises, dans chaque nouveau lieu.", "en": "Open every diary, report and journal you come across, in every new place."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOIL",
+      "missable": true,
+      "tip": {"fr": "C'est au chapitre 5, dans la marmite en métal. Garde les clous rouillés pour la fin.", "en": "It is in chapter 5, in the metal pot. Save the rusty nails for last."},
+      "spoiler": {"fr": "Les trois objets rouges : les piments, l'ampoule rouge et les clous rouillés.", "en": "The three red items: the peppers, the red light bulb and the rusty nails."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_WOLVES",
+      "missable": true,
+      "tip": {"fr": "C'est au chapitre 3, face aux loups, au fond des mines. Sauvegarde juste avant, puis donne de mauvaises réponses à leurs questions.", "en": "It is in chapter 3, facing the wolves, deep in the mines. Save just before, then give wrong answers to their questions."},
+      "spoiler": {"fr": "Par exemple : « Because you're not real. », « Why? », « The world is just cruel. », « Run away. ».", "en": "For example: \"Because you're not real.\", \"Why?\", \"The world is just cruel.\", \"Run away.\""},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_QUESTIONS",
+      "missable": true,
+      "tip": {"fr": "Parle à tout le monde à chaque occasion et épuise les questions. Il n'est pas nécessaire de toutes les poser.", "en": "Talk to everyone at every opportunity and work through the questions. You do not need to ask every single one."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_PHOTOS",
+      "missable": true,
+      "tip": {"fr": "Regarde toutes les photos accrochées ou posées dans les pièces.", "en": "Look at every photo hung or lying in the rooms."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    },
+    {
+      "achievement": "ACH_STEPS",
+      "missable": true,
+      "tip": {"fr": "Au chapitre 4, monte et descends l'escalier de la tour plusieurs fois de suite, jusqu'à ce que Graham se plaigne.", "en": "In chapter 4, go up and down the tower stairs several times in a row, until Graham complains."},
+      "sources": [
+        {"name": "NAGuide", "url": "https://www.naguide.com/the-night-is-grey-puzzle-solutions-walkthrough/"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/nightisgrey.aspx"}
+      ]
+    }
+  ]
+}

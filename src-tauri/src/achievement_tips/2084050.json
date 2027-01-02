@@ -1,0 +1,92 @@
+{
+  "appid": 2084050,
+  "game": "Unsolved Case",
+  "checked": "2027-01-02",
+  "hidden": {
+    "FORKLIFT_CERTIFIED": {"fr": "Forklift Certified", "en": "Forklift Certified"},
+    "TRAPPED": {"fr": "Trapped", "en": "Trapped"},
+    "INDECISIVE": {"fr": "Indecisive", "en": "Indecisive"},
+    "DROPPED_THE_BALL": {"fr": "Dropped the Ball", "en": "Dropped the Ball"},
+    "BEAST": {"fr": "Iron Maiden", "en": "Iron Maiden"},
+    "WRONG_AIM": {"fr": "Wrong aim", "en": "Wrong aim"}
+  },
+  "tips": [
+    {
+      "achievement": "OVER_OVER",
+      "tip": {"fr": "Automatique pendant l'histoire : chacun tourne son bouton jusqu'à ce que les deux ondes se superposent.", "en": "Automatic during the story: each player turns their knob until the two waves line up."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_ALLY",
+      "tip": {"fr": "Finis le jeu avec ce personnage. Il faut donc deux parties, une par rôle.", "en": "Finish the game with this character. That means two playthroughs, one per role."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "COMPLETE_OLD_DOG",
+      "tip": {"fr": "Finis le jeu avec ce personnage. Il faut donc deux parties, une par rôle.", "en": "Finish the game with this character. That means two playthroughs, one per role."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "FORKLIFT_CERTIFIED",
+      "tip": {"fr": "Un seul des deux rôles l'obtient : Ally.", "en": "Only one of the two roles gets it: Ally."},
+      "spoiler": {"fr": "Ally conduit le chariot élévateur dans le labyrinthe, guidée par les caméras d'Old Dog.", "en": "Ally drives the forklift through the maze, guided by Old Dog's cameras."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "TRAPPED",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, you can't miss it."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "INDECISIVE",
+      "tip": {"fr": "Il se fait dans le menu principal, avant même de lancer une partie.", "en": "It is done in the main menu, before you even start a game."},
+      "spoiler": {"fr": "Clique sur le talkie-walkie, encore et encore, jusqu'à voir le succès.", "en": "Click the walkie-talkie again and again until you see the achievement."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "DROPPED_THE_BALL",
+      "tip": {"fr": "Avec Ally, dans la pièce des balles.", "en": "As Ally, in the room with the balls."},
+      "spoiler": {"fr": "Jette des balles par terre jusqu'à en perdre 100.", "en": "Throw balls on the floor until you have lost 100."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "BEAST",
+      "tip": {"fr": "Avec Old Dog, prends la télécommande.", "en": "As Old Dog, pick up the remote."},
+      "spoiler": {"fr": "Allume la télé et choisis la chaîne 666.", "en": "Turn the TV on and pick channel 666."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    },
+    {
+      "achievement": "WRONG_AIM",
+      "tip": {"fr": "Au dernier niveau, avec le laser.", "en": "In the last level, with the laser."},
+      "spoiler": {"fr": "Casse la vitre avec la brique, puis renvoie le laser vers ta propre cible avec un morceau de verre.", "en": "Smash the window with the brick, then send the laser back to your own goal with a piece of glass."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/unsolved-case-100-full-achievement-guide.html"},
+        {"name": "Walkthrough King", "url": "https://www.walkthroughking.com/text/unsolvedcase.aspx"}
+      ]
+    }
+  ]
+}
