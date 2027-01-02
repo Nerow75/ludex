@@ -2,6 +2,7 @@
 //! n'enregistre pas ce qu'il y trouve. Le front n'envoie que l'id du jeu et la clé d'une partie
 //! de la liste faite ici.
 
+mod animal_well;
 mod celeste;
 mod elden_ring;
 mod ender_lilies;
@@ -14,6 +15,7 @@ mod ori;
 mod palworld;
 mod planet_crafter;
 mod rain_world;
+mod tunic;
 mod unity;
 mod unreal;
 
@@ -79,6 +81,8 @@ enum Naming {
     Only(&'static str),
     /// Le jeu écrit à tour de rôle dans plusieurs fichiers de cette extension : seul le plus récent compte.
     Latest(&'static str),
+    /// `001030636861~001031322806.tunic` : la partie, puis une copie de plus à chaque sauvegarde. Seule la plus récente compte.
+    PerRun(&'static str),
 }
 
 /// Nom de la partie, lu dans un autre fichier que la sauvegarde.
@@ -298,6 +302,28 @@ const SOURCES: &[Source] = &[
         read: Read::One(gta::san),
         title: None,
     },
+    Source {
+        map: 553_420,
+        links: include_str!("map_saves/553420.json"),
+        base: Base::LocalLow,
+        folders: &["Andrew Shouldice", "Secret Legend", "SAVES"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::PerRun(".tunic"),
+        read: Read::One(tunic::read),
+        title: None,
+    },
+    Source {
+        map: 813_230,
+        links: include_str!("map_saves/813230.json"),
+        base: Base::LocalLow,
+        folders: &["Billy Basso", "Animal Well"],
+        levels: 0,
+        inner: &[""],
+        naming: Naming::Only("AnimalWell.sav"),
+        read: Read::Many(animal_well::read),
+        title: None,
+    },
 ];
 
 /// Points de la carte, chacun avec ses conditions : une seule vraie suffit.
@@ -346,6 +372,11 @@ fn name_of(naming: Naming, file: &str) -> Option<Name> {
         }
         Naming::Only(only) => (file == only).then(|| Name { group: file.into(), number: Some(1), label: None }),
         Naming::Latest(end) => file.ends_with(end).then(|| Name { group: end.into(), number: Some(1), label: None }),
+        Naming::PerRun(end) => {
+            let stem = file.strip_suffix(end)?;
+            let run = stem.split_once('~').map_or(stem, |(run, _)| run);
+            (!run.is_empty()).then(|| Name { group: run.into(), number: None, label: None })
+        }
         Naming::Any(end) => {
             let stem = file.strip_suffix(end).filter(|s| !s.is_empty())?;
             Some(Name { group: file.into(), number: None, label: Some(stem.into()) })
@@ -585,7 +616,7 @@ mod tests {
     }
 
     /// Sortes de points que la sauvegarde ne permet pas de cocher à coup sûr, ou qui reviennent.
-    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
+    const BY_HAND: &[(u32, &[&str])] = &[(8_190, &["place", "bridge", "base"]), (1_546_970, &["jump", "bribe"]), (1_546_990, &["store", "bandit"]), (1_623_730, &["skilltree"]), (553_420, &["shop"]), (813_230, &["telephone"]), (371_660, &["animal", "hunt"]), (1_245_620, &["landmark", "shrine", "dungeon", "cave", "tunnel", "evergaol", "cross"])];
 
     #[test]
     fn chaque_lien_vise_un_point_de_la_carte() {
@@ -614,6 +645,12 @@ mod tests {
         assert_eq!((number(Naming::Bare("sav"), "sav"), number(Naming::Bare("sav"), "sav3")), (Some(1), Some(3)));
         for no in ["sav1", "sav02", "sav.bak", "save", "online_sav", "exp1"] {
             assert_eq!(name_of(Naming::Bare("sav"), no), None, "{no}");
+        }
+        let run = |file| name_of(Naming::PerRun(".tunic"), file).map(|n| n.group);
+        assert_eq!(run("001030636861~001031322806.tunic"), run("001030636861.tunic"));
+        assert_eq!(run("001030636861.tunic").as_deref(), Some("001030636861"));
+        for no in ["~001031322806.tunic", ".tunic", "steam_autocloud.vdf", "001030636861~1.tunic.bak"] {
+            assert_eq!(run(no), None, "{no}");
         }
         assert_eq!(number(Naming::PerCharacter, "HL-01-12.sav"), Some(2));
         for no in ["HL-01.sav", "HL-a-1.sav", "HL--1.sav", "SavedUserOptions.sav", "HL-00-00.sav.bak"] {
