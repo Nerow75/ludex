@@ -1,7 +1,7 @@
 {
   "appid": 2246340,
   "game": "Monster Hunter Wilds",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "MEDAL_001": {"fr": "Pérégrination vers l'Est", "en": "Windward Lands"},
     "MEDAL_002": {"fr": "Une ombre dans la pluie", "en": "Shadow in the Downpour"},
@@ -19,11 +19,123 @@
   },
   "tips": [
     {
+      "achievement": "MEDAL_001",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_002",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_003",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_004",
+      "tip": {"fr": "Automatique pendant l'histoire, impossible à rater.", "en": "Automatic during the story, cannot be missed."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_005",
+      "tip": {"fr": "Automatique, mais plus tard : continue les missions de l'histoire après son premier final.", "en": "Automatic, but later: keep doing the story missions after its first finale."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_006",
+      "tip": {"fr": "Automatique, mais plus tard : continue les missions de l'histoire après son premier final.", "en": "Automatic, but later: keep doing the story missions after its first finale."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_007",
+      "tip": {"fr": "Automatique, mais plus tard : continue les missions de l'histoire après son premier final.", "en": "Automatic, but later: keep doing the story missions after its first finale."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_008",
+      "tip": {"fr": "Automatique, mais plus tard : continue les missions de l'histoire après son premier final.", "en": "Automatic, but later: keep doing the story missions after its first finale."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16901-monster-hunter-wilds-main-story-guide-all-the-missions-and-assignment-quests-in-the-campaign"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_010",
+      "tip": {"fr": "Chasse un monstre, puis parle à Alma : l'historique des enquêtes de terrain permet de garder cette chasse comme investigation. Elle se rejoue jusqu'à trois fois.", "en": "Hunt a monster, then talk to Alma: the field survey history lets you save that hunt as an investigation. It can be replayed up to three times."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16920-monster-hunter-wilds-endgame-explained-tempered-monsters-decorations-artian-weapons-and-investigations"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-farm-gold-crowns-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_012",
+      "tip": {"fr": "Elles se prennent en parlant aux personnages. Fais-les dès qu'elles arrivent : plusieurs donnent de nouvelles capacités à ton Palico.", "en": "You pick them up by talking to characters. Do them as they appear: several give your Palico new skills."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-side-quests-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_013",
+      "tip": {"fr": "Elles se prennent en parlant aux personnages. Fais-les dès qu'elles arrivent : plusieurs donnent de nouvelles capacités à ton Palico.", "en": "You pick them up by talking to characters. Do them as they appear: several give your Palico new skills."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-side-quests-in-monster-hunter-wilds"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_014",
+      "tip": {"fr": "La canne à pêche est dans ta barre d'objets. Sors-la près de l'eau, choisis un appât, vise et lance.", "en": "The fishing rod is in your item bar. Take it out near water, pick a bait, aim and cast."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16989-monster-hunter-wilds-fishing-guide-how-to-catch-rare-fish-which-is-the-best-place-to-fish-bait-and-more"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-catch-goldenfish-gravid-bowfin-whopper-grand-escunite-monster-hunter-wilds/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_015",
       "tip": {"fr": "Pose le barbecue portable avec de la viande crue dans la sacoche, puis appuie dès que la viande change de couleur.", "en": "Set up the portable grill with raw meat in your pouch, then press as soon as the meat changes color."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/531626/article/monster-hunter-wilds-how-to-cook-well-done-steak/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-cook-meals-and-grill-meat-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_016",
+      "tip": {"fr": "Prends le barbecue portable dans ta barre d'objets. Le repas peut se préparer sur le terrain, pas seulement dans ta tente.", "en": "Pick the portable BBQ grill in your item bar. You can cook in the field, not only in your tent."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-cook-meals-and-grill-meat-in-monster-hunter-wilds/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/how-to-eat-and-cook-in-monster-hunter-wilds"}
       ]
     },
     {
@@ -79,10 +191,34 @@
       ]
     },
     {
+      "achievement": "MEDAL_024",
+      "tip": {"fr": "Les emplacements sont fixes, répartis dans les cinq régions. Une nuée de papillons signale chaque endroit possible.", "en": "The campsites are fixed, spread across the five regions. A swarm of butterflies marks each possible spot."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pop-up-camp-fast-travel-locations-in-mh-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_025",
+      "tip": {"fr": "Il te faut d'abord un camp provisoire. Change ensuite un détail de sa décoration : couleurs, motifs ou mobilier.", "en": "First you need a Pop-up Camp. Then change any part of its look: colours, patterns or furniture."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-pop-up-camp-fast-travel-locations-in-mh-wilds/"}
+      ]
+    },
+    {
       "achievement": "MEDAL_026",
       "tip": {"fr": "Vise chaque grand monstre avec les jumelles avant de l'attaquer : une couronne s'affiche s'il a une taille hors norme.", "en": "Aim at every large monster with the binoculars before you attack: a crown shows up if its size is out of the ordinary."},
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16948-monster-hunter-wilds-crown-farming-guide-gold-crown-monsters-tips-silver-miniature-trophy"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_027",
+      "tip": {"fr": "Parle à Nona, au village de Kunafa, ou ouvre le menu d'apparence dans ta tente. Changer une seule couleur suffit.", "en": "Talk to Nona, in the village of Kunafa, or open the Appearance Menu in your tent. Changing a single colour is enough."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16946-monster-hunter-wilds-how-to-unlock-seikret-customization"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
       ]
     },
@@ -116,6 +252,14 @@
       "sources": [
         {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16991-monster-hunter-wilds-rarity-6-special-items-list-explorer-of-the-eastlands-trophy-achievement-guide-emergence"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/monster-hunter-wilds/achievements"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_036",
+      "tip": {"fr": "Rien à préparer : le compte monte avec les chasses de fin de jeu, après l'histoire.", "en": "Nothing to prepare: the count goes up with endgame hunts, after the story."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16920-monster-hunter-wilds-endgame-explained-tempered-monsters-decorations-artian-weapons-and-investigations"}
       ]
     },
     {
@@ -172,6 +316,23 @@
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/530790/article/monster-hunter-wilds-how-to-capture-monsters/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-capture-monsters-in-monster-hunter-wilds/"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_045",
+      "tip": {"fr": "C'est une affaire de patience : le compte monte avec les grandes chasses, surtout en fin de jeu.", "en": "It takes patience: the count goes up with big hunts, mostly in the endgame."},
+      "spoiler": {"fr": "Chaque région a son grand prédateur. Les principaux : Rey Dau, Uth Duna, Nu Udra et Jin Dahaad.", "en": "Each region has its own top predator. The main ones: Rey Dau, Uth Duna, Nu Udra and Jin Dahaad."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/all-secret-achievements-in-monster-hunter-wilds"},
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16927-monster-hunter-wilds-monster-list-all-large-monsters-their-habitats"}
+      ]
+    },
+    {
+      "achievement": "MEDAL_046",
+      "tip": {"fr": "Pas besoin d'amis : réponds à l'appel de détresse d'un autre joueur, ou lance le tien pendant une chasse.", "en": "You don't need friends: answer another player's SOS Flare, or fire your own during a hunt."},
+      "sources": [
+        {"name": "RPG Site", "url": "https://www.rpgsite.net/guide/16929-monster-hunter-wilds-online-multiplayer-guide-how-to-play-through-the-story-with-friends-squads-links-lobbies-and-more"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/monster-hunter-wilds/how-to-play-with-friends-in-monster-hunter-wilds"}
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "appid": 1030300,
   "game": "Hollow Knight: Silksong",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "BELLWAY_MELODY": {"fr": "Unifié", "en": "Bonded"},
     "DEFEATED_PHANTOM_1": {"fr": "Fantôme gris", "en": "Grey Ghost"},
@@ -23,6 +23,24 @@
   },
   "tips": [
     {
+      "achievement": "FIRST_TOOL",
+      "tip": {"fr": "Un outil peut tomber très tôt : un prisonnier de l'une des premières zones en donne un si tu le libères.", "en": "You can get a tool very early: a prisoner in one of the first areas gives you one if you free them."},
+      "spoiler": {"fr": "C'est le Straight Pin, dans The Marrow : ouvre la cellule de Grindle.", "en": "It is the Straight Pin, in The Marrow: open Grindle's cell."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-guide-all-59-tool-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-best-early-game-quests-wishes-guide/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_SILK_SKILL",
+      "tip": {"fr": "Tu la trouves dans les premières heures. Elle coûte de la soie, touche de loin et coupe les toiles qui barrent la route.", "en": "You find it in the first few hours. It costs Silk, hits from afar and cuts the webs that block your way."},
+      "spoiler": {"fr": "C'est le Silkspear. Traverse la pièce aux pièges et touche l'idole des Tisseuses tout au bout.", "en": "It is the Silkspear. Cross the trapped room and touch the Weaver idol at the very end."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/hollow-knight-silksong-how-to-unlock-the-silkspear-ability-break-webs/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-beginners-guide-first-steps/"}
+      ]
+    },
+    {
       "achievement": "ALL_SILK_SKILLS",
       "tip": {"fr": "Il y en a six, et la dernière n'arrive que très tard dans l'histoire.", "en": "There are six, and the last one only comes very late in the story."},
       "spoiler": {"fr": "La dernière, Pale Nails, t'attend tout en haut de The Cradle.", "en": "The last one, Pale Nails, waits at the very top of The Cradle."},
@@ -30,6 +48,15 @@
         {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-guide-all-6-silk-skills-and-how-to-unlock-them"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-ancestral-arts-skills-abilities-guide/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-pale-nails-final-silk-skill-woven-achievement/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_CREST",
+      "tip": {"fr": "Les emblèmes se cachent souvent dans des chapelles. Deux se prennent assez tôt.", "en": "Crests are often hidden in chapels. Two can be taken fairly early."},
+      "spoiler": {"fr": "Le Reaper Crest est à Greymoor. Le Wanderer Crest est à l'ouest de Moss Grotto.", "en": "The Reaper Crest is in Greymoor. The Wanderer Crest is west of Moss Grotto."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/hollow-knight/hollow-knight-silksong-all-crest-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-crests-locations-upgrades-guide/"}
       ]
     },
     {
@@ -43,12 +70,30 @@
       ]
     },
     {
+      "achievement": "FIRST_MASK",
+      "tip": {"fr": "Quatre fragments donnent un point de vie de plus. Le premier s'achète tout de suite, chez un marchand du premier village.", "en": "Four shards give you one more health point. The first can be bought right away from a merchant in the first village."},
+      "spoiler": {"fr": "Pebb, à Bone Bottom, en vend un pour 300 rosaires.", "en": "Pebb, in Bone Bottom, sells one for 300 Rosaries."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-guide-all-20-mask-shard-locations"},
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-all-20-mask-shard-locations/"}
+      ]
+    },
+    {
       "achievement": "ALL_MASKS",
       "tip": {"fr": "Il y en a 20, et certains n'arrivent qu'à la toute fin : ne les cherche pas tous dès le début.", "en": "There are 20, and some only come at the very end: don't look for all of them early on."},
       "spoiler": {"fr": "Plusieurs sont des récompenses de l'acte 3, comme la course contre Sprintmaster Swift dans les Far Fields.", "en": "Several are Act 3 rewards, such as the race against Sprintmaster Swift in the Far Fields."},
       "sources": [
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-20-mask-shards-locations-for-more-health-in-silksong/"},
         {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-all-20-mask-shard-locations/"}
+      ]
+    },
+    {
+      "achievement": "FIRST_SILK_SPOOL",
+      "tip": {"fr": "Deux fragments allongent ta barre de soie. L'un d'eux se cache derrière un mur fragile, tout près du premier village.", "en": "Two fragments extend your Silk bar. One of them is hidden behind a breakable wall, very close to the first village."},
+      "spoiler": {"fr": "Frey, à Bellhart, en vend un autre pour 270 rosaires, une fois le souhait « My Missing Courier » exaucé.", "en": "Frey, in Bellhart, sells another one for 270 Rosaries once the \"My Missing Courier\" wish is granted."},
+      "sources": [
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/hollow-knight-silksong-guide-all-18-spool-fragment-locations"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-complete-spool-fragment-locations-guide/"}
       ]
     },
     {
@@ -84,9 +129,25 @@
       ]
     },
     {
+      "achievement": "TUBES_FULL",
+      "tip": {"fr": "Chaque station coûte 80 rosaires, sauf la station centrale, gratuite. Garde de quoi payer quand tu explores la citadelle.", "en": "Each station costs 80 Rosaries, except the central one, which is free. Keep enough on you while exploring the Citadel."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-fast-travel-locations-bellways-ventricas/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/hollow-knight/hollow-knight-silksong-all-ventrica-station-locations"}
+      ]
+    },
+    {
       "achievement": "JOURNAL_HALF",
       "tip": {"fr": "Il faut 100 créatures dans le journal. Celles que tu as battues avant de le recevoir comptent aussi.", "en": "You need 100 creatures in the journal. Those you beat before getting it count too."},
       "spoiler": {"fr": "Nuu t'attend tout en haut du Halfway Home, à Greymoor.", "en": "Nuu waits at the very top of the Halfway Home, in Greymoor."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-unlock-and-complete-the-hunters-journal/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-hunters-journal-bestiary-guide/"}
+      ]
+    },
+    {
+      "achievement": "JOURNAL_FULL",
+      "tip": {"fr": "Une seule victoire ne suffit pas : la fiche se complète après plusieurs combats contre la même créature. Profites-en à chaque passage.", "en": "One win is not enough: an entry is completed after several fights against the same creature. Fight them each time you pass through."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/hollow-knight-silksong-unlock-and-complete-the-hunters-journal/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-hunters-journal-bestiary-guide/"}
@@ -160,6 +221,24 @@
       ]
     },
     {
+      "achievement": "DEFEATED_TROBBIO",
+      "tip": {"fr": "La porte de sa salle ne s'ouvre que de l'intérieur. Ouvre-la avant le combat : un banc se trouve juste en dessous, pour revenir vite.", "en": "The door to the arena only opens from the inside. Open it before the fight: there is a bench right below, so you can come back fast."},
+      "spoiler": {"fr": "Passe par les Whispering Vaults pour entrer dans The Stage. Le banc est celui du Grand Bellway.", "en": "Go through the Whispering Vaults to enter The Stage. The bench is the one at the Grand Bellway."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/silksong-how-to-open-stage-door-unlock-trobbio-boss/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/hollow-knight/hollow-knight-silksong-trobbio-boss-guide"}
+      ]
+    },
+    {
+      "achievement": "DEFEATED_LACE_2",
+      "tip": {"fr": "C'est le second duel contre Lace, bien plus dur que le premier. Il t'attend tout en haut de la citadelle.", "en": "This is the second duel against Lace, much harder than the first. It awaits at the very top of the Citadel."},
+      "spoiler": {"fr": "Réunis les trois mélodies de la citadelle : elles mettent en marche le grand ascenseur qui y monte.", "en": "Gather the Citadel's three melodies: they start the great elevator that goes up there."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/hollow-knight/hollow-knight-silksong-how-to-beat-lace-silksong"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/553067/article/hollow-knight-silksong-how-to-unlock-act-3-true-ending-guide/"}
+      ]
+    },
+    {
       "achievement": "DEFEATED_PHANTOM_1",
       "tip": {"fr": "Un boss facultatif, au bout d'une zone qu'on traverse en suivant la musique.", "en": "An optional boss, at the end of an area you cross by following the music."},
       "spoiler": {"fr": "Traverse The Mist en jouant du Needolin pour lire le chemin : tu arrives à l'Exhaust Organ, au-dessus de Bilewater.", "en": "Cross The Mist, playing the Needolin to read the way: you reach the Exhaust Organ, by Bilewater."},
@@ -205,6 +284,15 @@
       ]
     },
     {
+      "achievement": "FIRST_WISH",
+      "tip": {"fr": "Un souhait, c'est une quête. Les habitants t'en confient dès le premier village.", "en": "A wish is a quest. The locals give you some from the very first village."},
+      "spoiler": {"fr": "Le plus simple : rapporte trois Mossberries au Moss Druid, près de Bone Bottom.", "en": "The easiest one: bring three Mossberries to the Moss Druid, near Bone Bottom."},
+      "sources": [
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-best-early-game-quests-wishes-guide/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/hollow-knight-silksong-berry-picking-wish-quest-all-3-mossberry-locations/"}
+      ]
+    },
+    {
       "achievement": "GOURMAND_WISH",
       "tip": {"fr": "Il faut rassembler cinq plats rares. L'un d'eux s'abîme en route : garde-le pour la fin et prépare ton trajet.", "en": "You must gather five rare dishes. One of them spoils on the way: keep it for last and plan your route."},
       "sources": [
@@ -232,6 +320,15 @@
       ]
     },
     {
+      "achievement": "EVA_FINAL_QUEST",
+      "tip": {"fr": "Vise la fin de partie : il faut d'abord avoir beaucoup amélioré ton équipement.", "en": "Aim for the late game: you first need to have upgraded your gear a lot."},
+      "spoiler": {"fr": "Trouve les autres emblèmes, améliore-les avec les Memory Lockets, puis reviens parler à Eva à Weavenest Atla. Ensuite, les bancs rendent aussi ta soie.", "en": "Find the other Crests, upgrade them with Memory Lockets, then talk to Eva again in Weavenest Atla. After that, benches also refill your Silk."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksongs-eva-how-to-find-her-upgrade-your-crest-and-bind/"},
+        {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-all-ancestral-arts-skills-abilities-guide/"}
+      ]
+    },
+    {
       "achievement": "BELLHOME",
       "tip": {"fr": "Aide la ville de Bellhart en exauçant les souhaits de son panneau, et reviens parler à ses habitants.", "en": "Help the town of Bellhart by granting the wishes on its board, and keep talking to its people."},
       "spoiler": {"fr": "C'est Pavo qui finit par te donner la clé.", "en": "Pavo is the one who ends up giving you the key."},
@@ -247,6 +344,15 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/silksong-cogwork-core-architects-melody-puzzle-and-route-guide/"},
         {"name": "GamingProMax", "url": "https://gamingpromax.com/hollow-knight-silksong-threefold-melody-complete-guide/"}
+      ]
+    },
+    {
+      "achievement": "WHITE_FLOWER_GAINED",
+      "tip": {"fr": "Succès de l'acte 3, au bout d'une longue quête qui demande de battre plusieurs boss.", "en": "An Act 3 achievement, at the end of a long quest that asks you to beat several bosses."},
+      "spoiler": {"fr": "Rapporte trois cœurs anciens aux Snail Shamans, puis va au bout du souvenir.", "en": "Bring three old hearts to the Snail Shamans, then play the memory to its end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/silksongs-everbloom-what-it-is-how-to-get-it/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/hollow-knight/hollow-silksong-how-to-get-every-ending"}
       ]
     },
     {

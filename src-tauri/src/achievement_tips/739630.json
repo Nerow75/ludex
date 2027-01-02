@@ -1,7 +1,7 @@
 {
   "appid": 739630,
   "game": "Phasmophobia",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "hidden": {
     "ACH_WITNESS_POLTERGEIST_ABILITY": {"fr": "They're here", "en": "They're here"},
     "ACH_COMPLETE_YOUR_FIRST_CONTRACT": {"fr": "Work Experience", "en": "Work Experience"},
@@ -25,6 +25,14 @@
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/banshee-phasmophobia-ghost-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_DEMON",
+      "tip": {"fr": "Ses trois preuves : de l'écriture dans le livre, des traces aux ultraviolets et des températures glaciales.", "en": "Its three pieces of evidence: writing in the book, ultraviolet traces and freezing temperatures."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
       ]
     },
     {
@@ -68,11 +76,27 @@
       ]
     },
     {
+      "achievement": "ACH_IDENTIFY_Moroi",
+      "tip": {"fr": "Ses trois preuves : une réponse à la Spirit Box, de l'écriture dans le livre et des températures glaciales.", "en": "Its three pieces of evidence: a Spirit Box answer, writing in the book and freezing temperatures."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
+      ]
+    },
+    {
       "achievement": "ACH_IDENTIFY_MYLING",
       "tip": {"fr": "Ses pas ne s'entendent que de tout près. Pendant une chasse, si ta lampe clignote avant que tu l'entendes, c'est lui.", "en": "Its footsteps are only heard up close. During a hunt, if your flashlight flickers before you hear it, that is the one."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
         {"name": "AllThings.How", "url": "https://allthings.how/how-to-identify-a-myling-in-phasmophobia-evidence-and-hunt-test/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_Obake",
+      "tip": {"fr": "Ses trois preuves : un niveau 5 à l'EMF, des traces aux ultraviolets et des orbes à la caméra.", "en": "Its three pieces of evidence: EMF level 5, ultraviolet traces and orbs on camera."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
       ]
     },
     {
@@ -129,6 +153,14 @@
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/identify-shade-clues-phasmophobia/"}
+      ]
+    },
+    {
+      "achievement": "ACH_IDENTIFY_SPIRIT",
+      "tip": {"fr": "Ses trois preuves : un niveau 5 à l'EMF, une réponse à la Spirit Box et de l'écriture dans le livre.", "en": "Its three pieces of evidence: EMF level 5, a Spirit Box answer and writing in the book."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"}
       ]
     },
     {
@@ -196,6 +228,38 @@
       ]
     },
     {
+      "achievement": "ACH_SPEND_TEN_THOUSAND_DOLLARS",
+      "tip": {"fr": "C'est le total dépensé au magasin depuis le début, pas l'argent que tu as. Le matériel et ses améliorations comptent.", "en": "This is the total spent in the shop since the start, not the money you hold. Equipment and its upgrades both count."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEND_FIFTY_THOUSAND_DOLLARS",
+      "tip": {"fr": "C'est le total dépensé au magasin depuis le début, pas l'argent que tu as. Le matériel et ses améliorations comptent.", "en": "This is the total spent in the shop since the start, not the money you hold. Equipment and its upgrades both count."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SPEND_ONE_HUNDRED_THOUSAND_DOLLARS",
+      "tip": {"fr": "C'est le total dépensé au magasin depuis le début, pas l'argent que tu as. Le matériel et ses améliorations comptent.", "en": "This is the total spent in the shop since the start, not the money you hold. Equipment and its upgrades both count."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_FIFTY_OPTIONAL_OBJECTIVES",
+      "tip": {"fr": "Chaque contrat en propose trois, affichés dans le camion. Fais les plus simples à chaque partie et le total montera tout seul.", "en": "Every contract offers three, shown in the truck. Do the easy ones every game and the total will climb by itself."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
       "achievement": "ACH_WITNESS_POLTERGEIST_ABILITY",
       "tip": {"fr": "Fais un tas d'objets dans la pièce du fantôme, puis attends : il doit en lancer plusieurs d'un coup.", "en": "Make a pile of items in the ghost's room, then wait: it has to throw several at once."},
       "sources": [
@@ -204,11 +268,86 @@
       ]
     },
     {
+      "achievement": "ACH_DOOM_SLAYED",
+      "tip": {"fr": "Tout se joue dans les premiers instants d'un contrat.", "en": "It all happens in the first moments of a contract."},
+      "spoiler": {"fr": "Le Démon peut chasser même si ta santé mentale est au maximum. Sur un contrat où il est là, entre tout de suite dans la maison.", "en": "The Demon can hunt even when your sanity is full. On a contract where it is present, go into the house right away."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BRONZE_HUNTER",
+      "tip": {"fr": "Seul, sur la carte Sunny Meadows Mental Institution, avec une difficulté personnalisée à x6 au moins. Trouve le fantôme, fais tous les objectifs, photographie-le et ressors en vie.", "en": "Solo, on the Sunny Meadows Mental Institution map, with a custom difficulty at x6 or more. Name the ghost, complete every objective, take its photo and get out alive."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SILVER_HUNTER",
+      "tip": {"fr": "Mêmes règles que pour le bronze, avec un multiplicateur de x10 : seul, à Sunny Meadows, tous les objectifs, une photo du fantôme, et tu dois survivre.", "en": "Same rules as bronze, with a x10 multiplier: solo, in Sunny Meadows, every objective, a photo of the ghost, and you must survive."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GOLD_HUNTER",
+      "tip": {"fr": "Le réglage tout prêt « Apocalypse III » donne x15. Recommence tant que les objectifs ne sont pas faciles. Le Deogen est le fantôme le plus simple : de près, il est assez lent pour que tu tournes autour d'un meuble.", "en": "The ready-made Apocalypse III preset gives x15. Restart until the objectives are easy. The Deogen is the simplest ghost: up close it is slow enough for you to loop around furniture."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_A_PERFECT_GAME",
+      "tip": {"fr": "Il faut tout réussir dans un seul contrat, et en sortir en vie.", "en": "You have to do everything right in a single contract, and come out alive."},
+      "spoiler": {"fr": "Trouve le bon fantôme, termine les trois objectifs optionnels, ramasse l'os, remplis toutes les photos du journal, puis repars en camion.", "en": "Name the right ghost, complete the three optional objectives, collect the bone, fill every photo slot in the journal, then leave in the truck."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CREATE_A_CUSTOM_DIFFICULTY",
+      "tip": {"fr": "La difficulté personnalisée s'ouvre au niveau 50. Il suffit d'en créer une et de la valider, sans finir de partie.", "en": "Custom difficulty opens at level 50. You only need to create one and apply it, without finishing a game."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/custom-difficulty-phasmophobia/"}
+      ]
+    },
+    {
       "achievement": "ACH_ESCAPE_A_REVENANT",
       "tip": {"fr": "Ne cherche pas à le semer en courant. Cache-toi avant qu'il te repère : sans cible, il avance très lentement.", "en": "Do not try to outrun it. Hide before it notices you: without a target, it moves very slowly."},
       "sources": [
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/ghost-types-and-behaviors"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/phasmophobia-ghost-types/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_10_WEEKLY_TASKS",
+      "tip": {"fr": "Il n'y a que quatre tâches par semaine : compte au moins trois semaines.", "en": "There are only four tasks per week: count on at least three weeks."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_THE_WEEKLY_CHALLENGE_MODE_FIVE_TIMES",
+      "tip": {"fr": "Le défi change chaque semaine et ne compte qu'une fois : passe une fois par semaine pour ne pas en manquer.", "en": "The challenge changes every week and counts once: drop by once a week so you do not miss any."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COMPLETE_THE_WEEKLY_CHALLENGE_MODE_TEN_TIMES",
+      "tip": {"fr": "Le défi change chaque semaine et ne compte qu'une fois : passe une fois par semaine pour ne pas en manquer.", "en": "The challenge changes every week and counts once: drop by once a week so you do not miss any."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/phasmophobia/achievements"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/phasmophobia-trophy-guide/"}
       ]
     }
   ]

@@ -1,11 +1,27 @@
 {
   "appid": 3527290,
   "game": "PEAK",
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "hidden": {
     "RuleZeroBadge": {"fr": "BADGE RÈGLE N°0", "en": "Rule Zero Badge"}
   },
   "tips": [
+    {
+      "achievement": "PeakBadge",
+      "tip": {"fr": "Il se débloque quand ton expédition s'échappe de l'île, pas seulement en touchant le sommet.", "en": "It unlocks when your expedition escapes the island, not just by touching the summit."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "CookingBadge",
+      "tip": {"fr": "Le compte se garde d'une expédition à l'autre. Passe quelque chose au feu à chaque feu de camp.", "en": "The count carries over between expeditions. Cook something at every campfire."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
     {
       "achievement": "KnotTyingBadge",
       "tip": {"fr": "Le lance-corde compte aussi, pas seulement les bobines posées à la main.", "en": "The rope launcher counts too, not only the spools you place by hand."},
@@ -23,11 +39,27 @@
       ]
     },
     {
+      "achievement": "TriedYourBestBadge",
+      "tip": {"fr": "Il faut être éliminé quand le reste de l'équipe s'échappe.", "en": "You have to be dead when the rest of the team escapes."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "TrailblazerBadge",
       "tip": {"fr": "Il faut atteindre le feu de camp en haut de la zone.", "en": "You need to reach the campfire at the top of the area."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "HappyCamperBadge",
+      "tip": {"fr": "Chaque feu de camp allumé à la fin d'une zone en donne une. Reste près du feu au moment où il s'allume.", "en": "Each campfire lit at the end of a biome gives you one. Stay close to the fire when it is lit."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     },
     {
@@ -47,6 +79,14 @@
       ]
     },
     {
+      "achievement": "BoulderingBadge",
+      "tip": {"fr": "Le compte se garde d'une expédition à l'autre : plante un piton dès que tu en as un de trop.", "en": "The count carries over between expeditions: place a piton whenever you have a spare one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "ToxicologyBadge",
       "tip": {"fr": "Le total s'additionne d'une partie à l'autre : inutile de tout faire en une fois.", "en": "The total adds up from one run to the next: no need to do it all at once."},
       "sources": [
@@ -55,11 +95,35 @@
       ]
     },
     {
+      "achievement": "ForagingBadge",
+      "tip": {"fr": "Les champibaies comptent aussi parmi les cinq. Goûte une baie de chaque sorte dès que tu en croises une.", "en": "Shroomberries count among the five too. Try one berry of each kind whenever you see one."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "EsotericaBadge",
       "tip": {"fr": "Cherche les valises anciennes, ou une statue ancienne : ce sont les deux façons d'en obtenir un.", "en": "Look for ancient luggage, or an ancient statue: these are the two ways to get one."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "LoneWolfBadge",
+      "tip": {"fr": "Personne ne pourra te ranimer. Entraîne-toi sur la difficulté la plus basse : la plupart des badges s'y gagnent aussi.", "en": "Nobody can revive you. Use the lowest difficulty: almost every badge can be earned there too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "ClutchBadge",
+      "tip": {"fr": "La statue ancienne, près du feu de camp, ranime un équipier. Le Book of Bones, un objet mystique, le fait aussi.", "en": "The Ancient Statue near the campfire revives a teammate. The Book of Bones, a mystical item, does it too."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     },
     {
@@ -79,12 +143,44 @@
       ]
     },
     {
+      "achievement": "BingBongBadge",
+      "tip": {"fr": "La peluche est près de l'épave, sur la PLAGE, dès le départ. Garde-la dans ton inventaire jusqu'au bout.", "en": "The plush is at the crash site on the SHORE, right at the start. Keep it in your inventory until the end."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "NaturalistBadge",
+      "tip": {"fr": "Ce qui sort des valises est emballé : n'y touche pas. Mange ce que tu cueilles en route.", "en": "Food from luggage is packaged: leave it alone. Eat what you pick along the way."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "GourmandBadge",
       "tip": {"fr": "Un aliment par zone, ou presque. Cuis et mange chacun dès que tu le trouves, l'ordre ne compte pas.", "en": "About one food per area. Cook and eat each one as you find it, the order does not matter."},
       "spoiler": {"fr": "Noix de coco sur la plage, à casser en la lançant. Baie jaune dans les Alpes. Œuf dans un nid de la Caldera. Le miel est dans les ruches.", "en": "Coconut on the SHORE, throw it to break it. Yellow berry in the ALPINE. Egg in a nest in the CALDERA. Honeycomb is in the beehives."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-the-gourmand-badge-achievement-peak/"}
+      ]
+    },
+    {
+      "achievement": "MycologyBadge",
+      "tip": {"fr": "Les champibaies ne comptent pas ici : elles ont leur propre badge. Il faut de vrais champignons comestibles.", "en": "Shroomberries do not count here: they have their own badge. You need real edible mushrooms."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "FirstAidBadge",
+      "tip": {"fr": "Garde des bandages et des trousses de secours pour les autres, et soigne-les après chaque chute.", "en": "Keep bandages and First Aid Kits for the others, and heal them after each fall."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     },
     {
@@ -105,12 +201,28 @@
       ]
     },
     {
+      "achievement": "ArboristBadge",
+      "tip": {"fr": "Cherche les arbres au tronc énorme, dans les TROPIQUES ou dans les RACINES, et grimpe jusqu'en haut.", "en": "Look for the trees with a huge trunk, in the TROPICS or in the ROOTS, and climb to the very top."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "MentorshipBadge",
       "tip": {"fr": "Prends beaucoup d'avance sur tout ton groupe, puis attends.", "en": "Get far ahead of your whole group, then wait."},
       "spoiler": {"fr": "Vise 200 m d'écart : le chef scout vient te chercher.", "en": "Aim for a 200 m gap: the Scoutmaster comes for you."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-achievements-in-peak/"}
+      ]
+    },
+    {
+      "achievement": "EmergencyPreparednessBadge",
+      "tip": {"fr": "Utilise un objet de soin directement sur ton ami à terre, comme des bandages ou une trousse de secours.", "en": "Use a healing item directly on your downed friend, such as bandages or a First Aid Kit."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     },
     {
@@ -130,10 +242,27 @@
       ]
     },
     {
+      "achievement": "EnduranceBadge",
+      "tip": {"fr": "Les lianes sont permises : trouves-en une bien longue. Les pitons et les outils d'escalade, eux, coupent le compte.", "en": "Vines are allowed: find a very long one. Pitons and climbing tools break the count."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "NomadBadge",
       "tip": {"fr": "Il faut atteindre le feu de camp en haut du plateau.", "en": "You need to reach the campfire at the top of the MESA."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
+      ]
+    },
+    {
+      "achievement": "UltimateBadge",
+      "tip": {"fr": "Le disque se trouve sur la PLAGE, dès le départ. L'un de vous monte en hauteur, vers le feu de camp, et le lance à l'autre resté loin.", "en": "The disc is on the SHORE, right at the start. One of you goes up high, near the campfire, and throws it to the other, far away."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-get-all-new-badges-in-peak-mesa-update/"}
       ]
     },
@@ -180,6 +309,14 @@
       ]
     },
     {
+      "achievement": "DaredevilBadge",
+      "tip": {"fr": "Le canon se trouve dans les valises : garde-le jusqu'au PLATEAU, puis vise l'autre bord du canyon.", "en": "The cannon is found in luggage: keep it until the MESA, then aim at the far side of the canyon."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "MegaentomologyBadge",
       "tip": {"fr": "Il vit dans un grand trou de sable, avec une valise au milieu comme appât. Laisse-toi mordre, puis remonte.", "en": "It lives in a large sand pit, with luggage in the middle as bait. Let it bite you, then climb out."},
       "sources": [
@@ -212,6 +349,14 @@
       ]
     },
     {
+      "achievement": "WebSecurityBadge",
+      "tip": {"fr": "Il faut se faire attraper par une araignée, dans les RACINES. Débats-toi en sautant et prépare-toi à tomber.", "en": "You need to get caught by a spider, in the ROOTS. Struggle by jumping and get ready to fall."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
       "achievement": "UndeadEncounterBadge",
       "tip": {"fr": "Le remède pousse au sol, dans la même zone.", "en": "The cure grows on the ground, in the same area."},
       "spoiler": {"fr": "Mange une racine médicinale ou une mandragore avant que la jauge de spores soit pleine.", "en": "Eat a Medicinal Root or a Mandrake before the spores bar is full."},
@@ -234,6 +379,14 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "CalciumIntakeBadge",
+      "tip": {"fr": "Bois le lait, puis saute de haut : la chute que le lait absorbe compte comme des dégâts bloqués.", "en": "Drink the milk, then jump from high up: the fall it absorbs counts as blocked damage."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     },
     {
@@ -267,6 +420,94 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
         {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/how-to-earn-all-new-badges-in-peak-the-roots-update/"}
+      ]
+    },
+    {
+      "achievement": "WandererBadge",
+      "tip": {"fr": "Allume le feu de camp au bout des TÉNÈBRES. Elles prennent la place de la CALDERA certains jours seulement.", "en": "Light the campfire at the end of the GLOOM. It takes the place of the CALDERA only on some days."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "BellringerBadge",
+      "tip": {"fr": "Les clochers sont dispersés : explore la zone au lieu de filer vers la sortie.", "en": "The Belltowers are spread out: explore the biome instead of rushing to the exit."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "WellRestedBadge",
+      "tip": {"fr": "Le ver se trouve par terre, quelque part dans les TÉNÈBRES. Cherche au sol, puis mange-le.", "en": "The worm is on the ground, somewhere in the GLOOM. Search the ground, then eat it."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/biome-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "JesterBadge",
+      "tip": {"fr": "Ces valises portent une tête de clown. Elles apparaissent au hasard dans toutes les zones : fouille bien chacune.", "en": "These cases have a clown face on them. They appear at random in any biome: search each one well."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "HangGlidingBadge",
+      "tip": {"fr": "Le planeur se trouve dans les valises. Pars d'un point très haut, barre d'endurance pleine, et file tout droit.", "en": "The Glider is found in luggage. Start from a very high spot with full stamina, and fly straight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "MedievalHistoryBadge",
+      "tip": {"fr": "Surveille les dalles et les murs. Laisse un ami ouvrir la voie, et passe où il est passé.", "en": "Watch the floor tiles and the walls. Let a friend go first, and step where they stepped."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/biome-walkthrough"}
+      ]
+    },
+    {
+      "achievement": "LastResortBadge",
+      "tip": {"fr": "À faire à plusieurs : la dague s'utilise sur un ami. Attends d'avoir perdu plus des trois quarts de ta barre.", "en": "Co-op only: the dagger is used on a friend. Wait until you have lost more than three quarters of your bar."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
+      ]
+    },
+    {
+      "achievement": "ExorcistBadge",
+      "tip": {"fr": "Deux moyens : le poursuivre avec un chandelier, ou faire sonner un clocher quand il est tout près.", "en": "Two ways: chase it with a Candlestick, or ring a Belltower when it is close by."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/climbing-and-survival"}
+      ]
+    },
+    {
+      "achievement": "ArcheryBadge",
+      "tip": {"fr": "Les flèches viennent des pièges de la CITADELLE. Fais-toi toucher exprès, retire la flèche, recommence.", "en": "The arrows come from the traps in THE CITADEL. Get hit on purpose, pull the arrow out, repeat."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/climbing-and-survival"}
+      ]
+    },
+    {
+      "achievement": "RuleZeroBadge",
+      "tip": {"fr": "C'est le plus long de tous, et il demande d'aller au bout d'une expédition très bien préparée.", "en": "This is the longest of them all, and it asks you to finish a very well prepared expedition."},
+      "spoiler": {"fr": "Ramasse les quatre amulettes, une dans chacune des quatre premières zones, pose-les sur la statue du sommet, puis va dans le NADIR.", "en": "Pick up the four Amulets, one in each of the first four biomes, place them on the statue at the Peak, then go to NADIR."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-badge-and-cosmetic/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/peak-how-to-unlock-every-new-badge-and-outfit-in-the-final-ascent/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/peak/badges"}
       ]
     }
   ]

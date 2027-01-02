@@ -1,17 +1,89 @@
 {
   "appid": 1172620,
   "game": "Sea of Thieves",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "167": {"fr": "La légende de Glitterbeard", "en": "The Legend of Glitterbeard"}
   },
   "tips": [
+    {
+      "achievement": "2",
+      "tip": {"fr": "Ton propre navire doit couler : ne répare rien, sors un instrument et joue un air à bord pendant qu'il s'enfonce.", "en": "Your own ship has to sink: repair nothing, take out an instrument and play a tune aboard while it goes down."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "3",
+      "tip": {"fr": "À ta mort, tu te retrouves sur le navire-passeur avec d'autres pirates morts. Ouvre la roue de discussion et envoie n'importe quelle phrase à l'un d'eux avant de repartir.", "en": "When you die, you land on the ferry with other dead pirates. Open the pirate chat wheel and send any line to one of them before you leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "4",
+      "tip": {"fr": "Grimpe dans un canon de ton navire, vise le pont d'un autre bateau et tire : il faut retomber dessus. Ça demande souvent plusieurs essais.", "en": "Climb into one of your ship's cannons, aim at another ship's deck and fire: you must land on it. It often takes a few tries."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "5",
+      "tip": {"fr": "Seul un navire mené par d'autres joueurs compte, pas ceux des squelettes. Participer au naufrage suffit, pas besoin de tirer le dernier boulet.", "en": "Only a ship crewed by other players counts, not skeleton ships. Taking part in the sinking is enough, no need to fire the last shot."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "7",
+      "tip": {"fr": "Ne vends rien avant d'avoir 20 trésors à bord au même moment. Le compte est celui de tout l'équipage.", "en": "Don't sell anything until you have 20 treasures aboard at the same time. The count is for the whole crew."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
     {
       "achievement": "8",
       "tip": {"fr": "Les voyages se choisissent sur la table de ton navire. Laisse un équipier poser le sien, puis vote pour lui : le voyage démarre quand l'équipage est d'accord.", "en": "Voyages are picked at the table on your ship. Let a crewmate put theirs down, then vote for it: the voyage starts once the crew agrees."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "9",
+      "tip": {"fr": "Il faut vendre un coffre de capitaine volé à un autre équipage. Un coffre trouvé par toi-même ne compte pas.", "en": "You have to sell a Captain's Chest taken from another crew. One you found yourself doesn't count."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "11",
+      "tip": {"fr": "Remplis ton seau de ton propre vomi (trop de grog suffit), puis lance-le sur un pirate d'un autre équipage pendant qu'il a son sabre en main.", "en": "Fill your bucket with your own vomit (too much grog does it), then throw it on a pirate from another crew while they hold their sword."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "13",
+      "tip": {"fr": "Toutes les voiles du navire doivent prendre le vent en plein. Oriente-les une par une jusqu'à ce qu'elles soient bien gonflées : avec un sloop, il n'y en a qu'une à régler.", "en": "Every sail on the ship must catch the wind fully. Angle them one by one until they billow: a sloop has only one to set."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/ships-and-sailing"}
+      ]
+    },
+    {
+      "achievement": "14",
+      "tip": {"fr": "En navigant, tourne la barre à fond d'un côté, puis lâche l'ancre : le navire pivote d'un coup.", "en": "While sailing, turn the wheel all the way to one side, then drop the anchor: the ship swings round at once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/ships-and-sailing"}
       ]
     },
     {
@@ -31,8 +103,72 @@
       ]
     },
     {
+      "achievement": "17",
+      "tip": {"fr": "Le grog se boit dans un avant-poste, avec des pirates d'un autre équipage. Ton propre équipage ne suffit pas.", "en": "The grog has to be drunk at an outpost with pirates from another crew. Your own crew is not enough."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "19",
+      "tip": {"fr": "Il faut acheter quatre choses à la boutique de vêtements d'un avant-poste : un crochet, une jambe de bois, un cache-œil et un chapeau.", "en": "You need to buy four things at an outpost's clothing shop: a hook, a peg leg, an eyepatch and a hat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "20",
+      "tip": {"fr": "C'est le fusil à lunette. Un simple modèle décoratif acheté chez l'armurière d'un avant-poste suffit.", "en": "It's the sniper rifle. Any cosmetic version bought from an outpost's Weaponsmith will do."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "21",
+      "tip": {"fr": "Achète un nouveau modèle de tromblon chez l'armurière d'un avant-poste. C'est purement décoratif : prends le moins cher.", "en": "Buy a new blunderbuss design from an outpost's Weaponsmith. It's purely cosmetic: take the cheapest."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
       "achievement": "22",
       "tip": {"fr": "La charpentière se trouve près du quai des avant-postes. N'importe quel achat purement décoratif convient, pas besoin de viser une belle voile.", "en": "The Shipwright is near the dock on outposts. Any purely cosmetic purchase works, no need to aim for a fancy sail."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "23",
+      "tip": {"fr": "Garde ton sabre en main, bloque le coup de l'adversaire, puis touche-le dans les cinq secondes.", "en": "Keep your sword out, block your opponent's blow, then hit them within five seconds."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "24",
+      "tip": {"fr": "L'inverse de la parade : ton coup doit être bloqué, puis l'adversaire doit te toucher dans les cinq secondes. Un complice rend ça facile.", "en": "The reverse of the parry: your blow must be blocked, then your opponent must hit you within five seconds. A willing partner makes it easy."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "25",
+      "tip": {"fr": "Atteindre le niveau 25 ne suffit pas : va voir le représentant de la compagnie et achète la promotion.", "en": "Reaching level 25 is not enough: go to the company's representative and buy the Promotion."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"}
+      ]
+    },
+    {
+      "achievement": "28",
+      "tip": {"fr": "Monte sur le navire d'un autre équipage, garde l'attaque au sabre appuyée pour charger, et percute un pirate près du bord pour le faire tomber.", "en": "Board another crew's ship, hold the sword attack to charge, and ram a pirate near the edge to knock them off."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
         {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
@@ -47,11 +183,35 @@
       ]
     },
     {
+      "achievement": "30",
+      "tip": {"fr": "Le coup de tromblon doit partir dans le dos de la victime et la tuer. Colle-toi à elle : plus tu es près, plus tu fais de dégâts.", "en": "The blunderbuss shot must hit the victim from behind and kill them. Get right up close: the nearer you are, the more damage you deal."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
       "achievement": "31",
       "tip": {"fr": "Il surgit sans prévenir en pleine mer : l'eau devient noire autour du navire. Tire au canon sur les tentacules, et sors ton sabre contre ceux qui s'accrochent ou t'attrapent.", "en": "It appears without warning on the open sea: the water turns black around your ship. Fire the cannons at the tentacles, and draw your sword on those that grab the ship or you."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/143697/article/sea-of-thieves-how-to-kill-the-kraken-giant-monster-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-kill-kraken-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "32",
+      "tip": {"fr": "Éteins toutes les lanternes du navire, sur le pont comme en dessous, puis traverse une tempête de nuit.", "en": "Put out every lantern on the ship, on deck and below, then sail through a storm at night."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
+      ]
+    },
+    {
+      "achievement": "33",
+      "tip": {"fr": "Ouvre la roue des attitudes près d'un autre joueur et choisis le salut pirate.", "en": "Open the emote wheel near another player and pick the Pirate Salute."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "GamingBolt", "url": "https://gamingbolt.com/sea-of-thieves-complete-guide-character-customization-voyages-trading-companies-animal-locations-and-more"}
       ]
     },
     {
@@ -103,6 +263,54 @@
       ]
     },
     {
+      "achievement": "46",
+      "tip": {"fr": "Le pavillon d'émissaire suffit, même sans voyage en cours. Autant en profiter : au rang 5, tes ventes rapportent 150 % de plus.", "en": "The Emissary Flag is enough, even with no voyage running. Make the most of it: at Grade 5 your sales pay 150% more."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/achievements-voyages-and-factions"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "52",
+      "tip": {"fr": "Hisse le pavillon d'émissaire dès que tu navigues : les milles comptent sans voyage en cours, et au rang 5 tes ventes rapportent 150 % de plus.", "en": "Raise the Emissary Flag whenever you sail: miles count with no voyage running, and at Grade 5 your sales pay 150% more."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/achievements-voyages-and-factions"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "58",
+      "tip": {"fr": "Pas besoin d'un voyage actif si le pavillon d'émissaire est hissé. Garde-le levé : au rang 5, tes ventes rapportent 150 % de plus.", "en": "No active voyage needed if the Emissary Flag is up. Keep it raised: at Grade 5 your sales pay 150% more."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/achievements-voyages-and-factions"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "76",
+      "tip": {"fr": "Laisse un aliment sur le poêle sans y toucher. Un poisson ordinaire est brûlé au bout de 80 secondes : la fumée noire te le confirme.", "en": "Leave a piece of food on the stove and don't touch it. A regular fish is burnt after 80 seconds: black smoke tells you so."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/fishing-cooking-and-hunters-call"}
+      ]
+    },
+    {
+      "achievement": "78",
+      "tip": {"fr": "Il y a cinq fruits à goûter : banane, noix de coco, grenade, mangue et ananas. Fouille les tonneaux des îles.", "en": "There are five fruits to taste: banana, coconut, pomegranate, mango and pineapple. Search the barrels on islands."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "84",
+      "tip": {"fr": "Avec un appât, tu attires bien plus d'espèces : vers de terre, sangsues ou larves. Fouille les tonneaux ou creuse le sol des îles pour en trouver.", "en": "Bait attracts many more kinds of fish: earthworms, leeches or grubs. Search barrels or dig on islands to find some."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/fishing-cooking-and-hunters-call"},
+        {"name": "Insider Gaming", "url": "https://insider-gaming.com/how-to-fish-in-sea-of-thieves/"}
+      ]
+    },
+    {
       "achievement": "107",
       "tip": {"fr": "Chaque flamme s'obtient en mourant d'une façon précise : relève ta lanterne avant de revenir à la vie. Il faut aussi trouver un crâne rituel à sacrifier.", "en": "Each flame comes from dying in a specific way: light your lantern before coming back to life. You also need to find a Ritual Skull to sacrifice."},
       "sources": [
@@ -127,11 +335,119 @@
       ]
     },
     {
+      "achievement": "139",
+      "tip": {"fr": "Ces trésors viennent surtout des voyages de la Fortune d'Athéna. Pas encore Légende pirate ? Rejoins l'équipage d'un joueur qui l'est et fais le voyage avec lui.", "en": "These treasures mostly come from Athena's Fortune voyages. Not a Pirate Legend yet? Join the crew of a player who is and do the voyage together."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-legend-of-the-veil-voyage/"}
+      ]
+    },
+    {
+      "achievement": "140",
+      "tip": {"fr": "Le pavillon se débloque au niveau 15 chez les Collectionneurs d'or. Il augmente tes gains, mais les émissaires des Os de la Faucheuse de rang 5 voient ton navire sur leur carte.", "en": "The flag unlocks at level 15 with the Gold Hoarders. It raises your earnings, but Grade 5 Reaper's Bones emissaries can see your ship on their map."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-guide-level-up-golden-hoarders"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "141",
+      "tip": {"fr": "Le pavillon se débloque au niveau 15 chez l'Ordre des âmes. Il augmente tes gains, mais les émissaires des Os de la Faucheuse de rang 5 voient ton navire sur leur carte.", "en": "The flag unlocks at level 15 with the Order of Souls. It raises your earnings, but Grade 5 Reaper's Bones emissaries can see your ship on their map."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-guide-level-up-order-of-souls"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "142",
+      "tip": {"fr": "Le pavillon se débloque au niveau 15 chez l'Alliance des marchands. Il augmente tes gains, mais les émissaires des Os de la Faucheuse de rang 5 voient ton navire sur leur carte.", "en": "The flag unlocks at level 15 with the Merchant Alliance. It raises your earnings, but Grade 5 Reaper's Bones emissaries can see your ship on their map."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-guide-level-up-merchant-alliance"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "143",
+      "tip": {"fr": "Cette compagnie ne s'ouvre qu'aux Légendes pirates. Il faut donc d'abord le niveau 50, promotion achetée, chez trois autres compagnies.", "en": "This company only opens to Pirate Legends. So first you need level 50, with the Promotion bought, in three other companies."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"}
+      ]
+    },
+    {
+      "achievement": "144",
+      "tip": {"fr": "Ce pavillon ne se prend pas aux avant-postes : va au repaire de la compagnie, au centre de la carte. C'est un lieu très fréquenté, arrive sans trésor à bord.", "en": "You can't get this flag at outposts: go to the company's hideout in the middle of the map. It's a busy place, so arrive with no treasure aboard."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/voyages-and-treasure"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-guide-how-to-level-up-reaper"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "145",
+      "tip": {"fr": "Le niveau ne suffit pas, il faut acheter la promotion. Pour aller plus vite, vends avec le pavillon d'émissaire au rang 5 : or et réputation montent de 150 %.", "en": "The level alone is not enough, you must buy the Promotion. To go faster, sell with the Emissary Flag at Grade 5: gold and reputation go up by 150%."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "146",
+      "tip": {"fr": "Pense à acheter la promotion une fois le niveau atteint. Le pavillon d'émissaire au rang 5 augmente tes gains de 150 % : vends tes crânes à ce moment-là.", "en": "Remember to buy the Promotion once you reach the level. The Emissary Flag at Grade 5 raises your earnings by 150%: sell your skulls then."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "147",
+      "tip": {"fr": "Achète la promotion une fois le niveau atteint, elle n'est pas automatique. Vends tes caisses avec le pavillon d'émissaire au rang 5 : 150 % de gains en plus.", "en": "Buy the Promotion once you reach the level, it isn't automatic. Sell your crates with the Emissary Flag at Grade 5 for 150% more."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "149",
+      "tip": {"fr": "Cette compagnie achète presque tous les trésors, même ceux des autres. Vends-les à son repaire, puis achète la promotion quand le niveau est atteint.", "en": "This company buys almost any treasure, even what other companies want. Sell it at their hideout, then buy the Promotion once you reach the level."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "164",
+      "tip": {"fr": "Le navire perdu est toujours près de l'arrivée prévue. Trace la route sur la carte, suis-la jusqu'au bout et cherche les oiseaux qui tournent au-dessus de l'eau.", "en": "The lost ship is always near the planned destination. Draw the route on the map, follow it to the end and look for birds circling over the water."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/sea-of-thieves/merchant-alliance/lost-shipment-voyage-merchant-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-captains-key-sea-of-thieves/"}
+      ]
+    },
+    {
       "achievement": "165",
       "tip": {"fr": "Trace la route entre l'île de départ et celle d'arrivée, puis suis-la en guettant les oiseaux : ils tournent au-dessus des débris qui cachent les indices. Change de route à chaque nouveau voyage.", "en": "Plot the route between the starting island and the destination, then follow it while watching for birds: they circle above the debris that holds the clues. Take a different route on each new voyage."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/sea-of-thieves/merchant-alliance/lost-shipment-voyage-merchant-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-find-captains-key-sea-of-thieves/"}
+      ]
+    },
+    {
+      "achievement": "203",
+      "tip": {"fr": "Le voyage de la Légende du Voile rapporte plusieurs de ces trésors à chaque fois, et tu peux le refaire.", "en": "The Legend of the Veil voyage gives several of these treasures each time, and you can repeat it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/voyages-and-treasure"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-legend-of-the-veil-voyage/"}
+      ]
+    },
+    {
+      "achievement": "204",
+      "tip": {"fr": "Garde ton pavillon d'émissaire levé d'un voyage à l'autre : ramasser les trésors d'Athéna fait monter ton rang, et le suivant commence déjà haut.", "en": "Keep your Emissary Flag up from one voyage to the next: picking up Athena's treasures raises your Grade, so the next one starts high."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/trading-companies-and-reputation"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-legend-of-the-veil-voyage/"}
       ]
     },
     {
@@ -175,11 +491,87 @@
       ]
     },
     {
+      "achievement": "212",
+      "tip": {"fr": "Les Barons n'achètent qu'aux équipages d'un navire de capitaine, c'est-à-dire acheté par un joueur. Vends-leur tout ton butin directement au port.", "en": "The Sovereigns only serve crews on a captained ship, meaning one bought by a player. Sell them all your loot right at the dock."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/pirate-legend-and-endgame"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
       "achievement": "213",
       "tip": {"fr": "Le navire s'achète depuis le menu principal, dans la partie « Mes navires », pas en jeu. Le moins cher est le sloop, autour de 250 000 pièces d'or.", "en": "The ship is bought from the main menu, in the “My Ships” section, not in game. The cheapest is the Sloop, around 250,000 gold."},
       "sources": [
         {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
         {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-how-to-buy-ships-prices-list/"}
+      ]
+    },
+    {
+      "achievement": "217",
+      "tip": {"fr": "Les navires s'achètent depuis le menu principal, dans tes navires. Le sloop est le moins cher : 250 000 pièces d'or l'unité.", "en": "Ships are bought from the main menu, under your ships. The sloop is the cheapest: 250,000 gold each."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/buy-name-ship-sea-of-thieves/"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-how-to-buy-ships-prices-list/"}
+      ]
+    },
+    {
+      "achievement": "218",
+      "tip": {"fr": "Ces combats se lancent avec le sablier posé sur la table du capitaine, après avoir choisi une faction. Vends d'abord ton butin : plonger directement te le fait perdre.", "en": "These fights start from the Hourglass on the captain's table, once you pick a faction. Sell your loot first: diving straight in makes you lose it."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/pvp-and-hourglass"},
+        {"name": "Sirus Gaming", "url": "https://sirusgaming.com/sea-of-thieves-season-8-on-demand-pvp-guide/"}
+      ]
+    },
+    {
+      "achievement": "224",
+      "tip": {"fr": "Ce fort se trouve au centre de la carte, en L-14. Des vagues de squelettes t'attendent, puis un chef : arrive avec beaucoup de munitions et de nourriture.", "en": "This fort is in the middle of the map, at L-14. Waves of skeletons await, then a boss: bring plenty of ammunition and food."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/ritual-skull-sea-of-thieves/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/199899/article/sea-of-thieves-how-to-activate-the-fort-of-the-damned-event-best-loot-rep-gold-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/world-events-and-raids"}
+      ]
+    },
+    {
+      "achievement": "225",
+      "tip": {"fr": "Cherche dans le ciel un nuage en forme de crâne rouge. Ces forts attirent beaucoup d'équipages : prépare-toi à les affronter.", "en": "Look in the sky for a red skull-shaped cloud. These forts draw many crews: be ready to fight them."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/world-events-and-raids"},
+        {"name": "NoobFeed", "url": "https://www.noobfeed.com/articles/sea-of-thieves-beginners-guide-gameplay-tips"}
+      ]
+    },
+    {
+      "achievement": "226",
+      "tip": {"fr": "Ces coffres sont marqués sur la carte de tout le monde, même une fois à ton bord. Ramasse-les et va les vendre vite au repaire de la compagnie.", "en": "These chests are marked on everyone's map, even once they're aboard your ship. Pick them up and sell them quickly at the company's hideout."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/voyages-and-treasure"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/red-skull-in-sea-of-thieves/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "257",
+      "tip": {"fr": "Un seul voyage suffit. Le plus simple est une carte au trésor avec des croix : tu lis l'île, tu creuses sur la croix. Hisse le pavillon avant de partir.", "en": "A single voyage is enough. The simplest is a treasure map with X marks: find the island and dig on the X. Raise the flag before you leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/voyages-and-treasure"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/achievements-voyages-and-factions"}
+      ]
+    },
+    {
+      "achievement": "258",
+      "tip": {"fr": "Un seul voyage suffit. Une prime sur un équipage de squelettes se règle sur une seule île. Hisse le pavillon avant de partir.", "en": "A single voyage is enough. A bounty on a skeleton crew is settled on one island. Raise the flag before you leave."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/achievements-voyages-and-factions"}
+      ]
+    },
+    {
+      "achievement": "263",
+      "tip": {"fr": "Le kraken ne se montre qu'en pleine mer, loin des îles : l'eau noircit autour du navire. Charge alors la mitraille dans un canon et vise un tentacule.", "en": "The Kraken only shows up in open water, away from islands: the sea turns black around your ship. Then load scattershot in a cannon and aim at a tentacle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps5/sea-of-thieves-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-kill-kraken-sea-of-thieves/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/sea-of-thieves/world-events-and-raids"}
       ]
     },
     {

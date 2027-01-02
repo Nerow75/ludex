@@ -1,0 +1,103 @@
+{
+  "appid": 1337520,
+  "game": "Risk of Rain Returns",
+  "checked": "2027-01-02",
+  "hidden": {
+    "unlock_arti_skin_p": {"fr": "Artificer's Hope", "en": "Artificer's Hope"},
+    "unlock_drifter_skin_p": {"fr": "Drifter's Spirit", "en": "Drifter's Spirit"},
+    "unlock_acrid_skin_p": {"fr": "Acrid's Hunger", "en": "Acrid's Hunger"},
+    "unlock_huntress_skin_p": {"fr": "Huntress's Agility", "en": "Huntress's Agility"},
+    "unlock_commando_skin_p": {"fr": "Commando's Bravery", "en": "Commando's Bravery"},
+    "unlock_enforcer_skin_p": {"fr": "Enforcer's Will", "en": "Enforcer's Will"},
+    "unlock_bandit_skin_p": {"fr": "Bandit's Cunning", "en": "Bandit's Cunning"},
+    "unlock_hand_skin_p": {"fr": "HAN-D's Directive", "en": "HAN-D's Directive"},
+    "unlock_engineer_skin_p": {"fr": "Engineer's Intellect", "en": "Engineer's Intellect"},
+    "unlock_sniper_skin_p": {"fr": "Sniper's Reflex", "en": "Sniper's Reflex"},
+    "unlock_miner_skin_p": {"fr": "Miner's Determination", "en": "Miner's Determination"},
+    "unlock_chef_skin_p": {"fr": "Chef's Recipe", "en": "Chef's Recipe"},
+    "unlock_mercenary_skin_p": {"fr": "Mercenary's Technique", "en": "Mercenary's Technique"},
+    "unlock_loader_skin_p": {"fr": "Loader's Strength", "en": "Loader's Strength"},
+    "unlock_pilot_skin_p": {"fr": "Pilot's Focus", "en": "Pilot's Focus"}
+  },
+  "tips": [
+    {
+      "achievement": "unlock_cape",
+      "tip": {"fr": "C'est la roulade de départ du Commando (Tactical Dive) qui compte : elle le rend intouchable pendant le mouvement.", "en": "The Commando's starting roll (Tactical Dive) is what counts: it makes you untouchable while it lasts."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-get-the-prophets-cape-in-risk-of-rain-returns/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/survivors-and-loadouts"}
+      ]
+    },
+    {
+      "achievement": "unlock_wicked_ring",
+      "tip": {"fr": "Les quatre cartes ne se trouvent qu'au dernier niveau. Fouille-le et bats les ennemis avant d'aller voir le boss final.", "en": "The four Keycards are only found in the final stage. Search it and beat enemies before going to the final boss."},
+      "sources": [
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-unlock-the-illegal-shipment-in-risk-of-rain-returns/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/achievements"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_honor",
+      "tip": {"fr": "Un artefact touché une seule fois est à toi pour toujours, même si la partie est perdue.", "en": "An artifact touched once is yours forever, even if you lose the run."},
+      "spoiler": {"fr": "Dans la Desolate Forest, cherche du côté gauche : un passage se cache sous une cascade.", "en": "In the Desolate Forest, search the left side: a passage is hidden under a waterfall."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/artifacts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_kin",
+      "tip": {"fr": "Il faut casser un mur pour l'atteindre. Prends un personnage dont les attaques y arrivent.", "en": "You have to break a wall to reach it. Pick a survivor whose attacks can do it."},
+      "spoiler": {"fr": "Le mur est dans le Dried Lake.", "en": "The wall is in the Dried Lake."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/artifacts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_glass",
+      "tip": {"fr": "Cinq boutons à frapper très vite : prends un personnage rapide et agile.", "en": "Five buttons to hit very quickly: pick a fast and agile survivor."},
+      "spoiler": {"fr": "C'est dans une grotte cachée de l'Ancient Valley.", "en": "It is in a hidden cave of the Ancient Valley."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/artifacts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_command",
+      "tip": {"fr": "Tout en haut à droite de la carte, derrière des lianes qui disparaissent.", "en": "At the very top right of the map, behind vines that disappear."},
+      "spoiler": {"fr": "La carte est le Hive Cluster.", "en": "The map is the Hive Cluster."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-unlock-drifter-in-risk-of-rain-returns/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_origin",
+      "tip": {"fr": "Il faut d'abord avoir presque tous les autres artefacts.", "en": "You first need almost all of the other artifacts."},
+      "spoiler": {"fr": "Bats Providence, le boss final, avec les neuf autres artefacts du premier jeu activés ensemble.", "en": "Beat Providence, the final boss, with the nine other artifacts of the first game all active at once."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/artifacts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_dissonance",
+      "tip": {"fr": "Chaque fragment est dans un niveau différent, toujours dans une salle secrète.", "en": "Each shard is in a different stage, always in a secret room."},
+      "spoiler": {"fr": "Sunken Tombs, Ancient Valley, Hive Cluster et Magma Barracks.", "en": "Sunken Tombs, Ancient Valley, Hive Cluster and Magma Barracks."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"},
+        {"name": "Player Assist", "url": "https://playerassist.com/how-to-find-all-artifact-shards-in-risk-of-rain-returns/"}
+      ]
+    },
+    {
+      "achievement": "unlock_artifact_temporary",
+      "tip": {"fr": "Ne traîne pas : passé 16 minutes de partie, il n'est plus accessible.", "en": "Do not linger: after 16 minutes of run time, it can no longer be reached."},
+      "spoiler": {"fr": "Il se trouve dans le Temple of the Elders.", "en": "It is in the Temple of the Elders."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/risk-of-rain-returns/artifacts"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/risk-of-rain-returns-artifacts-location-effects/"}
+      ]
+    }
+  ]
+}
