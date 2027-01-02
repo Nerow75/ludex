@@ -1,0 +1,298 @@
+{
+  "appid": 710600,
+  "game": "Red Bow",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_FINDING_KEYS",
+      "tip": {"fr": "La clé est dans la bibliothèque, à gauche du canapé.", "en": "The key is in the bookshelf, to the left of the sofa."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MAKING_NEW_FRIENDS",
+      "tip": {"fr": "En sortant de chez toi, remonte la route jusqu'au bout et parle.", "en": "When you leave home, follow the road up to its end and talk."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_HANGING_LADY",
+      "tip": {"fr": "Prends le chemin à gauche de la route, jusqu'à la maison fermée.", "en": "Take the path to the left of the road, to the locked house."},
+      "spoiler": {"fr": "Essaie la porte, fais mine de repartir, puis reviens : elle s'est ouverte.", "en": "Try the door, start to leave, then come back: it has opened."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ROCK_A_BYE",
+      "tip": {"fr": "Fouille la poubelle dans le jardin de la maison au bout du chemin.", "en": "Search the trash can in the garden of the house at the end of the path."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_SINK",
+      "tip": {"fr": "Examine l'évier de la maison au bout du chemin.", "en": "Look at the sink in the house at the end of the path."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HUSH_LITTLE_BABY",
+      "tip": {"fr": "Rapporte la photo du jardin à la personne qui habite la maison.", "en": "Bring the photo from the garden to the person in the house."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SWINGING_SHADOW",
+      "tip": {"fr": "Regarde par la fenêtre de la maison, mais seulement après avoir parlé une deuxième fois au personnage du bout de la route.", "en": "Look through the window of the house, but only after talking a second time to the character at the end of the road."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RED_RIBBON",
+      "tip": {"fr": "Une fois la photo rendue, va tout en bas de la route et ramasse ce qui brille.", "en": "Once the photo has been returned, go all the way down the road and pick up what gleams."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SELF_SACRIFICE",
+      "tip": {"fr": "Il dépend de l'objet posé sur les débris, au bout de la route. Sauvegarde juste avant.", "en": "It depends on the object you place on the debris, at the end of the road. Save right before."},
+      "spoiler": {"fr": "C'est le pendentif, que tu as dès le début. Ce choix mène à la mauvaise fin.", "en": "It is the pendant, which you have from the start. This choice leads to the bad ending."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FORGIVENESS",
+      "tip": {"fr": "Il dépend de l'objet posé sur les débris, au bout de la route. Sauvegarde juste avant.", "en": "It depends on the object you place on the debris, at the end of the road. Save right before."},
+      "spoiler": {"fr": "C'est la photo trouvée dans la poubelle.", "en": "It is the photo found in the trash can."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_A_SECOND_CHANCE",
+      "tip": {"fr": "Il dépend de l'objet posé sur les débris, au bout de la route. Sauvegarde juste avant.", "en": "It depends on the object you place on the debris, at the end of the road. Save right before."},
+      "spoiler": {"fr": "C'est le ruban rouge ramassé tout en bas de la route.", "en": "It is the red ribbon picked up at the very bottom of the road."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THE_GROCERY_STORE",
+      "tip": {"fr": "Automatique : au réveil du deuxième chapitre, sors par la porte de derrière.", "en": "Automatic: when you wake up in the second chapter, leave through the back door."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_PRETTY_VOGUE",
+      "tip": {"fr": "Regarde le présentoir à magazines, près de l'entrée de l'épicerie.", "en": "Look at the magazine rack, near the entrance of the grocery store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CAT_CALL",
+      "tip": {"fr": "À l'étage de l'épicerie, examine la fenêtre de la pièce de gauche avant de toucher à la cuisinière.", "en": "Upstairs in the store, look at the window of the room on the left before you touch the stove."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FOURTH_JULY",
+      "tip": {"fr": "Prends les pétards devant l'épicerie et trouve un briquet à l'intérieur. La cuisinière est à l'étage.", "en": "Take the fireworks outside the store and find a lighter inside. The stove is upstairs."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AM_I_PRETTY",
+      "tip": {"fr": "Ouvre la réserve à l'étage de l'épicerie, avec la clé trouvée dehors.", "en": "Open the storage room upstairs in the store, with the key found outside."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FIRST_TASTE",
+      "tip": {"fr": "Automatique : il vient en entrant dans l'épicerie.", "en": "Automatic: it comes when you enter the store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOOK_TWICE",
+      "tip": {"fr": "Les rayons du rez-de-chaussée sont vides au début. Reviens les fouiller plus tard dans le chapitre.", "en": "The shelves on the ground floor are empty at first. Come back and search them later in the chapter."},
+      "spoiler": {"fr": "Tu y trouves de l'huile.", "en": "You find oil there."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SEWERS",
+      "tip": {"fr": "Un outil caché dans les toilettes de la réserve ouvre la plaque, à droite de l'épicerie.", "en": "A tool hidden in the storage room toilet opens the manhole, to the right of the store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FRIED_EGG",
+      "tip": {"fr": "Il suit « Two birds one stone » : retourne dans les égouts et parle.", "en": "It follows \"Two birds one stone\": go back into the sewer and talk."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_FRIED_MINI",
+      "tip": {"fr": "Sauvegarde devant le boîtier électrique de l'épicerie, une fois tout préparé en bas.", "en": "Save in front of the store's power box, once everything is ready down below."},
+      "spoiler": {"fr": "Remets le courant.", "en": "Turn the power back on."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BURN_THE_BRIDE",
+      "tip": {"fr": "C'est l'une des issues des égouts. Ne touche pas au boîtier électrique avant d'y redescendre.", "en": "It is one of the outcomes of the sewer. Do not touch the power box before going back down."},
+      "spoiler": {"fr": "Parle à Minikui, puis choisis le briquet.", "en": "Talk to Minikui, then pick the lighter."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNDYING_LOVE",
+      "tip": {"fr": "C'est l'une des issues des égouts. Ne remets pas le courant avant d'y redescendre.", "en": "It is one of the outcomes of the sewer. Do not turn the power back on before going back down."},
+      "spoiler": {"fr": "Donne à Minikui la photo prise à l'étage de l'épicerie.", "en": "Give Minikui the photo taken upstairs in the store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_MR_KITTY",
+      "tip": {"fr": "Après le bruit dans la cuisine, regarde encore par la fenêtre, puis ramasse ce qui brille devant l'épicerie.", "en": "After the noise in the kitchen, look out of the window again, then pick up what gleams outside the store."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SAIL_THE_HIGH_SEAS",
+      "tip": {"fr": "Au réveil du troisième chapitre, examine l'évier de chez toi.", "en": "When you wake up in the third chapter, look at the sink in your home."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRUTH_HURTS",
+      "tip": {"fr": "Une fois la bouteille pleine, parle une deuxième fois dans la cale, puis va parler dans la cabine sans rien donner.", "en": "Once the bottle is full, talk a second time in the hull, then go and talk in the cabin without giving anything."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UNMENDABLE_MISTAKE",
+      "tip": {"fr": "Il suit « The truth hurts » : donne alors la bouteille.", "en": "It follows \"The truth hurts\": then hand over the bottle."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_LOST",
+      "tip": {"fr": "Remplis une bouteille vide aux tonneaux de la cale, puis offre-la dans la cabine.", "en": "Fill an empty bottle at the barrels in the hull, then offer it in the cabin."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DRUNKEN_SAILOR",
+      "tip": {"fr": "Entre dans la cabine et parle.", "en": "Go into the cabin and talk."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UMBI",
+      "tip": {"fr": "La clé reçue dans la cabine ouvre la trappe juste devant. Descends et parle une seule fois.", "en": "The key you get in the cabin opens the hatch right in front of it. Go down and talk only once."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_UMBI_DANGREOUS",
+      "tip": {"fr": "Remplis la bouteille, sauvegarde devant l'interrupteur de la cale, puis appuie plusieurs fois de suite.", "en": "Fill the bottle, save in front of the switch in the hull, then press it several times in a row."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_AFLOAT",
+      "tip": {"fr": "Après « The truth hurts », garde la bouteille et retourne parler dans la cale.", "en": "After \"The truth hurts\", keep the bottle and go back to talk in the hull."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_END_OF_THE_LINE",
+      "tip": {"fr": "Automatique : il vient en arrivant sur le dernier lieu du jeu.", "en": "Automatic: it comes when you reach the last place of the game."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_WAKING_UP",
+      "tip": {"fr": "Aide chacun sans blesser personne, du premier au dernier chapitre. Sauvegarde avant chaque choix.", "en": "Help everyone and hurt no one, from the first chapter to the last. Save before every choice."},
+      "spoiler": {"fr": "Ruban sur les débris, photo à Minikui, puis deux conversations avec Umbi et une avec Shojo sans donner le rhum.", "en": "Ribbon on the debris, photo to Minikui, then talk to Umbi, to Shojo without giving the rum, and to Umbi again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_NORMAL_END",
+      "tip": {"fr": "Suis la route de la bonne fin jusqu'au troisième chapitre, puis change un seul choix.", "en": "Follow the good ending route until the third chapter, then change a single choice."},
+      "spoiler": {"fr": "Donne le rhum à Shojo au lieu de reparler à Umbi.", "en": "Give the rum to Shojo instead of talking to Umbi again."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/red-bow-trophy-guide/"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/red-bow-trophy-guide/"}
+      ]
+    }
+  ]
+}

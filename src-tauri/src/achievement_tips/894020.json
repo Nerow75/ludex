@@ -1,0 +1,146 @@
+{
+  "appid": 894020,
+  "game": "Death's Door",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ach_jeff": {"fr": "Une Virée avec Jefferson", "en": "A Stroll with Jefferson"},
+    "ach_owls": {"fr": "Trop Chouette", "en": "In Caw-Hoots"},
+    "ach_truth": {"fr": "Une Vraie Fin", "en": "A True End"}
+  },
+  "tips": [
+    {
+      "achievement": "ach_game",
+      "tip": {"fr": "Réunis les trois grandes âmes, puis retourne à la porte de la Mort, au cimetière. Plusieurs boss t'attendent à la suite.", "en": "Gather the three great souls, then go back to Death's door, in the cemetery. Several bosses await you in a row."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/246085/article/deaths-door-how-to-beat-the-final-bosses-end-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_umbrella",
+      "missable": true,
+      "tip": {"fr": "Prends le parapluie dès le début, en haut à gauche du hall des portes, et équipe-le avant ton premier combat. Il fait deux fois moins de dégâts.", "en": "Take the umbrella right at the start, in the upper left of the hall of doors, and equip it before your first fight. It deals half the damage."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244390/article/deaths-door-how-to-get-every-weapon-all-bonus-weapon-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_shiny",
+      "tip": {"fr": "Il y en a 24. Certains ne s'obtiennent qu'après le boss final. L'onglet du menu pause montre lesquels te manquent.", "en": "There are 24 of them. Some can only be reached after the final boss. The tab in the pause menu shows which ones you lack."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/246080/article/deaths-door-how-to-find-all-shinies-collectible-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_weapons",
+      "tip": {"fr": "Il y a cinq armes, celle du départ et le parapluie compris. Les autres sont au domaine de la sorcière, près du donjon des champignons et chez le marin échoué.", "en": "There are five weapons, including the starting one and the umbrella. The others are at the witch's estate, near the mushroom dungeon and at the stranded sailor."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244390/article/deaths-door-how-to-get-every-weapon-all-bonus-weapon-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_shrines",
+      "tip": {"fr": "Retourne dans chaque zone une fois tous les sorts obtenus. Le marin échoué donne des indices quand tu manges chez lui.", "en": "Go back to each area once you have every spell. The stranded sailor gives clues when you eat at their place."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244780/article/deaths-door-how-to-get-free-hints-vitality-magic-crystal-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_jeff",
+      "tip": {"fr": "Il faut d'abord avoir fini le jeu.", "en": "You must have finished the game first."},
+      "spoiler": {"fr": "Sonne la cloche pour passer à la nuit. Bats l'ennemi au bout des quais avec le grappin, prends l'ours en peluche et rapporte-le à Jefferson.", "en": "Ring the bell to turn day into night. Beat the enemy at the end of the docks with the hookshot, take the teddy bear and bring it to Jefferson."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245660/article/deaths-door-how-to-unlock-the-true-ending-secret-post-game-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/246080/article/deaths-door-how-to-find-all-shinies-collectible-locations-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_plants",
+      "tip": {"fr": "Il faut 50 graines dans 50 pots. Garde la fin pour l'après-jeu : tu auras tous les sorts pour atteindre les derniers.", "en": "You need 50 seeds in 50 pots. Leave the end for the post-game: you will have every spell to reach the last ones."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245660/article/deaths-door-how-to-unlock-the-true-ending-secret-post-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_pothead",
+      "tip": {"fr": "Dans le jardin à gauche du manoir, casse cinq vases dans le bon ordre, puis suis le passage et ramasse la truelle. En cas d'erreur, le puzzle se remet à zéro.", "en": "In the garden to the left of the mansion, smash five vases in the right order, then follow the path and pick up the trowel. If you make a mistake, the puzzle resets."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244405/article/deaths-door-how-to-complete-the-garden-of-love-puzzle-potheads-secret-garden/"}
+      ]
+    },
+    {
+      "achievement": "ach_chore",
+      "tip": {"fr": "Il faut les 24 objets brillants, toutes les graines, les armes, les autels et la fin cachée. Garde-le pour la fin.", "en": "You need the 24 shiny things, every seed, weapon and shrine, and the hidden ending. Keep it for last."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/246080/article/deaths-door-how-to-find-all-shinies-collectible-locations-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245660/article/deaths-door-how-to-unlock-the-true-ending-secret-post-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_soup",
+      "tip": {"fr": "Trouve le marin échoué, dans son bateau, et accepte son repas.", "en": "Find the stranded sailor, in their boat, and accept the meal."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244780/article/deaths-door-how-to-get-free-hints-vitality-magic-crystal-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_owls",
+      "tip": {"fr": "Il faut d'abord avoir fini le jeu.", "en": "You must have finished the game first."},
+      "spoiler": {"fr": "De nuit : sur la droite du manoir de la sorcière, au-dessus du village dans les ruines, et après le chemin de glace avec un rayon, dans les tours de guet.", "en": "At night: to the right of the witch's manor, above the settlement in the ruins, and past the ice path with a beam, in the watchtowers."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245660/article/deaths-door-how-to-unlock-the-true-ending-secret-post-game-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_fire",
+      "tip": {"fr": "Un petit boss caché garde cette amélioration. Brûle les toiles d'araignée à gauche, tout au début du domaine de la sorcière.", "en": "A hidden mini boss guards this upgrade. Burn the cobwebs on the left, at the very start of the witch's estate."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/244795/article/deaths-door-how-to-upgrade-the-flame-spell-silent-servant-boss-guide/"}
+      ]
+    },
+    {
+      "achievement": "ach_bomb",
+      "tip": {"fr": "Un petit boss caché garde cette amélioration. Au cimetière, saute sous le long pont et fais exploser la porte fissurée.", "en": "A hidden mini boss guards this upgrade. In the cemetery, drop below the long bridge and blow up the cracked door."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245665/article/deaths-door-how-to-upgrade-all-magic-silent-servant-boss-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_hook",
+      "tip": {"fr": "Un petit boss caché garde cette amélioration, dans la grotte entre le cimetière et le marin échoué. Utilise le grappin près de la grille fermée.", "en": "A hidden mini boss guards this upgrade, in the cave between the cemetery and the stranded sailor. Use the hookshot near the locked gate."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245665/article/deaths-door-how-to-upgrade-all-magic-silent-servant-boss-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_arrow",
+      "tip": {"fr": "L'entrée est un bâtiment tout près de la porte du cimetière, derrière des toiles à brûler.", "en": "The entrance is a building right next to the cemetery door, behind cobwebs to burn."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245665/article/deaths-door-how-to-upgrade-all-magic-silent-servant-boss-locations/"}
+      ]
+    },
+    {
+      "achievement": "ach_truth",
+      "tip": {"fr": "Le jeu continue après le boss final. Ramasse ce qu'il laisse.", "en": "The game goes on after the final boss. Pick up what it leaves behind."},
+      "spoiler": {"fr": "La clé ouvre le clocher du cimetière : sonne la cloche pour passer à la nuit, puis réunis les sept tablettes. L'une d'elles demande les 50 graines plantées.", "en": "The key opens the cemetery bell tower: ring the bell to bring the night, then gather the seven tablets. One of them needs all 50 seeds planted."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/deaths-door-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/245660/article/deaths-door-how-to-unlock-the-true-ending-secret-post-game-guide/"}
+      ]
+    }
+  ]
+}

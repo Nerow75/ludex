@@ -1,0 +1,143 @@
+{
+  "appid": 677280,
+  "game": "Sigi - A Fart for Melusina",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_BOSS_2": {"fr": "Whistle blower", "en": "Whistle blower"},
+    "ACH_BOSS_3": {"fr": "Cheap as chips", "en": "Cheap as chips"},
+    "ACH_BOSS_4": {"fr": "Grand finale", "en": "Grand finale"},
+    "ACH_SAVE_MELUSINA": {"fr": "Save Melusina", "en": "Save Melusina"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_FART_AT_MELUSINA",
+      "tip": {"fr": "Il vient tout seul dans le niveau d'introduction, quand tu marches vers Melusina.", "en": "It comes by itself in the introduction level, when you walk towards Melusina."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KILL_ZOMBIES",
+      "tip": {"fr": "Le total se garde d'une partie à l'autre. S'il t'en manque à la fin, rejoue un niveau.", "en": "The total carries over between runs. If you are short at the end, replay a level."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_CLEAR_ALL_CAVES",
+      "tip": {"fr": "Cherche les grottes dans tous les niveaux. Seuls les combats de boss et quelques niveaux n'en ont pas.", "en": "Look for the caves in every level. Only the boss fights and a few levels have none."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_SIGI",
+      "tip": {"fr": "Chaque niveau cache les quatre lettres S, I, G, I, sauf les combats de boss.", "en": "Every level hides the four letters S, I, G, I, except the boss fights."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_COINS",
+      "tip": {"fr": "Le total se garde d'une partie à l'autre. Fouille les grottes et rejoue les niveaux où il t'en manque.", "en": "The total carries over between runs. Search the caves and replay the levels where you missed some."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GOLDEN_GRAIL",
+      "tip": {"fr": "Il est dans le niveau 6. Tire plusieurs fois au pied de l'arbre marqué pour le faire apparaître.", "en": "It is in level 6. Shoot the base of the marked tree several times to make it appear."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GOLDEN_CROWN",
+      "tip": {"fr": "Elle est dans le niveau 19. Tire plusieurs fois sur la couronne d'argent pour la transformer.", "en": "It is in level 19. Shoot the silver crown several times to transform it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GOLDEN_TALISMAN",
+      "tip": {"fr": "Il est dans le niveau 18. Tire plusieurs fois sur la cheminée de la maison.", "en": "It is in level 18. Shoot the chimney of the house several times."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_GOLDEN_LADY",
+      "tip": {"fr": "Elle est dans la grotte du niveau 19. Traverse la cascade pour la trouver.", "en": "It is in the cave of level 19. Go through the waterfall to find it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_2",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est un boss.", "en": "Automatic during the story: it is a boss."},
+      "spoiler": {"fr": "Il t'attend au niveau 10. Reste tout au bord gauche quand il charge, et tire sur le haut de la cheminée.", "en": "It awaits you in level 10. Stay at the far left edge when it charges, and shoot the top of the chimney."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_3",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est un boss.", "en": "Automatic during the story: it is a boss."},
+      "spoiler": {"fr": "Il t'attend au niveau 15. Change de plateforme dès que la tienne monte, pour rester à sa hauteur.", "en": "It awaits you in level 15. Switch platforms as soon as yours rises, to stay level with the boss."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_BOSS_4",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est le dernier boss.", "en": "Automatic during the story: it is the last boss."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SAVE_MELUSINA",
+      "tip": {"fr": "Automatique à la fin du jeu.", "en": "Automatic at the end of the game."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_EAT_APPLE",
+      "tip": {"fr": "Elle est dans le niveau 16, pendue à un arbre. Saute juste dessous.", "en": "It is in level 16, hanging from a tree. Jump right below it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ALL_UNDER30",
+      "tip": {"fr": "Apprends d'abord où sont les lettres, les grottes, la pomme et les objets en or, puis refais le jeu en évitant les ennemis.", "en": "First learn where the letters, the caves, the apple and the golden items are, then replay the game while avoiding enemies."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    },
+    {
+      "achievement": "ACH_COLLECT_2500_COINS",
+      "tip": {"fr": "Le total se garde d'une partie à l'autre. Fouille les grottes et rejoue les niveaux où il t'en manque.", "en": "The total carries over between runs. Search the caves and replay the levels where you missed some."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/sigi-a-fart-for-melusina-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/sigi-a-fart-for-melusina/"}
+      ]
+    }
+  ]
+}

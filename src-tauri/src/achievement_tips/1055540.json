@@ -1,0 +1,39 @@
+{
+  "appid": 1055540,
+  "game": "A Short Hike",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AteToast": {"fr": "Croustillant", "en": "Crispy"},
+    "BeachstickballChamp": {"fr": "Un jour inoubliable", "en": "Remember This Day Forever"},
+    "PhotoTaken": {"fr": "Photos entre amis", "en": "Photo Friends"},
+    "ExtinguishCampfires": {"fr": "Bourreau des feux de camp", "en": "Only You Can Prevent Campfires"}
+  },
+  "tips": [
+    {
+      "achievement": "AllRaces",
+      "tip": {"fr": "Il y a trois courses : au phare, à la maison abandonnée et au sommet. Le nombre de plumes est limité, alors coupe à travers le relief.", "en": "There are three races: to the lighthouse, to the abandoned house and to the peak. The number of feathers is limited, so cut across the terrain."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-short-hike/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9411-a-short-hike.html"}
+      ]
+    },
+    {
+      "achievement": "AteToast",
+      "tip": {"fr": "Un panneau de l'île annonce un service à 17 h.", "en": "A sign on the island announces something served at 5 PM."},
+      "spoiler": {"fr": "Lis le panneau du centre d'accueil, puis parle à la personne sur place à 17 h, à l'horloge de ton ordinateur. Ouvre ensuite ton sac pour manger.", "en": "Read the sign at the visitor center, then talk to the person there at 5 PM on your computer clock. Then open your bag and eat."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-short-hike/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/4849-a-short-hike.html"}
+      ]
+    },
+    {
+      "achievement": "BeachstickballChamp",
+      "tip": {"fr": "Un jeu de plage récompense les longs échanges.", "en": "A beach game rewards long rallies."},
+      "spoiler": {"fr": "Sur la plage au nord de l'île, fais un échange d'au moins 30 coups.", "en": "On the beach in the north of the island, keep a rally going for at least 30 hits."},
+      "sources": [
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/a-short-hike/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/4849-a-short-hike.html"}
+      ]
+    }
+  ]
+}

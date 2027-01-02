@@ -1,0 +1,63 @@
+{
+  "appid": 1079560,
+  "game": "Zero Strain",
+  "checked": "2027-01-01",
+  "hidden": {
+    "ACH_DOWNWARD": {"fr": "Downward", "en": "Downward"},
+    "ACH_IMPERIOUS": {"fr": "Imperious", "en": "Imperious"},
+    "ACH_XELIA": {"fr": "Heating Up", "en": "Heating Up"},
+    "ACH_HUKORA": {"fr": "Hu Kora", "en": "Hu Kora"},
+    "ACH_LEYTHARUS": {"fr": "Spooky", "en": "Spooky"},
+    "ACH_ETERNITY": {"fr": "Eternity", "en": "Eternity"},
+    "ACH_DOWNWARD_2": {"fr": "Again", "en": "Again"},
+    "ACH_RAIGA": {"fr": "Reactor Core", "en": "Reactor Core"},
+    "ACH_XELIA_2": {"fr": "Blazing", "en": "Blazing"},
+    "ACH_CLOCKWORK": {"fr": "Hu Gaku", "en": "Hu Gaku"},
+    "ACH_SPIRE": {"fr": "Frozen", "en": "Frozen"},
+    "ACH_REAPER": {"fr": "Reaper", "en": "Reaper"},
+    "ACH_LEYTHARUS_2": {"fr": "Haunted", "en": "Haunted"},
+    "ACH_MARIONETTE": {"fr": "Marionette", "en": "Marionette"},
+    "ACH_THEEND": {"fr": "The End", "en": "The End"},
+    "ACH_DOWNWARD_OMEGA": {"fr": "Back for more", "en": "Back for more"},
+    "ACH_IMPERIOUS_OMEGA": {"fr": "Gotta pay attention", "en": "Gotta pay attention"},
+    "ACH_HUKORA_OMEGA": {"fr": "That was a lot of rings", "en": "That was a lot of rings"},
+    "ACH_LEYTHARUS_OMEGA": {"fr": "Gotta move", "en": "Gotta move"},
+    "ACH_ETERNITY_OMEGA": {"fr": "It's ok if you cheese it", "en": "It's ok if you cheese it"},
+    "ACH_DOWNWARD_2_OMEGA": {"fr": "Close one", "en": "Close one"},
+    "ACH_RAIGA_OMEGA": {"fr": "Spin to win", "en": "Spin to win"},
+    "ACH_CLOCKWORK_OMEGA": {"fr": "Perfect focus", "en": "Perfect focus"},
+    "ACH_SPIRE_OMEGA": {"fr": "Don't need no boost", "en": "Don't need no boost"},
+    "ACH_REAPER_OMEGA": {"fr": "Color blind", "en": "Color blind"},
+    "ACH_MARIONETTE_OMEGA": {"fr": "One shots are fine", "en": "One shots are fine"},
+    "ACH_THEEND_OMEGA": {"fr": "The true end", "en": "The true end"}
+  },
+  "tips": [
+    {
+      "achievement": "ACH_IMPERIOUS",
+      "tip": {"fr": "C'est l'un des trois boss du jeu.", "en": "It is one of the three bosses of the game."},
+      "spoiler": {"fr": "C'est le premier. Tourne autour de lui pour rester dans son dos, et garde le feu continu.", "en": "It is the first one. Circle around it to stay behind it, and keep firing."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/zero-strain-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/zero-strain-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_HUKORA",
+      "tip": {"fr": "C'est l'un des trois boss du jeu.", "en": "It is one of the three bosses of the game."},
+      "spoiler": {"fr": "C'est le deuxième. De petits anneaux viennent l'entourer : reste à distance et continue de tirer sur lui.", "en": "It is the second one. Small rings come to surround it: keep your distance and go on shooting the boss."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/zero-strain-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/zero-strain-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ETERNITY",
+      "tip": {"fr": "C'est l'un des trois boss du jeu.", "en": "It is one of the three bosses of the game."},
+      "spoiler": {"fr": "C'est le dernier. Il te poursuit, entouré de projectiles : garde toujours tes distances et tire de loin.", "en": "It is the last one. It chases you, surrounded by projectiles: always keep your distance and shoot from afar."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/zero-strain-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/zero-strain-trophy-guide/"}
+      ]
+    }
+  ]
+}

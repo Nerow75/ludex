@@ -1,0 +1,144 @@
+{
+  "appid": 1298670,
+  "game": "I, AI",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "Kill10000Units",
+      "tip": {"fr": "Il vient tout seul pendant que tu rejoues des missions pour gagner les puces des améliorations.", "en": "It comes by itself while you replay missions to earn the chips for upgrades."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill500Asteroids",
+      "tip": {"fr": "Il vient tout seul à force de rejouer des missions. Tire aussi sur les astéroïdes des bords de l'écran.", "en": "It comes by itself as you replay missions. Also shoot the asteroids at the edges of the screen."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Kill10AteroidsInRow",
+      "tip": {"fr": "Fais-le dans la mission 3 : les astéroïdes y arrivent en nombre.", "en": "Do it in mission 3: asteroids come in large numbers there."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "AvoidAllProjectilesOnLevel",
+      "tip": {"fr": "Rejoue la mission 2 une fois ton vaisseau amélioré, et finis-la sans prendre un seul coup.", "en": "Replay mission 2 once your ship is upgraded, and finish it without taking a single hit."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "FirstBossKilled",
+      "tip": {"fr": "Le premier boss arrive à la fin de la mission 2.", "en": "The first boss comes at the end of mission 2."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ReportEndGameFullHealth",
+      "tip": {"fr": "Rejoue la mission 2 une fois ton vaisseau amélioré, et finis-la sans prendre un seul coup.", "en": "Replay mission 2 once your ship is upgraded, and finish it without taking a single hit."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MegaBeamCreated",
+      "tip": {"fr": "Achète l'amélioration « Ray » dans le hangar, puis sers-t'en sur des ennemis.", "en": "Buy the \"Ray\" upgrade in the hangar, then use it on enemies."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MegaBeamKill10EnemiesByShot",
+      "tip": {"fr": "Il faut l'amélioration « Ray ». Attends un gros groupe de petits vaisseaux avant de tirer.", "en": "You need the \"Ray\" upgrade. Wait for a large group of small ships before you fire."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Drop25Mines",
+      "tip": {"fr": "Améliore les mines au maximum, puis pose-les toutes d'un coup.", "en": "Upgrade the mines to the maximum, then drop them all at once."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Ram100Enemies",
+      "tip": {"fr": "Arrête de tirer et fonce dans les petits vaisseaux, dans une des premières missions.", "en": "Stop shooting and crash into the small ships, in one of the early missions."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DieOn15Seconds",
+      "tip": {"fr": "Dès le départ d'une mission, fonce dans le premier danger venu.", "en": "As soon as a mission starts, crash into the first hazard you see."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "UpgradeSystem",
+      "tip": {"fr": "Après une mission, va au hangar et achète l'amélioration la moins chère.", "en": "After a mission, go to the hangar and buy the cheapest upgrade."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "UpgradeAllSystemsToMax",
+      "tip": {"fr": "C'est le plus long. Rejoue la mission 19 : elle rapporte beaucoup de puces, et détruire tous les ennemis donne un bonus.", "en": "This is the longest one. Replay mission 19: it gives many chips, and destroying every enemy gives a bonus."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GameCompleted",
+      "tip": {"fr": "Il y a 20 missions. Rejoue les anciennes pour améliorer ton vaisseau si un boss te bloque.", "en": "There are 20 missions. Replay earlier ones to upgrade your ship if a boss blocks you."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "Collect10000Chips",
+      "tip": {"fr": "C'est le total ramassé qui compte : tu peux tout dépenser.", "en": "The total you collected is what counts: you can spend it all."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "DieFromBoss",
+      "tip": {"fr": "Le premier boss est à la fin de la mission 2. Laisse-toi battre une fois, puis deux de plus à la suite.", "en": "The first boss is at the end of mission 2. Let it beat you once, then twice more in a row."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "TripleDieFromBoss",
+      "tip": {"fr": "Le premier boss est à la fin de la mission 2. Laisse-toi battre une fois, puis deux de plus à la suite.", "en": "The first boss is at the end of mission 2. Let it beat you once, then twice more in a row."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/i-ai-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/i-ai-trophy-guide/"}
+      ]
+    }
+  ]
+}

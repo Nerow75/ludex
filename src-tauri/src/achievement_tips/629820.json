@@ -1,0 +1,183 @@
+{
+  "appid": 629820,
+  "game": "Maneater",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "ACH_NEW_BREED",
+      "tip": {"fr": "Les évolutions viennent des collections, des missions et des chasseurs battus. La moitié vient en jouant.", "en": "Evolutions come from collectibles, missions and the hunters you beat. Half of them come as you play."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SCIENCE_EXPERIEMENT",
+      "tip": {"fr": "Il faut tout faire : collections de chaque zone, prédateurs suprêmes et infamie au maximum, car certaines évolutions viennent des chasseurs.", "en": "You need to do it all: the collectibles of every area, the apex predators and maximum infamy, because some evolutions come from hunters."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DOMINATING_THE_BAYOU",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KING_OF_THE_WASTELAND",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOURIST_TERROR",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DROPPING_PROPERTY_VALUES",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_VACATION_FROM_HELL",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_ENTERTAINED_TO_DEATH",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_RULER_OF_THE_DEEP",
+      "tip": {"fr": "Les missions ne suffisent pas : il faut aussi les repères, les plaques et les dépôts de nutriments de la zone. Le sonar aide à les trouver.", "en": "Missions are not enough: you also need the landmarks, license plates and nutrient caches of the area. The sonar helps to find them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-mutations-evolutions-how-to-unlock/"}
+      ]
+    },
+    {
+      "achievement": "ACH_KING_OF_THE_OCEAN",
+      "tip": {"fr": "N'oublie pas la toute première zone, Crawfish Bay : elle n'a pas de succès à elle, mais elle compte.", "en": "Do not forget the very first area, Crawfish Bay: it has no achievement of its own, but it counts."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_GATOR_MEAT",
+      "tip": {"fr": "C'est un grand alligator. Il n'apparaît qu'une fois les missions de la zone finies. Il donne l'évolution Amphibie.", "en": "It is a large alligator. It only shows up once the missions of the area are done. It gives the Amphibious evolution."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DELICIOUS",
+      "tip": {"fr": "C'est un barracuda, petit mais très rapide. Mords quelques fois, recule, et mange les poissons autour pour te soigner.", "en": "It is a barracuda, small but very fast. Bite a few times, back off, and eat the fish around you to heal."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_SHARK_ON_SHARK_VIOLENCE",
+      "tip": {"fr": "C'est un requin mako, l'un des plus simples à battre.", "en": "It is a mako shark, one of the easiest to beat."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_POUND_IT",
+      "tip": {"fr": "C'est un grand requin-marteau. Mords deux ou trois fois puis recule, sinon il te prend dans sa gueule.", "en": "It is a large hammerhead shark. Bite two or three times then back off, or it will catch you in its jaws."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_THIS_IS_MY_MOVIE",
+      "tip": {"fr": "C'est un grand requin blanc, un adversaire sérieux. Gagne des niveaux et améliore ton corps avant d'y aller.", "en": "It is a great white shark, a serious opponent. Gain levels and upgrade your body before you go."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_TRICKS_DIDNT_HELP_YA",
+      "tip": {"fr": "C'est une orque, l'une des plus dures. Esquive d'abord, et ne mords que juste après son attaque.", "en": "It is an orca, one of the toughest. Dodge first, and only bite right after its attack."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_I_THOUGHT_YOU_WERE_TOUGH",
+      "tip": {"fr": "C'est un cachalot, énorme mais lent : mords trois fois, esquive, recommence.", "en": "It is a sperm whale, huge but slow: bite three times, dodge, repeat."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-apex-predators-list-locations/"}
+      ]
+    },
+    {
+      "achievement": "ACH_DEEP_SEA_EXPLORER",
+      "tip": {"fr": "Ce sont des caisses fermées, sous l'eau : mords-les pour les ouvrir. Améliore ton sonar pour les voir de plus loin.", "en": "They are closed crates underwater: bite them open. Upgrade your sonar to see them from further away."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/maneater-nutrients-guide/"},
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"}
+      ]
+    },
+    {
+      "achievement": "ACH_TOURIST",
+      "tip": {"fr": "Ce sont de petits panneaux jaunes à bousculer. Il n'y en a aucun à Crawfish Bay.", "en": "They are small yellow signs to bump into. There are none in Crawfish Bay."},
+      "sources": [
+        {"name": "Push Square", "url": "https://www.pushsquare.com/guides/maneater-guide-tips-tricks-and-all-collectibles"},
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "ACH_INFAMY_LEVEL_1",
+      "tip": {"fr": "Attaque des humains ou des bateaux jusqu'à l'arrivée des chasseurs, puis détruis-les. Quand la barre est pleine, bats le chasseur célèbre qui arrive.", "en": "Attack humans or boats until hunters arrive, then destroy them. When the bar is full, beat the famous hunter who shows up."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-increase-sharks-infamy-in-maneater/"}
+      ]
+    },
+    {
+      "achievement": "ACH_INFAMY_LEVEL_10",
+      "tip": {"fr": "Il y a dix chasseurs célèbres, un par rang, de plus en plus durs. La barre n'avance plus tant que celui du moment n'est pas battu.", "en": "There are ten famous hunters, one per rank, tougher and tougher. The bar stops moving until you beat the current one."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/maneater-trophy-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/how-to-increase-sharks-infamy-in-maneater/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "appid": 2096600,
+  "game": "Crysis 2 Remastered",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AchEvt_FindNewYorkSouvenirs": {"fr": "Touriste", "en": "The Tourist"},
+    "AchEvt_OneBulletTwoKills": {"fr": "Deux pour le prix d’un", "en": "Two Heads Are Better Than One"},
+    "AchEvt_KillGiantDonut": {"fr": "Nourriture fatale", "en": "Food for thought"},
+    "AchEvt_ThrowInSinkhole": {"fr": "Aux oubliettes", "en": "Hole in One"},
+    "AchEvt_KeepAllMarinesAlive": {"fr": "Toujours fidèle", "en": "Band of Brothers"},
+    "AchEvt_ScanAllBooks": {"fr": "Agent littéraire", "en": "Literary Agent"},
+    "AchEvt_EyeOfTheStormWithoutBeingDetected": {"fr": "Furtivité maximale", "en": "Stealth Assassin"},
+    "AchEvt_SpeedCamera_10": {"fr": "Fou du volant", "en": "Speeding Ticket"}
+  },
+  "tips": [
+    {
+      "achievement": "AchEvt_FindNewYorkSouvenirs",
+      "tip": {"fr": "Il y a 18 souvenirs, répartis dans les niveaux. Les autres objets à ramasser ne comptent pas pour un succès.", "en": "There are 18 souvenirs, spread across the levels. The other collectibles do not count for an achievement."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/crysis-2-remastered-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crysis-2-remastered-all-collectible-locations-all-souvenirs-dog-tags-emails-cameras-amp-car-keys"}
+      ]
+    },
+    {
+      "achievement": "AchEvt_KillGiantDonut",
+      "tip": {"fr": "Le décor peut tuer, dans un des premiers niveaux. Guette ce qui est suspendu.", "en": "The scenery can kill, in one of the first levels. Look for what is hanging."},
+      "spoiler": {"fr": "Juste après l'apprentissage du mode armure, tu arrives sur un toit avec un donut géant. Marque les ennemis, attends que l'un d'eux passe dessous, puis fais-le tomber.", "en": "Right after you learn armour mode, you reach a rooftop with a giant donut. Mark the enemies, wait for one to walk below, then make it fall."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/crysis-2-remastered-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crysis-2-remastered-food-for-thought-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "AchEvt_ThrowInSinkhole",
+      "tip": {"fr": "Il faut saisir un ennemi vivant, puis le lancer au bon endroit.", "en": "You must grab a living enemy, then throw it in the right place."},
+      "spoiler": {"fr": "Dans ce niveau, près de la troisième structure alien à détruire, un grand trou s'ouvre dans le sol : jette l'alien dedans.", "en": "In this level, near the third alien structure to destroy, a large hole opens in the ground: throw the alien into it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/crysis-2-remastered-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crysis-2-remastered-hole-in-one-trophy-achievement-guide"}
+      ]
+    },
+    {
+      "achievement": "AchEvt_SpeedCamera_10",
+      "tip": {"fr": "Il y a tout juste 10 radars dans le jeu : il les faut tous. Passe devant en courant.", "en": "There are exactly 10 speed cameras in the game: you need them all. Run past them."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/crysis-2-remastered-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/crysis-2-remastered-all-collectible-locations-all-souvenirs-dog-tags-emails-cameras-amp-car-keys"}
+      ]
+    }
+  ]
+}

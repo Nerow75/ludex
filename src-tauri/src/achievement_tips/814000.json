@@ -1,0 +1,128 @@
+{
+  "appid": 814000,
+  "game": "ONE PIECE ODYSSEY",
+  "checked": "2027-01-01",
+  "hidden": {
+    "Trophy_002": {"fr": "Conquérant des ennemis de défi", "en": "Challenge Enemy Conqueror"},
+    "Trophy_003": {"fr": "Chapitre final terminé", "en": "Final Chapter Clear"},
+    "Trophy_010": {"fr": "Initié aux ennemis de défi", "en": "Challenge Enemy Beginner"},
+    "Trophy_013": {"fr": "Chapitre 2 terminé", "en": "Chapter 2 Clear"},
+    "Trophy_014": {"fr": "Chapitre 3 terminé", "en": "Chapter 3 Clear"},
+    "Trophy_015": {"fr": "Chapitre 4 terminé", "en": "Chapter 4 Clear"},
+    "Trophy_016": {"fr": "Chapitre 5 terminé", "en": "Chapter 5 Clear"},
+    "Trophy_017": {"fr": "Chapitre 6 terminé", "en": "Chapter 6 Clear"},
+    "Trophy_018": {"fr": "Chapitre 7 terminé", "en": "Chapter 7 Clear"},
+    "Trophy_019": {"fr": "Chapitre 8 terminé", "en": "Chapter 8 Clear"},
+    "Trophy_051": {"fr": "Termine le chapitre final [A]", "en": "Cleared final chapter [A]"},
+    "Trophy_052": {"fr": "Termine le chapitre final [L]", "en": "Cleared final chapter [L]"},
+    "Trophy_054": {"fr": "Chapitre 12 terminé", "en": "Chapter 12 Cleared"},
+    "Trophy_055": {"fr": "Chapitre 13 terminé", "en": "Chapter 13 Cleared"}
+  },
+  "tips": [
+    {
+      "achievement": "Trophy_009",
+      "tip": {"fr": "Il y en a 22. La clé vient des quiz de Grand Line : trois niveaux dans chacun des quatre mondes de souvenirs. Fais-les d'abord.", "en": "There are 22 of them. The key comes from the Grand Line quizzes: three levels in each of the four memory worlds. Do those first."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-locked-chest-locations-treasure-hunter-trophy-guide"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/grand-line-quiz-one-piece-odyssey/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_030",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_031",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_032",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_033",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_034",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_035",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_036",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_037",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_038",
+      "tip": {"fr": "Le jeu en cache plus qu'il n'en faut pour ce personnage : pas besoin de tous les trouver. Regarde en hauteur et derrière les murs cassables.", "en": "The game hides more than you need for this character: no need to find them all. Look up high and behind breakable walls."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "100% Guides", "url": "https://www.100pguides.com/guides/one-piece-odyssey-all-cube-fragment-locations"}
+      ]
+    },
+    {
+      "achievement": "Trophy_045",
+      "tip": {"fr": "Cette compétence arrive au chapitre 4. Joue Robin et ramasse les points marqués d'un rouleau : il y en a beaucoup plus que nécessaire.", "en": "This skill comes in chapter 4. Play as Robin and pick up the spots marked with a scroll: there are far more than you need."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/one-piece-odyssey-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_046",
+      "tip": {"fr": "Cette compétence arrive au chapitre 2. Joue Sanji quand tu explores : les ingrédients à ramasser sont bien plus nombreux que nécessaire.", "en": "This skill comes in chapter 2. Play as Sanji when you explore: there are far more ingredients to pick up than you need."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/one-piece-odyssey-collectibles-guide/"}
+      ]
+    },
+    {
+      "achievement": "Trophy_047",
+      "tip": {"fr": "Cette compétence arrive au chapitre 2. Joue Nami quand tu explores : les berrys à ramasser sont bien plus nombreux que nécessaire.", "en": "This skill comes in chapter 2. Play as Nami when you explore: there are far more berries to pick up than you need."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/one-piece-odyssey-trophy-guide/"},
+        {"name": "NAGuide", "url": "https://www.naguide.com/one-piece-odyssey-collectibles-guide/"}
+      ]
+    }
+  ]
+}

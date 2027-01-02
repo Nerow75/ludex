@@ -1,0 +1,215 @@
+{
+  "appid": 774361,
+  "game": "Blasphemous",
+  "checked": "2027-01-01",
+  "hidden": {
+    "AC01": {"fr": "Un long chemin à parcourir", "en": "A Long Path Ahead"},
+    "AC02": {"fr": "Nulle pitié", "en": "No Mercy"},
+    "AC03": {"fr": "Dans les yeux", "en": "Look Her In The Eye"},
+    "AC04": {"fr": "Danse macabre", "en": "Danse Macabre"},
+    "AC05": {"fr": "Le Frère", "en": "The Brother"},
+    "AC06": {"fr": "Le Saint ornementé", "en": "The Bejeweled Saint"},
+    "AC07": {"fr": "Innocence aveugle", "en": "Blind Innocence"},
+    "AC08": {"fr": "De la poussière à la poussière", "en": "Ashes to Ashes"},
+    "AC09": {"fr": "Duel de foi", "en": "Duel of Faith"},
+    "AC10": {"fr": "Summa Blasphemia", "en": "Summa Blasphemia"},
+    "AC13": {"fr": "Le Taureau et la Lune", "en": "The Bull and the Moon"},
+    "AC14": {"fr": "Dernières paroles", "en": "Last Words"},
+    "AC15": {"fr": "Detestatio Sacrorum", "en": "Detestatio Sacrorum"},
+    "AC29": {"fr": "Le désir des corrompus", "en": "The Desire of the Corrupted"},
+    "AC30": {"fr": "Vrai autel", "en": "True Shrine"},
+    "AC31": {"fr": "Dernier souffle", "en": "Dying Breath"},
+    "AC32": {"fr": "Renaissance", "en": "Rebirth"},
+    "AC33": {"fr": "Ultreia Et Suseia", "en": "Ultreia Et Suseia"},
+    "AC34": {"fr": "Au nom des Volontés supérieures", "en": "In the name of the High Wills"},
+    "AC35": {"fr": "Régime méditerranéen", "en": "Mediterranean Diet"},
+    "AC36": {"fr": "Marché aux puces", "en": "Flea Market"},
+    "AC37": {"fr": "Chaud et doux", "en": "Warm and Soft"},
+    "AC38": {"fr": "La Sœur", "en": "The Sister"}
+  },
+  "tips": [
+    {
+      "achievement": "AC01",
+      "tip": {"fr": "C'est le tout premier boss du jeu : impossible de le manquer.", "en": "It is the very first boss of the game: you cannot miss it."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC02",
+      "tip": {"fr": "C'est l'un des trois premiers grands boss, que tu peux battre dans l'ordre de ton choix.", "en": "It is one of the first three major bosses, which you can beat in the order you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC03",
+      "tip": {"fr": "C'est l'un des trois premiers grands boss, que tu peux battre dans l'ordre de ton choix.", "en": "It is one of the first three major bosses, which you can beat in the order you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC04",
+      "tip": {"fr": "C'est l'un des trois premiers grands boss, que tu peux battre dans l'ordre de ton choix.", "en": "It is one of the first three major bosses, which you can beat in the order you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC05",
+      "tip": {"fr": "Ce boss n'apparaît qu'après trois autres.", "en": "This boss only appears after three others."},
+      "spoiler": {"fr": "Bats Ten Piedad, Notre Dame au Visage calciné et les Tres Angustias, puis va sur le pont.", "en": "Beat Ten Piedad, Our Lady of the Charred Visage and the Tres Angustias, then go to the bridge."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC06",
+      "tip": {"fr": "C'est un boss de la deuxième moitié du jeu.", "en": "It is a boss from the second half of the game."},
+      "spoiler": {"fr": "Il t'attend dans la grande cathédrale, après la cour aux marches silencieuses.", "en": "It awaits you in the great cathedral, after the patio of silent steps."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC07",
+      "tip": {"fr": "C'est un boss de la deuxième moitié du jeu.", "en": "It is a boss from the second half of the game."},
+      "spoiler": {"fr": "Il est sous la bibliothèque, dans la zone « The Sleeping Canvases » (nom anglais).", "en": "It is below the library, in The Sleeping Canvases."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC08",
+      "tip": {"fr": "C'est un boss de la deuxième moitié du jeu.", "en": "It is a boss from the second half of the game."},
+      "spoiler": {"fr": "Il est dans la zone « Wall of the Holy Prohibitions » (nom anglais), que l'on rejoint par la cathédrale.", "en": "It is in the Wall of the Holy Prohibitions, which you reach through the cathedral."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC09",
+      "tip": {"fr": "C'est un boss de la deuxième moitié du jeu.", "en": "It is a boss from the second half of the game."},
+      "spoiler": {"fr": "Il t'attend sur les toits de la cathédrale.", "en": "It awaits you on the rooftops of the cathedral."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC10",
+      "tip": {"fr": "C'est le boss final de l'histoire.", "en": "It is the final boss of the story."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5256-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC11",
+      "tip": {"fr": "C'est la vraie fin. Tu peux l'obtenir dans la même partie que l'autre, en battant le boss final une deuxième fois.", "en": "It is the true ending. You can get it in the same game as the other one, by beating the final boss a second time."},
+      "spoiler": {"fr": "Équipe la perle qui absorbe la culpabilité et meurs trois fois. Elle ouvre un portail derrière chaque statue de confesseur détruite : réussis tous ces défis, puis rebats le boss.", "en": "Equip the bead that absorbs guilt and die three times. It opens a portal behind each confessor statue you destroy: beat all these challenges, then the boss again."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180661/article/blasphemous-how-to-get-the-true-ending-ending-a-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC12",
+      "missable": true,
+      "tip": {"fr": "C'est la fin de base. Prends-la en premier, puis recharge ta partie pour viser l'autre.", "en": "It is the basic ending. Get it first, then load your save to aim for the other one."},
+      "spoiler": {"fr": "Bats le boss final avant d'avoir terminé tous les défis des statues de confesseur.", "en": "Beat the final boss before you have finished all the challenges of the confessor statues."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180661/article/blasphemous-how-to-get-the-true-ending-ending-a-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC13",
+      "tip": {"fr": "Ils sont dans des cages de verre, à travers toutes les zones. En libérer une partie suffit déjà à gagner une relique.", "en": "They are trapped in glass all over the world. Freeing some of them is already enough to earn a relic."},
+      "spoiler": {"fr": "À 20 libérés, parle au chérubin caché sous la bibliothèque.", "en": "At 20 freed, talk to the cherub hidden below the library."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181021/article/blasphemous-how-to-get-all-5-progression-upgrades-movement-abilities-blood-sand-roots-poison-more/"}
+      ]
+    },
+    {
+      "achievement": "AC15",
+      "tip": {"fr": "Un objet précis est nécessaire pour accéder à ces combats. Garde-les pour la fin, avec toutes tes améliorations.", "en": "You need a specific item to access these fights. Keep them for the end, with all your upgrades."},
+      "spoiler": {"fr": "Il faut la perle qui a absorbé ta culpabilité après trois morts. Détruis ensuite les statues de confesseur et entre dans le cercle rouge.", "en": "You need the bead that absorbed your guilt after three deaths. Then destroy the confessor statues and enter the red circle."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/180661/article/blasphemous-how-to-get-the-true-ending-ending-a-guide/"}
+      ]
+    },
+    {
+      "achievement": "AC17",
+      "tip": {"fr": "Une relique vient d'une clé vendue par la première marchande. Les autres demandent surtout d'aider des personnages : termine leurs quêtes.", "en": "One relic comes from a key sold by the first merchant. The others mostly ask you to help characters: finish their quests."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181021/article/blasphemous-how-to-get-all-5-progression-upgrades-movement-abilities-blood-sand-roots-poison-more/"}
+      ]
+    },
+    {
+      "achievement": "AC27",
+      "tip": {"fr": "Une riposte réussie étourdit l'ennemi : achève-le aussitôt. Varie les types d'ennemis : tous ne peuvent pas être exécutés.", "en": "A successful counter stuns the enemy: finish it off at once. Change the type of enemy: not all of them can be executed."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5252-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC28",
+      "tip": {"fr": "Pare au tout dernier moment, juste quand l'ennemi frappe, puis riposte. Trop tôt ou trop tard, tu prends le coup.", "en": "Parry at the very last moment, right when the enemy strikes, then counter. Too early or too late and you take the hit."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5252-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC33",
+      "tip": {"fr": "Un personnage en voyage a besoin de toi plusieurs fois. Reviens le voir après chaque zone.", "en": "A traveller needs your help several times. Come back to see them after each area."},
+      "spoiler": {"fr": "Aide Redento cinq fois : le gouffre de Jondo, le labyrinthe de la Confrérie, les troncs des terres désolées, l'ennemi devant la cathédrale, puis la statue, avec ses trois perles équipées.", "en": "Help Redento five times: the Jondo chasm, the maze at the Brotherhood, the logs in the Wasteland, the enemy outside the cathedral, then the statue, with all three beads equipped."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181021/article/blasphemous-how-to-get-all-5-progression-upgrades-movement-abilities-blood-sand-roots-poison-more/"}
+      ]
+    },
+    {
+      "achievement": "AC34",
+      "tip": {"fr": "Un personnage caché dans une fontaine attend plusieurs objets. Parle-lui chaque fois que tu en trouves un nouveau.", "en": "A character hidden in a fountain expects several items. Talk to them each time you find a new one."},
+      "spoiler": {"fr": "La fontaine est à Albero. L'une des offrandes est l'œuf éclos.", "en": "The fountain is in Albero. One of the offerings is the hatched egg."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181021/article/blasphemous-how-to-get-all-5-progression-upgrades-movement-abilities-blood-sand-roots-poison-more/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5264-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC36",
+      "tip": {"fr": "Il y a trois boutiques, dans trois zones différentes.", "en": "There are three shops, in three different areas."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5264-blasphemous.html"}
+      ]
+    },
+    {
+      "achievement": "AC37",
+      "tip": {"fr": "Une étrange boule de poils attend trois offrandes.", "en": "A strange ball of hair awaits three offerings."},
+      "spoiler": {"fr": "Tout en bas de « Grievance Ascends » (nom anglais), pose le ruban de mariée, le voile noir et les pièces fondues. Mets l'œuf reçu dans l'arbre de la montagne, sors, puis reviens.", "en": "At the very bottom of Grievance Ascends, place the bridal ribbon, the black veil and the melted coins. Put the egg you receive in the mountain tree, leave, then come back."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/blasphemous-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/181021/article/blasphemous-how-to-get-all-5-progression-upgrades-movement-abilities-blood-sand-roots-poison-more/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/5264-blasphemous.html"}
+      ]
+    }
+  ]
+}

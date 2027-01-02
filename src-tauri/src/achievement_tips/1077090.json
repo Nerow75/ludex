@@ -1,0 +1,64 @@
+{
+  "appid": 1077090,
+  "game": "Bucket Knight",
+  "checked": "2027-01-01",
+  "hidden": {},
+  "tips": [
+    {
+      "achievement": "LVL_24_BEAT",
+      "tip": {"fr": "C'est le tout dernier niveau, sans danger. Avance vers la droite : le Graal est au bout.", "en": "It is the very last level, and it is safe. Move to the right: the Grail is at the end."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "HOLY_GRAIL",
+      "tip": {"fr": "C'est le tout dernier niveau, sans danger. Avance vers la droite : le Graal est au bout.", "en": "It is the very last level, and it is safe. Move to the right: the Grail is at the end."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "GAME_BEGINS",
+      "tip": {"fr": "Automatique, juste après l'introduction.", "en": "Automatic, right after the introduction."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "CHEESE",
+      "tip": {"fr": "Le premier fromage est dans le niveau 1-2. Ramasse-le quand il te reste de la vie : il t'en coûte un peu.", "en": "The first cheese is in level 1-2. Pick it up when you have health left: it costs you some."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MACHINEGUN",
+      "tip": {"fr": "Elle coûte 5 000 pièces dans la boutique.", "en": "It costs 5,000 coins in the shop."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "SHOTGUN",
+      "tip": {"fr": "Il coûte 10 000 pièces dans la boutique.", "en": "It costs 10,000 coins in the shop."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "MINIGUN",
+      "tip": {"fr": "C'est l'arme la plus chère : 15 000 pièces dans la boutique.", "en": "It is the most expensive weapon: 15,000 coins in the shop."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/bucket-knight-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/bucket-knight-trophy-guide/"}
+      ]
+    }
+  ]
+}

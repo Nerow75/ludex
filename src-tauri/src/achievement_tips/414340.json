@@ -1,0 +1,88 @@
+{
+  "appid": 414340,
+  "game": "Hellblade: Senua's Sacrifice",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GATE": {"fr": "The Fight Begins", "en": "The Fight Begins"},
+    "SURTR": {"fr": "Extinguished", "en": "Extinguished"},
+    "VALRAVN": {"fr": "Master of Illusion", "en": "Master of Illusion"},
+    "MEETING_HELA": {"fr": "Source of the Darkness", "en": "Source of the Darkness"},
+    "BLINDNESS": {"fr": "Trust Your Senses", "en": "Trust Your Senses"},
+    "TOWER": {"fr": "Different Perspectives", "en": "Different Perspectives"},
+    "SWAMP": {"fr": "Cure For The Plague", "en": "Cure For The Plague"},
+    "LABYRINTH": {"fr": "Escaped", "en": "Escaped"},
+    "GRAM": {"fr": "Gram Released", "en": "Gram Released"},
+    "SEAOFCORPSES": {"fr": "Warrior", "en": "Warrior"},
+    "HELHEIM": {"fr": "Into the Mountain", "en": "Into the Mountain"},
+    "FENRIR": {"fr": "Tamed the Beast", "en": "Tamed the Beast"},
+    "FINAL_HELA": {"fr": "The Final Battle", "en": "The Final Battle"},
+    "LORESTONES": {"fr": "Stories From the North", "en": "Stories From the North"}
+  },
+  "tips": [
+    {
+      "achievement": "SURTR",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est un boss.", "en": "Automatic during the story: it is a boss."},
+      "spoiler": {"fr": "Il attend au bout du chemin de droite, celui du feu. Tu peux faire les deux chemins dans l'ordre de ton choix.", "en": "It awaits at the end of the right path, the path of fire. You can take the two paths in the order you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/114744/article/hellblade-senuas-sacrifice-how-to-defeat-every-boss-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "VALRAVN",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est un boss.", "en": "Automatic during the story: it is a boss."},
+      "spoiler": {"fr": "Il attend au bout du chemin de gauche, celui des illusions. Tu peux faire les deux chemins dans l'ordre de ton choix.", "en": "It awaits at the end of the left path, the path of illusions. You can take the two paths in the order you like."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/114744/article/hellblade-senuas-sacrifice-how-to-defeat-every-boss-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "TOWER",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est l'une des épreuves de l'arbre. Les masques changent d'époque : passe de l'une à l'autre pour ouvrir le chemin.", "en": "It is one of the trials of the tree. The masks switch between two eras: go from one to the other to open the way."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/115013/article/hellblade-senuas-sacrifice-how-to-solve-every-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "SWAMP",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est l'épreuve du marais, l'une de celles de l'arbre. Les symboles se cherchent depuis la maison.", "en": "It is the swamp trial, one of those around the tree. Look for the symbols from the house."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/115013/article/hellblade-senuas-sacrifice-how-to-solve-every-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "LABYRINTH",
+      "tip": {"fr": "Automatique pendant l'histoire.", "en": "Automatic during the story."},
+      "spoiler": {"fr": "C'est l'épreuve du labyrinthe, l'une de celles de l'arbre. Il n'y a pas d'ordre imposé.", "en": "It is the maze trial, one of those around the tree. There is no set order."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/115013/article/hellblade-senuas-sacrifice-how-to-solve-every-puzzle-solutions-guide/"}
+      ]
+    },
+    {
+      "achievement": "FENRIR",
+      "tip": {"fr": "Automatique pendant l'histoire : c'est un boss.", "en": "Automatic during the story: it is a boss."},
+      "spoiler": {"fr": "Il se cache dans le noir entre deux attaques. Esquive, puis frappe quand il revient dans la lumière.", "en": "It hides in the dark between attacks. Dodge, then strike when it comes back into the light."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/114744/article/hellblade-senuas-sacrifice-how-to-defeat-every-boss-tips-guide/"}
+      ]
+    },
+    {
+      "achievement": "LORESTONES",
+      "missable": true,
+      "tip": {"fr": "C'est le seul succès ratable du jeu. Il y a 44 pierres à trouver en une seule partie : on ne peut pas choisir un chapitre pour y revenir.", "en": "It is the only missable achievement of the game. There are 44 stones to find in a single playthrough: you cannot pick a chapter to go back to."},
+      "spoiler": {"fr": "Chaque pierre porte un cercle de runes découpé en chapitres. Une rune rouge est une pierre qui te manque : vérifie avant de quitter une zone.", "en": "Each stone shows a circle of runes split into chapters. A red rune is a stone you missed: check before you leave an area."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/hellblade-senuas-sacrifice-trophy-guide/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/114745/article/hellblade-senuas-sacrifice-lorestone-locations-guide-all-collectibles/"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/115135/article/hellblade-senuas-sacrifice-how-to-unlock-the-extended-ending/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "appid": 1175430,
+  "game": "Project Starship X",
+  "checked": "2027-01-01",
+  "hidden": {
+    "GRANDMA": {"fr": "A Terrible Person!", "en": "A Terrible Person!"}
+  },
+  "tips": [
+    {
+      "achievement": "FINDSECRET",
+      "tip": {"fr": "L'entrée secrète la plus sûre est au début du niveau 2.", "en": "The safest secret entrance is at the start of level 2."},
+      "spoiler": {"fr": "Un tuyau vert dépasse d'un astéroïde. Fonce dedans avec la manœuvre X.", "en": "A green pipe sticks out of an asteroid. Dash into it with the X Maneuver."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/project-starship-x-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/project-starship-x-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "XMAN1",
+      "tip": {"fr": "Tout doit se faire dans une seule partie. La manœuvre se recharge en quelques secondes : sers-t'en dès qu'elle est prête, même sans danger.", "en": "It must all be done in a single game. The maneuver recharges in a few seconds: use it as soon as it is ready, even without danger."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/project-starship-x-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/project-starship-x-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "XMAN2",
+      "tip": {"fr": "Tout doit se faire dans une seule partie. La manœuvre se recharge en quelques secondes : sers-t'en dès qu'elle est prête, même sans danger.", "en": "It must all be done in a single game. The maneuver recharges in a few seconds: use it as soon as it is ready, even without danger."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/project-starship-x-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/project-starship-x-trophy-guide/"}
+      ]
+    },
+    {
+      "achievement": "XMAN3",
+      "tip": {"fr": "Tout doit se faire dans une seule partie. La manœuvre se recharge en quelques secondes : sers-t'en dès qu'elle est prête, même sans danger.", "en": "It must all be done in a single game. The maneuver recharges in a few seconds: use it as soon as it is ready, even without danger."},
+      "sources": [
+        {"name": "Game Craves", "url": "https://gamecraves.com/project-starship-x-trophy-guide/"},
+        {"name": "Knoef", "url": "https://knoef.info/trophy-guides/ps4-guides/project-starship-x-trophy-guide/"}
+      ]
+    }
+  ]
+}
