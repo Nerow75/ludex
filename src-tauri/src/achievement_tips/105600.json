@@ -1,7 +1,7 @@
 {
   "appid": 105600,
   "game": "Terraria",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -48,11 +48,44 @@
       ]
     },
     {
+      "achievement": "MASTERMIND",
+      "tip": {"fr": "Il n'existe que dans un monde avec le Crimson. Brise trois cœurs rouges sous terre, ou utilise une « Bloody Spine » dans ce biome.", "en": "It only exists in a world with the Crimson. Break three Crimson Hearts underground, or use a Bloody Spine in that biome."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/boss-progression"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"}
+      ]
+    },
+    {
+      "achievement": "WHERES_MY_HONEY",
+      "tip": {"fr": "Les ruches se trouvent dans la jungle souterraine. Ne casse la larve à l'intérieur que si tu as l'équipement pour un boss : elle appelle la reine des abeilles.", "en": "Hives are in the underground jungle. Only break the larva inside if you are geared for a boss: it summons the Queen Bee."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-defeat-queen-bee-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-defeat-the-queen-bee/"}
+      ]
+    },
+    {
       "achievement": "STING_OPERATION",
       "tip": {"fr": "Cherche une ruche dans la jungle souterraine et détruis la larve qui s'y trouve : le combat démarre aussitôt. Pose d'abord quelques plateformes pour avoir de la place.", "en": "Look for a hive in the underground jungle and destroy the larva inside: the fight starts at once. Place a few platforms first to give yourself room."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-defeat-the-queen-bee/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/find-defeat-queen-bee-terraria/"}
+      ]
+    },
+    {
+      "achievement": "BONED",
+      "tip": {"fr": "De nuit, parle au vieil homme devant le donjon. Commence tôt : si le boss est encore debout au matin, il devient bien plus dangereux.", "en": "At night, talk to the Old Man outside the dungeon. Start early: if the boss is still standing in the morning, it becomes far more dangerous."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/boss-progression"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"}
+      ]
+    },
+    {
+      "achievement": "ITS_GETTING_HOT_IN_HERE",
+      "tip": {"fr": "Creuse un puits tout droit, de la surface jusqu'en bas. Il te resservira souvent ensuite.", "en": "Dig a straight shaft from the surface all the way down. You will use it often afterwards."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-wall-of-flesh-guide/"},
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-crossover-items-only-run-the-twins-and-skeletron-prime-loadout/"}
       ]
     },
     {
@@ -97,6 +130,14 @@
       ]
     },
     {
+      "achievement": "HEAD_IN_THE_CLOUDS",
+      "tip": {"fr": "Tu peux en avoir avant le Hardmode : les « Fledgling Wings » se trouvent parfois dans les coffres des îles flottantes.", "en": "You can get some before Hardmode: Fledgling Wings are sometimes found in the chests on Floating Islands."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/pylons-and-logistics"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/9512-terraria.html"}
+      ]
+    },
+    {
       "achievement": "BUCKETS_OF_BOLTS",
       "tip": {"fr": "L'ordre des trois est libre, et une même grande arène de plateformes sert pour tous. Lance-les dès la tombée de la nuit : un boss encore debout à l'aube s'en va.", "en": "You can take the three in any order, and one large platform arena works for all. Start at nightfall: a boss still standing at dawn leaves."},
       "sources": [
@@ -124,6 +165,14 @@
       ]
     },
     {
+      "achievement": "GET_A_LIFE",
+      "tip": {"fr": "Ces fruits ne poussent qu'après la mort d'un premier boss mécanique. Cherche-les ensuite dans la jungle souterraine.", "en": "These fruits only grow once a first mechanical boss is dead. Then look for them in the underground jungle."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/life-fruit-gold-heart-terraria/"}
+      ]
+    },
+    {
       "achievement": "THE_GREAT_SOUTHERN_PLANTKILL",
       "tip": {"fr": "Elle n'apparaît dans la jungle souterraine qu'une fois les trois boss mécaniques battus.", "en": "She only appears in the underground jungle once the three mechanical bosses are beaten."},
       "sources": [
@@ -145,6 +194,24 @@
       "sources": [
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-find-the-jungle-temple-in-terraria/"},
         {"name": "VGKami", "url": "https://vgkami.com/terraria-boss-progression-every-boss-in-order/"}
+      ]
+    },
+    {
+      "achievement": "ROBBING_THE_GRAVE",
+      "tip": {"fr": "Bats d'abord Plantera : le donjon se remplit alors de nouveaux ennemis, et ce sont eux qui laissent les armes rares.", "en": "Beat Plantera first: the dungeon then fills with new enemies, and they are the ones that drop the rare weapons."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-weapon-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-get-ectoplasm-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "FISH_OUT_OF_WATER",
+      "tip": {"fr": "Pêche dans l'océan avec un « Truffle Worm » comme appât. Ce ver vit sous terre, dans le biome des champignons lumineux.", "en": "Fish in the ocean with a Truffle Worm as bait. That worm lives underground, in the Glowing Mushroom biome."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-rod-of-discord/"}
       ]
     },
     {
@@ -180,6 +247,14 @@
       ]
     },
     {
+      "achievement": "SLIPPERY_SHINOBI",
+      "tip": {"fr": "Utilise une « Slime Crown », ou tue 150 slimes pendant une pluie de slimes.", "en": "Use a Slime Crown, or kill 150 slimes during a slime rain."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-great-slime-mitosis-achievement/"}
+      ]
+    },
+    {
       "achievement": "GOBLIN_PUNTER",
       "tip": {"fr": "N'attends pas le hasard : avec 10 « Tattered Cloth » et du bois, fabrique un « Goblin Battle Standard » sur un métier à tisser. Il appelle l'armée quand tu veux.", "en": "Don't wait for luck: with 10 Tattered Cloth and some wood, craft a Goblin Battle Standard at a loom. It calls the army whenever you want."},
       "sources": [
@@ -193,6 +268,31 @@
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-pirate-npc/"},
         {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
+      "achievement": "KILL_THE_SUN",
+      "tip": {"fr": "L'éclipse n'arrive qu'après la mort d'un premier boss mécanique. Pour ne pas l'attendre, utilise une « Solar Tablet » en plein jour : elle la déclenche.", "en": "The eclipse only happens once a first mechanical boss is dead. To avoid waiting, use a Solar Tablet in the daytime: it triggers one."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-craft-the-celestial-shell-guide/"}
+      ]
+    },
+    {
+      "achievement": "BALEFUL_HARVEST",
+      "tip": {"fr": "Le « Pumpkin Moon Medallion » lance l'événement. Il se fabrique avec des citrouilles, de l'ectoplasme et des lingots sacrés, sur une enclume en mythril ou en orichalque. L'ectoplasme vient du donjon, après Plantera.", "en": "The Pumpkin Moon Medallion starts the event. It is made from pumpkins, ectoplasm and Hallowed Bars at a Mythril or Orichalcum Anvil. Ectoplasm comes from the dungeon, after Plantera."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-get-pumpkins/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/get-pumpkin-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/how-to-get-ectoplasm-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "STICKY_SITUATION",
+      "tip": {"fr": "Prépare-toi à un boss : au bout de 150 slimes tués pendant la pluie, leur roi arrive.", "en": "Be ready for a boss: after 150 slimes killed during the rain, their king shows up."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-great-slime-mitosis-achievement/"}
       ]
     },
     {
@@ -213,11 +313,27 @@
       ]
     },
     {
+      "achievement": "JEEPERS_CREEPERS",
+      "tip": {"fr": "Ces grottes sont de petites zones cachées dans la couche des cavernes, en profondeur.", "en": "These caves are small areas hidden in the Cavern layer, deep down."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/npc-guide-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
       "achievement": "FUNKYTOWN",
       "tip": {"fr": "Tu peux le créer toi-même : il suffit de 100 cases de champignons ou d'herbe à champignons regroupées en surface.", "en": "You can make it yourself: 100 mushroom or mushroom grass tiles grouped on the surface are enough."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-many-blocks-for-a-biome-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "MECHA_MAYHEM",
+      "tip": {"fr": "Fabrique d'avance les trois objets d'invocation (« Mechanical Eye », « Mechanical Worm » et « Mechanical Skull »), puis utilise-les la même nuit, dès la tombée du jour.", "en": "Craft the three summoning items beforehand (Mechanical Eye, Mechanical Worm and Mechanical Skull), then use them on the same night, right at dusk."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"}
       ]
     },
     {
@@ -229,11 +345,60 @@
       ]
     },
     {
+      "achievement": "DYE_HARD",
+      "tip": {"fr": "Le teinturier vend des teintures. Il s'installe quand tu as au moins quatre habitants et une teinture ou un ingrédient de teinture sur toi.", "en": "The Dye Trader sells dyes. He moves in once you have at least four residents and carry a dye or a dye ingredient."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/npc-guide-terraria/"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
+      "achievement": "SICK_THROW",
+      "tip": {"fr": "C'est un objet que laisse parfois le Moon Lord, le dernier boss. Prévois de le battre plusieurs fois.", "en": "It is an item sometimes dropped by the Moon Lord, the final boss. Expect to beat him several times."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/achievements"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "FREQUENT_FLYER",
+      "tip": {"fr": "L'infirmière s'installe une fois le marchand présent, si tu as plus de 100 points de vie au maximum. Garde-lui une maison libre.", "en": "The Nurse moves in once the Merchant is around, if your maximum health is above 100. Keep a free house for her."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/npcs-and-housing"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/npc-guide-terraria/"}
+      ]
+    },
+    {
+      "achievement": "THE_CAVALRY",
+      "tip": {"fr": "La zoologiste vend trois selles à 25 pièces d'or dès que ton bestiaire est rempli à 30 %.", "en": "The Zoologist sells three saddles for 25 gold each once your Bestiary is 30% full."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-zoologist-npc-requirements-and-items-sold/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-get-zoologist-guide/"}
+      ]
+    },
+    {
+      "achievement": "PRISMANCER",
+      "tip": {"fr": "Il se fabrique sur une enclume en mythril ou en orichalque : 10 éclats de cristal, 2 cornes de licorne, 10 poussières de fée, 8 âmes de lumière et 15 âmes de vue (« Souls of Sight »).", "en": "It is crafted at a Mythril or Orichalcum Anvil: 10 Crystal Shards, 2 Unicorn Horns, 10 Pixie Dust, 8 Souls of Light and 15 Souls of Sight."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-1-4-5-7-best-caster-items-after-the-mana-rework/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-mage-guide/"}
+      ]
+    },
+    {
       "achievement": "IT_CAN_TALK",
       "tip": {"fr": "Trois conditions : le mode difficile, un champ de champignons lumineux en surface (au moins 100 cases) et une maison libre construite dedans.", "en": "Three conditions: Hardmode, a glowing mushroom field on the surface (at least 100 tiles) and a free house built inside it."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-many-blocks-for-a-biome-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "GLORIOUS_GOLDEN_POLE",
+      "tip": {"fr": "Elle est garantie à la 30e quête du pêcheur. Il n'en donne qu'une par jour de jeu : n'en saute aucun.", "en": "It is guaranteed on your 30th quest for the angler. There is only one per in-game day, so do not skip any."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/fishing-and-alchemy"},
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-golden-fishing-rod/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"}
       ]
     },
     {
@@ -245,11 +410,83 @@
       ]
     },
     {
+      "achievement": "GOOD_LITTLE_SLAVE",
+      "tip": {"fr": "Le pêcheur ne donne qu'une quête par jour de jeu, et elle change à 4 h 30 du matin. Dormir dans un lit fait passer le temps plus vite.", "en": "The angler gives one quest per in-game day, and it changes at 4:30 AM. Sleeping in a bed makes time pass faster."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/fishing-and-alchemy"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-set-a-spawn-point/"}
+      ]
+    },
+    {
+      "achievement": "TROUT_MONKEY",
+      "tip": {"fr": "Le pêcheur ne donne qu'une quête par jour de jeu, et elle change à 4 h 30 du matin. Dormir dans un lit fait passer le temps plus vite.", "en": "The angler gives one quest per in-game day, and it changes at 4:30 AM. Sleeping in a bed makes time pass faster."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/fishing-and-alchemy"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-set-a-spawn-point/"}
+      ]
+    },
+    {
+      "achievement": "FAST_AND_FISHIOUS",
+      "tip": {"fr": "Le pêcheur ne donne qu'une quête par jour de jeu, et elle change à 4 h 30 du matin. Dormir dans un lit fait passer le temps plus vite.", "en": "The angler gives one quest per in-game day, and it changes at 4:30 AM. Sleeping in a bed makes time pass faster."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/fishing-and-alchemy"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-set-a-spawn-point/"}
+      ]
+    },
+    {
+      "achievement": "SUPREME_HELPER_MINION",
+      "tip": {"fr": "Le pêcheur ne donne qu'une quête par jour de jeu, et elle change à 4 h 30 du matin. Dormir dans un lit fait passer le temps plus vite.", "en": "The angler gives one quest per in-game day, and it changes at 4:30 AM. Sleeping in a bed makes time pass faster."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/fishing-and-alchemy"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-ultimate-fishing-guide/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-it-night/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-set-a-spawn-point/"}
+      ]
+    },
+    {
+      "achievement": "DEFEAT_QUEEN_SLIME",
+      "tip": {"fr": "Utilise un « Gelatin Crystal » dans le biome sacré (« The Hallow »), une fois en Hardmode.", "en": "Use a Gelatin Crystal in the Hallow, once in Hardmode."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-great-slime-mitosis-achievement/"}
+      ]
+    },
+    {
+      "achievement": "DEFEAT_DREADNAUTILUS",
+      "tip": {"fr": "Il ne se montre que pendant une lune de sang, une fois en Hardmode.", "en": "It only shows up during a Blood Moon, once in Hardmode."},
+      "sources": [
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-plantera-expert-guide/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-blood-moon-fishing/"}
+      ]
+    },
+    {
+      "achievement": "DEFEAT_OLD_ONES_ARMY_TIER3",
+      "tip": {"fr": "Le niveau le plus dur de cet événement ne s'ouvre qu'après la mort de Golem.", "en": "The hardest tier of this event only opens once Golem is dead."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/hardmode-and-endgame"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-get-defender-medals-in-terraria/"}
+      ]
+    },
+    {
       "achievement": "GET_ZENITH",
       "tip": {"fr": "Ne vends aucune de ces dix épées : Copper Shortsword, Enchanted Sword, Bee Keeper, Starfury, Seedler, The Horseman's Blade, Influx Waver, Star Wrath, Meowmere et Terra Blade.", "en": "Never sell any of these ten swords: Copper Shortsword, Enchanted Sword, Bee Keeper, Starfury, Seedler, The Horseman's Blade, Influx Waver, Star Wrath, Meowmere and Terra Blade."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/terraria-10-best-swords-ranked/"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/terraria-weapon-guide/"}
+      ]
+    },
+    {
+      "achievement": "FLY_A_KITE_ON_A_WINDY_DAY",
+      "tip": {"fr": "La zoologiste vend un cerf-volant pour 2 pièces d'or dès qu'elle s'installe, avec un bestiaire rempli à 10 %.", "en": "The Zoologist sells a kite for 2 gold as soon as she moves in, with a Bestiary 10% full."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-zoologist-npc-requirements-and-items-sold/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/zoologist-terraria/"}
       ]
     },
     {
@@ -277,11 +514,36 @@
       ]
     },
     {
+      "achievement": "PET_THE_PET",
+      "tip": {"fr": "Achète une « Cat License » à la zoologiste pour 5 pièces d'or. Elle s'installe quand ton bestiaire atteint 10 %.", "en": "Buy a Cat License from the Zoologist for 5 gold. She moves in when your Bestiary reaches 10%."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/terraria-how-to-get-the-zoologist-npc-requirements-and-items-sold/"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/zoologist-terraria/"}
+      ]
+    },
+    {
       "achievement": "DIE_TO_DEAD_MANS_CHEST",
       "tip": {"fr": "Ce coffre ressemble à un coffre doré ordinaire, sous terre, mais il est relié à des fléchettes, des rochers et des explosifs. Ouvre-le sans rien désamorcer.", "en": "This chest looks like an ordinary gold one, underground, but it is wired to darts, boulders and explosives. Open it without disarming anything."},
       "sources": [
         {"name": "Player Assist", "url": "https://playerassist.com/terraria-1-4-1-how-to-open-dead-mans-chest/"},
         {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-a-chest-in-terraria/"}
+      ]
+    },
+    {
+      "achievement": "DEFEAT_DEERCLOPS",
+      "tip": {"fr": "Utilise un « Deer Thing » dans le biome de neige. Il peut aussi venir seul, à minuit, pendant un blizzard.", "en": "Use a Deer Thing in the snow biome. It can also come on its own, at midnight, during a blizzard."},
+      "sources": [
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/terraria/achievements"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/terraria-boss-order/"},
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"}
+      ]
+    },
+    {
+      "achievement": "GET_GOLDEN_DELIGHT",
+      "tip": {"fr": "Il suffit de cuisiner une bestiole dorée, comme un ver doré, dans une marmite (« Cooking Pot »).", "en": "Just cook a golden critter, such as a Gold Worm, in a Cooking Pot."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-the-complete-potions-guide/"}
       ]
     },
     {
@@ -336,11 +598,27 @@
       ]
     },
     {
+      "achievement": "TO_INFINITY_AND_BEYOND",
+      "tip": {"fr": "Le drone se vend chez le Cyborg, qui s'installe après la mort de Plantera.", "en": "The drone is sold by the Cyborg, who moves in once Plantera is dead."},
+      "sources": [
+        {"name": "Gameplay Tips", "url": "https://gameplay.tips/guides/terraria-100-new-achievement-guide-1-4-4-labour-of-love.html"},
+        {"name": "VGKami", "url": "https://vgkami.com/complete-terraria-npc-guide/"}
+      ]
+    },
+    {
       "achievement": "QUEEN_MACHINE",
       "tip": {"fr": "Ce boss n'existe que dans un monde créé avec la graine spéciale « getfixedboi ».", "en": "This boss only exists in a world created with the special seed \"getfixedboi\"."},
       "sources": [
         {"name": "VGKami", "url": "https://vgkami.com/best-terraria-seeds-guide/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/best-terraria-seeds/"}
+      ]
+    },
+    {
+      "achievement": "ORGANIZED_CHAOS",
+      "tip": {"fr": "Il tombe des « Chaos Elementals », dans le biome sacré souterrain, en Hardmode. La chance n'est que de 0,2 % par ennemi.", "en": "It drops from Chaos Elementals, in the underground Hallow, in Hardmode. The chance is only 0.2% per enemy."},
+      "sources": [
+        {"name": "VGKami", "url": "https://vgkami.com/terraria-how-to-get-the-rod-of-discord/"},
+        {"name": "Diamond Lobby", "url": "https://diamondlobby.com/terraria/how-to-make-a-teleporter-in-terraria/"}
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "appid": 1623730,
   "game": "Palworld",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {
     "Pal_Achievement_1": {"fr": "Souverain des collines", "en": "Hillside Sovereign"},
     "Pal_Achievement_2": {"fr": "Souverain de la forêt", "en": "Forest Sovereign"},
@@ -184,6 +184,14 @@
       ]
     },
     {
+      "achievement": "Pal_Achievement_26",
+      "tip": {"fr": "Les donjons changent de place avec le temps. Un Leezpunk dans ton équipe les repère autour de toi.", "en": "Dungeons move around over time. A Leezpunk in your party spots the ones near you."},
+      "sources": [
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/use-palworld-sixth-sense-skill-to-find-dungeons/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/how-to-find-dungeons-in-palworld"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_28",
       "tip": {"fr": "C'est un défi de fin de partie : les adversaires dépassent le niveau 70. Change de Pals à chaque fois pour viser le bon point faible.", "en": "This is an endgame challenge: opponents are above level 70. Change Pals each time to hit the right weakness."},
       "sources": [
@@ -217,6 +225,55 @@
       ]
     },
     {
+      "achievement": "Pal_Achievement_35",
+      "tip": {"fr": "Le laboratoire se débloque au niveau 19. Les recherches avancées coûtent des manuscrits anciens, que les expéditions rapportent.", "en": "The lab unlocks at level 19. Advanced research costs Ancient Pal Manuscripts, which expeditions bring back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-pal-labor-research-lab-research-subjects-to-upgrade-first/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/base-building-and-automation"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_36",
+      "tip": {"fr": "Le laboratoire se débloque au niveau 19. Les recherches avancées coûtent des manuscrits anciens, que les expéditions rapportent.", "en": "The lab unlocks at level 19. Advanced research costs Ancient Pal Manuscripts, which expeditions bring back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-pal-labor-research-lab-research-subjects-to-upgrade-first/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/base-building-and-automation"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_37",
+      "tip": {"fr": "Le laboratoire se débloque au niveau 19. Les recherches avancées coûtent des manuscrits anciens, que les expéditions rapportent.", "en": "The lab unlocks at level 19. Advanced research costs Ancient Pal Manuscripts, which expeditions bring back."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-pal-labor-research-lab-research-subjects-to-upgrade-first/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/base-building-and-automation"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_38",
+      "tip": {"fr": "Construis la station d'expédition et bats au moins un boss de tour : sans ça, aucune mission n'apparaît. Envoie ensuite des équipes puissantes, chaque voyage a un minimum conseillé.", "en": "Build the Pal Expedition Station and beat at least one Tower Boss, or no mission shows up. Then send strong teams, as every trip has a recommended minimum."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-expeditions-how-to-unlock-and-maximize-every-reward/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/how-to-start-pal-expeditions-in-palworld"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_39",
+      "tip": {"fr": "Construis la station d'expédition et bats au moins un boss de tour : sans ça, aucune mission n'apparaît. Envoie ensuite des équipes puissantes, chaque voyage a un minimum conseillé.", "en": "Build the Pal Expedition Station and beat at least one Tower Boss, or no mission shows up. Then send strong teams, as every trip has a recommended minimum."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-expeditions-how-to-unlock-and-maximize-every-reward/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/how-to-start-pal-expeditions-in-palworld"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_44",
+      "tip": {"fr": "Prends une arme à missiles et beaucoup de munitions.", "en": "Bring a missile weapon and a lot of ammo."},
+      "spoiler": {"fr": "Il arrive quand tu ouvres le grand coffre de la plate-forme à l'ouest de Feybreak. Cache-toi derrière le conteneur bleu : il arrête tous ses tirs.", "en": "It shows up when you open the big chest on the platform west of Feybreak. Hide behind the blue container, which stops all its shots."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/attack-chopper-guide-in-palworld"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/combat-and-bosses"}
+      ]
+    },
+    {
       "achievement": "Pal_Achievement_48",
       "tip": {"fr": "Cherche une ombre dans l'eau avec un grand halo violet, et sors ta meilleure canne.", "en": "Look for a shadow in the water with a large purple glow, and use your best rod."},
       "sources": [
@@ -238,6 +295,40 @@
       "sources": [
         {"name": "GamingProMax", "url": "https://gamingpromax.com/how-to-join-arena-fights-in-palworld/"},
         {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-orserk-carry-team-for-legend-rank-arena/"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_51",
+      "tip": {"fr": "La confiance monte tant que le Pal reste dans ton équipe, même s'il ne se bat pas. Pour aller vite, achète-lui des pêches (en anglais : Kinship Peach) à 15 jetons de prime.", "en": "Trust rises as long as the Pal stays in your party, even if it does not fight. To go faster, buy it Kinship Peaches for 15 bounty tokens each."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-best-ways-to-farm-kinship-peaches-bounty-officer-enemy-bases-expeditions/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/trust-mechanics-explained-in-palworld"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_54",
+      "tip": {"fr": "Les cartes se trouvent dans les coffres des bases ennemies. Utilise-les depuis l'inventaire, puis creuse à l'endroit marqué.", "en": "The maps come from chests in enemy bases. Use them from your inventory, then dig at the marked spot."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-best-ways-to-farm-kinship-peaches-bounty-officer-enemy-bases-expeditions/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/how-to-find-treasure-maps-in-palworld"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_55",
+      "tip": {"fr": "Les jetons des primes humaines ne comptent pas ici.", "en": "Tokens from human bounties do not count here."},
+      "spoiler": {"fr": "Il te faut ceux des Pals alpha, les boss qui vivent dans la nature.", "en": "You need the ones from Alpha Pals, the bosses out in the wild."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-every-bounty-location-and-level/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/bounty-tokens-guide-in-palworld"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_56",
+      "tip": {"fr": "Les jetons des primes humaines ne comptent pas ici.", "en": "Tokens from human bounties do not count here."},
+      "spoiler": {"fr": "Il te faut ceux des Pals alpha, les boss qui vivent dans la nature.", "en": "You need the ones from Alpha Pals, the bosses out in the wild."},
+      "sources": [
+        {"name": "AllThings.How", "url": "https://allthings.how/palworld-1-0-every-bounty-location-and-level/"},
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/palworld/bounty-tokens-guide-in-palworld"}
       ]
     },
     {
@@ -309,6 +400,14 @@
       "tip": {"fr": "Il y en a une trentaine sur la carte : tu peux en manquer quelques-unes. Garde un Nox dans ton équipe, il te signale les statues proches.", "en": "There are about thirty of them on the map, so you can miss a few. Keep a Nox in your party: it points out nearby effigies."},
       "sources": [
         {"name": "AllThings.How", "url": "https://allthings.how/palworld-all-pal-effigy-types-effects-and-locations-1-0/"},
+        {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
+      ]
+    },
+    {
+      "achievement": "Pal_Achievement_66",
+      "tip": {"fr": "Il n'y en a que quatre dans tout le jeu : il te les faut toutes. Garde un Nox dans ton équipe, il détecte les statues proches.", "en": "There are only four in the whole game, so you need them all. Keep a Nox in your party, it detects nearby statues."},
+      "sources": [
+        {"name": "Patch Crazy", "url": "https://patchcrazy.co.uk/all-4-lunaris-effigy-locations-in-palworld/"},
         {"name": "Blueprinted Gaming", "url": "https://blueprintedgaming.com/docs/palworld/pals-and-catching"}
       ]
     },

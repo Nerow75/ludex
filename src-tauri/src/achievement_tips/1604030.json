@@ -1,7 +1,7 @@
 {
   "appid": 1604030,
   "game": "V Rising",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "hidden": {},
   "tips": [
     {
@@ -30,6 +30,22 @@
       ]
     },
     {
+      "achievement": "FirstOfMany",
+      "tip": {"fr": "Le loup alpha est la cible idéale pour commencer. Une fois battu, bois son sang : la victoire seule ne compte pas.", "en": "The Alpha Wolf is the ideal first target. Once it is beaten, drink its blood: the win alone does not count."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/vrising/achievements-in-v-rising"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306136/article/v-rising-how-to-defeat-alpha-wolf-boss-fight/"}
+      ]
+    },
+    {
+      "achievement": "MasterOfDisguise",
+      "tip": {"fr": "Il faut la forme humaine pour parler aux marchands. Tu en trouves dans les Terres Agricoles de Dunley et dans les Collines de Lumargent.", "en": "You need human form to talk to merchants. You can find some in the Dunley Farmlands and in the Silverlight Hills."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/vrising/achievements-in-v-rising"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/trader-merchant-locations-v-rising/"}
+      ]
+    },
+    {
       "achievement": "ItsATightSqueeze",
       "tip": {"fr": "La forme de rat vient d'un boss absent de la carte : tu dois l'invoquer toi-même, depuis une construction de ton château.", "en": "Rat form comes from a boss that is not on the map: you have to summon it yourself, from a structure in your castle."},
       "spoiler": {"fr": "Construis un nid de vermine (Vermin Nest) avec de la pierre et des os, puis mets-y un cœur intact (Unsullied Heart) et de la poussière tombale (Grave Dust), sans dépasser la quantité : sinon ce sont des rats géants qui sortent.", "en": "Build a Vermin Nest with stone and bones, then put in an Unsullied Heart and Grave Dust, without going over the amount: otherwise giant rats come out."},
@@ -47,11 +63,36 @@
       ]
     },
     {
+      "achievement": "Riftslayer",
+      "tip": {"fr": "Les failles s'ouvrent dans les Ruines de Mortium. Construis l'Œil de Mortium (en anglais : Eye of Mortium) pour les voir sur la carte.", "en": "The rifts open in the Ruins of Mortium. Build the Eye of Mortium to see them on the map."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/vrising/achievements-in-v-rising"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/rift-incursions-in-v-rising-explained/"}
+      ]
+    },
+    {
+      "achievement": "ACreatureOfManyForms",
+      "tip": {"fr": "Chaque nouvelle forme vient d'un boss. La première se gagne en buvant le sang du loup alpha, l'un des tout premiers.", "en": "Each new form comes from a boss. The first is earned by drinking the blood of the Alpha Wolf, one of the very first."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/vrising/achievements-in-v-rising"},
+        {"name": "Gameranx", "url": "https://gameranx.com/features/id/306136/article/v-rising-how-to-defeat-alpha-wolf-boss-fight/"}
+      ]
+    },
+    {
       "achievement": "CollectorOfForgottenLoreI",
       "tip": {"fr": "Au bureau de recherche, 50 papiers donnent une technologie au hasard parmi celles qui te manquent. Garde tout le papier que tu trouves.", "en": "At the research desk, 50 paper gives you a random technology among the ones you lack. Keep all the paper you find."},
       "sources": [
         {"name": "Gameranx", "url": "https://gameranx.com/features/id/310750/article/v-rising-how-to-research-crafting-recipes/"},
         {"name": "Gamer Tweak", "url": "https://gamertweak.com/research-v-rising/"}
+      ]
+    },
+    {
+      "achievement": "APerfectTestSubject",
+      "tip": {"fr": "La recette du gruau vient d'un boss. Prépare-le à la table d'alchimie, puis donne-le à ton prisonnier.", "en": "The gruel recipe comes from a boss. Make it at the Alchemy Table, then feed it to your prisoner."},
+      "spoiler": {"fr": "Le boss est Angram the Purifier.", "en": "The boss is Angram the Purifier."},
+      "sources": [
+        {"name": "ScalaCube", "url": "https://scalacube.com/blog/vrising/achievements-in-v-rising"},
+        {"name": "Gamer Tweak", "url": "https://gamertweak.com/irradiant-gruel-in-v-rising/"}
       ]
     },
     {
